@@ -1,0 +1,782 @@
+{
+  "collection": "EVID-FRONTIER",
+  "revision": 1,
+  "checkedAt": "2026-12-14",
+  "scope": "2025年以降のAI成長理論・対立する実証と較正。初期候補12件を含む。原文の指定節を確認した記録と未精査候補を分離。学部上級〜修士水準。 台帳初版の完了は候補の登録・確認範囲の明示・主要モデルの比較を指す。講義採用前の全文・再現監査は別工程。",
+  "statusDefinitions": {
+    "selected_sections_checked": "原文の指定節・式・定理・表または版を確認。全証明・全データ・版間差分の監査済みを意味しない。",
+    "bibliography_or_abstract_checked": "書誌・概要・検索結果の確認のみ。講義で定理・推定値を断定する前に原文照合が必要。"
+  },
+  "searchLog": [
+    "2026-12-14: RESEARCH-2026.md 全12候補の発行元・著者サイト検索",
+    "2026-12-14: semi-endogenous growth AI research automation December 2026; Jones author page; Gans December revision; NBER, IZA, BIS, OECD, IMF, METR, Annual Reviews, Springer",
+    "NBERの直接取得が失敗する場合は著者PDF・公開概要で代替し、未取得を記録。網羅的システマティックレビューではない。",
+    "2026-12-14 追加検索: NBER w36050, Tonetti著者PDF（テキスト・画像の版不一致）, Atlanta Fed WP2026-4原文, IMF公式書誌, METR Q4本文, arXiv:2609.15802v1, Gans w33907 revision date。"
+  ],
+  "modelingCautions": [
+    "能力Q、知識A、TFP、GDP、賃金を分離する。超指数成長と有限時間発散を区別する。",
+    "スペクトル半径条件は当該非負フィードバック系の定理であり任意の非線形系の局所ヤコビアンには適用不可。",
+    "CESのρの符号規約、タスク比率と費用比率、局所弾力性と長期弾力性を明示する。",
+    "較正シナリオ・市場期待・因果推定・歴史的成長会計は別の証拠種別。累積水準%と年率ppを混同しない。"
+  ],
+  "comparisons": [
+    {
+      "question": "研究の自己改善と有限時間発散",
+      "ids": [
+        "FR-DHHK-2026",
+        "FR-RSI-2026",
+        "FR-NAUDE-2026"
+      ],
+      "result": "固定非負ネットワークのスペクトル半径、単一能力の純フィードバック係数、時変CESとエネルギー制約を区別。BGP不存在だけから発散を結論しない。"
+    },
+    {
+      "question": "供給・需要・分配の制約",
+      "ids": [
+        "FR-DATA-2026",
+        "FR-BIS-2026",
+        "FR-JT-2026",
+        "FR-TK-2026"
+      ],
+      "result": "データ非減耗と資本蓄積による発散経路の存在に対し、残存補完タスクや需要に依存する研究レントは異なる機構で成長を制限する。論理矛盾ではなく仮定の差。"
+    },
+    {
+      "question": "実測と予測",
+      "ids": [
+        "FR-NKM-2026",
+        "FR-SWE-2026",
+        "FR-OECD-2026",
+        "FR-ACEM-2025",
+        "FR-IMF-2026"
+      ],
+      "result": "歴史的自動化度、株式市場の期待、生産性の潜在寄与、10年累積TFP、特許由来労働生産性は別の推定対象。共通の成長率に無条件で換算しない。"
+    },
+    {
+      "question": "能力指標によるRSIの反証",
+      "ids": [
+        "FR-RSI-2026",
+        "FR-ECONRSI-2026",
+        "FR-METR-2026"
+      ],
+      "result": "12月論文のAECI加速に対して、9月論文のループ弾力性概算と11月METRのMCIで全体の加速未確認という結果を併記。期間・能力尺度・モデル集合・推定方法の差を識別し、直接の論理的反証とはしない。"
+    }
+  ],
+  "records": [
+    {
+      "id": "FR-DHHK-2026",
+      "authors": [
+        "Tom Davidson",
+        "Basil Halperin",
+        "Thomas Houlden",
+        "Anton Korinek"
+      ],
+      "title": "When Does Automating AI Research Produce Explosive Growth? Feedback Loops in Innovation Networks",
+      "published": "2026",
+      "type": "working_paper",
+      "peerReview": "not_established_working_paper",
+      "doi": "10.3386/w35155",
+      "url": "https://www.nber.org/papers/w35155",
+      "version": "March / May / October 2026 author versions; October selected",
+      "locator": "October PDF eqs. (20)–(24), (31)–(32), Props. 1–2, appendices A–B (proofs not fully audited)",
+      "method": "多部門半内生的成長モデル・比較静学・数値シナリオ",
+      "estimand": "知識成長率と有限時間発散の条件",
+      "observationPeriod": "理論。較正データの全期間未精査",
+      "limitations": "非負の部門間波及・固定された係数等を仮定する系の定理。発散する変数は少なくとも一つでありGDPやAGIの実現日を一般には意味しない。",
+      "lessonIds": [
+        "LEC-08",
+        "LEC-09",
+        "LEC-23",
+        "LEC-25",
+        "LEC-26",
+        "LEC-28"
+      ],
+      "related": [
+        "FR-NAUDE-2026",
+        "FR-RSI-2026",
+        "FR-JT-2026"
+      ],
+      "license": "書誌リンクと独自の要約・数式の検算のみ。原文・図表・データの再配布条件は個別確認。",
+      "checkedAt": "2026-12-14",
+      "reviewStatus": "selected_sections_checked",
+      "fullTextAudit": false,
+      "fullTextUrl": "https://thomas-houlden.com/assets/DHHK_oct26.pdf",
+      "equations": [
+        "r_i=λ_i/β_i; F^A_ij=φ_ij/β_i (i≠j), F^A_ii=0",
+        "g_A^BGP=(I−F^A)^−1 r g_R",
+        "ρ(F^A+F^Y)>1 iff hyperbolic growth in Props. 2 system; g_A^BGP=[I−(F^A+F^Y)]^−1 r n when ρ<1"
+      ],
+      "assumptions": "β_i>0、部門間のφ_ij≥0。rは対角行列。命題1の研究投入経路と命題2の経済側閉鎖条件は区別する。ρはスペクトル半径（固有値の絶対値の最大）。ρ=1では非有限時間発散、BGPなし、既約なら二重指数成長で上から抑えられる。",
+      "conclusion": "技術波及と産出から研究資金への還流が逓減を上回れば発散。BGPではレオンチェフ逆行列が波及を集計する。",
+      "falsifiability": "部門別研究投入、品質調整済み成果、波及弾力性を独立に識別し、ρの区間推定と外部期間予測を比較。負の波及・資源上限がある場合は別モデル。",
+      "revisionNotes": "3月・5月・10月版の存在を確認。NBER概要の6年シナリオを10月版の確定結果として転記しない。版間全式差分未済。"
+    },
+    {
+      "id": "FR-NAUDE-2026",
+      "authors": [
+        "Wim Naudé",
+        "Tiago Neves Sequeira",
+        "Derick Almeida"
+      ],
+      "title": "From Automation to Acceleration: Transitional Regimes in AI-Driven Growth",
+      "published": "2026-11",
+      "type": "working_paper",
+      "peerReview": "not_established_working_paper",
+      "doi": null,
+      "url": "https://www.iza.org/publications/dp/19110/from-automation-to-acceleration-transitional-regimes-in-ai-driven-growth",
+      "version": "IZA DP 19110, November 2026",
+      "locator": "§3, §4.1–4.3 eqs. (2),(7),(8),(13)–(15), Table 2",
+      "method": "CES研究投入と内生的自動化フロンティア、移行動学・較正",
+      "estimand": "有効AI弾力性、知識成長率、エネルギー上限制約",
+      "observationPeriod": "米国自動化・ハードウェア効率を較正に利用。Table 2の初期時点2023。観測期間の全照合未済。",
+      "limitations": "AI資本は最終財に直接入らない。補完性と固定貯蓄・研究配分、エネルギー上限に依存。シナリオ年は観測ではない。",
+      "lessonIds": [
+        "LEC-08",
+        "LEC-09",
+        "LEC-11",
+        "LEC-21",
+        "LEC-26",
+        "LEC-28"
+      ],
+      "related": [
+        "FR-DHHK-2026",
+        "FR-JT-2026"
+      ],
+      "license": "書誌リンクと独自の要約・数式の検算のみ。原文・図表・データの再配布条件は個別確認。",
+      "checkedAt": "2026-12-14",
+      "reviewStatus": "selected_sections_checked",
+      "fullTextAudit": false,
+      "fullTextUrl": "https://docs.iza.org/dp19110.pdf",
+      "equations": [
+        "X=[α^(1−ρ) C^ρ+(1−α)^(1−ρ) H^ρ]^(1/ρ), σ=1/(1−ρ)",
+        "ε_C=[1+((1−α)/α)^(1−ρ)(H/C)^ρ]^−1",
+        "dε_C/dt=ε_C(1−ε_C)[(1−ρ)χ A g_A/α−(−ρ)(g_C−n)]",
+        "g_X=ε_C g_C+(1−ε_C)n+Γ dα/dt; acceleration iff λg_X>βg_A (ceiling slack)"
+      ],
+      "assumptions": "0<α<1、C,H>0、ρ<0なら強い補完性。知識水準Aに反応するフロンティアと人口成長率n。Γはフロンティア変化の研究投入への寄与。",
+      "conclusion": "自動化可能比率とAI資本の限界寄与は一致しない。補完性の下では資本増加が一時的に弾力性を下げうる。正の成長の真の漸近BGPではχ>0ならε_C→1、β(1−κ)>λが条件。BGP不存在だけでは発散を意味しない。",
+      "falsifiability": "自動化比率、実際の研究成果、資本投入を別測定し、式(13)の符号と移行期間を検証。電力供給・効率の上限制約を更新。",
+      "revisionNotes": "11月版を確認、後続版未発見。"
+    },
+    {
+      "id": "FR-DATA-2026",
+      "authors": [
+        "Maryam Farboodi",
+        "Andrew Koh",
+        "Anchi Xia"
+      ],
+      "title": "Data-Driven Automation",
+      "published": "2026-06",
+      "type": "working_paper",
+      "peerReview": "not_established_working_paper",
+      "doi": "10.3386/w35320",
+      "url": "https://www.nber.org/papers/w35320",
+      "version": "June 2 2026 author PDF",
+      "locator": "Props. 3,4,7; §6, Definition 5, Appendix proof of Prop. 7 (not fully audited)",
+      "method": "タスク別データ内生蓄積・一般均衡・資本蓄積",
+      "estimand": "自動化境界、長期賃金、発散経路の存在",
+      "observationPeriod": "理論（実測推定ではない）",
+      "limitations": "データ非減耗、タスク別生産性、波及、家計最適性の定義に依存。存在命題を全経路の必然性と読まない。",
+      "lessonIds": [
+        "LEC-13",
+        "LEC-14",
+        "LEC-16",
+        "LEC-24",
+        "LEC-26",
+        "LEC-28"
+      ],
+      "related": [
+        "FR-BIS-2026",
+        "FR-JT-2026"
+      ],
+      "license": "書誌リンクと独自の要約・数式の検算のみ。原文・図表・データの再配布条件は個別確認。",
+      "checkedAt": "2026-12-14",
+      "reviewStatus": "selected_sections_checked",
+      "fullTextAudit": false,
+      "fullTextUrl": "https://static1.squarespace.com/static/5efca972e541380b32c1ca30/t/6a20374d02f50639ed704dce/1780496209650/DDA_June26.pdf",
+      "equations": [
+        "Prop.3: σ≤1/η ⇒ lim w_t=C<∞; σ>1/η and f σ-regular ⇒ lim w_t=∞ (Lemma 1 conditions)",
+        "Prop.7 intuition: Y=AK, dY/dt≥(s−δ/A)AY when dA/dt≥0; if A=Y^ω, ω>0, sufficiently large Y gives superlinear lower bound"
+      ],
+      "assumptions": "σはタスク間代替弾力性、ηはデータによる生産性改善のパラメータ。命題3にはLemma 1の初期データ条件。命題7は内生的資本蓄積を加え、実行可能かつ最適な経路の存在を示す。",
+      "conclusion": "データ蓄積単独と資本蓄積の相互強化を区別。長期賃金停滞と産出増加は両立しうる。",
+      "falsifiability": "タスク出力→データ量・品質→資本生産性→自動化のラグを観測し、データ陳腐化・飽和・権利制約を加えたモデルと比較。",
+      "revisionNotes": "6月版確認。後続版と付録全証明未照合。"
+    },
+    {
+      "id": "FR-BIS-2026",
+      "authors": [
+        "Phurichai Rungcharoenkitkul"
+      ],
+      "title": "Transformative AI and demand bottlenecks",
+      "published": "2026-10-12",
+      "type": "working_paper",
+      "peerReview": "not_established_working_paper",
+      "doi": null,
+      "url": "https://www.bis.org/publications/working-paper-1381-transformative-ai-and-demand-bottlenecks",
+      "version": "BIS WP 1381 October 2026",
+      "locator": "§2–3.2, eqs. (24),(29)–(34), Fig. 1",
+      "method": "ラムゼイ家計、タスク生産、品質階梯、自由参入",
+      "estimand": "消費需要・研究参入・均斉成長率",
+      "observationPeriod": "理論・較正シナリオ",
+      "limitations": "完全雇用・伸縮価格、AIによるレント失効、消費を基礎とする研究収益、移行の静学的期待（完全予見はAppendix B.1）。需要不足を失業の直接推計と混同しない。",
+      "lessonIds": [
+        "LEC-17",
+        "LEC-18",
+        "LEC-27",
+        "LEC-28"
+      ],
+      "related": [
+        "FR-DHHK-2026",
+        "FR-DATA-2026"
+      ],
+      "license": "書誌リンクと独自の要約・数式の検算のみ。原文・図表・データの再配布条件は個別確認。",
+      "checkedAt": "2026-12-14",
+      "reviewStatus": "selected_sections_checked",
+      "fullTextAudit": false,
+      "fullTextUrl": "https://www.bis.org/publications/working-paper-1381-transformative-ai-and-demand-bottlenecks.pdf",
+      "equations": [
+        "r=ρ+σg (24)",
+        "μ(φ̄)=μ̂_A (34); μ≤μ̂_A ⇒ ι_A=0 ⇒ g_A=θ_Aι_A=0"
+      ],
+      "assumptions": "μは消費率、φは自動化比率、ι_AはAI発明到着率、θ_Aは品質改善幅。消費率が自動化とともに低下する対象均衡の条件。",
+      "conclusion": "供給能力の拡大にもかかわらず消費から回収できる研究レントが縮小すると、研究参入が止まり成長が減速しうる。",
+      "falsifiability": "研究支出と消費売上・レント持続期間・資本所有を追跡し、企業間需要・政府購入を含むモデルと比較。",
+      "revisionNotes": "10月版。BIS見解ではなく著者の研究。"
+    },
+    {
+      "id": "FR-NKM-2026",
+      "authors": [
+        "Hideki Nakamura",
+        "Masakatsu Nakamura",
+        "Shota Moriwaki"
+      ],
+      "title": "The macroeconomics of automation",
+      "published": "2026-03-24",
+      "type": "journal_article",
+      "peerReview": "published_journal_article",
+      "doi": "10.1007/s10887-026-09265-x",
+      "url": "https://link.springer.com/article/10.1007/s10887-026-09265-x",
+      "version": "Journal of Economic Growth 31, 349–395",
+      "locator": "§3, §5.1 Theorem 2 eqs. (17)–(20), §6–7",
+      "method": "費用最小化による内生的自動化、タスク集計、産業パネルCES推定",
+      "estimand": "資本が担うタスク比率の構造的推計",
+      "observationPeriod": "日本製造業52業種、1994–2020",
+      "limitations": "生成AI普及前の製造業。長期的な自動化可能性の仮定と技術分布に依存し、AIの因果効果ではない。",
+      "lessonIds": [
+        "LEC-13",
+        "LEC-14",
+        "LEC-19",
+        "LEC-20",
+        "LEC-28"
+      ],
+      "related": [
+        "FR-JT-2026"
+      ],
+      "license": "書誌リンクと独自の要約・数式の検算のみ。原文・図表・データの再配布条件は個別確認。",
+      "checkedAt": "2026-12-14",
+      "reviewStatus": "selected_sections_checked",
+      "fullTextAudit": false,
+      "equations": [
+        "a_t=a(w_t/R_t), a′>0",
+        "Y=C[sK^(−ρ)+(1−s)L^(−ρ)]^(−1/ρ), σ=1/(1+ρ)",
+        "sΘ(a)^ρ+(1−s)Λ(a)^ρ=C^ρ (Theorem 2)"
+      ],
+      "assumptions": "0<s<1、C>0、ρ≥−1。ρ=0はCobb–Douglas極限、ρ=−1は完全代替の極限。Θ・Λは論文の資本・労働投入効率。IZAのρとは符号規約が異なる。",
+      "conclusion": "平均自動化度は0.407から0.426へ上昇。推定代替弾力性は1に近いが1超。成長率と自動化は同一指標ではない。",
+      "falsifiability": "他の産業・期間・タスク実測で推計自動化度と比較。CESの識別と測定誤差を検査。",
+      "revisionNotes": "2026年3月刊行、公開HTMLを確認。"
+    },
+    {
+      "id": "FR-RSI-2026",
+      "authors": [
+        "Charles I. Jones",
+        "Johannes Hermle",
+        "Benjamin F. Jones",
+        "Anton Korinek",
+        "Christopher Tonetti",
+        "Peter McCrory"
+      ],
+      "title": "Recursive Self-Improvement and the Pace of AI Progress",
+      "published": "2026-12-10",
+      "type": "working_paper",
+      "peerReview": "not_established_working_paper",
+      "doi": null,
+      "url": "https://www.anthropic.com/research/working-papers/2026-04",
+      "version": "Anthropic Institute WP 2026-04, December 10 2026",
+      "locator": "Abstract, Figure 1–2, eqs. (1),(6)–(8), §4",
+      "method": "AECIの加速を半内生的RSIモデルで解釈、入力成長と自己改善を分解",
+      "estimand": "AI能力Qの成長率（GDPではない）",
+      "observationPeriod": "Figure 1: AECI frontier Jan 2024–Dec 2026, data as of 2026-12-04; slope break October 2025. Scenario horizon through end 2028 and beyond.",
+      "limitations": "AECIを能力Qに変換する尺度、研究計算投入、弾力性、研究難化の識別に依存。単一系列の加速だけではRSIを識別しない。 著者の大半はAnthropic所属で内部モデル測定を含み、独立再現・利益相反に注意。",
+      "lessonIds": [
+        "LEC-08",
+        "LEC-09",
+        "LEC-19",
+        "LEC-23",
+        "LEC-25",
+        "LEC-26",
+        "LEC-28"
+      ],
+      "related": [
+        "FR-DHHK-2026",
+        "FR-NAUDE-2026",
+        "FR-JT-2026",
+        "FR-METR-2026",
+        "FR-ECONRSI-2026"
+      ],
+      "license": "書誌リンクと独自の要約・数式の検算のみ。原文・図表・データの再配布条件は個別確認。",
+      "checkedAt": "2026-12-14",
+      "reviewStatus": "selected_sections_checked",
+      "fullTextAudit": false,
+      "fullTextUrl": "https://web.stanford.edu/~chadj/rsi.pdf",
+      "equations": [
+        "d ln g_Q/dt=λ g_κ+(λs_K−β)g_Q",
+        "g_κ=s_K g_K+(1−s_K)g_L; a=λg_κ>0; b=λs_K−β",
+        "d g_Q/dt=a g_Q+b g_Q²; b<0 ⇒ g_Q*=−a/b; b>0 ⇒ finite-time divergence; b=0 ⇒ exponential g_Q"
+      ],
+      "assumptions": "λは研究投入弾力性、βは研究難化、s_Kは計算投入弾力性。定数a,bとg_Q(0)>0で三領域を比較。s_Kが費用比率となるのは費用最小化の仮定下。",
+      "conclusion": "計算増加による加速とRSIによる加速を区別。数学的発散を物理的な無限能力やAGI日付としない。 AECI 300超が2028年末までに生じるのは検討ケースの69%（校正済み確率ではない）。論文の一般化では弱いリンクを表すθを加え、λs_Kθ/βを比較する。",
+      "falsifiability": "独立な計算量・人間研究投入・能力測定、アウトオブサンプルで加速式を検証。別の指数変換・ベンチマーク飽和への感度。",
+      "revisionNotes": "2026-12-10公表。著者順・Fig.1のデータ日を表紙・本文で確認。全較正再現未済。"
+    },
+    {
+      "id": "FR-JT-2026",
+      "authors": [
+        "Charles I. Jones",
+        "Christopher Tonetti"
+      ],
+      "title": "Past Automation and Future AI: How Weak Links Tame the Growth Explosion",
+      "published": "2026-11",
+      "type": "working_paper",
+      "peerReview": "not_established_working_paper",
+      "doi": "10.3386/w36050",
+      "url": "https://www.nber.org/papers/w36050",
+      "version": "November 2026 v1.0 (著者サイト掲載・PDFテキスト); PDF画像はMay v0.5を返す",
+      "locator": "v1.0抽出テキスト §2 eqs. (1)–(2), §6.1, §6.3 eqs. (30)–(32), Table 10",
+      "method": "米国タスク別成長会計、財と知識生産の内生的自動化モデル",
+      "estimand": "資本タスクと労働タスクの生産性成長、将来の成長",
+      "observationPeriod": "米国民間企業部門1950–2023",
+      "limitations": "同一URLの版不一致を解消できていない。歴史成長会計・較正と将来シナリオを区別し、5月版の推定値と混同しない。",
+      "lessonIds": [
+        "LEC-05",
+        "LEC-08",
+        "LEC-11",
+        "LEC-25",
+        "LEC-26",
+        "LEC-27",
+        "LEC-28"
+      ],
+      "related": [
+        "FR-NAUDE-2026",
+        "FR-NKM-2026"
+      ],
+      "license": "書誌リンクと独自の要約・数式の検算のみ。原文・図表・データの再配布条件は個別確認。",
+      "checkedAt": "2026-12-14",
+      "reviewStatus": "selected_sections_checked",
+      "fullTextAudit": false,
+      "fullTextUrl": "https://christophertonetti.com/files/papers/JonesTonetti_Automation.pdf",
+      "equations": [
+        "σ∈(0,1), s∞∈[0,1): Y_cf/Y=(1−s∞)^(−σ/(1−σ)) (eq.2, 固定残存タスク)",
+        "Φ=λ/(1−ϕ)·[θ_l+s_K*/(1−s_K*)·θ_k] (eq.30)",
+        "Φ<1: g_y=Φn/(1−Φ) (eq.31); Φ=1 は境界; Φ>1 は対象モデルの爆発的成長領域",
+        "一次元近似 X'=ḡ X^Φ, X(0)=1: T=1/[(Φ−1)ḡ] (eq.32, Φ>1)"
+      ],
+      "assumptions": "σはタスク間代替弾力性、s∞は初期費用シェア。式30–31は漸近自動化・内点資本シェアのケース。最後の弱いリンクが永久に残る場合は別。",
+      "conclusion": "11月版テキストの較正: 資本タスクの相対生産性上昇率4.9pp/年、Φ=1.44（民間企業部門）、2.84（Moore’s Law Everywhere）。仮定付きシナリオで予測ではない。",
+      "falsifiability": "タスク代替弾力性、残存人間タスクの価値比率、資本タスクの生産性を別期間で推定。",
+      "revisionNotes": "NBER WP36050と著者11月v1.0ページを追加。著者TonettiのPDF抽出テキストはv1.0だがページ画像は5月v0.5。11月版の式はテキスト照合に限定、画像による全式検算・版の固定は講義採用前に再確認。"
+    },
+    {
+      "id": "FR-TK-2026",
+      "authors": [
+        "Philip Trammell",
+        "Anton Korinek"
+      ],
+      "title": "Economic Growth Under Transformative AI",
+      "published": "2026-06-02",
+      "type": "review_article",
+      "peerReview": "published_review_article",
+      "doi": "10.1146/annurev-economics-051624-061002",
+      "url": "https://www.annualreviews.org/content/journals/10.1146/annurev-economics-051624-061002",
+      "version": "Review in Advance June 2; vol.18 August 2026; WP31815 initial 2023, revised April 2026",
+      "locator": "abstract, bibliography",
+      "method": "理論レビュー",
+      "estimand": "生産・研究自動化、成長、労働分配率・賃金",
+      "observationPeriod": "文献レビュー",
+      "limitations": "生産の完全自動化と研究自動化のみを区別。賃金の方向は資源・選好・収穫等に依存。",
+      "lessonIds": [
+        "LEC-05",
+        "LEC-09",
+        "LEC-13",
+        "LEC-17",
+        "LEC-25",
+        "LEC-28"
+      ],
+      "related": [
+        "FR-DHHK-2026",
+        "FR-DATA-2026"
+      ],
+      "license": "CC BY-NC-ND 4.0。改変物の再配布は不可。独自要約とリンクのみ。",
+      "checkedAt": "2026-12-14",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false,
+      "conclusion": "生産自動化による自己複製と研究自動化による自己改善は別条件。",
+      "revisionNotes": "刊行版の概要・書誌を確認、本文未精査。"
+    },
+    {
+      "id": "FR-SWE-2026",
+      "authors": [
+        "Alex Blumenfeld",
+        "Jonathon Hazell",
+        "Chen Lian",
+        "Andreas Schaab"
+      ],
+      "title": "The Macroeconomic Effect of AI: Sizing the Software Engineering Channel",
+      "published": "2026",
+      "type": "working_paper",
+      "peerReview": "not_established_working_paper",
+      "doi": "10.3386/w35793",
+      "url": "https://www.nber.org/papers/w35793",
+      "version": "NBER 35793; CEPR DP21944",
+      "locator": "公開書誌・概要",
+      "method": "市場評価を用いたソフトウェア生産性の期待値推計",
+      "estimand": "将来の生産性増加の市場期待現在価値",
+      "observationPeriod": "2022-11〜2025-12",
+      "limitations": "恒久的32.6%増加相当という市場期待は実現した生産性ではない。割引率・期待・識別の本文未精査。",
+      "lessonIds": [
+        "LEC-14",
+        "LEC-20",
+        "LEC-22",
+        "LEC-28"
+      ],
+      "related": [
+        "FR-OECD-2026"
+      ],
+      "license": "書誌リンクと独自の要約・数式の検算のみ。原文・図表・データの再配布条件は個別確認。",
+      "checkedAt": "2026-12-14",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false,
+      "conclusion": "ソフトウェア経路の期待効果を定量化。",
+      "revisionNotes": "NBER/CEPR書誌を確認。原文未取得。"
+    },
+    {
+      "id": "FR-METR-2026",
+      "authors": [
+        "METR",
+        "Megan Kinniment et al."
+      ],
+      "title": "AI R&D-relevant model capabilities are improving rapidly and are getting harder to measure",
+      "published": "2026-11-20",
+      "type": "evaluation_report",
+      "peerReview": "not_applicable",
+      "doi": null,
+      "url": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+      "version": "Q4 2026 update",
+      "locator": "Overview, §2, §3.C.1–2, Appendix H",
+      "method": "能力評価",
+      "estimand": "研究関連タスクの達成能力",
+      "observationPeriod": "公開モデル GPT-4o から Opus 5.5 / GPT-6 Astra まで。2026-11-20報告",
+      "limitations": "TH2の34タスク中、直接成功した人間ベースラインは3タスク、31は推定。評価への訓練汚染、難度・採点・判断力の測定に限界。AI稼働時間やGDPとは異なる。",
+      "lessonIds": [
+        "LEC-08",
+        "LEC-19",
+        "LEC-23",
+        "LEC-26"
+      ],
+      "related": [
+        "FR-RSI-2026",
+        "FR-ECONRSI-2026"
+      ],
+      "license": "書誌リンクと独自の要約・数式の検算のみ。原文・図表・データの再配布条件は個別確認。",
+      "checkedAt": "2026-12-14",
+      "reviewStatus": "selected_sections_checked",
+      "fullTextAudit": false,
+      "conclusion": "TH1.1+TH2の50%時間地平線の倍加時間は約3.6か月。MCIでは測定対象の公開フロンティア全体の強い加減速を確認せず、開発者別の変化は方法に敏感。",
+      "falsifiability": "独立な難度推定・非公開課題・実際の研究成果で指数を検証。"
+    },
+    {
+      "id": "FR-OECD-2026",
+      "authors": [
+        "OECD"
+      ],
+      "title": "Adopting Artificial Intelligence: From technological promise to economic gains",
+      "published": "2026-12-04",
+      "type": "institutional_report",
+      "peerReview": "not_applicable",
+      "doi": null,
+      "url": "https://www.oecd.org/en/publications/2026/12/oecd-economic-outlook-volume-2026-issue-2_a0662bef/full-report/adopting-artificial-intelligence-from-technological-promise-to-economic-gains_0eaa0e7c.html",
+      "version": "Economic Outlook 2026 Issue 2",
+      "locator": "Fig. 2.12 and accompanying notes",
+      "method": "既存シナリオの年率換算と利用頻度調査・ミクロ効果を集計",
+      "estimand": "MFP年成長率への寄与（潜在効果）",
+      "observationPeriod": "利用開始3.5年と仮定、調査期間詳細未精査。予測5–10年中心",
+      "limitations": "タスク生産性30%仮定、利用頻度・職業曝露・資本深化換算に依存。実測MFPの因果寄与ではない。",
+      "lessonIds": [
+        "LEC-14",
+        "LEC-19",
+        "LEC-22",
+        "LEC-28"
+      ],
+      "related": [
+        "FR-ACEM-2025",
+        "FR-SWE-2026"
+      ],
+      "license": "書誌リンクと独自の要約・数式の検算のみ。原文・図表・データの再配布条件は個別確認。",
+      "checkedAt": "2026-12-14",
+      "reviewStatus": "selected_sections_checked",
+      "fullTextAudit": false,
+      "conclusion": "既存予測の多くは年0.3–1pp。OECDの10年予測0.18–0.65pp、現時点の導入から得られる潜在寄与0.2–0.6pp/年。",
+      "falsifiability": "利用頻度・実際の付加価値・資本投入の独立データから再推計。"
+    },
+    {
+      "id": "FR-EXEC-2026",
+      "authors": [
+        "Salomé Baslandze",
+        "Zachary Edwards",
+        "John R. Graham",
+        "Ty McClure",
+        "Michael Sparks",
+        "Brent Meyer",
+        "Sonya Ravindranath Waddell",
+        "Daniel Weitz"
+      ],
+      "title": "Artificial Intelligence, Productivity, and the Workforce: Evidence from Corporate Executives",
+      "published": "2026-03-25",
+      "type": "working_paper",
+      "peerReview": "not_established_working_paper",
+      "doi": "10.3386/w34984",
+      "url": "https://www.nber.org/papers/w34984",
+      "version": "Atlanta Fed WP 2026-4 March 2026 / NBER WP34984",
+      "locator": "§3, Table 1, abstract",
+      "method": "約750人の企業幹部調査",
+      "estimand": "企業のAI生産性・人員への影響評価",
+      "observationPeriod": "2025-11-11〜12-16 (603件)、2025年12月中旬〜2026年1月中旬 (145件)",
+      "limitations": "自己申告・期待と実測、標本選択、因果識別を区別。",
+      "lessonIds": [
+        "LEC-14",
+        "LEC-20",
+        "LEC-22",
+        "LEC-28"
+      ],
+      "related": [
+        "FR-OECD-2026"
+      ],
+      "license": "書誌リンクと独自の要約・数式の検算のみ。原文・図表・データの再配布条件は個別確認。",
+      "checkedAt": "2026-12-14",
+      "reviewStatus": "selected_sections_checked",
+      "fullTextAudit": false,
+      "fullTextUrl": "https://www.atlantafed.org/-/media/Project/Atlanta/FRBA/Documents/research-and-data/publications/working-papers/2026/03/25/04-artificial-intelligence-productivity-and-the-workforce-evidence-from-corporate-executives.pdf",
+      "conclusion": "AIに起因すると回答した労働生産性の平均増加は2025年1.8%、2026年期待3.0%。自己申告であり実現した因果効果ではない。",
+      "falsifiability": "企業財務・雇用の事後データで期待と実績を比較し、非導入企業との差を別途識別。",
+      "revisionNotes": "Atlanta Fed原文表紙・§3を照合。DOI 10.29338/wp2026-04は別配布版。"
+    },
+    {
+      "id": "FR-AUG-2026",
+      "authors": [
+        "Ajay Agrawal",
+        "John McHale",
+        "Alexander Oettl"
+      ],
+      "title": "Enhancing Worker Productivity Without Automating Tasks: A Different Approach to AI and the Task-Based Model",
+      "published": "2026",
+      "type": "working_paper",
+      "peerReview": "not_established_working_paper",
+      "doi": "10.3386/w34781",
+      "url": "https://www.nber.org/papers/w34781",
+      "version": "NBER WP 34781",
+      "locator": "公開概要",
+      "method": "タスクベースの補完モデル2種",
+      "estimand": "自動化なしでの労働生産性改善",
+      "observationPeriod": "理論",
+      "limitations": "補完と代替のモデル条件・数式は未精査。",
+      "lessonIds": [
+        "LEC-13",
+        "LEC-14",
+        "LEC-16",
+        "LEC-28"
+      ],
+      "related": [
+        "FR-NKM-2026"
+      ],
+      "license": "書誌リンクと独自の要約・数式の検算のみ。原文・図表・データの再配布条件は個別確認。",
+      "checkedAt": "2026-12-14",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false,
+      "revisionNotes": "著者Oettlの研究一覧では2026年1月WP、revise & resubmit（採択ではない）。"
+    },
+    {
+      "id": "FR-IMF-2026",
+      "authors": [
+        "Kodjovi M. Eklou"
+      ],
+      "title": "Artificial Intelligence and Aggregate Labor Productivity: Evidence from Patent Data",
+      "published": "2026-09-25",
+      "type": "working_paper",
+      "peerReview": "not_established_working_paper",
+      "doi": "10.5089/9798229061599.001",
+      "url": "https://www.elibrary.imf.org/view/journals/001/2026/204/article-A001-en.xml",
+      "version": "IMF WP 2026/204",
+      "locator": "公開概要",
+      "method": "特許データ・生産関数・局所射影",
+      "estimand": "労働生産性水準への寄与",
+      "observationPeriod": "OECD諸国2000–2017",
+      "limitations": "生成AI以前の特許代理変数、逆因果・識別・長期外挿を要検討。",
+      "lessonIds": [
+        "LEC-19",
+        "LEC-20",
+        "LEC-22",
+        "LEC-28"
+      ],
+      "related": [
+        "FR-OECD-2026"
+      ],
+      "license": "書誌リンクと独自の要約・数式の検算のみ。原文・図表・データの再配布条件は個別確認。",
+      "checkedAt": "2026-12-14",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false,
+      "conclusion": "2000–2017年の特許出願に対応する労働生産性水準の増加0.8–1.2%、長期最大3.8%というモデル推計。年率ではない。",
+      "revisionNotes": "IMF公式書誌 https://www.imf.org/en/publications/wp/issues/2026/09/25/artificial-intelligence-and-aggregate-labor-productivity-evidence-from-patent-data-579850 を確認。本文アクセス失敗、推定式未精査。"
+    },
+    {
+      "id": "FR-GANS-2025",
+      "authors": [
+        "Joshua Gans"
+      ],
+      "title": "Growth in AI Knowledge",
+      "published": "2025",
+      "type": "working_paper",
+      "peerReview": "not_established_working_paper",
+      "doi": "10.3386/w33907",
+      "url": "https://www.nber.org/papers/w33907",
+      "version": "December 2026 revision",
+      "locator": "公開書誌・概要",
+      "method": "研究者の探索対象選択を内生化",
+      "estimand": "知識創造・成長",
+      "observationPeriod": "理論",
+      "limitations": "近接知識を活用するAIの有用性と遠隔探索を区別。12月版の全文・式未取得。",
+      "lessonIds": [
+        "LEC-07",
+        "LEC-08",
+        "LEC-25",
+        "LEC-28"
+      ],
+      "related": [
+        "FR-DHHK-2026"
+      ],
+      "license": "書誌リンクと独自の要約・数式の検算のみ。原文・図表・データの再配布条件は個別確認。",
+      "checkedAt": "2026-12-14",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false,
+      "revisionNotes": "2025初版、2026年12月改訂の記載を確認。旧PDFで最新版を代用しない。 SSRN 2026年8月版の存在も確認。 NBERの12月改訂表示を再確認。検索で得たPDFは旧版の可能性があり、最新数式未取得。"
+    },
+    {
+      "id": "FR-BJONES-2025",
+      "authors": [
+        "Benjamin Jones"
+      ],
+      "title": "Artificial Intelligence in Research and Development",
+      "published": "2025",
+      "type": "working_paper",
+      "peerReview": "not_established_working_paper",
+      "doi": "10.3386/w34312",
+      "url": "https://www.nber.org/papers/w34312",
+      "version": "NBER WP 34312",
+      "locator": "公開概要",
+      "method": "研究生産関数・能力と投資収益のモデル",
+      "estimand": "知能の限界収益",
+      "observationPeriod": "理論",
+      "limitations": "研究成果の品質、AIの能力尺度、実験制約の詳細未精査。",
+      "lessonIds": [
+        "LEC-07",
+        "LEC-08",
+        "LEC-19",
+        "LEC-28"
+      ],
+      "related": [
+        "FR-RSI-2026"
+      ],
+      "license": "書誌リンクと独自の要約・数式の検算のみ。原文・図表・データの再配布条件は個別確認。",
+      "checkedAt": "2026-12-14",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false
+    },
+    {
+      "id": "FR-ACEM-2025",
+      "authors": [
+        "Daron Acemoglu"
+      ],
+      "title": "The simple macroeconomics of AI",
+      "published": "2025-01",
+      "type": "journal_article",
+      "peerReview": "published_journal_article",
+      "doi": "10.1093/epolic/eiae042",
+      "url": "https://academic.oup.com/economicpolicy/article-abstract/40/121/13/7728473",
+      "version": "Economic Policy 40(121), 13–58; online 2024-08-06",
+      "locator": "summary",
+      "method": "Hulten型集計・タスク費用削減の較正",
+      "estimand": "10年間のTFP水準増加",
+      "observationPeriod": "当時のタスク曝露・生産性研究に基づく10年予測",
+      "limitations": "研究の再帰的自己改善を主対象とするモデルではない。局所的費用削減、外挿、タスク構成に依存。",
+      "lessonIds": [
+        "LEC-13",
+        "LEC-20",
+        "LEC-22",
+        "LEC-28"
+      ],
+      "related": [
+        "FR-OECD-2026",
+        "FR-DHHK-2026"
+      ],
+      "license": "書誌リンクと独自の要約・数式の検算のみ。原文・図表・データの再配布条件は個別確認。",
+      "checkedAt": "2026-12-14",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false,
+      "conclusion": "10年のTFP水準寄与は最大0.66%という較正。年0.66%ではない。",
+      "falsifiability": "実際の曝露・採用・費用削減と集計TFPの反実仮想比較。"
+    },
+    {
+      "id": "FR-ECONRSI-2026",
+      "authors": [
+        "Tom Cunningham",
+        "Lukas Althoff",
+        "Basil Halperin",
+        "Brian Jabarian",
+        "Andrew Koh",
+        "Arjun Ramani",
+        "Phil Trammell",
+        "Parker Whitfill",
+        "Cheryl Wu"
+      ],
+      "title": "The Economics of Recursive Self-Improvement",
+      "published": "2026-07-13",
+      "type": "working_paper",
+      "peerReview": "not_established_working_paper",
+      "doi": null,
+      "url": "https://digitaleconomy.stanford.edu/publication/the-economics-of-recursive-self-improvement/",
+      "version": "arXiv:2609.15802v1 (2026-09-14); July institutional release",
+      "locator": "abstract, §1 Modeling RSI, Table 1",
+      "method": "狭い能力と広い能力を区別するRSIモデル",
+      "estimand": "研究能力と経済的能力のフィードバック",
+      "observationPeriod": "理論",
+      "limitations": "ベンチマーク特化と汎用能力の波及を区別。本文未精査。",
+      "lessonIds": [
+        "LEC-08",
+        "LEC-09",
+        "LEC-19",
+        "LEC-23",
+        "LEC-28"
+      ],
+      "related": [
+        "FR-RSI-2026"
+      ],
+      "license": "arXiv v1 HTMLはCC BY 4.0。独自要約・リンクのみ。",
+      "checkedAt": "2026-12-14",
+      "reviewStatus": "selected_sections_checked",
+      "fullTextAudit": false,
+      "revisionNotes": "9月v1 HTMLは序論まで。著者が指す可変PDFの最新版および全数式未監査。",
+      "fullTextUrl": "https://arxiv.org/html/2609.15802v1",
+      "conclusion": "フィードバック経路に沿う弾力性の積が自己持続的加速を左右する。概算では当時のループは閾値未満だが強化傾向。狭い能力と広い経済的能力を区別。",
+      "assumptions": "アルゴリズム効率・訓練計算・人間研究労働・AI能力の経路を区別。各ループの条件はモデルごとに異なる。",
+      "falsifiability": "研究投入に対する能力とアルゴリズム効率の弾力性を独立に計測し、狭い能力から広い能力への波及を検証。"
+    }
+  ]
+}

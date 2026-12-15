@@ -1,0 +1,1149 @@
+{
+  "source": "InSuns21/semi_endogenous-_growth",
+  "commit": "93c2146ce8233870051afa9b5ef2b39a5afa6df6",
+  "sourceBlobCount": 273,
+  "excludedDirectory": ".build_assets/",
+  "excludedCount": 83,
+  "files": [
+    {
+      "path": ".github/workflows/ci.yml",
+      "sha": "540de69270d081a19689aecb07914e67d5c91651",
+      "mode": "100644",
+      "size": 1462
+    },
+    {
+      "path": ".github/workflows/release-security-audit.yml",
+      "sha": "e0b368e558f6eb23f9a448013287fdac6b4cf753",
+      "mode": "100644",
+      "size": 1130
+    },
+    {
+      "path": ".github/workflows/schema-check.yml",
+      "sha": "dcdf52d2017500362c085accd2c487c57bf94dcc",
+      "mode": "100644",
+      "size": 863
+    },
+    {
+      "path": ".gitignore",
+      "sha": "c23f91ff9dbe06739da03cfb6f9e5a69c585fd84",
+      "mode": "100644",
+      "size": 145
+    },
+    {
+      "path": "AGENTS.md",
+      "sha": "f65356133da843e349c4272b0035abed6a2fde51",
+      "mode": "100644",
+      "size": 8453
+    },
+    {
+      "path": "DESIGN.md",
+      "sha": "609eb0ec320a201cd3ce44c706c06fe8cd8479d0",
+      "mode": "100644",
+      "size": 9805
+    },
+    {
+      "path": "content/cards/01.json",
+      "sha": "7c57cde55646367b70f404d7deb652ea197e1df1",
+      "mode": "100644",
+      "size": 7168
+    },
+    {
+      "path": "content/exercises/01.json",
+      "sha": "822ed4ed53510734c7b1866dc53c0659f482d4c4",
+      "mode": "100644",
+      "size": 1990
+    },
+    {
+      "path": "content/exercises/01.md",
+      "sha": "b94fc028fa4e6ab024d4c6280ac4c4d44302968e",
+      "mode": "100644",
+      "size": 14696
+    },
+    {
+      "path": "content/exercises/02.json",
+      "sha": "e67ac7ec68421eef9a149d6f513f6d25e9111eec",
+      "mode": "100644",
+      "size": 1926
+    },
+    {
+      "path": "content/exercises/02.md",
+      "sha": "70ae8b6db57b0b9be61f2fbd4f691fbe700f8a54",
+      "mode": "100644",
+      "size": 17636
+    },
+    {
+      "path": "content/index.json",
+      "sha": "874626600209c9c08380cd8bd97e074387a91d6e",
+      "mode": "100644",
+      "size": 1354
+    },
+    {
+      "path": "content/lessons/01/index.md",
+      "sha": "63878ca57c2d44d8a6ce99bb6ae5710273560f80",
+      "mode": "100644",
+      "size": 26918
+    },
+    {
+      "path": "content/lessons/01/meta.json",
+      "sha": "b95617c15ece75b16cac1507f7a72282868f59fd",
+      "mode": "100644",
+      "size": 2342
+    },
+    {
+      "path": "content/lessons/02/index.md",
+      "sha": "ea523aad03f855ea53510ae90cae6060994c160e",
+      "mode": "100644",
+      "size": 34194
+    },
+    {
+      "path": "content/lessons/02/meta.json",
+      "sha": "09ef00a68d2115a49964c9ac07c50f50071bdad7",
+      "mode": "100644",
+      "size": 2233
+    },
+    {
+      "path": "evidence/EVID-AI.json",
+      "sha": "ccbeff3b020507c63de483c49c94c82b7729fd1d",
+      "mode": "100644",
+      "size": 16540
+    },
+    {
+      "path": "evidence/EVID-CLASSICS.json",
+      "sha": "463240f5dd97185a8b051d143345100a380280e7",
+      "mode": "100644",
+      "size": 17728
+    },
+    {
+      "path": "evidence/EVID-FRONTIER.json",
+      "sha": "fd24e02eafd2ad8228d5942b9b39354c1d986d8a",
+      "mode": "100644",
+      "size": 39901
+    },
+    {
+      "path": "evidence/EVID-LABOR.json",
+      "sha": "b591e7a04c8af3af23ed9687c9962cfa5e87146a",
+      "mode": "100644",
+      "size": 31366
+    },
+    {
+      "path": "evidence/EVID-PROD.json",
+      "sha": "23c034f900e5236f247e51fbf63eb1206de14599",
+      "mode": "100644",
+      "size": 20296
+    },
+    {
+      "path": "lectures_all12.pdf",
+      "sha": "d7cce8112c0c1140b7f2f1d53a5940866f746cbf",
+      "mode": "100644",
+      "size": 1790618
+    },
+    {
+      "path": "package-lock.json",
+      "sha": "532d33a9ee72d16abc5cbfdb1f3f60ce8c014f16",
+      "mode": "100644",
+      "size": 1392
+    },
+    {
+      "path": "package.json",
+      "sha": "6560f84a1899eef86e9a02512faa8187c6c334b0",
+      "mode": "100644",
+      "size": 313
+    },
+    {
+      "path": "plan/AUDIT-MATH.md",
+      "sha": "65666418614f76d2bdf955690b21a8d73556c704",
+      "mode": "100644",
+      "size": 1169
+    },
+    {
+      "path": "plan/AUDIT-READABILITY.md",
+      "sha": "cc7533c6ef5c48a8157e65abf73f55755f654bd2",
+      "mode": "100644",
+      "size": 2543
+    },
+    {
+      "path": "plan/AUDIT-RELEASE.md",
+      "sha": "169c0557302046019c5a4329bf4fa38c845bd790",
+      "mode": "100644",
+      "size": 782
+    },
+    {
+      "path": "plan/AUDIT-SOURCES.md",
+      "sha": "27f9b926e4afd2cd4682e033b037b891f99b50b0",
+      "mode": "100644",
+      "size": 1227
+    },
+    {
+      "path": "plan/CARD-02.md",
+      "sha": "15590c49d4682265e54c54814b3c4023649c1473",
+      "mode": "100644",
+      "size": 480
+    },
+    {
+      "path": "plan/CARD-03.md",
+      "sha": "cfc729c93a49c1d229efc59502d5ba4910972d18",
+      "mode": "100644",
+      "size": 488
+    },
+    {
+      "path": "plan/CARD-04.md",
+      "sha": "76c4a33c2a2321344cadc98de204164f1b53a732",
+      "mode": "100644",
+      "size": 497
+    },
+    {
+      "path": "plan/CARD-05.md",
+      "sha": "ccced394235eb5dcef7d71cf6f3b4a37c13038fe",
+      "mode": "100644",
+      "size": 507
+    },
+    {
+      "path": "plan/CARD-06.md",
+      "sha": "01cb6159912a8bc60f761ba039526800e0840c03",
+      "mode": "100644",
+      "size": 489
+    },
+    {
+      "path": "plan/CARD-07.md",
+      "sha": "4da47ed3bbabdb99162a57e465dc97e56c26545c",
+      "mode": "100644",
+      "size": 495
+    },
+    {
+      "path": "plan/CARD-08.md",
+      "sha": "e5e8b03e632446678cdd35625ac6c9173c78533a",
+      "mode": "100644",
+      "size": 497
+    },
+    {
+      "path": "plan/CARD-09.md",
+      "sha": "6369cbd4604103f69a3892fc5faa77abd0f8e7cb",
+      "mode": "100644",
+      "size": 514
+    },
+    {
+      "path": "plan/CARD-10.md",
+      "sha": "ee97947f24ea5277ac7771eb629ec10d03bed1e4",
+      "mode": "100644",
+      "size": 497
+    },
+    {
+      "path": "plan/CARD-11.md",
+      "sha": "8974f53cf54be09105962f67ce12f3e7bcc1fd66",
+      "mode": "100644",
+      "size": 516
+    },
+    {
+      "path": "plan/CARD-12.md",
+      "sha": "c0600c81b2bf0037c180b96e74d8f2256abf0359",
+      "mode": "100644",
+      "size": 480
+    },
+    {
+      "path": "plan/CARD-13.md",
+      "sha": "22d29741ad6ef531b61e902e9b39f2bfc50aa507",
+      "mode": "100644",
+      "size": 489
+    },
+    {
+      "path": "plan/CARD-14.md",
+      "sha": "5b758ce916f8837143cadf8deeee2b7faf3be90e",
+      "mode": "100644",
+      "size": 497
+    },
+    {
+      "path": "plan/CARD-15.md",
+      "sha": "40477a85de563362bce4567071500306ad964205",
+      "mode": "100644",
+      "size": 491
+    },
+    {
+      "path": "plan/CARD-16.md",
+      "sha": "8d7ee2cedb4b75419d243cfd370babd934b39b38",
+      "mode": "100644",
+      "size": 483
+    },
+    {
+      "path": "plan/CARD-17.md",
+      "sha": "e06628543e719db23693f20d769a6c85f839e317",
+      "mode": "100644",
+      "size": 498
+    },
+    {
+      "path": "plan/CARD-18.md",
+      "sha": "325f2d3b70142053d7f6f46bfef610a20a7bdad3",
+      "mode": "100644",
+      "size": 482
+    },
+    {
+      "path": "plan/CARD-19.md",
+      "sha": "f6513ca308392a2f9a4a308ce736bea06d3105ec",
+      "mode": "100644",
+      "size": 506
+    },
+    {
+      "path": "plan/CARD-20.md",
+      "sha": "5719f37d5b84e4b9f3685e47509791f2131f247f",
+      "mode": "100644",
+      "size": 505
+    },
+    {
+      "path": "plan/CARD-21.md",
+      "sha": "a5322f1efec1a0a3904a04d2feedbb4788020271",
+      "mode": "100644",
+      "size": 525
+    },
+    {
+      "path": "plan/CARD-22.md",
+      "sha": "8f24f7136a77a48ca71be4fdb5a93c880dced676",
+      "mode": "100644",
+      "size": 512
+    },
+    {
+      "path": "plan/CARD-23.md",
+      "sha": "afb9280b688f435bad6afa3df53f2a7fc17531bb",
+      "mode": "100644",
+      "size": 510
+    },
+    {
+      "path": "plan/CARD-24.md",
+      "sha": "1d0124d9afd4dfa15b4bd3e5e6077b30d2fb08bb",
+      "mode": "100644",
+      "size": 490
+    },
+    {
+      "path": "plan/CARD-25.md",
+      "sha": "32f694978cf3114b95f3e89ca149c1d5d93962bd",
+      "mode": "100644",
+      "size": 594
+    },
+    {
+      "path": "plan/CARD-26.md",
+      "sha": "a7705c9e10743a243e04503d093f813f431309f6",
+      "mode": "100644",
+      "size": 551
+    },
+    {
+      "path": "plan/CARD-27.md",
+      "sha": "3f7effa4fdb1d78f7e346cbd57a412c0023f7f58",
+      "mode": "100644",
+      "size": 531
+    },
+    {
+      "path": "plan/CARD-28.md",
+      "sha": "10d30c8cfff5003a9b52bd9985946b0c3e2770a9",
+      "mode": "100644",
+      "size": 553
+    },
+    {
+      "path": "plan/EX-03.md",
+      "sha": "2143531bea3c922e581e64bfa1dbd75d9cb9013d",
+      "mode": "100644",
+      "size": 559
+    },
+    {
+      "path": "plan/EX-04.md",
+      "sha": "86328070d4e614f5162d136d53f9af85f8e68396",
+      "mode": "100644",
+      "size": 568
+    },
+    {
+      "path": "plan/EX-05.md",
+      "sha": "8623ab398411df2b2ee4d7431fcd7b657ff5a929",
+      "mode": "100644",
+      "size": 578
+    },
+    {
+      "path": "plan/EX-06.md",
+      "sha": "22ca3fcc5427b45f0adf38ab5164a249111c5f78",
+      "mode": "100644",
+      "size": 560
+    },
+    {
+      "path": "plan/EX-07.md",
+      "sha": "e3dbba0ea5d0d9b0cacfb762fe801623b0fbb287",
+      "mode": "100644",
+      "size": 566
+    },
+    {
+      "path": "plan/EX-08.md",
+      "sha": "23e8aa0d20fa5567c4f5aee43af53020b207c0cc",
+      "mode": "100644",
+      "size": 568
+    },
+    {
+      "path": "plan/EX-09.md",
+      "sha": "d62cc2e877bd4b2c737a68fec05b2e6ec76522a0",
+      "mode": "100644",
+      "size": 585
+    },
+    {
+      "path": "plan/EX-10.md",
+      "sha": "9603643ad9d3570568660e5518b1d1826d072f86",
+      "mode": "100644",
+      "size": 568
+    },
+    {
+      "path": "plan/EX-11.md",
+      "sha": "212a2a36df62e9469d79a6dd309f6f37615f35d5",
+      "mode": "100644",
+      "size": 587
+    },
+    {
+      "path": "plan/EX-12.md",
+      "sha": "7531d9a5ea6c3138f5271c2a43868f4a39667b9e",
+      "mode": "100644",
+      "size": 551
+    },
+    {
+      "path": "plan/EX-13.md",
+      "sha": "7cb167412ed5db7dd502defe57dd38f61b01685b",
+      "mode": "100644",
+      "size": 560
+    },
+    {
+      "path": "plan/EX-14.md",
+      "sha": "3bac68492996840862637e51333074c2f9bf5a44",
+      "mode": "100644",
+      "size": 568
+    },
+    {
+      "path": "plan/EX-15.md",
+      "sha": "d85470df828fd5baaf603e141c54aa68b05364fc",
+      "mode": "100644",
+      "size": 562
+    },
+    {
+      "path": "plan/EX-16.md",
+      "sha": "f40bb83a72a9a65d9d97454121b51d0d3765152f",
+      "mode": "100644",
+      "size": 554
+    },
+    {
+      "path": "plan/EX-17.md",
+      "sha": "15654f7dfd325e4f3b2855ffbdcb6a9935b6a0f0",
+      "mode": "100644",
+      "size": 569
+    },
+    {
+      "path": "plan/EX-18.md",
+      "sha": "99edcd90d6ac8ad9bab74b1b50e8e512f29029f2",
+      "mode": "100644",
+      "size": 553
+    },
+    {
+      "path": "plan/EX-19.md",
+      "sha": "8c4fc450aa581aeb2dd287020d84ccd817a5022f",
+      "mode": "100644",
+      "size": 577
+    },
+    {
+      "path": "plan/EX-20.md",
+      "sha": "b635783033d6a08571ce9daa669d298d22d4532c",
+      "mode": "100644",
+      "size": 576
+    },
+    {
+      "path": "plan/EX-21.md",
+      "sha": "891a63784350049d4557f7683b47b05a335a462e",
+      "mode": "100644",
+      "size": 596
+    },
+    {
+      "path": "plan/EX-22.md",
+      "sha": "20e8b62bab7272b3a0f5f2bc349a18ea196e2adc",
+      "mode": "100644",
+      "size": 583
+    },
+    {
+      "path": "plan/EX-23.md",
+      "sha": "fa2d2e1478d6a08d8cf6930759a4715ed6465896",
+      "mode": "100644",
+      "size": 581
+    },
+    {
+      "path": "plan/EX-24.md",
+      "sha": "d5b744f61b1c2a84b78262b95826986956913004",
+      "mode": "100644",
+      "size": 561
+    },
+    {
+      "path": "plan/EX-25.md",
+      "sha": "e214e8300e7209b5f795bcb995f08097251d6c57",
+      "mode": "100644",
+      "size": 665
+    },
+    {
+      "path": "plan/EX-26.md",
+      "sha": "288da44f6cf4ecb912434e429b41093e87210526",
+      "mode": "100644",
+      "size": 622
+    },
+    {
+      "path": "plan/EX-27.md",
+      "sha": "65ba5b279d8f5cd66f17e483becf8aeb8774f95c",
+      "mode": "100644",
+      "size": 602
+    },
+    {
+      "path": "plan/EX-28.md",
+      "sha": "836418eed7fabc87df218e0a5321a6450b9b1d30",
+      "mode": "100644",
+      "size": 624
+    },
+    {
+      "path": "plan/INFRA-PAGES.md",
+      "sha": "795b540bdea0ed0ca3cfcf196d7d2ad7d40b3a3d",
+      "mode": "100644",
+      "size": 872
+    },
+    {
+      "path": "plan/LAB-01.md",
+      "sha": "77dc1b5c9cd34f881cdffbfb17507c56f1197a1f",
+      "mode": "100644",
+      "size": 505
+    },
+    {
+      "path": "plan/LAB-02.md",
+      "sha": "29bca6034af957165d5d7e8b6fb18529e7e6ad28",
+      "mode": "100644",
+      "size": 508
+    },
+    {
+      "path": "plan/LAB-03.md",
+      "sha": "3761057523fa6cd63a5e28fa49ce48660471d323",
+      "mode": "100644",
+      "size": 499
+    },
+    {
+      "path": "plan/LAB-04.md",
+      "sha": "5d4a95284701141b8a9eb7d5bbfc1e9b3d2861ed",
+      "mode": "100644",
+      "size": 523
+    },
+    {
+      "path": "plan/LAB-05.md",
+      "sha": "33b4a1281349002a17863c2b29c1f178af7f986e",
+      "mode": "100644",
+      "size": 505
+    },
+    {
+      "path": "plan/LAB-06.md",
+      "sha": "3c099e67dd46067c241b1af1ad3772e00e4f386e",
+      "mode": "100644",
+      "size": 545
+    },
+    {
+      "path": "plan/LAB-07.md",
+      "sha": "6efb810a08007355d76aaefa51d6ff2fc74d5a59",
+      "mode": "100644",
+      "size": 547
+    },
+    {
+      "path": "plan/LEC-03.md",
+      "sha": "541b5260a57d1bf0c7f22cf7b3150adae2c9e17a",
+      "mode": "100644",
+      "size": 750
+    },
+    {
+      "path": "plan/LEC-04.md",
+      "sha": "96637f46b72a9d2ddbcac032c138cc0eb1ad1e98",
+      "mode": "100644",
+      "size": 757
+    },
+    {
+      "path": "plan/LEC-05.md",
+      "sha": "d650dc2b1cbf5ab3e99a5de92077e81c612987ff",
+      "mode": "100644",
+      "size": 861
+    },
+    {
+      "path": "plan/LEC-06.md",
+      "sha": "72eddbacbc5dcdd9d2c1165b503fc97761748caf",
+      "mode": "100644",
+      "size": 749
+    },
+    {
+      "path": "plan/LEC-07.md",
+      "sha": "6ce4432c77b253d00a8b0275cae7e6521a5edb4e",
+      "mode": "100644",
+      "size": 755
+    },
+    {
+      "path": "plan/LEC-08.md",
+      "sha": "cd5019c309175fd9e4121efb31b0b2fd5115b041",
+      "mode": "100644",
+      "size": 882
+    },
+    {
+      "path": "plan/LEC-09.md",
+      "sha": "a2586626e2bff2df2fc8b709d131f9ca0b88979e",
+      "mode": "100644",
+      "size": 885
+    },
+    {
+      "path": "plan/LEC-10.md",
+      "sha": "c9c491b9735dad115047557b686f9279bdc65f25",
+      "mode": "100644",
+      "size": 757
+    },
+    {
+      "path": "plan/LEC-11.md",
+      "sha": "acb5b9a48c4a98e9c9a16998798398286f7ab0b1",
+      "mode": "100644",
+      "size": 779
+    },
+    {
+      "path": "plan/LEC-12.md",
+      "sha": "88ba3ddbaa4176f8489a5ce85e2245fdebbdd324",
+      "mode": "100644",
+      "size": 740
+    },
+    {
+      "path": "plan/LEC-13.md",
+      "sha": "88c68b9b926209c81999f9b258c63977468ae8fa",
+      "mode": "100644",
+      "size": 900
+    },
+    {
+      "path": "plan/LEC-14.md",
+      "sha": "b148e9fa389328ebe6ad8c0694bbd39b7d5b8fe8",
+      "mode": "100644",
+      "size": 935
+    },
+    {
+      "path": "plan/LEC-15.md",
+      "sha": "4aa4735d1aaeb2a83e2cc1a38be6ad6e85e5df88",
+      "mode": "100644",
+      "size": 753
+    },
+    {
+      "path": "plan/LEC-16.md",
+      "sha": "1298b5b76151e47dccef581f7f724c58306340d9",
+      "mode": "100644",
+      "size": 851
+    },
+    {
+      "path": "plan/LEC-17.md",
+      "sha": "6a7810f6ff26bc67de43ad098b05d4012f6d0c91",
+      "mode": "100644",
+      "size": 872
+    },
+    {
+      "path": "plan/LEC-18.md",
+      "sha": "606a409ff52c7ceabfc4b45dc6f45ac914db2c64",
+      "mode": "100644",
+      "size": 834
+    },
+    {
+      "path": "plan/LEC-19.md",
+      "sha": "e5a514a0a60a24fc661a9f5925ce0fe6adffddbb",
+      "mode": "100644",
+      "size": 927
+    },
+    {
+      "path": "plan/LEC-20.md",
+      "sha": "fe80b0737012d9f73f434b4cf1b1c867cf8c63ad",
+      "mode": "100644",
+      "size": 922
+    },
+    {
+      "path": "plan/LEC-21.md",
+      "sha": "13d9865a47aad3922b1de89951b8879bc2a15885",
+      "mode": "100644",
+      "size": 879
+    },
+    {
+      "path": "plan/LEC-22.md",
+      "sha": "878f9e596b9caa3b4f5d754cf1e2204a1d9cb03b",
+      "mode": "100644",
+      "size": 914
+    },
+    {
+      "path": "plan/LEC-23.md",
+      "sha": "7859f55af24336e1687b94c8a5f86ac753c1ca55",
+      "mode": "100644",
+      "size": 886
+    },
+    {
+      "path": "plan/LEC-24.md",
+      "sha": "2f1b80503dfebf6f5195d5394738fd57f9719f62",
+      "mode": "100644",
+      "size": 755
+    },
+    {
+      "path": "plan/LEC-25.md",
+      "sha": "853e2262f6f33ba4d73dd134c56a2fb3d5d73370",
+      "mode": "100644",
+      "size": 964
+    },
+    {
+      "path": "plan/LEC-26.md",
+      "sha": "f7262ea4801cb0698d9622cb7a56adeade3033e4",
+      "mode": "100644",
+      "size": 956
+    },
+    {
+      "path": "plan/LEC-27.md",
+      "sha": "2bb841b96e0c1176e0fdeb18d995a0c85ef32f3f",
+      "mode": "100644",
+      "size": 887
+    },
+    {
+      "path": "plan/LEC-28.md",
+      "sha": "869e48b468471165f7fc342058a48f774ad3e639",
+      "mode": "100644",
+      "size": 972
+    },
+    {
+      "path": "plan/README.md",
+      "sha": "eda55997283545b843099cad9f41107c1b1522eb",
+      "mode": "100644",
+      "size": 11246
+    },
+    {
+      "path": "plan/REPORT-01.md",
+      "sha": "a4db64d497e0159919ade88cfff66a8549efe45a",
+      "mode": "100644",
+      "size": 588
+    },
+    {
+      "path": "plan/RESEARCH-2026.md",
+      "sha": "50d750ee76457c2dc631ae3cd4d417aa4c75936c",
+      "mode": "100644",
+      "size": 2824
+    },
+    {
+      "path": "plan/REV-DESIGN-01.md",
+      "sha": "67f03fcdcbaf01536213a89017bb1f2a1cdfe3dc",
+      "mode": "100644",
+      "size": 1031
+    },
+    {
+      "path": "plan/evidence/legacy.md",
+      "sha": "58f60ac9fcd2eefbfb7698758f05510354b38ef3",
+      "mode": "100644",
+      "size": 11229
+    },
+    {
+      "path": "plan/evidence/release-security.md",
+      "sha": "a200bdf746f0fd099bb89d4315d5b909681f0670",
+      "mode": "100644",
+      "size": 8227
+    },
+    {
+      "path": "plan/tasks.json",
+      "sha": "73196d8eb683b760a8621ae170d497a4a360525f",
+      "mode": "100644",
+      "size": 56820
+    },
+    {
+      "path": "plan_done/CARD-01.md",
+      "sha": "833c8ad6e20b405a3718468f9488a165fa53510d",
+      "mode": "100644",
+      "size": 2013
+    },
+    {
+      "path": "plan_done/EVID-AI.md",
+      "sha": "09acd8ed72db4345ad75a8d99b34838c22871826",
+      "mode": "100644",
+      "size": 905
+    },
+    {
+      "path": "plan_done/EVID-CLASSICS.md",
+      "sha": "f7cd2cb71f6c76506b251fc4e2ad5f722a4786c3",
+      "mode": "100644",
+      "size": 979
+    },
+    {
+      "path": "plan_done/EVID-FRONTIER.md",
+      "sha": "f656f726cf3137143d715301f190326dc5b1db1e",
+      "mode": "100644",
+      "size": 1928
+    },
+    {
+      "path": "plan_done/EVID-LABOR.md",
+      "sha": "118e666fe4fa5a674c96e9ace65c1bf8699b6490",
+      "mode": "100644",
+      "size": 1605
+    },
+    {
+      "path": "plan_done/EVID-PROD.md",
+      "sha": "38406551f4be772d6181d1a735b8442b06f03311",
+      "mode": "100644",
+      "size": 832
+    },
+    {
+      "path": "plan_done/EX-01.md",
+      "sha": "ffc30f3f8663153f53da8065ed0c4baec3a130ef",
+      "mode": "100644",
+      "size": 2451
+    },
+    {
+      "path": "plan_done/EX-02.md",
+      "sha": "9f384a3f0472011f02f5d3e2919e15554f51cc0c",
+      "mode": "100644",
+      "size": 2291
+    },
+    {
+      "path": "plan_done/INFRA-CI.md",
+      "sha": "8336414d8661fd74e4f41d9f69c992276b9c2c77",
+      "mode": "100644",
+      "size": 2965
+    },
+    {
+      "path": "plan_done/INFRA-HYGIENE.md",
+      "sha": "919089fe1f3c73b6d9a9e98279e221a06b6a8976",
+      "mode": "100644",
+      "size": 4604
+    },
+    {
+      "path": "plan_done/INFRA-LAB.md",
+      "sha": "0c9a29afce1f3d2805143f7fb716ad4c8bb25d20",
+      "mode": "100644",
+      "size": 2916
+    },
+    {
+      "path": "plan_done/INFRA-RENDER.md",
+      "sha": "a670814261276ebe91d693fa330602b1aa867a9d",
+      "mode": "100644",
+      "size": 3643
+    },
+    {
+      "path": "plan_done/INFRA-SCHEMA.md",
+      "sha": "33a31a7a397fb26c738fe1efafc8b684b0cbc9cb",
+      "mode": "100644",
+      "size": 2685
+    },
+    {
+      "path": "plan_done/LEC-01.md",
+      "sha": "6fad92cfac07e9c6bea793ac927c3e9ec042f10e",
+      "mode": "100644",
+      "size": 4164
+    },
+    {
+      "path": "plan_done/LEC-02.md",
+      "sha": "c476b365789e6a9ecc12117d458e45f7c9a199e4",
+      "mode": "100644",
+      "size": 4178
+    },
+    {
+      "path": "plan_done/README.md",
+      "sha": "13923e9872ade272922465da6b160161414d4e00",
+      "mode": "100644",
+      "size": 84
+    },
+    {
+      "path": "plan_progress/README.md",
+      "sha": "920674d7fc014a2a2b68815f06a23c8a81b13f16",
+      "mode": "100644",
+      "size": 93
+    },
+    {
+      "path": "plan_progress/REV-HYGIENE-01.md",
+      "sha": "c8c765695c684f78fd17df5e5fe2cf1d6e24f128",
+      "mode": "100644",
+      "size": 3518
+    },
+    {
+      "path": "public/assets/reader.css",
+      "sha": "ba60a6fcf698275ddb6bd043d5485276148df957",
+      "mode": "100644",
+      "size": 3753
+    },
+    {
+      "path": "public/assets/reader.js",
+      "sha": "e72d3aabc1035d29f50bfd698b6af417110e1345",
+      "mode": "100644",
+      "size": 3660
+    },
+    {
+      "path": "schemas/README.md",
+      "sha": "9abeb56b67e2fdf8305c9afe3a7a59d551e6c9b2",
+      "mode": "100644",
+      "size": 2850
+    },
+    {
+      "path": "schemas/cards.schema.json",
+      "sha": "572f6735ca13608bd1250b1a9cf2cdb01ae636a3",
+      "mode": "100644",
+      "size": 1562
+    },
+    {
+      "path": "schemas/exercises.schema.json",
+      "sha": "c85e060504ab5d019a066761e1702e6cc9007bd1",
+      "mode": "100644",
+      "size": 2155
+    },
+    {
+      "path": "schemas/index.schema.json",
+      "sha": "6177f6a79741ec90cc3bde6d392f04176a2af8db",
+      "mode": "100644",
+      "size": 651
+    },
+    {
+      "path": "schemas/lesson.schema.json",
+      "sha": "7c911b8e5aac9d09f449dc62ef7ea8273c33caa6",
+      "mode": "100644",
+      "size": 2152
+    },
+    {
+      "path": "schemas/report.schema.json",
+      "sha": "11cdb0a3d7c364467bf1c45a7b64ffffb843530d",
+      "mode": "100644",
+      "size": 1385
+    },
+    {
+      "path": "scripts/audit-release-content.mjs",
+      "sha": "5b7a8a8a05ec42b589ac0b65b5e4887b3cfc3c89",
+      "mode": "100644",
+      "size": 7978
+    },
+    {
+      "path": "scripts/build.mjs",
+      "sha": "d97a32bcf328ba3ba81b68da715e12bbb658680a",
+      "mode": "100644",
+      "size": 12766
+    },
+    {
+      "path": "scripts/build_lectures_bundle.js",
+      "sha": "2ef4ffc138e4a85af612c7156d445916e3735491",
+      "mode": "100644",
+      "size": 11943
+    },
+    {
+      "path": "scripts/check-public-assets.mjs",
+      "sha": "107e8be051b37b6b4a0cef216d112624bd62f987",
+      "mode": "100644",
+      "size": 1841
+    },
+    {
+      "path": "scripts/check-release-hygiene.mjs",
+      "sha": "3915bccfa2e5b3c522eb77226f48ca65d31b6792",
+      "mode": "100644",
+      "size": 1532
+    },
+    {
+      "path": "scripts/estimate_singularity.js",
+      "sha": "d00f168197eb7fbc3844fcbc5c643d169783d269",
+      "mode": "100644",
+      "size": 17984
+    },
+    {
+      "path": "scripts/fetch_optional_series.js",
+      "sha": "2f5eebfa5bccad4de3fe5fd38170572f451e31d6",
+      "mode": "100644",
+      "size": 5658
+    },
+    {
+      "path": "scripts/fill_singularity_panel.js",
+      "sha": "ff2bbe08ae38d2ba8d3e3cfdcc0820524af768cf",
+      "mode": "100644",
+      "size": 12672
+    },
+    {
+      "path": "scripts/merge_lectures_md.js",
+      "sha": "d181e75458abaa4a6bd095b92664f0050f1cfcaa",
+      "mode": "100644",
+      "size": 3243
+    },
+    {
+      "path": "scripts/schema-core.mjs",
+      "sha": "77ed18ab7ee1bb6661173e8510c348c8109358a8",
+      "mode": "100644",
+      "size": 4591
+    },
+    {
+      "path": "scripts/validate.mjs",
+      "sha": "bdf3bd7c5da24c8bae6e92b703f3a3caa3df9454",
+      "mode": "100644",
+      "size": 10613
+    },
+    {
+      "path": "src/labs/engine/README.md",
+      "sha": "6b36fe30a68fa0bf5318c8d04586fec97c35cb3f",
+      "mode": "100644",
+      "size": 3796
+    },
+    {
+      "path": "src/labs/engine/example.html",
+      "sha": "143c44a815bc90912b363ad2373204e97cbc5c7e",
+      "mode": "100644",
+      "size": 776
+    },
+    {
+      "path": "src/labs/engine/example.mjs",
+      "sha": "5cd1729432c737968fe53df7c5fe97d9eb7a85d5",
+      "mode": "100644",
+      "size": 1925
+    },
+    {
+      "path": "src/labs/engine/model.mjs",
+      "sha": "ef09b69eeb73183889ebbbc8516ebc4c97db1f7b",
+      "mode": "100644",
+      "size": 3155
+    },
+    {
+      "path": "src/labs/engine/ode.mjs",
+      "sha": "65c88bacacc4993d2629d50f1568d82ccf7f081d",
+      "mode": "100644",
+      "size": 5129
+    },
+    {
+      "path": "src/labs/engine/ui.mjs",
+      "sha": "c7ef464b1a86afb89418a5ac33e0111264860a05",
+      "mode": "100644",
+      "size": 6780
+    },
+    {
+      "path": "src/render/page.mjs",
+      "sha": "8c2079e3bf3f0a8ceb68229eb6a3867710e74157",
+      "mode": "100644",
+      "size": 5384
+    },
+    {
+      "path": "tests/ci-validation.test.mjs",
+      "sha": "4d9fa32f2c4c45d140f1ddad85552f475bc7cd89",
+      "mode": "100644",
+      "size": 2238
+    },
+    {
+      "path": "tests/e2e/browser.mjs",
+      "sha": "8798cdd116090f2443805ba940e3f65215305c8d",
+      "mode": "100644",
+      "size": 13564
+    },
+    {
+      "path": "tests/lab-engine.test.mjs",
+      "sha": "02528453eb31bff617eb3b04e7c383c0bcf85d95",
+      "mode": "100644",
+      "size": 181
+    },
+    {
+      "path": "tests/labs/engine.test.mjs",
+      "sha": "063def06db648bd1929ac1d168d6f1432b5eaa48",
+      "mode": "100644",
+      "size": 9822
+    },
+    {
+      "path": "tests/public-assets.test.mjs",
+      "sha": "61b061c09353aa1e037f35b0b9426cbd637cb4b3",
+      "mode": "100644",
+      "size": 1830
+    },
+    {
+      "path": "tests/release-hygiene.test.mjs",
+      "sha": "106a0b14e0b363c9003d25dbad33bdaa27c09114",
+      "mode": "100644",
+      "size": 2417
+    },
+    {
+      "path": "tests/render-browser-helper.mjs",
+      "sha": "8d516ab3bc25d4cd1ee8d7791493c7b2a9aabc6d",
+      "mode": "100644",
+      "size": 5829
+    },
+    {
+      "path": "tests/schema-build.test.mjs",
+      "sha": "eda33d253b86b4de567991b21024697f83710164",
+      "mode": "100644",
+      "size": 5148
+    },
+    {
+      "path": "tests/schema-core.test.mjs",
+      "sha": "edf4eed2ea70cda7b2cc845e0164f2d6746db2c7",
+      "mode": "100644",
+      "size": 2773
+    },
+    {
+      "path": "シラバス.md",
+      "sha": "8f921b9463728aec2315555cb78e458c376ea6df",
+      "mode": "100644",
+      "size": 8037
+    },
+    {
+      "path": "最終レポート_AGI社会の一般均衡_課題と想定レポート例_完全版.md",
+      "sha": "662e402e52d2bbdabdc169d64c3c0ea13cd4b97e",
+      "mode": "100644",
+      "size": 20838
+    },
+    {
+      "path": "第10回_講義資料_演習解答付.md",
+      "sha": "f5fc9980506860671ee2846d121ede4366303c02",
+      "mode": "100644",
+      "size": 9321
+    },
+    {
+      "path": "第11回_講義資料_演習解答付.md",
+      "sha": "2e46e631baa812a01ceea9a65acd5dd379b27fca",
+      "mode": "100644",
+      "size": 11381
+    },
+    {
+      "path": "第12回_講義資料_演習解答付.md",
+      "sha": "7e33d04cc32a908c9c28cb322ffd359e4ea86c0f",
+      "mode": "100644",
+      "size": 11148
+    },
+    {
+      "path": "第1回_講義資料_演習解答付.md",
+      "sha": "56d5cc203ad41eae0f6ae8d8629a6f2485f9f124",
+      "mode": "100644",
+      "size": 18554
+    },
+    {
+      "path": "第2回_講義資料_演習解答付.md",
+      "sha": "bf427e7170c3d256723624f9fa0a47e6d90bcc71",
+      "mode": "100644",
+      "size": 19333
+    },
+    {
+      "path": "第3回_講義資料_演習解答付.md",
+      "sha": "a4d8075e718c5f98a5bc5f9fb41584d30e45d11f",
+      "mode": "100644",
+      "size": 13489
+    },
+    {
+      "path": "第4回_講義資料_演習解答付.md",
+      "sha": "4d53c6a265b4a057e1af35b3d8989843053a7b48",
+      "mode": "100644",
+      "size": 9100
+    },
+    {
+      "path": "第5回_講義資料_演習解答付.md",
+      "sha": "d09cb03ea00ebbad6768ab9131fed492ec64843a",
+      "mode": "100644",
+      "size": 8467
+    },
+    {
+      "path": "第6回_講義資料_演習解答付.md",
+      "sha": "386eb9fa4055f919ad0fb9382e2515bd05567289",
+      "mode": "100644",
+      "size": 12019
+    },
+    {
+      "path": "第7回_講義資料_演習解答付.md",
+      "sha": "ef92b42ac6d9c37c2d49b8138a134e908bdee963",
+      "mode": "100644",
+      "size": 8325
+    },
+    {
+      "path": "第8回_講義資料_演習解答付.md",
+      "sha": "ba5d195147f69921a78f09810bf42e00fc0cfb91",
+      "mode": "100644",
+      "size": 9736
+    },
+    {
+      "path": "第9回_講義資料_演習解答付.md",
+      "sha": "a3d7780375c2a2b7afa5cd647fd451575b730947",
+      "mode": "100644",
+      "size": 16734
+    },
+    {
+      "path": "講義資料_全12回_結合.md",
+      "sha": "c2831ba955d8325f6c4743781a4dc569d0fa169e",
+      "mode": "100644",
+      "size": 148169
+    }
+  ]
+}

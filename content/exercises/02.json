@@ -1,0 +1,89 @@
+{
+  "lessonId": "LEC-02",
+  "status": "complete",
+  "revision": 2,
+  "sourceIds": [
+    "SOLOW-1956",
+    "SOLOW-1957"
+  ],
+  "items": [
+    {
+      "id": "EX-02-01",
+      "questionSection": "q1",
+      "answerSection": "a1",
+      "basisSection": "capital-dynamics",
+      "legacyRefs": [],
+      "kind": "concept"
+    },
+    {
+      "id": "EX-02-02",
+      "questionSection": "q2",
+      "answerSection": "a2",
+      "basisSection": "exact-solution",
+      "legacyRefs": [
+        "第2回 演習1"
+      ],
+      "kind": "counterexample"
+    },
+    {
+      "id": "EX-02-03",
+      "questionSection": "q3",
+      "answerSection": "a3",
+      "basisSection": "stability",
+      "legacyRefs": [
+        "第2回 演習2"
+      ],
+      "kind": "proof"
+    },
+    {
+      "id": "EX-02-04",
+      "questionSection": "q4",
+      "answerSection": "a4",
+      "basisSection": "golden-rule-proof",
+      "legacyRefs": [
+        "第2回 演習3"
+      ],
+      "kind": "proof"
+    },
+    {
+      "id": "EX-02-05",
+      "questionSection": "q5",
+      "answerSection": "a5",
+      "basisSection": "comparative-statics",
+      "legacyRefs": [
+        "第2回 演習4"
+      ],
+      "kind": "proof"
+    },
+    {
+      "id": "EX-02-06",
+      "questionSection": "q6",
+      "answerSection": "a6",
+      "basisSection": "golden-rule-example",
+      "legacyRefs": [
+        "第2回 演習5"
+      ],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-02-07",
+      "questionSection": "q7",
+      "answerSection": "a7",
+      "basisSection": "growth-accounting",
+      "legacyRefs": [
+        "第2回 成長会計補講"
+      ],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-02-08",
+      "questionSection": "q8",
+      "answerSection": "a8",
+      "basisSection": "conditional-convergence",
+      "legacyRefs": [
+        "第2回 条件付き収束・AI接続"
+      ],
+      "kind": "empirical-policy"
+    }
+  ]
+}

@@ -1,0 +1,208 @@
+import { createServer } from 'node:http';
+import { readFile, mkdir, writeFile, cp, mkdtemp, rm, access } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
+import { join, resolve, dirname } from 'node:path';
+import { pathToFileURL, fileURLToPath } from 'node:url';
+import { spawnSync } from 'node:child_process';
+import { createHash } from 'node:crypto';
+import assert from 'node:assert/strict';
+const root=fileURLToPath(new URL('../../',import.meta.url));
+const { chromium }=await import(pathToFileURL(join(process.env.PLAYWRIGHT_ROOT,'index.mjs')).href);
+const fixture=await mkdtemp(join(tmpdir(),'ci-browser-'));
+let browser,server;
+try {
+  const rendered=await access(join(root,'src/render/page.mjs')).then(()=>true,()=>false);
+  const inputs=['scripts','schemas','node_modules/katex','node_modules/marked','node_modules/commander'];
+  if(rendered)inputs.push('src/render','public/assets/reader.css','public/assets/reader.js');
+  for(const p of inputs){
+    await mkdir(dirname(join(fixture,p)),{recursive:true});
+    await cp(join(root,p),join(fixture,p),{recursive:true});
+  }
+  assert.equal(spawnSync('git',['init','-q',fixture]).status,0);
+  const files={};
+  async function put(p,v,approve=true){
+    const s=typeof v==='string'?v:JSON.stringify(v);
+    await mkdir(dirname(join(fixture,p)),{recursive:true});await writeFile(join(fixture,p),s);
+    if(approve)files[p]=createHash('sha256').update(s).digest('hex');
+  }
+  await put('content/lessons/01/meta.json',{id:'LEC-01',title:'合成教材',summary:'試験',prerequisites:[],objectives:['検証'],legacyRefs:[],sourceIds:[],status:'draft',revision:1});
+  await put('content/lessons/01/index.md','## モデル {#model}\n\n$x^2$\n\n[節](#model)\n');
+  await put('content/exercises/01.json',{lessonId:'LEC-01',status:'draft',revision:1,sourceIds:[],items:[{id:'EX-01-01',questionSection:'q1',answerSection:'a1',basisSection:'model',legacyRefs:[],kind:'calculation'}]});
+  await put('content/exercises/01.md','## 問題 {#q1}\n\n問題\n\n## 解答 {#a1}\n\n解答\n');
+  await put('content/cards/01.json',{lessonId:'LEC-01',status:'draft',revision:1,sourceIds:[],items:[{id:'CARD-01-01',question:'問い',answer:'答え',basisSection:'model'}]});
+  await put('content/index.json',{schemaVersion:1,files,sourceIds:[]},false);
+  const build=spawnSync(process.execPath,[join(fixture,'scripts/build.mjs')],{cwd:fixture,encoding:'utf8'});
+  assert.equal(build.status,0,build.stderr);
+  server=createServer(async(req,res)=>{
+    try{
+      const url=new URL(req.url,'http://localhost');
+      const base=url.pathname.startsWith('/fixture/')?join(fixture,'dist'):join(root,'dist');
+      const rel=url.pathname.replace(/^\/(?:fixture|site)\//,'');
+      const p=resolve(base,rel.endsWith('/')||!rel?rel+'index.html':rel);
+      if(!p.startsWith(base+'/'))throw Error('path');
+      const types={html:'text/html; charset=utf-8',css:'text/css',js:'application/javascript',woff2:'font/woff2',woff:'font/woff',ttf:'font/ttf',json:'application/json'};
+      res.setHeader('content-type',types[p.split('.').at(-1)]??'application/octet-stream');
+      res.end(await readFile(p));
+    }catch{res.statusCode=404;res.end();}
+  });
+  await new Promise(r=>server.listen(0,'127.0.0.1',r));
+  const base='http://127.0.0.1:'+server.address().port;
+  browser=await chromium.launch({headless:true});
+  for(const viewport of [{width:1280,height:800},{width:360,height:844}]){
+    const page=await browser.newPage({viewport});
+    const errors=[];page.on('pageerror',()=>errors.push('page error'));
+    await page.goto(base+'/site/');assert.equal(await page.locator('main h1').count(),1);
+    assert.equal(await page.locator('html').getAttribute('lang'),'ja');
+    // Validate actual approved lessons, not only the synthetic fixture.
+    const actualIndex=JSON.parse(await readFile(join(root,'dist/index.json'),'utf8'));
+    for(const lesson of actualIndex.lessons.filter(l=>l.url)){
+      const response=await page.goto(base+'/site/'+lesson.url);
+      assert.equal(response.status(),200);
+      await page.evaluate(()=>document.fonts.ready);
+      assert.equal(await page.locator('main h1').count(),1);
+      for(const section of lesson.sections)assert.equal(await page.locator('#'+section).count(),1);
+      assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),lesson.id+' page overflow');
+      if(lesson.id==='LEC-01'){
+        assert.ok(await page.locator('math').count()>20,'LEC-01 math missing');
+        assert.ok(await page.locator('table').count()>=5,'LEC-01 tables missing');
+        const tocLink=page.locator('a[href="#growth-accounting"]').first();
+        assert.equal(await tocLink.count(),1);
+        await tocLink.click();assert.ok(page.url().endsWith('#growth-accounting'));
+        if(viewport.width===360){
+          const scroll=page.locator('.table-scroll').filter({has:page.locator('table')});
+          const result=await scroll.evaluateAll(nodes=>{const wide=nodes.find(n=>n.scrollWidth>n.clientWidth);if(!wide)return false;wide.focus();wide.scrollLeft=wide.scrollWidth;return wide.scrollLeft>0&&document.activeElement===wide;});
+          assert.ok(result,'wide table must be locally scrollable and focusable');
+        }
+      }
+      if(lesson.id==='LEC-02'){
+        assert.ok(await page.locator('math').count()>40,'LEC-02 math missing');
+        const source=await readFile(join(root,'content/lessons/02/index.md'),'utf8');
+        const lines=source.split('\n');
+        assert.ok(!lines.some(line=>line.trim()==='$'),'single-dollar display delimiter');
+        const delimiters=lines.filter(line=>line.trim()==='$$').length;
+        assert.equal(delimiters%2,0,'unpaired display delimiter');
+        assert.equal(await page.locator('main .katex-display').count(),delimiters/2,'display math count mismatch');
+        assert.ok(await page.locator('table').count()>=8,'LEC-02 tables missing');
+        for(const id of ['conditional-convergence','ai-convergence-regression','ai-two-capital']){
+          const link=page.locator('a[href="#'+id+'"]').first();
+          assert.equal(await link.count(),1);
+          await link.click();assert.ok(page.url().endsWith('#'+id));
+        }
+        if(viewport.width===360){
+          const result=await page.locator('.table-scroll').evaluateAll(nodes=>{const wide=nodes.filter(n=>n.scrollWidth>n.clientWidth);return wide.length>0&&wide.every(n=>{n.focus();n.scrollLeft=n.scrollWidth;return n.scrollLeft>0&&document.activeElement===n;});});
+          assert.ok(result,'LEC-02 wide tables must be locally scrollable and focusable');
+        }
+      }
+      console.log('Actual lesson '+lesson.id+' at '+viewport.width+'px checked');
+    }
+    for(const exercise of actualIndex.exercises){
+      const response=await page.goto(base+'/site/'+exercise.url);
+      assert.equal(response.status(),200);
+      assert.equal(await page.locator('main h1').count(),1);
+      const details=page.locator('main details');
+      assert.equal(await details.count(),exercise.items.length);
+      if(exercise.lessonId==='LEC-02'){
+        const source=await readFile(join(root,'content/exercises/02.md'),'utf8');
+        const lines=source.split('\n');
+        assert.ok(!lines.some(line=>line.trim()==='$'),'single-dollar display delimiter');
+        const delimiters=lines.filter(line=>line.trim()==='$$').length;
+        assert.equal(delimiters%2,0);
+        assert.equal(await page.locator('main .katex-display').count(),delimiters/2,'EX-02 display math count mismatch');
+      }
+      assert.ok(await details.evaluateAll(nodes=>nodes.every(n=>!n.open)));
+      for(const [i,item] of exercise.items.entries()){
+        assert.equal(await page.locator('#'+item.questionSection).count(),1);
+        const answer=page.locator('#'+item.answerSection);
+        assert.equal(await answer.count(),1);
+        assert.equal(await answer.isVisible(),false);
+        const summary=details.nth(i).locator('summary');
+        await summary.focus();await page.keyboard.press('Enter');
+        assert.equal(await answer.isVisible(),true);
+        assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),item.id+' page overflow');
+        if(viewport.width===360){
+          const wideTables=await details.nth(i).locator('.table-scroll').evaluateAll(nodes=>nodes.filter(n=>n.scrollWidth>n.clientWidth).length);
+          if(wideTables){
+            const result=await details.nth(i).locator('.table-scroll').evaluateAll(nodes=>nodes.filter(n=>n.scrollWidth>n.clientWidth).every(n=>{n.focus();n.scrollLeft=n.scrollWidth;return n.scrollLeft>0&&document.activeElement===n;}));
+            assert.ok(result,item.id+' wide table must be locally scrollable and focusable');
+          }
+        }
+        await summary.focus();await page.keyboard.press('Space');
+        assert.equal(await answer.isVisible(),false);
+      }
+      console.log('Actual exercise '+exercise.lessonId+' at '+viewport.width+'px checked');
+    }
+    for(const deck of actualIndex.cards){
+      const url=base+'/site/cards/'+deck.lessonId+'/';
+      const response=await page.goto(url);assert.equal(response.status(),200);
+      const cards=page.locator('[data-card]'), visible=page.locator('[data-card]:visible');
+      assert.equal(await cards.count(),deck.items.length);
+      assert.equal(await visible.count(),1);
+      const select=page.locator('#card-position');
+      assert.ok(await page.locator('[data-card-prev]').isDisabled());
+      for(const [i,item] of deck.items.entries()){
+        await select.selectOption(String(i));
+        assert.equal(await visible.getAttribute('id'),item.id);
+        assert.equal(await visible.locator('details').evaluate(e=>e.open),false);
+        assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),item.id+' page overflow');
+        assert.equal(await visible.getByRole('link',{name:'根拠節'}).getAttribute('href'),'../../lessons/'+deck.lessonId+'/#'+item.basisSection);
+        await visible.locator('summary').focus();await page.keyboard.press('Enter');
+        assert.equal(await visible.locator('details').evaluate(e=>e.open),true);
+        await page.keyboard.press('Space');assert.equal(await visible.locator('details').evaluate(e=>e.open),false);
+      }
+      const last=deck.items.at(-1),penultimate=deck.items.at(-2);
+      assert.ok(await page.locator('[data-card-next]').isDisabled());
+      const checkbox=visible.locator('input[type=checkbox]');
+      await checkbox.check();
+      if(penultimate){
+        await page.locator('[data-card-prev]').click();assert.equal(await visible.getAttribute('id'),penultimate.id);
+        await page.locator('[data-card-next]').click();assert.equal(await visible.getAttribute('id'),last.id);
+      }
+      await page.reload();assert.equal(await visible.getAttribute('id'),last.id);
+      assert.ok(await visible.locator('input[type=checkbox]').isChecked());
+      await visible.locator('input[type=checkbox]').uncheck();
+      const basis=last.basisSection;
+      await visible.getByRole('link',{name:'根拠節'}).click();
+      assert.ok(page.url().endsWith('/lessons/'+deck.lessonId+'/#'+basis));
+      assert.equal(await page.locator('#'+basis).count(),1);
+      const nojs=await browser.newPage({viewport,javaScriptEnabled:false});
+      await nojs.goto(url);
+      assert.equal(await nojs.locator('[data-card]:visible').count(),deck.items.length);
+      assert.equal(await nojs.locator('[data-card-controls]').isVisible(),false);
+      await nojs.close();
+      console.log('Actual cards '+deck.lessonId+' at '+viewport.width+'px checked');
+    }
+    await page.goto(base+'/fixture/lessons/LEC-01/');
+    assert.equal(await page.locator('math').count(),1);
+    await page.getByRole('link',{name:'節'}).click();assert.ok(page.url().endsWith('#model'));
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+    await page.goto(base+'/fixture/exercises/LEC-01/');
+    const detail=page.locator('details');assert.equal(await detail.count(),1);
+    assert.equal(await detail.evaluate(e=>e.open),false);
+    await page.locator('summary').focus();await page.keyboard.press('Enter');
+    assert.equal(await detail.evaluate(e=>e.open),true);
+    await page.keyboard.press('Space');assert.equal(await detail.evaluate(e=>e.open),false);
+    if(rendered){
+      await page.goto(base+'/fixture/cards/LEC-01/');
+      assert.equal(await page.locator('[data-card]').count(),1);
+      assert.equal(await page.locator('details').evaluate(e=>e.open),false);
+      assert.equal(await page.getByRole('link',{name:'根拠節'}).count(),1);
+      await page.getByRole('link',{name:'根拠節'}).click();
+      assert.ok(page.url().endsWith('/lessons/LEC-01/#model'));
+    }
+    assert.deepEqual(errors,[]);await page.close();
+  }
+  for(const invalid of [
+    '## モデル {#model}\n\n[欠落](#missing)\n',
+    '## モデル {#model}\n\n$\\notAValidCommand{x}$\n',
+    '## モデル {#model}\n\n## 重複 {#model}\n',
+  ]){
+    await put('content/lessons/01/index.md',invalid);
+    await put('content/index.json',{schemaVersion:1,files,sourceIds:[]},false);
+    const rejected=spawnSync(process.execPath,[join(fixture,'scripts/build.mjs')],{cwd:fixture,encoding:'utf8'});
+    assert.notEqual(rejected.status,0,'Invalid link/math/anchor must reject build');
+  }
+  console.log('Local Chromium desktop/mobile, MathML, links and keyboard disclosure passed.');
+}finally{
+  await browser?.close();if(server)await new Promise(r=>server.close(r));
+  await rm(fixture,{recursive:true,force:true});
+}

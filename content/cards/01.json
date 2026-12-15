@@ -1,0 +1,145 @@
+{
+  "lessonId": "LEC-01",
+  "status": "complete",
+  "revision": 2,
+  "sourceIds": [
+    "SMITH-1776",
+    "SOLOW-1957",
+    "PROD-BLR-2025",
+    "PROD-METR-2025"
+  ],
+  "items": [
+    {
+      "id": "CARD-01-01",
+      "question": "GDP（国内総生産）は何を集計した指標か。",
+      "answer": "一定期間に国内で生産された財・サービスの付加価値。生産物税・補助金などの調整を含む。",
+      "basisSection": "gdp"
+    },
+    {
+      "id": "CARD-01-02",
+      "question": "中間財を含むすべての企業の売上高を足すと、なぜGDPを過大計上し得るか。",
+      "answer": "中間投入を最終財と重複して数えるため。付加価値は産出額から中間投入額を引く。",
+      "basisSection": "gdp"
+    },
+    {
+      "id": "CARD-01-03",
+      "question": "支出側GDPの恒等式で輸入を引く理由は何か。",
+      "answer": "$Y=C+I+G+X-M$。消費・投資などに含まれる海外生産分を国内生産から除くため。",
+      "basisSection": "gdp"
+    },
+    {
+      "id": "CARD-01-04",
+      "question": "名目GDPと実質GDPの違いは何か。",
+      "answer": "名目は当期価格で評価し、実質は価格変動を除いて数量・品質の変化を測る。",
+      "basisSection": "real-nominal"
+    },
+    {
+      "id": "CARD-01-05",
+      "question": "正で微分可能な量 $Z(t)$ の瞬間成長率を式で表せ。",
+      "answer": "$g_Z=\\dot Z/Z=d\\log Z/dt$。時間を年で測るなら単位は年の逆数。",
+      "basisSection": "growth-rates"
+    },
+    {
+      "id": "CARD-01-06",
+      "question": "離散時間の増加率 $r$ と対数差の正確な関係は何か。",
+      "answer": "対数差は $\\log(1+r)$（$r>-1$）。$r$ と近似的に等しいのは変化が小さいとき。",
+      "basisSection": "growth-rates"
+    },
+    {
+      "id": "CARD-01-07",
+      "question": "実質GDPが3%増え、人口が1%増えたとき、一人当たり実質GDPの正確な増加率は。",
+      "answer": "$1.03/1.01-1\\approx1.9802\\%$。単純な引き算の2%は近似。",
+      "basisSection": "per-capita"
+    },
+    {
+      "id": "CARD-01-08",
+      "question": "資本ストック $K$ と総投資 $I$ は単位の上でどう違うか。",
+      "answer": "$K$ は時点の蓄積量、$I$ は期間当たりの投資量。財単位と財単位/年を区別する。",
+      "basisSection": "stocks-flows"
+    },
+    {
+      "id": "CARD-01-09",
+      "question": "知識の非競合性は、非排除性を必ず意味するか。",
+      "answer": "意味しない。知識の利用が他者の利用可能性を減らさなくても、特許などでアクセスを制限できる。",
+      "basisSection": "stocks-flows"
+    },
+    {
+      "id": "CARD-01-10",
+      "question": "AI能力のベンチマーク値が2倍になると、TFPも必ず2倍になるか。",
+      "answer": "ならない。AI能力・知識ストック・計算資本・TFPは異なる測定対象で、関係をモデルとデータで検証する。",
+      "basisSection": "stocks-flows"
+    },
+    {
+      "id": "CARD-01-11",
+      "question": "一財モデルで減耗率を $\\delta$ とすると、資本蓄積式は。",
+      "answer": "$\\dot K=I-\\delta K$。右辺は投資から減耗を引いた純投資で、財単位/年。",
+      "basisSection": "capital-accumulation"
+    },
+    {
+      "id": "CARD-01-12",
+      "question": "一定投資 $I_0\\geq0$、一定減耗率 $\\delta>0$ のとき、定常資本はいくらか。",
+      "answer": "$K^*=I_0/\\delta$。初期資本との差は指数率 $\\delta$ で減衰する。",
+      "basisSection": "capital-accumulation"
+    },
+    {
+      "id": "CARD-01-13",
+      "question": "減耗率がゼロで投資が正の一定値の場合、有限の定常資本は存在するか。",
+      "answer": "存在しない。$K(t)=K_0+I_0t$ で資本が増え続ける。",
+      "basisSection": "capital-accumulation"
+    },
+    {
+      "id": "CARD-01-14",
+      "question": "$Y=A_{\\mathrm{TFP}}K^\\alpha L^{1-\\alpha}$ の成長会計の恒等式を示せ。",
+      "answer": "正の微分可能な各変数と一定の $\\alpha$ の下で、$g_Y=g_{A_{\\mathrm{TFP}}}+\\alpha g_K+(1-\\alpha)g_L$。",
+      "basisSection": "growth-accounting-proof"
+    },
+    {
+      "id": "CARD-01-15",
+      "question": "成長会計のTFP残差をAIの因果効果と同一視できないのはなぜか。",
+      "answer": "測定誤差、労働の技能、稼働率、組織変更なども残差に入り得る。因果効果には別の識別条件が必要。",
+      "basisSection": "growth-accounting-proof"
+    },
+    {
+      "id": "CARD-01-16",
+      "question": "経済モデルの内生変数と外生変数の違いは。",
+      "answer": "内生変数はモデルの方程式の中で決まる。外生変数はモデルの外から与える。同じ変数でもモデルによって扱いは異なる。",
+      "basisSection": "endogeneity"
+    },
+    {
+      "id": "CARD-01-17",
+      "question": "GDPが同じなら厚生も同じとは限らない理由を一つ述べよ。",
+      "answer": "所得・消費の配分、余暇、健康などが異なり得る。GDPはそれらを網羅する厚生関数ではない。",
+      "basisSection": "welfare"
+    },
+    {
+      "id": "CARD-01-18",
+      "question": "固定総消費の二人経済で均等配分が厚生を一意に最大化する条件は。",
+      "answer": "共通の厳密に凹な効用、等しい社会的重み、正の消費、固定総消費を仮定する。線形効用では一意性が失われる。",
+      "basisSection": "concavity"
+    },
+    {
+      "id": "CARD-01-19",
+      "question": "$c(t)=c_{\\mathrm{ref}}e^{gt}$、対数効用、$\\rho>0$ なら割引厚生積分の値は。",
+      "answer": "$W=\\int_0^\\infty e^{-\\rho t}gt\\,dt=g/\\rho^2$。一定人口・この消費経路の評価であり、最適経路とは限らない。",
+      "basisSection": "intertemporal-welfare"
+    },
+    {
+      "id": "CARD-01-20",
+      "question": "Smithの分業論とRomer・Jonesの知識生産モデルは、主に何を説明するか。",
+      "answer": "Smithは分業・技能・道具の改善による生産力、Romer・Jonesは研究投入などによる知識の増加を説明する。",
+      "basisSection": "history"
+    },
+    {
+      "id": "CARD-01-21",
+      "question": "同品質の仕事にかかる時間が20%減ると、固定産出の労働時間当たり生産性は何%増えるか。",
+      "answer": "$1/0.8-1=25\\%$。時間節約率と生産性増加率の分母は異なる。",
+      "basisSection": "ai-measurement"
+    },
+    {
+      "id": "CARD-01-22",
+      "question": "顧客サポートと熟練開発者のAI効果が異なる研究結果を単純平均できないのはなぜか。",
+      "answer": "対象者・業務・モデル・期間・推定対象・実験設計が異なるため。比較条件を揃え、普及や品質の違いも検討する。",
+      "basisSection": "empirical-evidence"
+    }
+  ]
+}
