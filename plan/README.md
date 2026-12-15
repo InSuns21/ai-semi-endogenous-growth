@@ -79,3 +79,7 @@ meta: id,title,summary,prerequisites,objectives,legacyRefs,sourceIds,status,revi
 - REV-HYGIENE-01 は既存露出の所有者対応、内容検査、公開候補の検査を完了するまで done にしない。INFRA-PAGESはこのREVのdoneを着手条件とし、Pages公開設定変更・初回デプロイを先行させない。
 - Pagesのデプロイworkflowは毎回、最新checkoutのplan_done/REV-HYGIENE-01.mdと対応する監査証拠の存在・状態、許可リスト、内容検査、`node scripts/check-release-hygiene.mjs dist` の成功をアップロード前に要求する。不明・失敗・証拠欠落は公開を停止する。INFRA-PAGESで実URLと公開資産を確認し、AUDIT-RELEASEで全ゲートの有効性を再確認する。
 - 履歴書換え・既存ref変更・公開範囲変更・追加削除は未承認。通常コミットの追跡解除は過去に公開された情報を消去しない。認証失効・再発行等は所有者対応を要し、対応未確認のまま正式公開しない。
+
+## 2026-12-16 独立リポジトリへの移行（従前の公開ゲートの適用範囲を変更）
+所有者指示により正本を `InSuns21/ai-semi-endogenous-growth` に移行する。旧Git履歴・ref・生成キャッシュは移さず、現行の教材・旧PDF・計画・実装を検査して保全する。上記の旧リポジトリの履歴書換えに関する記録は歴史記録として保存し、旧露出が解消したとは扱わない。REV-HYGIENE-01は新リポジトリの独立履歴・現行ツリー・distの監査に適用する。旧リポジトリは新サイトの公開元にしない。
+INFRA-PAGESは引き続きREV-HYGIENE-01のdoneが必須。毎回 `plan/evidence/migration-security.md` の新リポジトリ向け判定、`node scripts/check-clean-history.mjs`、許可リスト・内容・公開パス検査を要求する。旧履歴の再取り込みは禁止。未完成教材は開発中と明示し、全教材の正式公開監査はAUDIT-RELEASEに残す。

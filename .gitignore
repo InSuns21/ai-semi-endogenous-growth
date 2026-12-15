@@ -8,3 +8,7 @@
 /node_modules/
 /.env
 /.env.*
+
+# Never track browser profiles even outside the original generated directory.
+**/edge_profile/
+**/edge_profile

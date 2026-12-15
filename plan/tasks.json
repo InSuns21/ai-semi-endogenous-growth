@@ -2785,9 +2785,13 @@
   {
     "id": "REV-HYGIENE-01",
     "kind": "rev",
-    "title": "正式公開前の機密露出対応と安全性ゲート",
+    "title": "独立リポジトリの履歴分離と公開前安全性ゲート",
     "assets": [
-      "plan/evidence/release-security.md"
+      "plan/evidence/release-security.md",
+      "plan/evidence/migration-source.json",
+      "plan/evidence/migration-security.md",
+      "scripts/check-clean-history.mjs",
+      "tests/clean-history.test.mjs"
     ],
     "depends": [
       "INFRA-HYGIENE",
