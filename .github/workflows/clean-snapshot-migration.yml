@@ -1,0 +1,79 @@
+name: Clean snapshot migration
+on:
+  push:
+    branches: [migration/bootstrap]
+permissions:
+  contents: read
+concurrency:
+  group: clean-snapshot-migration
+  cancel-in-progress: false
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Prepare PDF audit dependency
+        run: |
+          if ! command -v pdfinfo >/dev/null || ! command -v pdftotext >/dev/null || ! command -v pdfimages >/dev/null || ! command -v pdfdetach >/dev/null; then
+            if [ -f /etc/apt/sources.list.d/ubuntu.sources ]; then
+              sudo apt-get -o Dir::Etc::sourcelist=sources.list.d/ubuntu.sources -o Dir::Etc::sourceparts=- update
+              sudo apt-get -o Dir::Etc::sourcelist=sources.list.d/ubuntu.sources -o Dir::Etc::sourceparts=- install -y poppler-utils
+            else
+              sudo apt-get update
+              sudo apt-get install -y poppler-utils
+            fi
+          fi
+      - name: Extract exact current-tree snapshot without history
+        run: |
+          set -euo pipefail
+          curl --proto '=https' --fail --silent --show-error --location --retry 3 --max-time 180 https://codeload.github.com/InSuns21/semi_endogenous-_growth/tar.gz/93c2146ce8233870051afa9b5ef2b39a5afa6df6 -o "$RUNNER_TEMP/source.tar.gz"
+          mkdir "$RUNNER_TEMP/snapshot"
+          python3 migration/extract.py "$RUNNER_TEMP/source.tar.gz" migration/source.json "$RUNNER_TEMP/snapshot"
+          cp README.md "$RUNNER_TEMP/snapshot/README.md"
+          cd "$RUNNER_TEMP/snapshot"
+          git init -q -b main
+          git add -f -A
+          git -c user.name='Migration audit' -c user.email='migration@users.noreply.github.com' commit -qm 'Audit snapshot without source parents'
+      - name: Validate source and build
+        working-directory: ${{ runner.temp }}/snapshot
+        run: |
+          set -euo pipefail
+          npm ci --ignore-scripts
+          npm audit --audit-level=low
+          node scripts/validate.mjs
+          npm test
+          find tests -mindepth 2 -name '*.test.mjs' -print0 | xargs -0 -r node --test
+          npm run build
+          node scripts/validate.mjs --dist
+          node scripts/check-release-hygiene.mjs dist
+          node scripts/audit-release-content.mjs
+  import:
+    needs: audit
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          persist-credentials: true
+      - name: Import verified snapshot onto independent destination history
+        run: |
+          set -euo pipefail
+          cp migration/extract.py migration/source.json "$RUNNER_TEMP/"
+          curl --proto '=https' --fail --silent --show-error --location --retry 3 --max-time 180 https://codeload.github.com/InSuns21/semi_endogenous-_growth/tar.gz/93c2146ce8233870051afa9b5ef2b39a5afa6df6 -o "$RUNNER_TEMP/source.tar.gz"
+          git fetch --no-tags origin main
+          test "$(git rev-parse FETCH_HEAD)" = 'c88791fedce89fddad8da06c30447d34f392af0f'
+          test -z "$(git ls-remote --heads origin refs/heads/migration/clean-snapshot)"
+          git switch -c migration/clean-snapshot FETCH_HEAD
+          python3 "$RUNNER_TEMP/extract.py" "$RUNNER_TEMP/source.tar.gz" "$RUNNER_TEMP/source.json" "$PWD"
+          git add -f -A
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -qm 'Import verified current-tree snapshot; no source history'
+          git push origin HEAD:refs/heads/migration/clean-snapshot
