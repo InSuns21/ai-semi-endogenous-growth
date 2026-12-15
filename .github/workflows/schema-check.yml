@@ -1,0 +1,36 @@
+name: Schema build verification
+on:
+  pull_request:
+    paths:
+      - 'schemas/**'
+      - 'content/**'
+      - 'scripts/**'
+      - 'tests/**'
+      - 'package*.json'
+      - '.github/workflows/schema-check.yml'
+  push:
+    branches: [main, infra/schema-build]
+    paths:
+      - 'schemas/**'
+      - 'content/**'
+      - 'scripts/**'
+      - 'tests/**'
+      - 'package*.json'
+      - '.github/workflows/schema-check.yml'
+permissions:
+  contents: read
+jobs:
+  schema-build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci --ignore-scripts
+      - run: npm audit --audit-level=low
+      - run: npm test
+      - run: npm run build
+      - run: node scripts/check-release-hygiene.mjs dist
