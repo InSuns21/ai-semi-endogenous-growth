@@ -74,6 +74,9 @@ jobs:
           test -z "$(git ls-remote --heads origin refs/heads/migration/clean-snapshot)"
           git switch -c migration/clean-snapshot FETCH_HEAD
           python3 "$RUNNER_TEMP/extract.py" "$RUNNER_TEMP/source.tar.gz" "$RUNNER_TEMP/source.json" "$PWD"
+          # Workflow files require the authorized GitHub connector, not the runner token.
+          # Their reviewed blob IDs remain in migration-source.json for later verification.
+          rm -r -- .github/workflows
           git add -f -A
           git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -qm 'Import verified current-tree snapshot; no source history'
           git push origin HEAD:refs/heads/migration/clean-snapshot
