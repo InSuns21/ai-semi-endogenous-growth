@@ -1,0 +1,48 @@
+{
+  "id": "LEC-05",
+  "title": "Jonesの半内生的成長理論",
+  "summary": "知識生産式の厳密解を求め、研究投入の増加・停滞・減少、水準効果と長期成長率、AIによる研究投入の変化を区別します。",
+  "prerequisites": [
+    "LEC-01",
+    "LEC-02",
+    "LEC-04"
+  ],
+  "objectives": [
+    "知識生産式から成長率の動学を導く",
+    "研究投入の3経路について厳密解と極限を求める",
+    "水準効果と成長率効果を区別する",
+    "知識と一人当たり産出の成長率を区別する",
+    "AI研究投入への拡張の仮定と限界を説明する"
+  ],
+  "legacyRefs": [
+    "第4回_講義資料_演習解答付.md"
+  ],
+  "sourceIds": [
+    "ROMER-1990",
+    "JONES-1995",
+    "JONES-2022-REVIEW",
+    "JONES-2022-POP",
+    "LUINTEL-POURPOURIDES-2026",
+    "FR-TK-2026",
+    "FR-JT-2026"
+  ],
+  "status": "complete",
+  "revision": 1,
+  "terms": [
+    {
+      "term": "半内生的成長",
+      "definition": "研究によって知識が内生的に蓄積する一方、長期の正の成長率が外生的な研究投入の増加率などに依存する成長理論。",
+      "sectionId": "growth-dynamics"
+    },
+    {
+      "term": "有効研究投入",
+      "definition": "研究者数や研究の質などを共通単位で測った研究資源。",
+      "sectionId": "research-labor"
+    },
+    {
+      "term": "水準効果",
+      "definition": "変数の長期成長率を変えなくても、その水準を変える効果。",
+      "sectionId": "comparative-statics"
+    }
+  ]
+}
