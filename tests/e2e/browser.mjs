@@ -154,10 +154,12 @@ try {
             assert.ok(result,item.id+' wide table must be locally scrollable and focusable');
           }
         }
-        if(exercise.lessonId==='LEC-03'&&[2,3,4,5].includes(i)){
-          await answer.evaluate(el=>el.scrollIntoView({block:'start'}));
-          const png=await page.screenshot();
-          console.log('EX03_VISUAL '+viewport.width+' '+item.id+' '+png.toString('base64'));
+        if(exercise.lessonId==='LEC-03'&&viewport.width===360){
+          const result=await details.nth(i).locator('.math-scroll').evaluateAll(nodes=>nodes.filter(n=>n.scrollWidth>n.clientWidth+1).every(n=>{
+            n.scrollLeft=n.scrollWidth;
+            return n.scrollLeft>0;
+          }));
+          assert.ok(result,item.id+' wide display math must be locally scrollable');
         }
         await summary.focus();await page.keyboard.press('Space');
         assert.equal(await answer.isVisible(),false);
