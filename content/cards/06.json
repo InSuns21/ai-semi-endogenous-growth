@@ -1,0 +1,344 @@
+{
+  "lessonId": "LEC-06",
+  "status": "complete",
+  "revision": 1,
+  "sourceIds": [
+    "AGHION-HOWITT-1992",
+    "ROMER-1990",
+    "JONES-1995",
+    "FR-TK-2026",
+    "PROD-OECD-OUTLOOK-2026"
+  ],
+  "items": [
+    {
+      "id": "CARD-06-01",
+      "question": "品質階梯（quality ladder）とは何ですか。",
+      "answer": "同じ品目の品質が革新のたびに段階的に向上する構造です。",
+      "basisSection": "quality-ladder"
+    },
+    {
+      "id": "CARD-06-02",
+      "question": "創造的破壊とは何ですか。",
+      "answer": "新技術が旧技術を置き換え、旧技術の収益機会が失われる過程です。旧企業が必ず倒産するという意味ではありません。",
+      "basisSection": "quality-ladder"
+    },
+    {
+      "id": "CARD-06-03",
+      "question": "一定倍率 $\\gamma>1$ の革新を $N(t)$ 回経験した品質水準はどう表せますか。",
+      "answer": "$A(t)=A_0\\gamma^{N(t)}$ です。$A_0>0$ は初期品質です。",
+      "basisSection": "quality-ladder"
+    },
+    {
+      "id": "CARD-06-04",
+      "question": "改善倍率1.1の革新が3回起きると、初期品質の何倍になりますか。",
+      "answer": "$1.1^3=1.331$ 倍です。改善率を単純に3回加えるのではなく、倍率を乗じます。",
+      "basisSection": "quality-ladder"
+    },
+    {
+      "id": "CARD-06-05",
+      "question": "Poisson過程の基本的な仮定は何ですか。",
+      "answer": "互いに重ならない区間の増分が独立で、一定強度の場合、長さが等しい区間の増分は同じPoisson分布に従います。",
+      "basisSection": "poisson"
+    },
+    {
+      "id": "CARD-06-06",
+      "question": "一定到着強度 $h$ の革新回数 $N(t)$ の分布は何ですか。",
+      "answer": "平均 $ht$ のPoisson分布です。$\\Pr(N(t)=k)=e^{-ht}(ht)^k/k!$。",
+      "basisSection": "poisson"
+    },
+    {
+      "id": "CARD-06-07",
+      "question": "$N(t)$ の期待値と分散は何ですか。",
+      "answer": "$E[N(t)]=\\operatorname{Var}(N(t))=ht$ です。",
+      "basisSection": "poisson"
+    },
+    {
+      "id": "CARD-06-08",
+      "question": "期間 $t$ に革新が少なくとも1回起きる確率は何ですか。",
+      "answer": "$1-e^{-ht}$ です。一般に $ht$ そのものではありません。",
+      "basisSection": "poisson"
+    },
+    {
+      "id": "CARD-06-09",
+      "question": "微小時間 $\\Delta t$ に革新が1回起きる確率はどう近似できますか。",
+      "answer": "$h\\Delta t+O((\\Delta t)^2)$ です。十分小さな時間幅での一次近似です。",
+      "basisSection": "poisson"
+    },
+    {
+      "id": "CARD-06-10",
+      "question": "$h=1.2$ は120%の発生確率ですか。",
+      "answer": "いいえ。$h$ は年当たりの到着強度であり、1を超え得ます。1年間の少なくとも1回の発生確率は $1-e^{-1.2}$ です。",
+      "basisSection": "poisson"
+    },
+    {
+      "id": "CARD-06-11",
+      "question": "$h>0$ のとき、次の革新までの待ち時間 $T$ の分布は何ですか。",
+      "answer": "指数分布です。$\\Pr(T>s)=e^{-hs}$、平均は $1/h$ 年です。",
+      "basisSection": "poisson"
+    },
+    {
+      "id": "CARD-06-12",
+      "question": "品質の対数増分 $Z(t)$ を革新回数で表してください。",
+      "answer": "$Z(t)=\\log(A(t)/A_0)=N(t)\\log\\gamma$ です。",
+      "basisSection": "growth-moments"
+    },
+    {
+      "id": "CARD-06-13",
+      "question": "期待対数成長率 $g_{\\log}$ は何ですか。",
+      "answer": "一定強度・一定改善倍率なら $g_{\\log}=h\\log\\gamma$ です。",
+      "basisSection": "growth-moments"
+    },
+    {
+      "id": "CARD-06-14",
+      "question": "対数品質増分 $Z(t)$ の分散は何ですか。",
+      "answer": "$\\operatorname{Var}(Z(t))=ht(\\log\\gamma)^2$ です。",
+      "basisSection": "growth-moments"
+    },
+    {
+      "id": "CARD-06-15",
+      "question": "長期の実現対数成長率は何に収束しますか。",
+      "answer": "一定強度のPoisson過程の下で $N(t)/t\\to h$ がほとんど確実に成立するので、$Z(t)/t\\to h\\log\\gamma$ です。",
+      "basisSection": "growth-moments"
+    },
+    {
+      "id": "CARD-06-16",
+      "question": "Poisson過程の確率母関数 $E[u^{N(t)}]$ は何ですか。",
+      "answer": "$u>0$ のとき $e^{ht(u-1)}$ です。Poisson分布の級数に代入して求めます。",
+      "basisSection": "growth-moments"
+    },
+    {
+      "id": "CARD-06-17",
+      "question": "品質水準の期待値 $E[A(t)]$ は何ですか。",
+      "answer": "$A_0e^{ht(\\gamma-1)}$ です。",
+      "basisSection": "growth-moments"
+    },
+    {
+      "id": "CARD-06-18",
+      "question": "品質水準の分散は何ですか。",
+      "answer": "$A_0^2(e^{ht(\\gamma^2-1)}-e^{2ht(\\gamma-1)})$ です。二次モーメントから平均の二乗を引きます。",
+      "basisSection": "growth-moments"
+    },
+    {
+      "id": "CARD-06-19",
+      "question": "平均品質水準の瞬間成長率は何ですか。",
+      "answer": "$g_{\\mathrm{mean}}=d\\log E[A(t)]/dt=h(\\gamma-1)$ です。",
+      "basisSection": "growth-moments"
+    },
+    {
+      "id": "CARD-06-20",
+      "question": "$h>0,\\gamma>1$ で期待対数成長率と平均水準成長率はどちらが大きいですか。",
+      "answer": "$\\log\\gamma<\\gamma-1$ なので $h\\log\\gamma<h(\\gamma-1)$ です。",
+      "basisSection": "growth-moments"
+    },
+    {
+      "id": "CARD-06-21",
+      "question": "$E[\\gamma^{N(t)}]=\\gamma^{E[N(t)]}$ としてよいですか。",
+      "answer": "一般にいけません。$\\gamma^x$ は非線形で、今回の非退化分布では期待値と指数変換を交換できません。",
+      "basisSection": "growth-moments"
+    },
+    {
+      "id": "CARD-06-22",
+      "question": "期待対数成長率の到着強度 $h$ に関する偏微分は何ですか。",
+      "answer": "$\\partial g_{\\log}/\\partial h=\\log\\gamma>0$ です。改善倍率を固定した比較です。",
+      "basisSection": "numerical-example"
+    },
+    {
+      "id": "CARD-06-23",
+      "question": "期待対数成長率の改善倍率 $\\gamma$ に関する偏微分は何ですか。",
+      "answer": "$\\partial g_{\\log}/\\partial\\gamma=h/\\gamma$ です。到着強度を固定した比較です。",
+      "basisSection": "numerical-example"
+    },
+    {
+      "id": "CARD-06-24",
+      "question": "$h=0.4,\\gamma=1.1$ の期待対数成長率は約何%ですか。",
+      "answer": "$0.4\\log1.1\\approx0.038124$、瞬間年率約3.8124%です。合成例であり予測値ではありません。",
+      "basisSection": "numerical-example"
+    },
+    {
+      "id": "CARD-06-25",
+      "question": "平均水準成長率が同じ2つの革新政策は同じ確率的成長経路を生みますか。",
+      "answer": "必ずしも同じではありません。頻度と改善倍率の組み合わせが違えば、期待対数成長率と分散が異なり得ます。",
+      "basisSection": "numerical-example"
+    },
+    {
+      "id": "CARD-06-26",
+      "question": "Romerの品目拡大型と品質階梯型の違いは何ですか。",
+      "answer": "品目拡大型は設計図・品目数の増加、品質階梯型は既存品目の品質改善を主な成長源とします。両方を含むモデルも可能です。",
+      "basisSection": "aggregation"
+    },
+    {
+      "id": "CARD-06-27",
+      "question": "固定中間財量 $x_j$ のもとで品質を集計する有限品目モデルの産出は何ですか。",
+      "answer": "$Y(t)=\\sum_{j=1}^J q_j(t)x_j$ です。$q_j(t)$ は品目 $j$ の品質です。",
+      "basisSection": "aggregation"
+    },
+    {
+      "id": "CARD-06-28",
+      "question": "複数品目の期待産出を足し合わせるには革新の独立性が必要ですか。",
+      "answer": "期待値の線形性には不要です。ただし分散には品目間の共分散が入るので、独立性などの仮定が必要になります。",
+      "basisSection": "aggregation"
+    },
+    {
+      "id": "CARD-06-29",
+      "question": "単一品目の実現対数成長率を経済全体の実現成長率と同一視できますか。",
+      "answer": "できません。品目間集計、投入量の変化、共分散などを含む集計条件が必要です。",
+      "basisSection": "aggregation"
+    },
+    {
+      "id": "CARD-06-30",
+      "question": "一定年間利潤 $\\pi$、割引率 $r>0$、消滅強度 $h$ の独占権の価値は何ですか。",
+      "answer": "$V=\\pi/(r+h)$ です。リスク中立、次の革新後の利潤ゼロを仮定します。",
+      "basisSection": "patent-value"
+    },
+    {
+      "id": "CARD-06-31",
+      "question": "独占権の価値式で分母に $h$ が加わるのはなぜですか。",
+      "answer": "時刻 $s$ まで独占権が残る確率 $e^{-hs}$ が割引因子 $e^{-rs}$ に乗じられるためです。",
+      "basisSection": "patent-value"
+    },
+    {
+      "id": "CARD-06-32",
+      "question": "一定利潤の下で消滅強度に関する独占権価値の偏微分は何ですか。",
+      "answer": "$\\partial V/\\partial h=-\\pi/(r+h)^2<0$ です。",
+      "basisSection": "patent-value"
+    },
+    {
+      "id": "CARD-06-33",
+      "question": "利潤が一定率 $g_\\pi$ で増加する場合の独占権の有限価値の条件は何ですか。",
+      "answer": "$r+h>g_\\pi$ です。このとき初期利潤 $\\pi$ に対して $V=\\pi/(r+h-g_\\pi)$ となります。",
+      "basisSection": "patent-value"
+    },
+    {
+      "id": "CARD-06-34",
+      "question": "研究投入 $R$ と研究生産性 $\\eta>0$ を使った到着強度は何ですか。",
+      "answer": "講義の簡約モデルでは $h=\\eta R$ です。研究投入に対して到着強度が比例すると仮定します。",
+      "basisSection": "research-entry"
+    },
+    {
+      "id": "CARD-06-35",
+      "question": "自由参入による正の研究投入の内点条件は何ですか。",
+      "answer": "$\\eta V=w$ です。研究投入1単位の期待収益が年間費用 $w$ と一致します。",
+      "basisSection": "research-entry"
+    },
+    {
+      "id": "CARD-06-36",
+      "question": "簡約モデルの均衡到着強度は何ですか。",
+      "answer": "$h^*=\\max\\{0,\\eta\\pi/w-r\\}$ です。$V=\\pi/(r+h)$ と自由参入条件から求めます。",
+      "basisSection": "research-entry"
+    },
+    {
+      "id": "CARD-06-37",
+      "question": "正の研究投入の均衡が存在する条件は何ですか。",
+      "answer": "$\\eta\\pi>rw$ です。等号または逆の不等号では研究投入ゼロが整合します。",
+      "basisSection": "research-entry"
+    },
+    {
+      "id": "CARD-06-38",
+      "question": "$\\eta=0.2,\\pi=1,w=0.5,r=0.05$ で均衡到着強度と研究投入はいくつですか。",
+      "answer": "$h^*=0.35$、$R^*=h^*/\\eta=1.75$ です。",
+      "basisSection": "research-entry"
+    },
+    {
+      "id": "CARD-06-39",
+      "question": "この自由参入モデルが一般均衡でない理由は何ですか。",
+      "answer": "賃金、割引率、独占利潤を所与とし、労働・資本・財市場や研究資源の制約を同時には解いていないためです。",
+      "basisSection": "research-entry"
+    },
+    {
+      "id": "CARD-06-40",
+      "question": "事業奪取（business stealing）とは何ですか。",
+      "answer": "新規企業の獲得利潤の一部が既存企業からの移転となり、社会的純増便益と一致しない効果です。",
+      "basisSection": "welfare"
+    },
+    {
+      "id": "CARD-06-41",
+      "question": "知識の波及によって研究が過少になり得るのはなぜですか。",
+      "answer": "後続研究や利用者に生じる便益を、革新企業がすべて私的収益として回収できないためです。",
+      "basisSection": "welfare"
+    },
+    {
+      "id": "CARD-06-42",
+      "question": "私的価値 $V$、社会的純増便益の現在価値 $S$、単位研究費用 $w$ の局所比較は何ですか。",
+      "answer": "私的限界純便益は $\\eta V-w$、社会的限界純便益は $\\eta S-w$ です。",
+      "basisSection": "welfare"
+    },
+    {
+      "id": "CARD-06-43",
+      "question": "市場の研究は常に社会的に過少ですか。",
+      "answer": "いいえ。事業奪取と知識波及などの効果の大きさにより、私的誘因が社会的誘因を上回ることも下回ることもあります。",
+      "basisSection": "welfare"
+    },
+    {
+      "id": "CARD-06-44",
+      "question": "成長率の最大化と厚生の最大化は同じ問題ですか。",
+      "answer": "異なります。厚生は研究の機会費用、消費、分配、消費者余剰、外部性などにも依存します。",
+      "basisSection": "welfare"
+    },
+    {
+      "id": "CARD-06-45",
+      "question": "研究難化を表す状態依存の到着強度は何ですか。",
+      "answer": "$h(A,R)=\\chi R A^{-\\nu}$、$\\chi,R,\\nu>0$ です。研究投入を固定すると品質上昇につれて強度が低下します。",
+      "basisSection": "semi-endogenous"
+    },
+    {
+      "id": "CARD-06-46",
+      "question": "この状態依存モデルの品質水準の条件付き期待ドリフトは何ですか。",
+      "answer": "$\\chi R(\\gamma-1)A^{1-\\nu}$ です。到着強度に1回の増分 $(\\gamma-1)A$ を乗じます。",
+      "basisSection": "semi-endogenous"
+    },
+    {
+      "id": "CARD-06-47",
+      "question": "同じモデルの条件付き対数ドリフトは何ですか。",
+      "answer": "$\\chi R A^{-\\nu}\\log\\gamma$ です。",
+      "basisSection": "semi-endogenous"
+    },
+    {
+      "id": "CARD-06-48",
+      "question": "条件付き水準ドリフトをJonesの知識生産式と形式的に対応させると、係数はどうなりますか。",
+      "answer": "$\\lambda=1,\\phi=1-\\nu,\\delta=\\chi(\\gamma-1)$ です。確率過程の平均と決定論的ODEが厳密に一致することは保証しません。",
+      "basisSection": "semi-endogenous"
+    },
+    {
+      "id": "CARD-06-49",
+      "question": "$E[A^{1-\\nu}]$ を $(E[A])^{1-\\nu}$ と置けますか。",
+      "answer": "一般には置けません。非線形な期待値は平均水準だけでは閉じず、追加仮定が必要です。",
+      "basisSection": "semi-endogenous"
+    },
+    {
+      "id": "CARD-06-50",
+      "question": "第 $k$ 回革新直後の品質 $A_k$ と次の革新までの平均待ち時間は何ですか。",
+      "answer": "$A_k=A_0\\gamma^k$、$E[T_k]=A_0^\\nu\\gamma^{\\nu k}/(\\chi R)$ です。$R$ は一定です。",
+      "basisSection": "semi-endogenous"
+    },
+    {
+      "id": "CARD-06-51",
+      "question": "研究投入一定の研究難化モデルで有限時間内に無限回の革新が生じない理由は何ですか。",
+      "answer": "到着強度が初期値以下に抑えられ、有限時間の到着回数を有限強度のPoisson過程で上から抑えられるためです。",
+      "basisSection": "semi-endogenous"
+    },
+    {
+      "id": "CARD-06-52",
+      "question": "AIモデルの公開件数が倍増すれば革新到着強度も倍増したといえますか。",
+      "answer": "いえません。公開単位の変化と検証済みの革新成功を区別し、同じ観測期間・成功基準で計測する必要があります。",
+      "basisSection": "evidence"
+    },
+    {
+      "id": "CARD-06-53",
+      "question": "革新1回当たりの改善倍率を測るには何が必要ですか。",
+      "answer": "同じ資源条件と評価基準で品質を比較すること、費用や検証済み成果を記録することが必要です。",
+      "basisSection": "evidence"
+    },
+    {
+      "id": "CARD-06-54",
+      "question": "AI研究開発の速度が上がっただけでGDPの成長率が同じ比率で上がるといえますか。",
+      "answer": "いえません。財生産への導入、補完投資、資源再配分、需要、普及の時間差などが影響します。",
+      "basisSection": "evidence"
+    },
+    {
+      "id": "CARD-06-55",
+      "question": "AI導入と研究成果の相関だけで因果効果を識別できますか。",
+      "answer": "できません。導入前の差、同時期の変化、研究投入、知識波及などを区別する比較設計が必要です。",
+      "basisSection": "evidence"
+    }
+  ]
+}
