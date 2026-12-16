@@ -1,0 +1,102 @@
+{
+  "lessonId": "LEC-08",
+  "status": "complete",
+  "revision": 1,
+  "sourceIds": [
+    "JONES-1995",
+    "FR-DHHK-2026",
+    "FR-NAUDE-2026",
+    "FR-METR-2026",
+    "PROD-SOCSCI-RCT-2026"
+  ],
+  "items": [
+    {
+      "id": "EX-08-01",
+      "questionSection": "q1",
+      "answerSection": "a1",
+      "basisSection": "additive-feedback",
+      "legacyRefs": [
+        "第6回 演習1"
+      ],
+      "kind": "proof"
+    },
+    {
+      "id": "EX-08-02",
+      "questionSection": "q2",
+      "answerSection": "a2",
+      "basisSection": "time-integral",
+      "legacyRefs": [
+        "第6回 演習2"
+      ],
+      "kind": "proof"
+    },
+    {
+      "id": "EX-08-03",
+      "questionSection": "q3",
+      "answerSection": "a3",
+      "basisSection": "time-integral",
+      "legacyRefs": [
+        "第6回 演習3"
+      ],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-08-04",
+      "questionSection": "q4",
+      "answerSection": "a4",
+      "basisSection": "time-integral",
+      "legacyRefs": [
+        "第6回 演習4"
+      ],
+      "kind": "proof"
+    },
+    {
+      "id": "EX-08-05",
+      "questionSection": "q5",
+      "answerSection": "a5",
+      "basisSection": "effective-labor",
+      "legacyRefs": [],
+      "kind": "concept"
+    },
+    {
+      "id": "EX-08-06",
+      "questionSection": "q6",
+      "answerSection": "a6",
+      "basisSection": "ces",
+      "legacyRefs": [],
+      "kind": "proof"
+    },
+    {
+      "id": "EX-08-07",
+      "questionSection": "q7",
+      "answerSection": "a7",
+      "basisSection": "ces-limits",
+      "legacyRefs": [],
+      "kind": "counterexample"
+    },
+    {
+      "id": "EX-08-08",
+      "questionSection": "q8",
+      "answerSection": "a8",
+      "basisSection": "frontier",
+      "legacyRefs": [],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-08-09",
+      "questionSection": "q9",
+      "answerSection": "a9",
+      "basisSection": "evidence-network",
+      "legacyRefs": [],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-08-10",
+      "questionSection": "q10",
+      "answerSection": "a10",
+      "basisSection": "evidence-metr",
+      "legacyRefs": [],
+      "kind": "empirical-policy"
+    }
+  ]
+}
