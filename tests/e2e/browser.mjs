@@ -252,7 +252,8 @@ try {
       if(deck.lessonId==='LEC-03')assert.equal(deck.items.length,37);
       if(deck.lessonId==='LEC-04')assert.equal(deck.items.length,41);
       if(deck.lessonId==='LEC-05')assert.equal(deck.items.length,42);
-      const cardSource=['LEC-03','LEC-04','LEC-05'].includes(deck.lessonId)?JSON.parse(await readFile(join(root,'content/cards',deck.lessonId.slice(-2)+'.json'),'utf8')):null;
+      if(deck.lessonId==='LEC-06')assert.equal(deck.items.length,55);
+      const cardSource=['LEC-03','LEC-04','LEC-05','LEC-06'].includes(deck.lessonId)?JSON.parse(await readFile(join(root,'content/cards',deck.lessonId.slice(-2)+'.json'),'utf8')):null;
       assert.equal(await visible.count(),1);
       const select=page.locator('#card-position');
       assert.ok(await page.locator('[data-card-prev]').isDisabled());
