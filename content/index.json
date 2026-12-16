@@ -22,7 +22,10 @@
     "content/lessons/04/meta.json": "de9a2335431693077a92dd66f37af715bcb9d1def2e01e4f9178e619c1c9972a",
     "content/exercises/04.md": "66d1b05d65ded6c7610b8374915009342203da9a5cb75391e2a097fb2b88b035",
     "content/exercises/04.json": "b6d34d2cd41fddd7f7e9005792ef96346b574c4b40ffbc261ca31f879732af9e",
-    "content/cards/04.json": "dfc0b5ee7c9a33cb2c19f6bf48b480a8cf8b14cb0f71c975afbc8bc544a7d579"
+    "content/cards/04.json": "dfc0b5ee7c9a33cb2c19f6bf48b480a8cf8b14cb0f71c975afbc8bc544a7d579",
+    "evidence/EVID-FRONTIER.json": "39a80a2a3504ddf748dec639eeb4cfb48840fecafeab90f9f86bbe23d84a9ff3",
+    "content/lessons/05/index.md": "bdb3636dae638f67ed03bd0497307a5eedbd6d310a9e4f7c19e88e108c8298df",
+    "content/lessons/05/meta.json": "39ed57424f116efa128ecb5cb11a7b85919c23ae16b053859c9948d14626f5e9"
   },
   "sourceIds": [
     "SMITH-1776",
@@ -37,6 +40,10 @@
     "CASS-1965",
     "ROMER-1990",
     "JONES-1995",
-    "LUINTEL-POURPOURIDES-2026"
+    "LUINTEL-POURPOURIDES-2026",
+    "JONES-2022-REVIEW",
+    "JONES-2022-POP",
+    "FR-TK-2026",
+    "FR-JT-2026"
   ]
 }
