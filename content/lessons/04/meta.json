@@ -1,0 +1,60 @@
+{
+  "id": "LEC-04",
+  "title": "Romerの内生的成長理論",
+  "summary": "知識の非競合性、独占的競争、特許価値、研究配分と均斉成長率を導き、規模効果とAI計算資源の限界を考えます。",
+  "prerequisites": [
+    "LEC-01",
+    "LEC-02",
+    "LEC-03"
+  ],
+  "objectives": [
+    "非競合性と排除可能性を区別する",
+    "中間財需要・マークアップ・特許価格を導出する",
+    "研究配分とEuler方程式から均斉成長率を求める",
+    "市場均衡と社会計画者のBGP必要条件を比較する",
+    "規模効果とAI研究・設備の仮定を区別する"
+  ],
+  "legacyRefs": [
+    "第3回_講義資料_演習解答付.md"
+  ],
+  "sourceIds": [
+    "ROMER-1990",
+    "JONES-1995",
+    "LUINTEL-POURPOURIDES-2026",
+    "PROD-OECD-OUTLOOK-2026"
+  ],
+  "status": "reviewed",
+  "revision": 1,
+  "terms": [
+    {
+      "term": "非競合性",
+      "definition": "一主体による利用が他主体の利用可能量を減らさない性質。",
+      "sectionId": "goods"
+    },
+    {
+      "term": "排除可能性",
+      "definition": "技術や制度によって特定主体の利用を制限できる性質。",
+      "sectionId": "goods"
+    },
+    {
+      "term": "マークアップ",
+      "definition": "価格と限界費用の比。本講の独占的中間財では中間財指数の逆数。",
+      "sectionId": "markup"
+    },
+    {
+      "term": "設計図価格",
+      "definition": "設計図に付随する将来の独占利潤の割引現在価値。",
+      "sectionId": "patent-value"
+    },
+    {
+      "term": "均斉成長経路",
+      "definition": "主要な集計変数が一定の成長率を持ち、適切な比率が一定になる経路。",
+      "sectionId": "balanced-growth"
+    },
+    {
+      "term": "規模効果",
+      "definition": "研究投入や人的資本の水準の恒久的な変化が成長率に影響する性質。",
+      "sectionId": "scale-effects"
+    }
+  ]
+}
