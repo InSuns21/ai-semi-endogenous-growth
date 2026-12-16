@@ -142,10 +142,10 @@ try {
       const details=page.locator('main details');
       assert.equal(await details.count(),exercise.items.length);
       if(exercise.lessonId==='LEC-04'){
-      assert.equal(exercise.items.length,7);
-      assert.equal(await page.locator('main .katex-display').count(),18);
-    }
-    if(exercise.lessonId==='LEC-03'){
+        assert.equal(exercise.items.length,7);
+        assert.equal(await page.locator('main .katex-display').count(),18,'EX-04 display math count mismatch');
+      }
+      if(exercise.lessonId==='LEC-03'){
         const source=await readFile(join(root,'content/exercises/03.md'),'utf8');
         const lines=source.split('\n');
         assert.ok(!lines.some(line=>line.trim()==='$'),'single-dollar display delimiter');
@@ -186,11 +186,7 @@ try {
           }));
           assert.ok(result,item.id+' wide display math must be locally scrollable');
         }
-        if(exercise.lessonId==='LEC-04'&&[1,3,5].includes(i)){
-        await answer.scrollIntoViewIfNeeded();
-        const png=await page.screenshot();console.log('EX04_VISUAL '+viewport.width+' '+item.id+' '+png.toString('base64'));
-      }
-      await summary.focus();await page.keyboard.press('Space');
+        await summary.focus();await page.keyboard.press('Space');
         assert.equal(await answer.isVisible(),false);
       }
       console.log('Actual exercise '+exercise.lessonId+' at '+viewport.width+'px checked');
