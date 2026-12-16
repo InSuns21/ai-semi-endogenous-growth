@@ -1,0 +1,685 @@
+{
+  "collection": "EVID-LABOR",
+  "revision": 1,
+  "checkedAt": "2026-12-14",
+  "scope": "労働市場、求人、賃金、計算資本、電力設備、税・移転、国際比較の公的統計と一次研究の候補台帳。固定版の全文・原表・原データ精査は別途必要。",
+  "statusDefinitions": {
+    "bibliography_or_abstract_checked": "公開書誌・概要・検索結果の確認。全文・原データ・利用条件未精査。"
+  },
+  "searchLog": [
+    "2026-12-14: 日本の2026年10月労働力調査、職業紹介、毎月勤労、2027年卒内定、所得再分配、決算",
+    "2026-12-14: OECD 2026 unemployment, Taxing Wages, SOCX, BLS JOLTS, BEA fixed assets, 内閣府固定資本",
+    "2026-12-14: Stanford Canaries 2026 revision, Humlum Vestergaard NBER 33777, ILO 2025/2026 exposure, Epoch AI compute, IEA 2025/2026, OCCTO 2026供給計画"
+  ],
+  "modelingCautions": [
+    "就業者・失業者・非労働力人口は別。失業率=失業者/労働力人口。求人倍率のストックと求人・採用フローを区別。求人数減少は解雇数増加と等しくない。",
+    "曝露指標は潜在タスク能力であって導入率・自動化率・雇用喪失率ではない。年齢・職種・教育・既存傾向・景気の交絡を検討。",
+    "名目月額賃金、実質賃金、時間当たり賃金、労働所得シェアを区別。平均変化と同一個人の変化も異なる。",
+    "計算資本ストック K の例: K(t+1)=(1−δ)K(t)+I(t)。同一能力単位に換算し、販売・設置・稼働・廃棄の時差を扱う。学習FLOPと計算能力FLOP/sは異なる。",
+    "電力MWと電力量MWhを区別。一定負荷なら E[MWh]=P[MW]×時間[h]。施設全体とIT負荷、PUE、稼働率、地域系統制約を明示。",
+    "税の楔、平均税率、限界税率、税収のGDP比は別。移転額は現金と現物、社会保障と国全体の歳入歳出の会計範囲に注意。UBIの粗費用は人数×一人当たり給付であり純財源や均衡効果とは異なる。",
+    "国際比較は年齢、産業、職種、対象範囲、季節調整、物価・PPP、観測時点を揃える。Stanfordの記述的格差とデンマークの導入研究は対立・補完証拠として扱い、同じ推定対象とみなさない。"
+  ],
+  "records": [
+    {
+      "id": "LABOR-JP-LFS-2026",
+      "authors": [
+        "総務省統計局"
+      ],
+      "title": "労働力調査（基本集計）",
+      "published": "2026-12-01",
+      "type": "official_statistics",
+      "peerReview": "institutional_publication",
+      "doi": null,
+      "url": "https://www.stat.go.jp/data/roudou/sokuhou/tsuki/index.html",
+      "version": "2026年10月月次",
+      "locator": "ポイント(1)–(3)、長期時系列",
+      "method": "世帯標本調査、就業・求職状態の集計",
+      "estimand": "就業6900万人、完全失業169万人、季節調整失業率2.4%",
+      "observationPeriod": "2026年10月",
+      "limitations": "失業率の分母は労働力人口。非労働力化、労働時間、職種別変化は別指標。公表ページは毎月更新。",
+      "lessonIds": [
+        "LEC-14",
+        "LEC-20"
+      ],
+      "related": [
+        "LABOR-OECD-UNE-2026"
+      ],
+      "license": "書誌リンクと自作要約のみ。原表・個票・図表・データの再利用条件は個別確認待ち。",
+      "checkedAt": "2026-12-14",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false
+    },
+    {
+      "id": "LABOR-JP-VAC-2026",
+      "authors": [
+        "厚生労働省"
+      ],
+      "title": "一般職業紹介状況",
+      "published": "2026-12-01",
+      "type": "official_statistics",
+      "peerReview": "institutional_publication",
+      "doi": null,
+      "url": "https://www.mhlw.go.jp/stf/newpage_77601.html",
+      "version": "令和8年10月分",
+      "locator": "本文・注1–4",
+      "method": "ハローワーク行政記録、季節調整",
+      "estimand": "有効求人倍率1.19倍、新規求人倍率2.09倍、正社員有効求人倍率1.01倍（季節調整）",
+      "observationPeriod": "2026年10月",
+      "limitations": "民間求人全体ではない。正社員倍率の分母には契約社員等希望者も含む。求人ストックと新規求人フローを区別。情報通信業の新規求人原数値は前年同月比15.5%増だがAI職種や新卒だけではない。",
+      "lessonIds": [
+        "LEC-14",
+        "LEC-20"
+      ],
+      "related": [
+        "LABOR-US-JOLTS-2026",
+        "LABOR-JP-GRAD-2026"
+      ],
+      "license": "書誌リンクと自作要約のみ。原表・個票・図表・データの再利用条件は個別確認待ち。",
+      "checkedAt": "2026-12-14",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false
+    },
+    {
+      "id": "LABOR-JP-GRAD-2026",
+      "authors": [
+        "厚生労働省・文部科学省"
+      ],
+      "title": "令和9年3月大学等卒業予定者の就職内定状況",
+      "published": "2026-11-20",
+      "type": "official_statistics",
+      "peerReview": "institutional_publication",
+      "doi": null,
+      "url": "https://www.mhlw.go.jp/stf/houdou/0000184815_00068.html",
+      "version": "10月1日現在",
+      "locator": "就職内定率の概要",
+      "method": "共同標本調査、就職希望者に対する内定者の割合",
+      "estimand": "大学学部73.0%、前年同期差−0.4ポイント",
+      "observationPeriod": "2026-10-01",
+      "limitations": "卒業予定者全員に対する割合ではない。内定と実就業は別。専攻・職種・企業規模の異質性、就職希望率の変化に注意。",
+      "lessonIds": [
+        "LEC-14"
+      ],
+      "related": [
+        "LABOR-CANARIES-2026"
+      ],
+      "license": "書誌リンクと自作要約のみ。原表・個票・図表・データの再利用条件は個別確認待ち。",
+      "checkedAt": "2026-12-14",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false
+    },
+    {
+      "id": "LABOR-JP-WAGE-2026",
+      "authors": [
+        "厚生労働省"
+      ],
+      "title": "毎月勤労統計調査",
+      "published": "2026-12-08",
+      "type": "official_statistics",
+      "peerReview": "institutional_publication",
+      "doi": null,
+      "url": "https://www.mhlw.go.jp/toukei/itiran/roudou/monthly/r08/2610p/2610p.html",
+      "version": "2026年10月分速報",
+      "locator": "第1表、時系列第1表、報道発表資料p.1（画像も照合） https://www.mhlw.go.jp/toukei/itiran/roudou/monthly/r08/2610p/dl/houdou2610p.pdf",
+      "method": "事業所標本調査による賃金、労働時間、雇用の集計",
+      "estimand": "規模5人以上の事業所の現金給与総額310,699円/月、前年同月比+3.6%、実質賃金+0.9%（持家の帰属家賃除くCPI）、総合CPIなら+1.1%。いずれも速報。",
+      "observationPeriod": "2026年10月",
+      "limitations": "速報は改訂される。名目と実質、月額と時間給、構成効果を区別。2026年1月の部分入替えで現金給与総額に−0.5%の断層。",
+      "lessonIds": [
+        "LEC-14",
+        "LEC-16"
+      ],
+      "related": [
+        "LABOR-JP-LFS-2026"
+      ],
+      "license": "書誌リンクと自作要約のみ。原表・個票・図表・データの再利用条件は個別確認待ち。",
+      "checkedAt": "2026-12-14",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false
+    },
+    {
+      "id": "LABOR-US-JOLTS-2026",
+      "authors": [
+        "BLS"
+      ],
+      "title": "Job Openings and Labor Turnover Survey",
+      "published": "2026-12",
+      "type": "official_statistics",
+      "peerReview": "institutional_publication",
+      "doi": null,
+      "url": "https://www.bls.gov/news.release/jolts.htm",
+      "version": "October 2026 preliminary",
+      "locator": "Table 1、Latest Numbers https://www.bls.gov/jlt/latest-numbers.htm",
+      "method": "事業所標本調査、求人ストックと採用・離職フロー",
+      "estimand": "求人773.9万件（速報）",
+      "observationPeriod": "2026年10月",
+      "limitations": "月末求人と月間採用を区別。米国非農業部門対象で日本の職業紹介行政記録と直接比較不可。",
+      "lessonIds": [
+        "LEC-14",
+        "LEC-20"
+      ],
+      "related": [
+        "LABOR-JP-VAC-2026"
+      ],
+      "license": "書誌リンクと自作要約のみ。原表・個票・図表・データの再利用条件は個別確認待ち。",
+      "checkedAt": "2026-12-14",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false
+    },
+    {
+      "id": "LABOR-OECD-UNE-2026",
+      "authors": [
+        "OECD"
+      ],
+      "title": "Unemployment Rates, OECD",
+      "published": "2026-12-10",
+      "type": "official_statistics",
+      "peerReview": "institutional_publication",
+      "doi": null,
+      "url": "https://www.oecd.org/en/data/insights/statistical-releases/2026/12/unemployment-rates-updated-december-2026.html",
+      "version": "2026年10月統計公表",
+      "locator": "本文、年齢別集計",
+      "method": "各国労働力統計の調和・季節調整",
+      "estimand": "OECD若年15–24歳失業率11.4%",
+      "observationPeriod": "2026年10月（国別欠測・時差あり）",
+      "limitations": "若年失業率は若年労働力人口を分母とする。22–25歳の給与記録の雇用変化とは異なる。",
+      "lessonIds": [
+        "LEC-12",
+        "LEC-14"
+      ],
+      "related": [
+        "LABOR-CANARIES-2026"
+      ],
+      "license": "書誌リンクと自作要約のみ。原表・個票・図表・データの再利用条件は個別確認待ち。",
+      "checkedAt": "2026-12-14",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false
+    },
+    {
+      "id": "LABOR-CANARIES-2026",
+      "authors": [
+        "Brynjolfsson",
+        "Chandar",
+        "Chen"
+      ],
+      "title": "Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence",
+      "published": "2026-08",
+      "type": "working_paper",
+      "peerReview": "not_established",
+      "doi": null,
+      "url": "https://digitaleconomy.stanford.edu/publication/canaries-in-the-coal-mine-six-facts-about-the-recent-employment-effects-of-artificial-intelligence/",
+      "version": "2026年8月改訂（初版2025年）",
+      "locator": "公開概要・改訂注記",
+      "method": "ADP給与管理記録、年齢・職種AI曝露別の比較",
+      "estimand": "22–25歳のAI曝露職種雇用は低曝露群と同じ伸びを仮定した比較水準より19%低い",
+      "observationPeriod": "生成AI普及前後〜2026年6月、開始月は未精査",
+      "limitations": "因果効果ではない。教育調整で弱まり、生成AI以前の傾向や全国調査との差も存在。経済全体の広範な雇用喪失は確認されない。",
+      "lessonIds": [
+        "LEC-14",
+        "LEC-20",
+        "LEC-28"
+      ],
+      "related": [
+        "LABOR-HV-2026",
+        "LABOR-ILO-2025"
+      ],
+      "license": "書誌リンクと自作要約のみ。原表・個票・図表・データの再利用条件は個別確認待ち。",
+      "checkedAt": "2026-12-14",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false
+    },
+    {
+      "id": "LABOR-HV-2026",
+      "authors": [
+        "Anders Humlum",
+        "Emilie Vestergaard"
+      ],
+      "title": "Still Waters, Rapid Currents: Early Labor Market Transformation under Generative AI",
+      "published": "2025",
+      "type": "working_paper",
+      "peerReview": "not_established",
+      "doi": "10.3386/w33777",
+      "url": "https://www.nber.org/papers/w33777",
+      "version": "NBER WP 33777、2026年改訂タイトル（旧 Large Language Models, Small Labor Market Effects）",
+      "locator": "公開書誌・概要（本文へのアクセス未成功）",
+      "method": "デンマークのAI導入調査と行政記録の連結、導入差を利用した分析",
+      "estimand": "平均賃金・時間とタスク再編・職業移動。平均値への効果が小さくても再編が生じうる。",
+      "observationPeriod": "ChatGPT普及後の初期期間、改訂版の開始終了月未精査",
+      "limitations": "導入の内生性、短期、制度差。米国若年雇用の記述的比較とは推定対象が異なる。固定版の信頼区間等は未確認。",
+      "lessonIds": [
+        "LEC-14",
+        "LEC-20",
+        "LEC-28"
+      ],
+      "related": [
+        "LABOR-CANARIES-2026"
+      ],
+      "license": "書誌リンクと自作要約のみ。原表・個票・図表・データの再利用条件は個別確認待ち。",
+      "checkedAt": "2026-12-14",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false
+    },
+    {
+      "id": "LABOR-ILO-2025",
+      "authors": [
+        "ILO / NASK"
+      ],
+      "title": "Generative AI and Jobs: A Refined Global Index of Occupational Exposure",
+      "published": "2025",
+      "type": "official_research_report",
+      "peerReview": "institutional_publication",
+      "doi": null,
+      "url": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure",
+      "version": "2025年改訂指数",
+      "locator": "概要、4段階の曝露分類",
+      "method": "職業タスクの曝露スコアと雇用構成の対応",
+      "estimand": "潜在的な生成AI曝露職種の雇用割合",
+      "observationPeriod": "2025年版、国別雇用の参照年は要確認",
+      "limitations": "曝露は実際の導入・自動化・雇用喪失ではない。タスク分類と国別構成に依存。",
+      "lessonIds": [
+        "LEC-12",
+        "LEC-13",
+        "LEC-14"
+      ],
+      "related": [
+        "LABOR-ILO-2026",
+        "LABOR-CANARIES-2026"
+      ],
+      "license": "書誌リンクと自作要約のみ。原表・個票・図表・データの再利用条件は個別確認待ち。",
+      "checkedAt": "2026-12-14",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false
+    },
+    {
+      "id": "LABOR-ILO-2026",
+      "authors": [
+        "ILO"
+      ],
+      "title": "Workers’ exposure to AI: What indicators tell us – and what they don’t",
+      "published": "2026-04-17",
+      "type": "official_report",
+      "peerReview": "institutional_publication",
+      "doi": null,
+      "url": "https://www.ilo.org/publications/workers%E2%80%99-exposure-ai-what-indicators-tell-us-%E2%80%93-and-what-they-don%E2%80%99t",
+      "version": "2026年公開版",
+      "locator": "公開概要",
+      "method": "曝露指標の方法論・解釈の整理",
+      "estimand": "潜在能力と実際の労働市場効果の相違",
+      "observationPeriod": "方法論、単一観測期間なし",
+      "limitations": "静的タスク分析から企業の採用、需要、賃金、技能再編を予測できない。",
+      "lessonIds": [
+        "LEC-13",
+        "LEC-14",
+        "LEC-20"
+      ],
+      "related": [
+        "LABOR-ILO-2025"
+      ],
+      "license": "書誌リンクと自作要約のみ。原表・個票・図表・データの再利用条件は個別確認待ち。",
+      "checkedAt": "2026-12-14",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false
+    },
+    {
+      "id": "LABOR-BEA-K-2026",
+      "authors": [
+        "BEA"
+      ],
+      "title": "Fixed Assets Accounts",
+      "published": "2026-09-30",
+      "type": "official_statistics",
+      "peerReview": "institutional_publication",
+      "doi": null,
+      "url": "https://bea.gov/itable/fixed-assets",
+      "version": "2026 annual update",
+      "locator": "Standard / Detailed Fixed Assets Tables; Table 2.7（投資）",
+      "method": "資産別投資、減価償却、純資産残高の国民経済計算推計",
+      "estimand": "コンピュータ・周辺機器等の投資フローと資産残高（数値抽出未実施）",
+      "observationPeriod": "改訂対象2021–2025年",
+      "limitations": "GPU専用資本や計算能力の直接測定ではない。名目価額・実質数量・資本サービス、廃棄と減価償却を区別。",
+      "lessonIds": [
+        "LEC-10",
+        "LEC-15",
+        "LEC-22"
+      ],
+      "related": [
+        "LABOR-EPOCH-COMPUTE"
+      ],
+      "license": "書誌リンクと自作要約のみ。原表・個票・図表・データの再利用条件は個別確認待ち。",
+      "checkedAt": "2026-12-14",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false
+    },
+    {
+      "id": "LABOR-JP-K-2026",
+      "authors": [
+        "内閣府経済社会総合研究所"
+      ],
+      "title": "固定資本ストック速報",
+      "published": "2026-09-30",
+      "type": "official_statistics",
+      "peerReview": "institutional_publication",
+      "doi": null,
+      "url": "https://www.esri.cao.go.jp/jp/sna/sonota/kotei/kotei_top.html",
+      "version": "2026年4–6月期速報・2020年基準",
+      "locator": "計数表・利用上の注意",
+      "method": "国民経済計算に整合する固定資産残高推計",
+      "estimand": "固定資本ストック、資産別系列候補",
+      "observationPeriod": "2026年4–6月期（後続版の詳細未確認）",
+      "limitations": "情報通信機器等はAI専用機器のみでない。分類・価格基準・改訂を確認してから数値抽出。",
+      "lessonIds": [
+        "LEC-10",
+        "LEC-22"
+      ],
+      "related": [
+        "LABOR-BEA-K-2026"
+      ],
+      "license": "書誌リンクと自作要約のみ。原表・個票・図表・データの再利用条件は個別確認待ち。",
+      "checkedAt": "2026-12-14",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false
+    },
+    {
+      "id": "LABOR-EPOCH-COMPUTE",
+      "authors": [
+        "Epoch AI"
+      ],
+      "title": "Trends in AI",
+      "published": "公開日固定なし",
+      "type": "evaluation_report",
+      "peerReview": "not_established_by_public_report",
+      "doi": null,
+      "url": "https://epoch.ai/trends",
+      "version": "2026-12-14閲覧時の動的ページ",
+      "locator": "New compute growth / Training compute / hardware",
+      "method": "公開情報に基づくチップ供給・学習計算量推計と傾向回帰",
+      "estimand": "販売チップの計算能力フロー、学習FLOP、性能単価",
+      "observationPeriod": "チップ四半期系列2024Q1–2026Q2、先端学習系列2020年以降",
+      "limitations": "推定・非公開データ・選択・稼働率・精度差。販売量と稼働ストックを同一視せず、固定版の数値は未採用。",
+      "lessonIds": [
+        "LEC-10",
+        "LEC-11",
+        "LEC-19"
+      ],
+      "related": [
+        "LABOR-BEA-K-2026",
+        "LABOR-IEA-2025"
+      ],
+      "license": "書誌リンクと自作要約のみ。原表・個票・図表・データの再利用条件は個別確認待ち。",
+      "checkedAt": "2026-12-14",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false
+    },
+    {
+      "id": "LABOR-JP-POWER",
+      "authors": [
+        "資源エネルギー庁"
+      ],
+      "title": "電力調査統計",
+      "published": "月次公表（最新日未確認）",
+      "type": "official_statistics",
+      "peerReview": "institutional_publication",
+      "doi": null,
+      "url": "https://www.e-stat.go.jp/statistics/00551120",
+      "version": "e-Stat 統計コード00551120",
+      "locator": "調査の説明、統計表一覧 https://www.enecho.meti.go.jp/statistics/electric_power/ep002/results.html の1-(1) 電気事業者の発電所数、出力、1-(2) 都道府県別発電所数、出力",
+      "method": "電気事業者の報告集計",
+      "estimand": "発電所数・出力、発電電力量・需要・燃料消費（設備原表の数値未抽出）",
+      "observationPeriod": "月次、2026年3月分の更新情報（2026-06-30）は検索確認、最新表未照合",
+      "limitations": "設備容量kWと電力量kWhを区別。最新設備表の範囲・定義・欠測・自家発電の取扱い未精査。",
+      "lessonIds": [
+        "LEC-10",
+        "LEC-11"
+      ],
+      "related": [
+        "LABOR-OCCTO-2026"
+      ],
+      "license": "書誌リンクと自作要約のみ。原表・個票・図表・データの再利用条件は個別確認待ち。",
+      "checkedAt": "2026-12-14",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false
+    },
+    {
+      "id": "LABOR-OCCTO-2026",
+      "authors": [
+        "電力広域的運営推進機関"
+      ],
+      "title": "2026年度供給計画の取りまとめ",
+      "published": "2026-03-30",
+      "type": "official_report",
+      "peerReview": "institutional_publication",
+      "doi": null,
+      "url": "https://www.occto.or.jp/various/kyoukei/torimatome/260330_kyokyukeikaku_torimatome_1.html",
+      "version": "2026年度版",
+      "locator": "公表ページ、供給計画取りまとめ資料",
+      "method": "電気事業法に基づく届出供給計画の集計",
+      "estimand": "供給力、需要、予備率、電源整備計画の候補",
+      "observationPeriod": "2026年度以降の計画、実績期間・個別表未照合",
+      "limitations": "計画と稼働実績は別。地域別系統制約と接続待ち、容量と利用率を区別。",
+      "lessonIds": [
+        "LEC-11",
+        "LEC-27"
+      ],
+      "related": [
+        "LABOR-JP-POWER",
+        "LABOR-IEA-2026"
+      ],
+      "license": "書誌リンクと自作要約のみ。原表・個票・図表・データの再利用条件は個別確認待ち。",
+      "checkedAt": "2026-12-14",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false
+    },
+    {
+      "id": "LABOR-IEA-2025",
+      "authors": [
+        "IEA"
+      ],
+      "title": "Energy and AI",
+      "published": "2025",
+      "type": "official_report",
+      "peerReview": "institutional_publication",
+      "doi": null,
+      "url": "https://www.iea.org/reports/energy-and-ai/executive-summary",
+      "version": "2025年版",
+      "locator": "Executive summary",
+      "method": "データセンター電力需要推計と条件別将来シナリオ",
+      "estimand": "2024年世界データセンター電力需要推計415 TWh、世界の約1.5%",
+      "observationPeriod": "2024年基準、2030年以降は予測",
+      "limitations": "全データセンターでありAI専用ではない。将来需要は条件付き。系統・冷却・地域差と負荷率を別途測る。",
+      "lessonIds": [
+        "LEC-10",
+        "LEC-11",
+        "LEC-12"
+      ],
+      "related": [
+        "LABOR-IEA-2026"
+      ],
+      "license": "CC BY 4.0（公開報告の表示。第三者素材は別確認）",
+      "checkedAt": "2026-12-14",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false
+    },
+    {
+      "id": "LABOR-IEA-2026",
+      "authors": [
+        "IEA"
+      ],
+      "title": "Powering Artificial Intelligence",
+      "published": "2026-10-14",
+      "type": "official_report",
+      "peerReview": "institutional_publication",
+      "doi": null,
+      "url": "https://www.iea.org/reports/powering-artificial-intelligence",
+      "version": "2026年版",
+      "locator": "About this report",
+      "method": "世界のデータセンター容量の90%を占める34法域の政策・規制・企業戦略の調査",
+      "estimand": "系統統合・価格・供給制約の政策比較",
+      "observationPeriod": "2026年公表時点、法域別基準日は未精査",
+      "limitations": "調査対象容量割合は電力消費割合ではない。政策導入の因果効果を識別しない。",
+      "lessonIds": [
+        "LEC-11",
+        "LEC-12",
+        "LEC-27"
+      ],
+      "related": [
+        "LABOR-IEA-2025",
+        "LABOR-OCCTO-2026"
+      ],
+      "license": "CC BY 4.0（公開報告の表示。第三者素材は別確認）",
+      "checkedAt": "2026-12-14",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false
+    },
+    {
+      "id": "LABOR-JP-REDIST-2025",
+      "authors": [
+        "厚生労働省"
+      ],
+      "title": "令和5年所得再分配調査の結果",
+      "published": "2025-12-23",
+      "type": "official_statistics",
+      "peerReview": "institutional_publication",
+      "doi": null,
+      "url": "https://www.mhlw.go.jp/stf/houdou/96-1_r05kekka.html",
+      "version": "令和5年調査",
+      "locator": "公表ページ・調査目的 https://www.mhlw.go.jp/toukei/list/96-1a.html",
+      "method": "世帯属性・所得階層別に税・社会保障給付負担前後の分布を集計",
+      "estimand": "当初所得と再分配所得、格差指標、税・社会保険・給付",
+      "observationPeriod": "2023年調査、所得参照年は報告書確認待ち",
+      "limitations": "前後差は制度を除去した一般均衡反実仮想ではない。世帯構成、現物給付、等価所得を区別。",
+      "lessonIds": [
+        "LEC-16",
+        "LEC-18",
+        "LEC-24"
+      ],
+      "related": [
+        "LABOR-OECD-SOCX"
+      ],
+      "license": "書誌リンクと自作要約のみ。原表・個票・図表・データの再利用条件は個別確認待ち。",
+      "checkedAt": "2026-12-14",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false
+    },
+    {
+      "id": "LABOR-JP-FISCAL-2026",
+      "authors": [
+        "財務省"
+      ],
+      "title": "令和7年度決算",
+      "published": "2026-07-31",
+      "type": "official_statistics",
+      "peerReview": "institutional_publication",
+      "doi": null,
+      "url": "https://www.mof.go.jp/policy/budget/budger_workflow/account/fy2025/index.html",
+      "version": "令和7年度決算概要、国会提出資料あり",
+      "locator": "一般会計決算概要、予算決算比較表",
+      "method": "国の会計年度歳入歳出決算の集計",
+      "estimand": "租税及印紙収入・社会保障等の歳出（数値採用保留）",
+      "observationPeriod": "2025年度（2025年4月〜2026年3月）",
+      "limitations": "一般会計は一般政府全体ではない。地方・特別会計・保険料と重複に注意。財源の静学計算は行動反応を含まない。",
+      "lessonIds": [
+        "LEC-17",
+        "LEC-18"
+      ],
+      "related": [
+        "LABOR-JP-REDIST-2025",
+        "LABOR-OECD-TAX-2026"
+      ],
+      "license": "書誌リンクと自作要約のみ。原表・個票・図表・データの再利用条件は個別確認待ち。",
+      "checkedAt": "2026-12-14",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false
+    },
+    {
+      "id": "LABOR-OECD-TAX-2026",
+      "authors": [
+        "OECD"
+      ],
+      "title": "Taxing Wages 2026: The Progressivity of Labour Taxation in OECD Countries",
+      "published": "2026-04-22",
+      "type": "official_report",
+      "peerReview": "institutional_publication",
+      "doi": "10.1787/3a5169ef-en",
+      "url": "https://www.oecd.org/en/publications/taxing-wages-2026_3a5169ef-en.html",
+      "version": "2026年版",
+      "locator": "Overview・Methodology and limitations・Japan chapter",
+      "method": "標準世帯類型別に税・社会保険料・現金給付を制度計算",
+      "estimand": "労働税の楔（所得税・労使社会保険料等から現金給付を引いた額の総労働費用に対する割合）、平均・限界負担率",
+      "observationPeriod": "2025年制度・賃金",
+      "limitations": "代表類型による制度比較で実世帯分布や全税収ではない。消費税・資本税・現物給付等は対象外。",
+      "lessonIds": [
+        "LEC-12",
+        "LEC-16",
+        "LEC-18"
+      ],
+      "related": [
+        "LABOR-OECD-SOCX"
+      ],
+      "license": "書誌リンクと自作要約のみ。原表・個票・図表・データの再利用条件は個別確認待ち。",
+      "checkedAt": "2026-12-14",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false
+    },
+    {
+      "id": "LABOR-OECD-SOCX",
+      "authors": [
+        "OECD"
+      ],
+      "title": "Social Expenditure Database (SOCX)",
+      "published": "動的データベース、固定公開日未確認",
+      "type": "official_statistics",
+      "peerReview": "institutional_publication",
+      "doi": null,
+      "url": "https://www.oecd.org/en/data/datasets/social-expenditure-database-socx.html",
+      "version": "1980–2021/23、2022–2024推計",
+      "locator": "SOCX Database / Manual 2019",
+      "method": "制度別公私社会支出を国際比較可能に集計",
+      "estimand": "社会支出のGDP比、現金・現物、公私・総純区分",
+      "observationPeriod": "1980–2021/23、2022–2024推計（国・系列別要確認）",
+      "limitations": "支出は移転受給者の可処分所得と同じではない。税制、年齢構成、推計年を合わせる。",
+      "lessonIds": [
+        "LEC-12",
+        "LEC-16",
+        "LEC-18"
+      ],
+      "related": [
+        "LABOR-JP-REDIST-2025",
+        "LABOR-OECD-TAX-2026"
+      ],
+      "license": "書誌リンクと自作要約のみ。原表・個票・図表・データの再利用条件は個別確認待ち。",
+      "checkedAt": "2026-12-14",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false
+    },
+    {
+      "id": "LABOR-JP-FIT-2026",
+      "authors": [
+        "資源エネルギー庁"
+      ],
+      "title": "再生可能エネルギー 事業計画認定情報",
+      "published": "2026-08-18",
+      "type": "official_statistics",
+      "peerReview": "institutional_publication",
+      "doi": null,
+      "url": "https://www.fit-portal.go.jp/publicinfosummary",
+      "version": "2026年3月末時点",
+      "locator": "2026年3月末時点の状況・導入量",
+      "method": "FIT/FIP制度の認定と導入の行政記録の集計",
+      "estimand": "新規認定分の導入量8,662.6万kW、移行認定分865.6万kW（別集計）",
+      "observationPeriod": "2026年3月末",
+      "limitations": "認定量は稼働容量ではない。制度対象外設備を含む全国総容量とは異なる。容量kWと発電量kWhを区別。",
+      "lessonIds": [
+        "LEC-11",
+        "LEC-27"
+      ],
+      "related": [
+        "LABOR-JP-POWER",
+        "LABOR-OCCTO-2026"
+      ],
+      "license": "自作要約のみ。原表・データの再利用条件は個別確認待ち。",
+      "checkedAt": "2026-12-14",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false
+    }
+  ]
+}

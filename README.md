@@ -1,3 +1,11 @@
 # 半内生的成長理論とAI
 
-独立リポジトリへのクリーンスナップショット移行準備中。旧リポジトリのGit履歴・ref・ローカルブラウザプロファイル・生成キャッシュは引き継がない。安全性検査とCI成功後に教材の移行をマージする。Pages公開は別途検証する。
+学部上級〜修士水準の成長理論・AI経済学教材。全28講の改訂計画を [plan/README.md](plan/README.md) に、教材の状態を plan / plan_progress / plan_done に記録する。
+
+- 正本: InSuns21/ai-semi-endogenous-growth
+- 公開予定: https://insuns21.github.io/ai-semi-endogenous-growth/
+- ローカル: Node.js 22、`npm ci --ignore-scripts`、`npm test`、`npm run build`。生成先は dist/。
+- [旧12講のシラバス](シラバス.md)、[結合版](講義資料_全12回_結合.md)、[旧講義PDF](lectures_all12.pdf) は保全資料。旧教材の誤りは改訂計画で扱う。生成キャッシュは移行しない。
+
+## 移行と公開安全性
+旧履歴を引き継がず、検査した現行ファイルのみを移行した。[新リポジトリの移行監査](plan/evidence/migration-security.md) を参照。旧リポジトリの露出対応は未完であり、新リポジトリに再取り込みしない。Pagesは公開ゲート完了後に別途検証する。正式な全講義の完成までは開発中と明示する。

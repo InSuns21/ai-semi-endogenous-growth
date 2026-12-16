@@ -1,0 +1,389 @@
+{
+  "collection": "EVID-AI",
+  "revision": 1,
+  "checkedAt": "2026-12-13",
+  "scope": "能力・研究自動化の代理指標、実際の業務生産性・企業研究加速に関する候補。因果推定・ベンチマーク・専門家評価・説明仮説を区別する。",
+  "statusDefinitions": {
+    "bibliography_or_abstract_checked": "公開書誌・概要・検索結果の確認。全文・データ・数式未精査。"
+  },
+  "searchLog": [
+    "2026-12-13: METR time horizon, RE-Bench, PaperBench, developer productivity, AI R&D acceleration",
+    "2026-12-13: 直近45日 METR評価、2026年12月5日の研究ノートを確認"
+  ],
+  "modelingCautions": [
+    "成功率pのtime horizonは人間所要時間を難度の代理変数とした測度であり、AI稼働時間・研究労働人数ではない。",
+    "能力指数から有効研究労働へ変換するには費用、品質、導入率、並列化、検証、失敗・再試行と制約をモデル化する。",
+    "研究者の局所的時間節約、企業の研究加速、社会の知識生産、TFPを別の変数として扱う。"
+  ],
+  "records": [
+    {
+      "id": "METR-TH-2025",
+      "authors": [
+        "METR / Kwa et al."
+      ],
+      "title": "Measuring AI Ability to Complete Long Software Tasks",
+      "published": "2025-03-19",
+      "type": "evaluation_report",
+      "peerReview": "not_established_by_public_report",
+      "doi": null,
+      "url": "https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/",
+      "version": "原報告・TH1.0系列",
+      "locator": "測定方法・更新注記",
+      "method": "人間専門家の所要時間を難度の代理としてモデル成功率を推定",
+      "estimand": "特定タスク集合における50%成功の人間所要時間",
+      "observationPeriod": "2019年以降のモデル（系列更新範囲は版ごとに異なる）",
+      "limitations": "AI自身の連続稼働時間ではない。タスク選択・足場・人間基準・成功定義に依存。",
+      "lessonIds": [
+        "LEC-08",
+        "LEC-19",
+        "LEC-23"
+      ],
+      "related": [
+        "METR-TH11-2026",
+        "METR-DOMAIN-2025"
+      ],
+      "license": "書誌リンク・自作要約のみ。データ・図表・原文の再配布条件は個別に確認する。",
+      "checkedAt": "2026-12-13",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false
+    },
+    {
+      "id": "METR-DOMAIN-2025",
+      "authors": [
+        "METR"
+      ],
+      "title": "How Does Time Horizon Vary Across Domains?",
+      "published": "2025-07-14",
+      "type": "evaluation_report",
+      "peerReview": "not_established_by_public_report",
+      "doi": null,
+      "url": "https://metr.org/blog/2025-07-14-how-does-time-horizon-vary-across-domains/",
+      "version": "公開分析",
+      "locator": "概要・領域別比較",
+      "method": "領域別に成功確率と人間所要時間の関係を分析",
+      "estimand": "領域ごとのtime horizon",
+      "observationPeriod": "評価対象モデル・具体的実施日は本文精査待ち",
+      "limitations": "ソフトウェア上の難度指標を物理実験や経済全体へ外挿しない。",
+      "lessonIds": [
+        "LEC-08",
+        "LEC-11",
+        "LEC-19"
+      ],
+      "related": [
+        "METR-TH-2025"
+      ],
+      "license": "書誌リンク・自作要約のみ。データ・図表・原文の再配布条件は個別に確認する。",
+      "checkedAt": "2026-12-13",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false
+    },
+    {
+      "id": "REBENCH-2025",
+      "authors": [
+        "Wijk et al."
+      ],
+      "title": "RE-Bench: Evaluating Frontier AI R&D Capabilities of Language Model Agents against Human Experts",
+      "published": "2025-07",
+      "type": "conference_paper",
+      "peerReview": "published_conference_paper",
+      "doi": null,
+      "url": "https://proceedings.mlr.press/v267/wijk25a.html",
+      "version": "ICML 2025, PMLR 267:66772–66832",
+      "locator": "書誌・概要、arXiv:2411.15114概要",
+      "method": "7つのML研究工学環境で予算別のAI・人間パフォーマンス比較",
+      "estimand": "研究工学タスクの得点",
+      "observationPeriod": "公表前の実験（人間61人・71回の8時間試行、日付未確認）",
+      "limitations": "少数の環境、既知目標、実験予算に依存。新規研究課題の選定・研究の社会的価値は測らない。",
+      "lessonIds": [
+        "LEC-08",
+        "LEC-19",
+        "LEC-26"
+      ],
+      "related": [
+        "PAPERBENCH-2025",
+        "METR-EXPENDITURE-2026"
+      ],
+      "license": "書誌リンク・自作要約のみ。データ・図表・原文の再配布条件は個別に確認する。",
+      "checkedAt": "2026-12-13",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false
+    },
+    {
+      "id": "PAPERBENCH-2025",
+      "authors": [
+        "OpenAI"
+      ],
+      "title": "PaperBench: Evaluating AI’s Ability to Replicate AI Research",
+      "published": "2025-04",
+      "type": "developer_report",
+      "peerReview": "not_established_by_public_report",
+      "doi": null,
+      "url": "https://openai.com/index/paperbench/",
+      "version": "初期公開版",
+      "locator": "概要・評価設計",
+      "method": "既存AI研究の再現を階層的採点基準で評価",
+      "estimand": "論文再現の部分達成率",
+      "observationPeriod": "初期評価時点（詳細は本文精査待ち）",
+      "limitations": "研究再現と新発見は異なる。採点者、計算予算、スキャフォールドの差に注意。",
+      "lessonIds": [
+        "LEC-08",
+        "LEC-19",
+        "LEC-26"
+      ],
+      "related": [
+        "REBENCH-2025"
+      ],
+      "license": "書誌リンク・自作要約のみ。データ・図表・原文の再配布条件は個別に確認する。",
+      "checkedAt": "2026-12-13",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false
+    },
+    {
+      "id": "METR-DEV-2025",
+      "authors": [
+        "METR / Becker et al."
+      ],
+      "title": "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity",
+      "published": "2025-07-10",
+      "type": "evaluation_report",
+      "peerReview": "not_established_by_public_report",
+      "doi": null,
+      "url": "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/",
+      "version": "初回公開版",
+      "locator": "実験設計・主要結果の概要",
+      "method": "既存OSS開発者の実タスクにAI利用可否を無作為割付",
+      "estimand": "タスク完了時間へのAI利用許可の効果",
+      "observationPeriod": "2025年2–6月、16人、246タスク",
+      "limitations": "初期2025年の特定の開発者・コードベース。ベンチマーク能力向上と実現生産性は別。2026年の設計改訂を参照。",
+      "lessonIds": [
+        "LEC-08",
+        "LEC-14",
+        "LEC-19",
+        "LEC-20"
+      ],
+      "related": [
+        "METR-DEV-2026"
+      ],
+      "license": "書誌リンク・自作要約のみ。データ・図表・原文の再配布条件は個別に確認する。",
+      "checkedAt": "2026-12-13",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false
+    },
+    {
+      "id": "METR-TH11-2026",
+      "authors": [
+        "METR"
+      ],
+      "title": "Time Horizon 1.1",
+      "published": "2026-01-29",
+      "type": "evaluation_report",
+      "peerReview": "not_established_by_public_report",
+      "doi": null,
+      "url": "https://metr.org/blog/2026-01-29-time-horizon-1-1/",
+      "version": "TH1.1",
+      "locator": "改訂概要",
+      "method": "タスク集合・評価基盤変更により14モデルを再推定",
+      "estimand": "改訂後の成功確率別horizon",
+      "observationPeriod": "2026年1月公表時点",
+      "limitations": "長時間タスク31件のうち人間基準を実測したのは5件との報告。旧版と新しい版を無条件で接続しない。",
+      "lessonIds": [
+        "LEC-19",
+        "LEC-21",
+        "LEC-23"
+      ],
+      "related": [
+        "METR-TH-2025",
+        "METR-TH-DASHBOARD"
+      ],
+      "license": "書誌リンク・自作要約のみ。データ・図表・原文の再配布条件は個別に確認する。",
+      "checkedAt": "2026-12-13",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false
+    },
+    {
+      "id": "METR-TH-DASHBOARD",
+      "authors": [
+        "METR"
+      ],
+      "title": "Task-Completion Time Horizons of Frontier AI Models",
+      "published": "2026",
+      "type": "evaluation_report",
+      "peerReview": "not_established_by_public_report",
+      "doi": null,
+      "url": "https://metr.org/time-horizons/",
+      "version": "更新型ページ（2026-12-13確認）",
+      "locator": "指標定義・測定手続・系列表示",
+      "method": "モデル別・評価版別の成功確率と人間基準の関係",
+      "estimand": "成功確率別人間所要時間",
+      "observationPeriod": "モデル・系列別。最新版と過去版を区別",
+      "limitations": "更新型ページのため再現には取得日時・データ版・モデル設定が必要。50%と80%を混同しない。",
+      "lessonIds": [
+        "LEC-19",
+        "LEC-23"
+      ],
+      "related": [
+        "METR-TH11-2026"
+      ],
+      "license": "書誌リンク・自作要約のみ。データ・図表・原文の再配布条件は個別に確認する。",
+      "checkedAt": "2026-12-13",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false
+    },
+    {
+      "id": "METR-DEV-2026",
+      "authors": [
+        "METR"
+      ],
+      "title": "We are Changing our Developer Productivity Experiment Design",
+      "published": "2026-02-24",
+      "type": "evaluation_report",
+      "peerReview": "not_established_by_public_report",
+      "doi": null,
+      "url": "https://metr.org/blog/2026-02-24-uplift-update/",
+      "version": "研究設計改訂報告",
+      "locator": "概要・新しい実験設計",
+      "method": "2025年8月開始の追試を踏まえた設計変更",
+      "estimand": "開発者生産性への影響と測定可能性",
+      "observationPeriod": "2025年8月以降、詳細未精査",
+      "limitations": "参加・タスク選択等が推定を難しくする。改訂報告を確定効果量として引用しない。",
+      "lessonIds": [
+        "LEC-14",
+        "LEC-19",
+        "LEC-20"
+      ],
+      "related": [
+        "METR-DEV-2025"
+      ],
+      "license": "書誌リンク・自作要約のみ。データ・図表・原文の再配布条件は個別に確認する。",
+      "checkedAt": "2026-12-13",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false
+    },
+    {
+      "id": "METR-EXPENDITURE-2026",
+      "authors": [
+        "METR"
+      ],
+      "title": "Expenditure Horizon: Measuring Optimization Ability, with an Application to NanoGPT",
+      "published": "2026-07-21",
+      "type": "evaluation_report",
+      "peerReview": "not_established_by_public_report",
+      "doi": null,
+      "url": "https://metr.org/blog/2026-07-21-expenditure-horizon/",
+      "version": "公開提案",
+      "locator": "概要・費用尺度",
+      "method": "人間とAIの最適化能力を支出尺度で比較する指標",
+      "estimand": "所定成果に必要な費用に関する能力尺度",
+      "observationPeriod": "NanoGPTでの評価、実施期間未確認",
+      "limitations": "人件費・計算価格の設定に依存。費用削減を研究成果の同率増加と解釈しない。",
+      "lessonIds": [
+        "LEC-08",
+        "LEC-10",
+        "LEC-19"
+      ],
+      "related": [
+        "REBENCH-2025"
+      ],
+      "license": "書誌リンク・自作要約のみ。データ・図表・原文の再配布条件は個別に確認する。",
+      "checkedAt": "2026-12-13",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false
+    },
+    {
+      "id": "METR-ANTHROPIC-2026",
+      "authors": [
+        "METR"
+      ],
+      "title": "Independent Assessment of AI R&D Acceleration at Anthropic in October 2026",
+      "published": "2026-11-05",
+      "type": "independent_assessment",
+      "peerReview": "not_established_by_public_report",
+      "doi": null,
+      "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/",
+      "version": "公開評価報告",
+      "locator": "概要・評価方法・制約",
+      "method": "企業内データ等への限定的アクセスを伴う評価、反実仮想の専門家判断",
+      "estimand": "AIによる当該企業のAI R&D加速",
+      "observationPeriod": "2026-08-12〜2026-10-29",
+      "limitations": "アクセス・公開範囲の制約、非AI要因、反実仮想の不確実性。業界全体の因果推定やGDP予測ではない。",
+      "lessonIds": [
+        "LEC-08",
+        "LEC-09",
+        "LEC-19",
+        "LEC-26"
+      ],
+      "related": [
+        "METR-Q4-2026",
+        "METR-DEV-2025"
+      ],
+      "license": "書誌リンク・自作要約のみ。データ・図表・原文の再配布条件は個別に確認する。",
+      "checkedAt": "2026-12-13",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false
+    },
+    {
+      "id": "METR-Q4-2026",
+      "authors": [
+        "METR"
+      ],
+      "title": "AI R&D-relevant model capabilities are improving rapidly and are getting harder to measure",
+      "published": "2026-11-20",
+      "type": "evaluation_report",
+      "peerReview": "not_established_by_public_report",
+      "doi": null,
+      "url": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+      "version": "2026年第4四半期公開モデル更新",
+      "locator": "概要・評価指標・測定困難性",
+      "method": "公開モデルの研究関連能力評価、時間horizonと複数能力指数の比較",
+      "estimand": "AI R&D関連能力の推移",
+      "observationPeriod": "Opus 5.5・GPT-6 Astraまでの公開モデル（具体的実施日未精査）",
+      "limitations": "測定飽和・タスク適合性・指数の定義変更。明確に仕様化したタスクの能力だけで研究自動化全体を判断しない。",
+      "lessonIds": [
+        "LEC-08",
+        "LEC-09",
+        "LEC-19",
+        "LEC-23",
+        "LEC-26"
+      ],
+      "related": [
+        "METR-ANTHROPIC-2026",
+        "METR-TREND-2026"
+      ],
+      "license": "書誌リンク・自作要約のみ。データ・図表・原文の再配布条件は個別に確認する。",
+      "checkedAt": "2026-12-13",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false
+    },
+    {
+      "id": "METR-TREND-2026",
+      "authors": [
+        "METR"
+      ],
+      "title": "OpenAI perplexity shows a trend break, but we don’t see this in agentic capability measures like ECI and MCI. We present a possible reconciliation: models differ in their ability to utilize multiple output tokens.",
+      "published": "2026-12-05",
+      "type": "research_note",
+      "peerReview": "not_established_by_public_report",
+      "doi": null,
+      "url": "https://metr.org/notes/2026-12-05-possible-explanation-for-trend-break-discrepancies/",
+      "version": "研究ノート",
+      "locator": "概要",
+      "method": "学習損失指標とエージェント能力指標のトレンド差の説明仮説",
+      "estimand": "異なる能力代理変数の整合性",
+      "observationPeriod": "2026年12月の分析（モデル別詳細未精査）",
+      "limitations": "可能な説明であり確定した因果機構ではない。単一指標の外挿に対する注意。",
+      "lessonIds": [
+        "LEC-19",
+        "LEC-21",
+        "LEC-23",
+        "LEC-28"
+      ],
+      "related": [
+        "METR-Q4-2026"
+      ],
+      "license": "書誌リンク・自作要約のみ。データ・図表・原文の再配布条件は個別に確認する。",
+      "checkedAt": "2026-12-13",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false
+    }
+  ]
+}

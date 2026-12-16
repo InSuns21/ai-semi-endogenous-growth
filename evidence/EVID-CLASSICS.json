@@ -1,0 +1,432 @@
+{
+  "collection": "EVID-CLASSICS",
+  "revision": 1,
+  "checkedAt": "2026-12-13",
+  "scope": "古典・思想史と2026年の関連する反対証拠。全件が講義執筆前の出典候補であり全文検算済みではない。",
+  "statusDefinitions": {
+    "bibliography_or_abstract_checked": "書誌・公開概要または書誌検索結果まで確認",
+    "bibliography_and_chapter_identified": "電子版・章を確認、通読未済",
+    "selected_sections_checked": "公開HTMLの指定箇所を確認、全式・全表の検算未済"
+  },
+  "searchLog": [
+    "2026-12-13: Solow, Ramsey, Romer, Jones, Aghion–Howitt, Bloom, Acemoglu–Restrepo の原典・出版社を検索",
+    "2026-12-13: semi-endogenous growth research productivity scale effects 2025 2026 で更新検索。反対証拠2件追加"
+  ],
+  "records": [
+    {
+      "id": "SMITH-1776",
+      "authors": [
+        "Adam Smith"
+      ],
+      "title": "An Inquiry into the Nature and Causes of the Wealth of Nations",
+      "published": "1776",
+      "type": "primary_book",
+      "peerReview": "not_applicable",
+      "doi": null,
+      "url": "https://www.gutenberg.org/files/3300/3300-h/3300-h",
+      "version": "Project Gutenberg電子版（原著1776年、後代版）",
+      "locator": "Book I, ch. I–III",
+      "method": "歴史的観察・分業と市場規模の議論",
+      "estimand": "分業・生産力",
+      "observationPeriod": "18世紀の観察。統計的因果推定ではない。",
+      "limitations": "当時の制度を現代のAIタスクモデルと同一視しない。",
+      "lessonIds": [
+        "LEC-01",
+        "LEC-13"
+      ],
+      "related": [],
+      "license": "原著は公有、電子版の利用条件は配布元確認",
+      "checkedAt": "2026-12-13",
+      "reviewStatus": "bibliography_and_chapter_identified",
+      "fullTextAudit": false
+    },
+    {
+      "id": "RAMSEY-1928",
+      "authors": [
+        "Frank P. Ramsey"
+      ],
+      "title": "A Mathematical Theory of Saving",
+      "published": "1928-12-01",
+      "type": "journal_article",
+      "peerReview": "published_journal_article",
+      "doi": "10.2307/2224098",
+      "url": "https://academic.oup.com/ej/article-abstract/38/152/543/5282967",
+      "version": "Economic Journal 38(152), 543–559",
+      "locator": "pp. 543–559（本文精査待ち）",
+      "method": "異時点間の最適貯蓄理論",
+      "estimand": "消費・貯蓄の最適経路",
+      "observationPeriod": "観測なし（理論）",
+      "limitations": "原典の至福点と現代の割引効用を区別。",
+      "lessonIds": [
+        "LEC-03",
+        "LEC-24"
+      ],
+      "related": [
+        "CASS-1965"
+      ],
+      "license": "書誌リンク・自作要約のみ。原文・図表・データの再配布許諾は未確認。",
+      "checkedAt": "2026-12-13",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false
+    },
+    {
+      "id": "SOLOW-1956",
+      "authors": [
+        "Robert M. Solow"
+      ],
+      "title": "A Contribution to the Theory of Economic Growth",
+      "published": "1956-02-01",
+      "type": "journal_article",
+      "peerReview": "published_journal_article",
+      "doi": "10.2307/1884513",
+      "url": "https://academic.oup.com/qje/article-abstract/70/1/65/1903777",
+      "version": "QJE 70(1), 65–94",
+      "locator": "II–IV, VII",
+      "method": "集計生産関数と資本蓄積の動学",
+      "estimand": "長期成長・定常状態",
+      "observationPeriod": "観測なし（理論）",
+      "limitations": "貯蓄率・技術進歩は外生。標準的な収束は仮定に依存。",
+      "lessonIds": [
+        "LEC-02"
+      ],
+      "related": [
+        "ROMER-1990"
+      ],
+      "license": "書誌リンク・自作要約のみ。原文・図表・データの再配布許諾は未確認。",
+      "checkedAt": "2026-12-13",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false
+    },
+    {
+      "id": "SOLOW-1957",
+      "authors": [
+        "Robert M. Solow"
+      ],
+      "title": "Technical Change and the Aggregate Production Function",
+      "published": "1957-08",
+      "type": "journal_article",
+      "peerReview": "published_journal_article",
+      "doi": "10.2307/1926047",
+      "url": "https://www.jstor.org/stable/1926047",
+      "version": "Review of Economics and Statistics 39(3), 312–320",
+      "locator": "pp. 312–320（本文精査待ち）",
+      "method": "成長会計・残差計測",
+      "estimand": "技術進歩の代理指標",
+      "observationPeriod": "米国の時系列、正確な年範囲は再確認",
+      "limitations": "残差は技術だけでなく測定誤差・稼働率・投入品質等を含み得る。",
+      "lessonIds": [
+        "LEC-02",
+        "LEC-22"
+      ],
+      "related": [
+        "BLOOM-2020"
+      ],
+      "license": "書誌リンク・自作要約のみ。原文・図表・データの再配布許諾は未確認。",
+      "checkedAt": "2026-12-13",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false
+    },
+    {
+      "id": "CASS-1965",
+      "authors": [
+        "David Cass"
+      ],
+      "title": "Optimum Growth in an Aggregative Model of Capital Accumulation",
+      "published": "1965-07-01",
+      "type": "journal_article",
+      "peerReview": "published_journal_article",
+      "doi": "10.2307/2295827",
+      "url": "https://academic.oup.com/restud/article-abstract/32/3/233/1551001",
+      "version": "Review of Economic Studies 32(3), 233–240",
+      "locator": "pp. 233–240（本文精査待ち）",
+      "method": "動学最適化",
+      "estimand": "最適資本蓄積",
+      "observationPeriod": "観測なし（理論）",
+      "limitations": "教材で使う人口重み・割引・横断性条件の整合を個別確認。",
+      "lessonIds": [
+        "LEC-03"
+      ],
+      "related": [
+        "RAMSEY-1928"
+      ],
+      "license": "書誌リンク・自作要約のみ。原文・図表・データの再配布許諾は未確認。",
+      "checkedAt": "2026-12-13",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false
+    },
+    {
+      "id": "ROMER-1990",
+      "authors": [
+        "Paul M. Romer"
+      ],
+      "title": "Endogenous Technological Change",
+      "published": "1990-10-01",
+      "type": "journal_article",
+      "peerReview": "published_journal_article",
+      "doi": "10.1086/261725",
+      "url": "https://www.journals.uchicago.edu/doi/pdf/10.1086/261725",
+      "version": "JPE 98(5), Part 2, S71–S102",
+      "locator": "概要、研究部門・中間財・均衡（節番号精査待ち）",
+      "method": "非競合的知識・独占的競争を含む成長モデル",
+      "estimand": "研究資源と成長率",
+      "observationPeriod": "観測なし（理論中心）",
+      "limitations": "知識の非競合性と完全な非排除性は異なる。規模効果はモデル固有。",
+      "lessonIds": [
+        "LEC-04",
+        "LEC-15"
+      ],
+      "related": [
+        "JONES-1995",
+        "LUINTEL-POURPOURIDES-2026"
+      ],
+      "license": "書誌リンク・自作要約のみ。原文・図表・データの再配布許諾は未確認。",
+      "checkedAt": "2026-12-13",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false
+    },
+    {
+      "id": "AGHION-HOWITT-1992",
+      "authors": [
+        "Philippe Aghion",
+        "Peter Howitt"
+      ],
+      "title": "A Model of Growth Through Creative Destruction",
+      "published": "1992-03",
+      "type": "journal_article",
+      "peerReview": "published_journal_article",
+      "doi": "10.2307/2951599",
+      "url": "https://dash.harvard.edu/entities/publication/73120378-cb4d-6bd4-e053-0100007fdf3b",
+      "version": "Econometrica 60(2), 323–351",
+      "locator": "概要、定常均衡・厚生（節番号精査待ち）",
+      "method": "確率的品質改善と創造的破壊",
+      "estimand": "発明の頻度・改善幅・市場支配力と成長",
+      "observationPeriod": "観測なし（理論）",
+      "limitations": "研究の外部性と既存企業の利益喪失を区別。単純化した品質階梯式を原典全体と同一視しない。",
+      "lessonIds": [
+        "LEC-06",
+        "LEC-15",
+        "LEC-18"
+      ],
+      "related": [
+        "JONES-1995"
+      ],
+      "license": "書誌リンク・自作要約のみ。原文・図表・データの再配布許諾は未確認。",
+      "checkedAt": "2026-12-13",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false
+    },
+    {
+      "id": "JONES-1995",
+      "authors": [
+        "Charles I. Jones"
+      ],
+      "title": "R & D-Based Models of Economic Growth",
+      "published": "1995-08-01",
+      "type": "journal_article",
+      "peerReview": "published_journal_article",
+      "doi": "10.1086/262002",
+      "url": "https://www.journals.uchicago.edu/doi/10.1086/262002",
+      "version": "JPE 103(4), 759–784",
+      "locator": "概要、pp. 759–784（本文精査待ち）",
+      "method": "時系列の規模効果批判と修正R&D成長モデル",
+      "estimand": "人口増加率等と長期成長率",
+      "observationPeriod": "工業国の時系列、具体的期間は再確認",
+      "limitations": "研究者数の水準効果と増加率効果を区別。均斉成長経路の結論を移行過程へ一般化しない。",
+      "lessonIds": [
+        "LEC-05",
+        "LEC-21",
+        "LEC-25"
+      ],
+      "related": [
+        "ROMER-1990",
+        "LUINTEL-POURPOURIDES-2026"
+      ],
+      "license": "書誌リンク・自作要約のみ。原文・図表・データの再配布許諾は未確認。",
+      "checkedAt": "2026-12-13",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false
+    },
+    {
+      "id": "ACEMOGLU-RESTREPO-2019",
+      "authors": [
+        "Daron Acemoglu",
+        "Pascual Restrepo"
+      ],
+      "title": "Automation and New Tasks: How Technology Displaces and Reinstates Labor",
+      "published": "2019",
+      "type": "journal_article",
+      "peerReview": "published_journal_article",
+      "doi": "10.1257/jep.33.2.3",
+      "url": "https://www.aeaweb.org/articles?id=10.1257/jep.33.2.3",
+      "version": "JEP 33(2), 3–30",
+      "locator": "概要、産業別分解・再現パッケージ",
+      "method": "タスク配分理論と米国産業データの分解",
+      "estimand": "労働需要・労働分配率",
+      "observationPeriod": "米国の約30年間（正確な期間は本文確認待ち）",
+      "limitations": "分解は無条件の因果推定ではない。新規タスクの創出を無視しない。",
+      "lessonIds": [
+        "LEC-13",
+        "LEC-14",
+        "LEC-16"
+      ],
+      "related": [],
+      "license": "書誌リンク・自作要約のみ。原文・図表・データの再配布許諾は未確認。",
+      "checkedAt": "2026-12-13",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false
+    },
+    {
+      "id": "BLOOM-2020",
+      "authors": [
+        "Nicholas Bloom",
+        "Charles I. Jones",
+        "John Van Reenen",
+        "Michael Webb"
+      ],
+      "title": "Are Ideas Getting Harder to Find?",
+      "published": "2020-04",
+      "type": "journal_article",
+      "peerReview": "published_journal_article",
+      "doi": "10.1257/aer.20180338",
+      "url": "https://www.gsb.stanford.edu/faculty-research/publications/are-ideas-getting-harder-find",
+      "version": "AER 110(4), 1104–1144",
+      "locator": "概要、集計・分野別研究生産性（表番号精査待ち）",
+      "method": "成果の成長率を研究投入で規格化し時系列比較",
+      "estimand": "研究生産性",
+      "observationPeriod": "米国集計・半導体・農業等、系列別の年範囲は確認待ち",
+      "limitations": "研究努力の定義、ラグ、知識ストック、品質調整の選択に敏感。探索空間の次元やAI効果を直接推定しない。",
+      "lessonIds": [
+        "LEC-07",
+        "LEC-21",
+        "LEC-22"
+      ],
+      "related": [
+        "ALSTON-PARDEY-2026"
+      ],
+      "license": "書誌リンク・自作要約のみ。原文・図表・データの再配布許諾は未確認。",
+      "checkedAt": "2026-12-13",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false
+    },
+    {
+      "id": "JONES-2022-REVIEW",
+      "authors": [
+        "Charles I. Jones"
+      ],
+      "title": "The Past and Future of Economic Growth: A Semi-Endogenous Perspective",
+      "published": "2022-08",
+      "type": "review_article",
+      "peerReview": "published_review",
+      "doi": "10.1146/annurev-economics-080521-012458",
+      "url": "https://www.annualreviews.org/content/journals/10.1146/annurev-economics-080521-012458",
+      "version": "Annual Review of Economics 14, 125–152",
+      "locator": "概要、過去と将来の成長",
+      "method": "半内生成長の理論レビュー",
+      "estimand": "研究努力の成長と長期成長",
+      "observationPeriod": "レビュー対象研究ごとに異なる",
+      "limitations": "歴史への当てはまりとAI導入後の外挿を区別。",
+      "lessonIds": [
+        "LEC-05",
+        "LEC-23",
+        "LEC-25"
+      ],
+      "related": [
+        "LUINTEL-POURPOURIDES-2026"
+      ],
+      "license": "書誌リンク・自作要約のみ。原文・図表・データの再配布許諾は未確認。",
+      "checkedAt": "2026-12-13",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false
+    },
+    {
+      "id": "JONES-2022-POP",
+      "authors": [
+        "Charles I. Jones"
+      ],
+      "title": "The End of Economic Growth? Unintended Consequences of a Declining Population",
+      "published": "2022-11",
+      "type": "journal_article",
+      "peerReview": "published_journal_article",
+      "doi": "10.1257/aer.20201605",
+      "url": "https://pubs.aeaweb.org/doi/10.1257/aer.20201605",
+      "version": "AER 112(11)",
+      "locator": "概要（本文精査待ち）",
+      "method": "人口減少を考慮した知識成長モデル",
+      "estimand": "長期成長・人口減少",
+      "observationPeriod": "観測なし（理論中心）",
+      "limitations": "人口減少の経路や研究投入の仮定に依存し、AI研究者の効果を直接推定しない。",
+      "lessonIds": [
+        "LEC-05",
+        "LEC-24"
+      ],
+      "related": [],
+      "license": "書誌リンク・自作要約のみ。原文・図表・データの再配布許諾は未確認。",
+      "checkedAt": "2026-12-13",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false
+    },
+    {
+      "id": "ALSTON-PARDEY-2026",
+      "authors": [
+        "Julian M. Alston",
+        "Philip G. Pardey"
+      ],
+      "title": "Research-Driven Productivity Growth Redux: Are Ideas Really Getting Harder to Find?",
+      "published": "2026-10",
+      "type": "review_article",
+      "peerReview": "published_review",
+      "doi": "10.1146/annurev-resource-112024-022645",
+      "url": "https://www.annualreviews.org/content/journals/10.1146/annurev-resource-112024-022645",
+      "version": "Annual Review of Resource Economics 18, 41–61",
+      "locator": "概要、国全体・農業・小麦育種（本文・表は精査待ち）",
+      "method": "研究生産性の概念・計測方法の批判と代替証拠",
+      "estimand": "研究による生産性成長",
+      "observationPeriod": "対象系列別の期間は本文確認待ち",
+      "limitations": "批判は研究難化の普遍的な断定への反証候補であり、全分野で難化がないことの証明ではない。",
+      "lessonIds": [
+        "LEC-07",
+        "LEC-21",
+        "LEC-28"
+      ],
+      "related": [
+        "BLOOM-2020"
+      ],
+      "license": "書誌リンク・自作要約のみ。原文・図表・データの再配布許諾は未確認。",
+      "checkedAt": "2026-12-13",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false
+    },
+    {
+      "id": "LUINTEL-POURPOURIDES-2026",
+      "authors": [
+        "Kul B. Luintel",
+        "Panayiotis M. Pourpourides"
+      ],
+      "title": "New results and a model of scale effects on growth",
+      "published": "2026-01-21",
+      "type": "journal_article",
+      "peerReview": "published_journal_article",
+      "doi": "10.1017/S1365100525100801",
+      "url": "https://www.cambridge.org/core/journals/macroeconomic-dynamics/article/new-results-and-a-model-of-scale-effects-on-growth/FCA82B7786612802CF0E2F9A9E6B0E1B",
+      "version": "Macroeconomic Dynamics 30, e10",
+      "locator": "§1, §2, §3, §4（選択箇所確認）",
+      "method": "研究労働・資本を分けたパネル推定と移行動学モデル",
+      "estimand": "GDP/人・TFP成長率に対するR&D規模効果",
+      "observationPeriod": "OECD19か国1960–2016、新興26か国1988–2016",
+      "limitations": "共変量の共和分等の条件に依存。先進国で非有意、新興国で有意という結果はAI時代の外挿ではない。",
+      "lessonIds": [
+        "LEC-05",
+        "LEC-21",
+        "LEC-26",
+        "LEC-28"
+      ],
+      "related": [
+        "JONES-1995"
+      ],
+      "license": "CC BY 4.0（出版社表示確認）",
+      "checkedAt": "2026-12-13",
+      "reviewStatus": "selected_sections_checked",
+      "fullTextAudit": false
+    }
+  ]
+}

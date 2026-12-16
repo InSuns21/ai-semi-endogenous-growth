@@ -1,0 +1,55 @@
+/* Reader layout; no remote fonts, CDN, or third-party requests. */
+:root{color-scheme:light;font-family:"BIZ UDPGothic","BIZ UDGothic","Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;line-height:1.85;color:#20262b;background:#fff;font-size:100%}
+*,*::before,*::after{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0}
+main,footer,.site-header nav{width:min(100% - 2rem,76rem);margin-inline:auto}
+main{padding-block:1.5rem 3rem;max-width:70rem;min-width:0}
+footer{border-top:1px solid #b7c0c7;padding-block:1rem;color:#48535c}
+.site-header{border-bottom:1px solid #b7c0c7;background:#f5f7f8}
+.site-header nav,.lesson-nav,[data-card-controls]{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1rem;padding-block:.6rem}
+a{color:#07518c;text-decoration:underline;text-underline-offset:.16em;overflow-wrap:anywhere}
+a:visited{color:#614386}
+:focus-visible{outline:3px solid #a13b00;outline-offset:3px}
+.skip{position:absolute;left:1rem;top:0;background:white;padding:.5rem;transform:translateY(-150%);z-index:10}
+.skip:focus{transform:none}
+h1,h2,h3,h4,h5,h6{line-height:1.45;overflow-wrap:anywhere;scroll-margin-top:1rem}
+h1{font-size:clamp(1.65rem,3vw,2.3rem);margin:0 0 1.1rem}
+h2{font-size:1.35rem;margin-top:2.2rem}
+h3{font-size:1.13rem}
+p,li,dd{overflow-wrap:anywhere}
+p,ul,ol,dl{margin-block:.6rem 1rem}
+ul,ol{padding-inline-start:1.5rem}
+dd{margin-inline-start:1rem;margin-block-end:1rem}
+img{max-width:100%;height:auto}
+pre,.table-scroll,.math-scroll{max-width:100%;overflow-x:auto;overscroll-behavior-inline:contain}
+pre{padding:.75rem;background:#f5f7f8}
+code{font-family:ui-monospace,monospace}
+table{border-collapse:collapse;width:100%;margin-block:.5rem}
+th,td{border:1px solid #a7b0b8;text-align:start;vertical-align:top;padding:.55rem .7rem;min-width:6rem}
+th{background:#edf1f4}
+.katex-display{margin:.75rem 0}
+.math-scroll{padding:.2rem}
+.math-scroll>.katex-display{width:max-content;min-width:100%}
+.katex:not(.katex-display .katex){display:inline-block;max-width:100%;overflow-x:auto;vertical-align:middle}
+details{border-inline-start:3px solid #8a9ca8;padding-inline-start:1rem;margin-block:1rem}
+summary{cursor:pointer;font-weight:bold;min-height:44px;padding-block:.4rem}
+summary:hover{text-decoration:underline}
+.toc{border-block:1px solid #b7c0c7;padding-block:.7rem}
+.toc h2{margin:0;font-size:1.1rem}
+.toc li{margin-block:.2rem}
+.toc .depth-3{margin-inline-start:1rem}
+.toc .depth-4,.toc .depth-5,.toc .depth-6{margin-inline-start:2rem}
+.course-list>li,.card-list>li{border-bottom:1px solid #d0d6db;padding-block:.7rem}
+.course-list h3,.card-list h2{margin:.2rem 0}
+.lesson-nav{border-top:1px solid #b7c0c7;margin-top:2rem}
+button,input,select{font:inherit;color:inherit}
+button,select,input[type=search]{border:1px solid #66747e;border-radius:.25rem;background:white;min-height:44px;padding:.35rem .65rem}
+button{cursor:pointer}
+button:disabled{cursor:default;color:#58616a;background:#edf1f4}
+input[type=search]{display:block;width:min(100%,36rem);margin-block:.35rem}
+input[type=checkbox]{width:1.2rem;height:1.2rem;vertical-align:middle;accent-color:#07518c}
+.progress-control label{display:inline-flex;align-items:center;gap:.45rem;min-height:44px;cursor:pointer}
+[data-card-status]{flex-basis:100%;margin:0}
+@media(max-width:480px){main,footer,.site-header nav{width:calc(100% - 1.25rem)}main{padding-block:1rem 2rem}th,td{padding:.4rem .5rem}.toc .depth-3,.toc .depth-4,.toc .depth-5,.toc .depth-6{margin-inline-start:.6rem}}
+@media print{.site-header,.skip,.lesson-nav,[data-card-controls],[data-search-controls],.progress-control,footer{display:none!important}main{width:100%;max-width:none;padding:0}a{color:inherit}pre,.table-scroll,.math-scroll{overflow:visible}table{width:100%}}

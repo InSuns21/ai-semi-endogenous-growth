@@ -1,0 +1,41 @@
+name: Curriculum CI
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci --ignore-scripts
+      - run: npm audit --audit-level=low
+      - run: node scripts/check-clean-history.mjs
+      - run: node scripts/validate.mjs
+      - run: npm test
+      - name: Nested numerical and regression unit tests
+        run: |
+          find tests -mindepth 2 -name '*.test.mjs' -print0 | xargs -0 -r node --test
+      - run: npm run build
+      - run: node scripts/validate.mjs --dist
+      - run: node scripts/check-release-hygiene.mjs dist
+      - name: Install isolated browser test dependency
+        run: |
+          mkdir -p "$RUNNER_TEMP/curriculum-browser"
+          printf '{"private":true}' > "$RUNNER_TEMP/curriculum-browser/package.json"
+          npm install --prefix "$RUNNER_TEMP/curriculum-browser" --ignore-scripts --save-exact playwright@1.58.2
+          npm audit --prefix "$RUNNER_TEMP/curriculum-browser" --audit-level=low
+          "$RUNNER_TEMP/curriculum-browser/node_modules/.bin/playwright" install --with-deps chromium
+      - name: Browser smoke tests (local only)
+        env:
+          PLAYWRIGHT_ROOT: ${{ runner.temp }}/curriculum-browser/node_modules/playwright
+        run: node tests/e2e/browser.mjs

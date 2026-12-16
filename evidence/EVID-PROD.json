@@ -1,0 +1,473 @@
+{
+  "collection": "EVID-PROD",
+  "revision": 1,
+  "checkedAt": "2026-12-13",
+  "scope": "生産性と因果実証の一次文献候補。効果量・測定・集計・反証を区別。",
+  "statusDefinitions": {
+    "bibliography_or_abstract_checked": "公開書誌・概要・検索結果の確認。全文・原データ・利用条件未精査。"
+  },
+  "searchLog": [
+    "2026-12-13: AI productivity randomized field experiment, NBER, OECD growth accounting, software developer productivity",
+    "2026-12-13: 直近60日・2026年12月OECD Economic OutlookとECB Research Bulletin確認"
+  ],
+  "modelingCautions": [
+    "RCTでは割付効果（ITT）と利用者効果を区別。準実験では並行トレンド・先取り・波及・異質な導入時期を検証し、クラスタ単位で推論する。",
+    "同じ品質の産出を所要時間tで作る場合、時間がr倍なら生産速度は1/r倍。タスク数、コミット、出荷、付加価値、自己申告時間は別の指標。",
+    "成長会計の例: Δln A_TFP = Δln Y − s_K Δln K − s_L Δln L。資本サービス・労働品質・価格と指数定義に注意。残差は知識A_ideaでもAIの因果効果でもない。",
+    "タスク費用シェアによる一次近似と一般均衡・新規タスク・需要・無形資産・補完投入・研究加速を区別。10年累積水準と年間成長率寄与を同じ単位に変換し、単純加算しない。",
+    "対立証拠を除外しない。熟練者の時間増加と企業RCTの完了件数増加は測定・母集団・版が異なり両立しうる。"
+  ],
+  "records": [
+    {
+      "id": "PROD-NOY-2023",
+      "authors": [
+        "Noy",
+        "Zhang"
+      ],
+      "title": "Experimental evidence on the productivity effects of generative artificial intelligence",
+      "published": "2023-07",
+      "type": "journal_article",
+      "peerReview": "published_journal_article",
+      "doi": "10.1126/science.adh2586",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37440646/",
+      "version": "Science 2023",
+      "locator": "概要",
+      "method": "専門職の文章作成課題にChatGPT利用を無作為割付",
+      "estimand": "課題所要時間と採点品質",
+      "observationPeriod": "2023年公表前の実験、正確な実施日未精査",
+      "limitations": "短時間の文章課題であり、企業全体の付加価値や長期技能を識別しない。",
+      "lessonIds": [
+        "LEC-20",
+        "LEC-22"
+      ],
+      "related": [
+        "PROD-BLR-2025"
+      ],
+      "license": "書誌リンク・自作要約のみ。原文・図表・データの再配布条件は個別精査待ち。",
+      "checkedAt": "2026-12-13",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false
+    },
+    {
+      "id": "PROD-BLR-2025",
+      "authors": [
+        "Brynjolfsson",
+        "Li",
+        "Raymond"
+      ],
+      "title": "Generative AI at Work",
+      "published": "2025-02-04",
+      "type": "journal_article",
+      "peerReview": "published_journal_article",
+      "doi": "10.1093/qje/qjae044",
+      "url": "https://academic.oup.com/qje/article/140/2/889/7990658",
+      "version": "QJE 140(2), May 2025, 889–942",
+      "locator": "概要・段階導入の分析",
+      "method": "顧客対応職場での段階導入を利用した準実験",
+      "estimand": "時間当たり解決件数、平均15%増、効果の異質性",
+      "observationPeriod": "2020–2021年（OECD 2026の整理）",
+      "limitations": "導入時期の外生性・並行トレンド・波及の検証が必要。旧WPの14%と査読版15%を混同しない。",
+      "lessonIds": [
+        "LEC-14",
+        "LEC-20",
+        "LEC-22"
+      ],
+      "related": [
+        "PROD-CUI-2026",
+        "PROD-METR-2025"
+      ],
+      "license": "書誌リンク・自作要約のみ。原文・図表・データの再配布条件は個別精査待ち。",
+      "checkedAt": "2026-12-13",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false
+    },
+    {
+      "id": "PROD-CUI-2026",
+      "authors": [
+        "Cui",
+        "Demirer",
+        "Jaffe",
+        "Musolff",
+        "Peng",
+        "Salz"
+      ],
+      "title": "The Effects of Generative AI on High-Skilled Work: Evidence from Three Field Experiments with Software Developers",
+      "published": "2026",
+      "type": "journal_article",
+      "peerReview": "published_journal_article",
+      "doi": "10.1287/mnsc.2025.00535",
+      "url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2025.00535",
+      "version": "Management Science 72(11), November 2026, 9408–9420",
+      "locator": "概要",
+      "method": "Microsoft、Accenture、匿名企業のRCTを統合（4867人）",
+      "estimand": "完了タスク数26.08%増、標準誤差10.3%",
+      "observationPeriod": "各企業の実験期間は全文精査待ち",
+      "limitations": "個別実験は不確実性が大きい。割付と実利用の推定対象、品質、稼働時間を精査する。",
+      "lessonIds": [
+        "LEC-14",
+        "LEC-20",
+        "LEC-22",
+        "LEC-28"
+      ],
+      "related": [
+        "PROD-METR-2025",
+        "PROD-SHIP-2026"
+      ],
+      "license": "書誌リンク・自作要約のみ。原文・図表・データの再配布条件は個別精査待ち。",
+      "checkedAt": "2026-12-13",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false
+    },
+    {
+      "id": "PROD-METR-2025",
+      "authors": [
+        "METR / Becker et al."
+      ],
+      "title": "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity",
+      "published": "2025-07-10",
+      "type": "evaluation_report",
+      "peerReview": "not_established_by_public_report",
+      "doi": null,
+      "url": "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/",
+      "version": "初期公開報告",
+      "locator": "概要・実験設計",
+      "method": "熟練OSS開発者16人の実課題246件へのAI許可の無作為割付",
+      "estimand": "完了時間19%増（2026年追試報告記載のCI: +2〜+39%）",
+      "observationPeriod": "2025年2–6月",
+      "limitations": "特定のモデル・熟練者・既知コードベース。時間19%増は同品質・固定産出なら速度約16%減であり19%減とは異なる。",
+      "lessonIds": [
+        "LEC-19",
+        "LEC-20",
+        "LEC-22"
+      ],
+      "related": [
+        "PROD-CUI-2026",
+        "PROD-METR-2026"
+      ],
+      "license": "書誌リンク・自作要約のみ。原文・図表・データの再配布条件は個別精査待ち。",
+      "checkedAt": "2026-12-13",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false
+    },
+    {
+      "id": "PROD-METR-2026",
+      "authors": [
+        "METR"
+      ],
+      "title": "We are Changing our Developer Productivity Experiment Design",
+      "published": "2026-02-24",
+      "type": "evaluation_report",
+      "peerReview": "not_established_by_public_report",
+      "doi": null,
+      "url": "https://metr.org/blog/2026-02-24-uplift-update/",
+      "version": "追試・設計変更報告",
+      "locator": "概要・設計変更",
+      "method": "2025年8月開始の追試と参加・タスク選択問題の検討",
+      "estimand": "開発者生産性の測定可能性",
+      "observationPeriod": "2025年8月以降、詳細未精査",
+      "limitations": "追試の選択バイアスのため確定効果として扱わない。",
+      "lessonIds": [
+        "LEC-19",
+        "LEC-20",
+        "LEC-28"
+      ],
+      "related": [
+        "PROD-METR-2025",
+        "PROD-SHIP-2026"
+      ],
+      "license": "書誌リンク・自作要約のみ。原文・図表・データの再配布条件は個別精査待ち。",
+      "checkedAt": "2026-12-13",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false
+    },
+    {
+      "id": "PROD-SHIP-2026",
+      "authors": [
+        "Demirer",
+        "Musolff",
+        "Yang"
+      ],
+      "title": "Writing Code vs. Shipping Code: Productivity Effects Across Generations of AI Coding Tools",
+      "published": "2026-05",
+      "type": "working_paper",
+      "peerReview": "not_established",
+      "doi": "10.3386/w35275",
+      "url": "https://www.nber.org/papers/w35275",
+      "version": "NBER 35275、2026年9月改訂情報あり。10月28日セミナー概要とNBER検索概要に効果量の差あり",
+      "locator": "概要・2026-10-28セミナー概要 https://www.kellogg.northwestern.edu/academics-research/events/academic-departments/strategy/seminar/2026-2027/fall-2026/1028_md/",
+      "method": "GitHub活動とAI利用記録を用いたマッチング付きイベントスタディ",
+      "estimand": "補完・対話型・自律型ツール別コミット活動と出荷成果",
+      "observationPeriod": "2025年の導入を含む、詳細未精査",
+      "limitations": "観測研究の選択・並行トレンド、コミットと出荷の違い。版間で数値が異なるため固定版の全文確認まで効果量採用保留。",
+      "lessonIds": [
+        "LEC-20",
+        "LEC-22",
+        "LEC-27",
+        "LEC-28"
+      ],
+      "related": [
+        "PROD-CUI-2026",
+        "PROD-METR-2025"
+      ],
+      "license": "書誌リンク・自作要約のみ。原文・図表・データの再配布条件は個別精査待ち。",
+      "checkedAt": "2026-12-13",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false
+    },
+    {
+      "id": "PROD-WORK-2025",
+      "authors": [
+        "Dillon",
+        "Jaffe",
+        "Immorlica",
+        "Stanton"
+      ],
+      "title": "Shifting Work Patterns with Generative AI",
+      "published": "2025",
+      "type": "working_paper",
+      "peerReview": "not_established",
+      "doi": "10.3386/w33795",
+      "url": "https://www.nber.org/papers/w33795",
+      "version": "NBER 33795、2025年11月改訂",
+      "locator": "概要",
+      "method": "66企業、7137知識労働者のフィールド実験",
+      "estimand": "業務時間配分の変化",
+      "observationPeriod": "2023–2024年候補、正確な日付は全文照合待ち",
+      "limitations": "メール等の時間節約がそのまま生産・売上増になるとは限らない。",
+      "lessonIds": [
+        "LEC-14",
+        "LEC-20",
+        "LEC-22"
+      ],
+      "related": [
+        "PROD-BLR-2025",
+        "PROD-BICK-2026"
+      ],
+      "license": "書誌リンク・自作要約のみ。原文・図表・データの再配布条件は個別精査待ち。",
+      "checkedAt": "2026-12-13",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false
+    },
+    {
+      "id": "PROD-PATENT-2026",
+      "authors": [
+        "著者名は固定版書誌の精査待ち"
+      ],
+      "title": "Does AI Assistance Enhance or Erode Expertise? Evidence from a Three-Month Field Experiment in Patent Drafting",
+      "published": "2026-09",
+      "type": "working_paper",
+      "peerReview": "not_established",
+      "doi": "10.3386/w35720",
+      "url": "https://www.nber.org/papers/w35720",
+      "version": "NBER 35720、初版2026年9月・改訂版は要確認",
+      "locator": "概要",
+      "method": "米国11法律事務所、弁理士・特許弁護士のうち実務特許弁護士133人の事前登録3か月RCT",
+      "estimand": "AI利用中の成果と利用後の非支援専門判断",
+      "observationPeriod": "3か月、開始終了日未精査",
+      "limitations": "対象職種・専用AI・期間の限定。長期人的資本や特許価値と区別。",
+      "lessonIds": [
+        "LEC-14",
+        "LEC-20",
+        "LEC-28"
+      ],
+      "related": [
+        "PROD-NOY-2023",
+        "PROD-WORK-2025"
+      ],
+      "license": "書誌リンク・自作要約のみ。原文・図表・データの再配布条件は個別精査待ち。",
+      "checkedAt": "2026-12-13",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false
+    },
+    {
+      "id": "PROD-BICK-2026",
+      "authors": [
+        "Bick",
+        "Blandin",
+        "Deming"
+      ],
+      "title": "The Rapid Adoption of Generative AI",
+      "published": "2026",
+      "type": "journal_article",
+      "peerReview": "published_journal_article",
+      "doi": "10.1287/mnsc.2025.02523",
+      "url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2025.02523",
+      "version": "Management Science 72(10), October 2026",
+      "locator": "概要",
+      "method": "米国代表性調査による導入・自己申告時間節約の集計",
+      "estimand": "全労働時間の1.4%相当の自己申告節約",
+      "observationPeriod": "2024年後半を含む調査、波の詳細未精査",
+      "limitations": "自己申告・採用選択・節約時間の再配分を考慮。因果効果やGDP観測値ではない。",
+      "lessonIds": [
+        "LEC-14",
+        "LEC-20",
+        "LEC-22"
+      ],
+      "related": [
+        "PROD-ECB-2026",
+        "PROD-OECD-OUTLOOK-2026"
+      ],
+      "license": "書誌リンク・自作要約のみ。原文・図表・データの再配布条件は個別精査待ち。",
+      "checkedAt": "2026-12-13",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false
+    },
+    {
+      "id": "PROD-ACEMOGLU-2025",
+      "authors": [
+        "Acemoglu"
+      ],
+      "title": "The simple macroeconomics of AI",
+      "published": "2024-08-06",
+      "type": "journal_article",
+      "peerReview": "published_journal_article",
+      "doi": "10.1093/epolic/eiae042",
+      "url": "https://academic.oup.com/economicpolicy/article-abstract/40/121/13/7728473",
+      "version": "Economic Policy 40(121), January 2025",
+      "locator": "概要・Hulten型集計",
+      "method": "タスク費用削減と影響範囲をモデルで集計",
+      "estimand": "10年間の累積TFP水準増加0.66%以下という条件付き推計",
+      "observationPeriod": "当時の既存推定を用いる将来10年シナリオ",
+      "limitations": "観測済TFPではない。研究加速・新タスク・導入率等の仮定変更で変わる。",
+      "lessonIds": [
+        "LEC-13",
+        "LEC-22",
+        "LEC-27",
+        "LEC-28"
+      ],
+      "related": [
+        "PROD-OECD-OUTLOOK-2026"
+      ],
+      "license": "書誌リンク・自作要約のみ。原文・図表・データの再配布条件は個別精査待ち。",
+      "checkedAt": "2026-12-13",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false
+    },
+    {
+      "id": "PROD-OECD-MANUAL-2001",
+      "authors": [
+        "OECD"
+      ],
+      "title": "Measuring Productivity - OECD Manual: Measurement of Aggregate and Industry-level Productivity Growth",
+      "published": "2001",
+      "type": "methodology_manual",
+      "peerReview": "institutional_publication",
+      "doi": "10.1787/9789264194519-en",
+      "url": "https://www.oecd.org/en/publications/measuring-productivity-oecd-manual_9789264194519-en.html",
+      "version": "2001年版",
+      "locator": "書誌・計測方法",
+      "method": "産出・労働・資本投入の指数と成長会計",
+      "estimand": "労働生産性・多要素生産性の計測",
+      "observationPeriod": "方法論、観測期間は該当なし",
+      "limitations": "競争・規模・価格・品質・投入測定の仮定に依存。残差をAI因果効果と同一視しない。",
+      "lessonIds": [
+        "LEC-01",
+        "LEC-02",
+        "LEC-22"
+      ],
+      "related": [
+        "PROD-OECD-COMP-2026"
+      ],
+      "license": "書誌リンク・自作要約のみ。原文・図表・データの再配布条件は個別精査待ち。",
+      "checkedAt": "2026-12-13",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false
+    },
+    {
+      "id": "PROD-OECD-COMP-2026",
+      "authors": [
+        "OECD"
+      ],
+      "title": "OECD Compendium of Productivity Indicators 2026",
+      "published": "2026",
+      "type": "official_report",
+      "peerReview": "institutional_publication",
+      "doi": "10.1787/734a5e68-en",
+      "url": "https://www.oecd.org/en/publications/oecd-compendium-of-productivity-indicators-2026_734a5e68-en.html",
+      "version": "2026年版",
+      "locator": "概要・Productivity patterns across industries / Interpreting Multifactor Productivity",
+      "method": "国・産業別の成長会計とMFP統計",
+      "estimand": "実測統計に基づくMFP成長率、2024年は多くの国で弱い伸び",
+      "observationPeriod": "主に2024年まで、系列別要確認",
+      "limitations": "改訂・産業集計・無形資産・労働品質・稼働率に注意。AI寄与の単独識別不可。",
+      "lessonIds": [
+        "LEC-01",
+        "LEC-02",
+        "LEC-22",
+        "LEC-28"
+      ],
+      "related": [
+        "PROD-OECD-MANUAL-2001",
+        "PROD-OECD-OUTLOOK-2026"
+      ],
+      "license": "書誌リンク・自作要約のみ。原文・図表・データの再配布条件は個別精査待ち。",
+      "checkedAt": "2026-12-13",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false
+    },
+    {
+      "id": "PROD-OECD-OUTLOOK-2026",
+      "authors": [
+        "OECD"
+      ],
+      "title": "Adopting Artificial Intelligence: From technological promise to economic gains",
+      "published": "2026-12",
+      "type": "official_report",
+      "peerReview": "institutional_publication",
+      "doi": null,
+      "url": "https://www.oecd.org/en/publications/2026/12/oecd-economic-outlook-volume-2026-issue-2_a0662bef/full-report/adopting-artificial-intelligence-from-technological-promise-to-economic-gains_0eaa0e7c.html",
+      "version": "Economic Outlook 2026 Issue 2",
+      "locator": "図2.11・2.12周辺",
+      "method": "ミクロ研究と導入シナリオを成長会計へ接続",
+      "estimand": "既存予測で年率MFP寄与約0.2–0.6パーセントポイント、観測値でなく条件付き推計",
+      "observationPeriod": "2026年12月公表、将来10年シナリオを含む",
+      "limitations": "資本深化、補完投資、Jカーブ、需要、測定誤差を区別。Acemogluの10年累積水準と単位を揃える。",
+      "lessonIds": [
+        "LEC-22",
+        "LEC-26",
+        "LEC-27",
+        "LEC-28"
+      ],
+      "related": [
+        "PROD-ACEMOGLU-2025",
+        "PROD-OECD-COMP-2026"
+      ],
+      "license": "書誌リンク・自作要約のみ。原文・図表・データの再配布条件は個別精査待ち。",
+      "checkedAt": "2026-12-13",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false
+    },
+    {
+      "id": "PROD-ECB-2026",
+      "authors": [
+        "ECB / Borlescu et al."
+      ],
+      "title": "AI at work: perceived productivity gains and expectations in the euro area",
+      "published": "2026-12-09",
+      "type": "official_research_bulletin",
+      "peerReview": "institutional_publication",
+      "doi": null,
+      "url": "https://www.ecb.europa.eu/press/research-publications/resbull/2026/html/ecb.rb261209~c609eaa618.da.html",
+      "version": "Research Bulletin 2026-12-09",
+      "locator": "Chart 1 panel A",
+      "method": "ユーロ圏の労働者への調査",
+      "estimand": "AI利用者の56%が作業量増、47%が品質改善を自己申告",
+      "observationPeriod": "2026年6月調査",
+      "limitations": "回答割合であって生産性増加率ではない。非利用者を含む因果効果に外挿不可。",
+      "lessonIds": [
+        "LEC-14",
+        "LEC-20",
+        "LEC-22",
+        "LEC-28"
+      ],
+      "related": [
+        "PROD-BICK-2026",
+        "PROD-OECD-OUTLOOK-2026"
+      ],
+      "license": "書誌リンク・自作要約のみ。原文・図表・データの再配布条件は個別精査待ち。",
+      "checkedAt": "2026-12-13",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false
+    }
+  ]
+}

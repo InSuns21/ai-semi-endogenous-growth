@@ -1,0 +1,62 @@
+{
+  "id": "LEC-02",
+  "title": "ソロー成長モデル",
+  "summary": "有効労働当たり資本の非線形動学を導出し、定常状態・収束・黄金律・成長会計からAI投資の水準効果と持続的成長を区別する。",
+  "prerequisites": [
+    "LEC-01"
+  ],
+  "objectives": [
+    "有効労働当たりの資本蓄積式を導出する",
+    "正の定常状態の存在・一意性・大域的収束を証明する",
+    "コブ＝ダグラス型の厳密解と黄金律を求める",
+    "均斉成長経路と条件付き収束を区別する",
+    "労働増大的技術進歩・TFP・AI投資の寄与を区別する"
+  ],
+  "legacyRefs": [
+    "第2回_講義資料_演習解答付.md"
+  ],
+  "sourceIds": [
+    "SOLOW-1956",
+    "SOLOW-1957",
+    "PROD-OECD-OUTLOOK-2026"
+  ],
+  "status": "complete",
+  "revision": 4,
+  "terms": [
+    {
+      "term": "有効労働",
+      "definition": "労働者数に労働増大的技術水準を掛けた量。",
+      "sectionId": "production"
+    },
+    {
+      "term": "イナダ条件",
+      "definition": "本講では資本の限界生産力が原点で無限大、無限遠でゼロに近づくという条件。",
+      "sectionId": "existence-uniqueness"
+    },
+    {
+      "term": "定常状態",
+      "definition": "本講では有効労働当たり資本の時間変化がゼロとなる状態。",
+      "sectionId": "steady-state"
+    },
+    {
+      "term": "均斉成長経路",
+      "definition": "主要変数がそれぞれ一定の率で成長する経路。",
+      "sectionId": "balanced-growth"
+    },
+    {
+      "term": "黄金律資本",
+      "definition": "実現可能な定常消費を最大化する有効労働当たり資本量。",
+      "sectionId": "golden-rule"
+    },
+    {
+      "term": "条件付き収束",
+      "definition": "定常状態を決める条件を揃えた場合に初期所得とその後の成長率が負に関係するという予測。",
+      "sectionId": "conditional-convergence"
+    },
+    {
+      "term": "労働増大的技術進歩",
+      "definition": "同じ労働者数で供給される有効労働を増加させる形の技術進歩。",
+      "sectionId": "production"
+    }
+  ]
+}

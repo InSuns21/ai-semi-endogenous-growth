@@ -1,0 +1,2816 @@
+[
+  {
+    "id": "INFRA-HYGIENE",
+    "kind": "infra",
+    "title": "旧資産と公開安全性",
+    "assets": [
+      ".gitignore",
+      "plan/evidence/legacy.md",
+      "scripts/check-public-assets.mjs",
+      "scripts/check-release-hygiene.mjs",
+      "tests/public-assets.test.mjs",
+      "tests/release-hygiene.test.mjs"
+    ],
+    "depends": []
+  },
+  {
+    "id": "INFRA-SCHEMA",
+    "kind": "infra",
+    "title": "教材スキーマと静的ビルド",
+    "assets": [
+      "schemas/",
+      "content/index.json",
+      "package.json",
+      "scripts/build.mjs"
+    ],
+    "depends": [
+      "INFRA-HYGIENE"
+    ]
+  },
+  {
+    "id": "INFRA-RENDER",
+    "kind": "infra",
+    "title": "教材UI",
+    "assets": [
+      "src/",
+      "public/assets/"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ]
+  },
+  {
+    "id": "INFRA-LAB",
+    "kind": "infra",
+    "title": "数理実験共通基盤",
+    "assets": [
+      "src/labs/engine/",
+      "tests/labs/engine.test.mjs"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ]
+  },
+  {
+    "id": "INFRA-CI",
+    "kind": "infra",
+    "title": "CIと自動検証",
+    "assets": [
+      ".github/workflows/ci.yml",
+      "scripts/validate.mjs",
+      "tests/e2e/"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ]
+  },
+  {
+    "id": "INFRA-PAGES",
+    "kind": "infra",
+    "title": "Pages公開",
+    "assets": [
+      ".github/workflows/pages.yml",
+      "README.md"
+    ],
+    "depends": [
+      "INFRA-RENDER",
+      "INFRA-CI",
+      "REV-HYGIENE-01"
+    ]
+  },
+  {
+    "id": "EVID-CLASSICS",
+    "kind": "evidence",
+    "title": "古典原論文・思想史",
+    "assets": [
+      "evidence/EVID-CLASSICS.json"
+    ],
+    "depends": []
+  },
+  {
+    "id": "EVID-AI",
+    "kind": "evidence",
+    "title": "AI能力・研究自動化",
+    "assets": [
+      "evidence/EVID-AI.json"
+    ],
+    "depends": []
+  },
+  {
+    "id": "EVID-PROD",
+    "kind": "evidence",
+    "title": "生産性と因果実証",
+    "assets": [
+      "evidence/EVID-PROD.json"
+    ],
+    "depends": []
+  },
+  {
+    "id": "EVID-LABOR",
+    "kind": "evidence",
+    "title": "労働・計算・政策・国際データ",
+    "assets": [
+      "evidence/EVID-LABOR.json"
+    ],
+    "depends": []
+  },
+  {
+    "id": "EVID-FRONTIER",
+    "kind": "evidence",
+    "title": "最新AI成長理論レビュー",
+    "assets": [
+      "evidence/EVID-FRONTIER.json"
+    ],
+    "depends": []
+  },
+  {
+    "id": "LEC-01",
+    "kind": "lecture",
+    "title": "成長理論の哲学と測定",
+    "assets": [
+      "content/lessons/01/index.md",
+      "content/lessons/01/meta.json",
+      "assets/figures/01/"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "01",
+    "scope": "GDP・厚生・資本・知識・思想史・測定",
+    "legacy": [
+      1,
+      2
+    ],
+    "research": [],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ]
+  },
+  {
+    "id": "EX-01",
+    "kind": "exercise",
+    "title": "成長理論の哲学と測定：演習",
+    "assets": [
+      "content/exercises/01.md",
+      "content/exercises/01.json"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "01",
+    "scope": "GDP・厚生・資本・知識・思想史・測定",
+    "legacy": [
+      1,
+      2
+    ],
+    "research": [],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ],
+    "count": 5
+  },
+  {
+    "id": "CARD-01",
+    "kind": "card",
+    "title": "成長理論の哲学と測定：復習カード",
+    "assets": [
+      "content/cards/01.json"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "01",
+    "scope": "GDP・厚生・資本・知識・思想史・測定",
+    "legacy": [
+      1,
+      2
+    ],
+    "research": [],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ],
+    "count": 10
+  },
+  {
+    "id": "LEC-02",
+    "kind": "lecture",
+    "title": "ソロー成長モデル",
+    "assets": [
+      "content/lessons/02/index.md",
+      "content/lessons/02/meta.json",
+      "assets/figures/02/"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "02",
+    "scope": "定常状態・黄金律・収束・成長会計・移行動学",
+    "legacy": [
+      2
+    ],
+    "research": [],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ]
+  },
+  {
+    "id": "EX-02",
+    "kind": "exercise",
+    "title": "ソロー成長モデル：演習",
+    "assets": [
+      "content/exercises/02.md",
+      "content/exercises/02.json"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "02",
+    "scope": "定常状態・黄金律・収束・成長会計・移行動学",
+    "legacy": [
+      2
+    ],
+    "research": [],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ],
+    "count": 5
+  },
+  {
+    "id": "CARD-02",
+    "kind": "card",
+    "title": "ソロー成長モデル：復習カード",
+    "assets": [
+      "content/cards/02.json"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "02",
+    "scope": "定常状態・黄金律・収束・成長会計・移行動学",
+    "legacy": [
+      2
+    ],
+    "research": [],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ],
+    "count": 10
+  },
+  {
+    "id": "LEC-03",
+    "kind": "lecture",
+    "title": "ラムゼイ成長モデル",
+    "assets": [
+      "content/lessons/03/index.md",
+      "content/lessons/03/meta.json",
+      "assets/figures/03/"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "03",
+    "scope": "動学最適化・Euler式・横断性条件・鞍点・人口重み",
+    "legacy": [
+      1,
+      9
+    ],
+    "research": [],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ]
+  },
+  {
+    "id": "EX-03",
+    "kind": "exercise",
+    "title": "ラムゼイ成長モデル：演習",
+    "assets": [
+      "content/exercises/03.md",
+      "content/exercises/03.json"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "03",
+    "scope": "動学最適化・Euler式・横断性条件・鞍点・人口重み",
+    "legacy": [
+      1,
+      9
+    ],
+    "research": [],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ],
+    "count": 5
+  },
+  {
+    "id": "CARD-03",
+    "kind": "card",
+    "title": "ラムゼイ成長モデル：復習カード",
+    "assets": [
+      "content/cards/03.json"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "03",
+    "scope": "動学最適化・Euler式・横断性条件・鞍点・人口重み",
+    "legacy": [
+      1,
+      9
+    ],
+    "research": [],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ],
+    "count": 10
+  },
+  {
+    "id": "LEC-04",
+    "kind": "lecture",
+    "title": "Romerの内生的成長理論",
+    "assets": [
+      "content/lessons/04/index.md",
+      "content/lessons/04/meta.json",
+      "assets/figures/04/"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "04",
+    "scope": "非競合性・排除可能性・中間財・独占的競争・規模効果",
+    "legacy": [
+      3
+    ],
+    "research": [],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ]
+  },
+  {
+    "id": "EX-04",
+    "kind": "exercise",
+    "title": "Romerの内生的成長理論：演習",
+    "assets": [
+      "content/exercises/04.md",
+      "content/exercises/04.json"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "04",
+    "scope": "非競合性・排除可能性・中間財・独占的競争・規模効果",
+    "legacy": [
+      3
+    ],
+    "research": [],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ],
+    "count": 5
+  },
+  {
+    "id": "CARD-04",
+    "kind": "card",
+    "title": "Romerの内生的成長理論：復習カード",
+    "assets": [
+      "content/cards/04.json"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "04",
+    "scope": "非競合性・排除可能性・中間財・独占的競争・規模効果",
+    "legacy": [
+      3
+    ],
+    "research": [],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ],
+    "count": 10
+  },
+  {
+    "id": "LEC-05",
+    "kind": "lecture",
+    "title": "Jonesの半内生的成長理論",
+    "assets": [
+      "content/lessons/05/index.md",
+      "content/lessons/05/meta.json",
+      "assets/figures/05/"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "05",
+    "scope": "知識生産・均斉成長・研究労働増加率・人口ゼロ/減少・移行",
+    "legacy": [
+      4
+    ],
+    "research": [
+      "Annual Review"
+    ],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ]
+  },
+  {
+    "id": "EX-05",
+    "kind": "exercise",
+    "title": "Jonesの半内生的成長理論：演習",
+    "assets": [
+      "content/exercises/05.md",
+      "content/exercises/05.json"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "05",
+    "scope": "知識生産・均斉成長・研究労働増加率・人口ゼロ/減少・移行",
+    "legacy": [
+      4
+    ],
+    "research": [
+      "Annual Review"
+    ],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ],
+    "count": 5
+  },
+  {
+    "id": "CARD-05",
+    "kind": "card",
+    "title": "Jonesの半内生的成長理論：復習カード",
+    "assets": [
+      "content/cards/05.json"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "05",
+    "scope": "知識生産・均斉成長・研究労働増加率・人口ゼロ/減少・移行",
+    "legacy": [
+      4
+    ],
+    "research": [
+      "Annual Review"
+    ],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ],
+    "count": 10
+  },
+  {
+    "id": "LEC-06",
+    "kind": "lecture",
+    "title": "シュンペーター型成長理論",
+    "assets": [
+      "content/lessons/06/index.md",
+      "content/lessons/06/meta.json",
+      "assets/figures/06/"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "06",
+    "scope": "品質階梯・発明到着率と改善幅・創造的破壊",
+    "legacy": [
+      3
+    ],
+    "research": [],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ]
+  },
+  {
+    "id": "EX-06",
+    "kind": "exercise",
+    "title": "シュンペーター型成長理論：演習",
+    "assets": [
+      "content/exercises/06.md",
+      "content/exercises/06.json"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "06",
+    "scope": "品質階梯・発明到着率と改善幅・創造的破壊",
+    "legacy": [
+      3
+    ],
+    "research": [],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ],
+    "count": 5
+  },
+  {
+    "id": "CARD-06",
+    "kind": "card",
+    "title": "シュンペーター型成長理論：復習カード",
+    "assets": [
+      "content/cards/06.json"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "06",
+    "scope": "品質階梯・発明到着率と改善幅・創造的破壊",
+    "legacy": [
+      3
+    ],
+    "research": [],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ],
+    "count": 10
+  },
+  {
+    "id": "LEC-07",
+    "kind": "lecture",
+    "title": "研究難化とアイデア生産",
+    "assets": [
+      "content/lessons/07/index.md",
+      "content/lessons/07/meta.json",
+      "assets/figures/07/"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "07",
+    "scope": "研究生産性・発見確率・探索空間・重複研究・波及",
+    "legacy": [
+      5
+    ],
+    "research": [],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ]
+  },
+  {
+    "id": "EX-07",
+    "kind": "exercise",
+    "title": "研究難化とアイデア生産：演習",
+    "assets": [
+      "content/exercises/07.md",
+      "content/exercises/07.json"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "07",
+    "scope": "研究生産性・発見確率・探索空間・重複研究・波及",
+    "legacy": [
+      5
+    ],
+    "research": [],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ],
+    "count": 5
+  },
+  {
+    "id": "CARD-07",
+    "kind": "card",
+    "title": "研究難化とアイデア生産：復習カード",
+    "assets": [
+      "content/cards/07.json"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "07",
+    "scope": "研究生産性・発見確率・探索空間・重複研究・波及",
+    "legacy": [
+      5
+    ],
+    "research": [],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ],
+    "count": 10
+  },
+  {
+    "id": "LEC-08",
+    "kind": "lecture",
+    "title": "AI研究者の内生化",
+    "assets": [
+      "content/lessons/08/index.md",
+      "content/lessons/08/meta.json",
+      "assets/figures/08/"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "08",
+    "scope": "有効研究労働・品質調整・代替と補完・CES・実際の研究成果",
+    "legacy": [
+      6
+    ],
+    "research": [
+      "NBER w35155",
+      "IZA DP 19110",
+      "METR 2026-11-20"
+    ],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ]
+  },
+  {
+    "id": "EX-08",
+    "kind": "exercise",
+    "title": "AI研究者の内生化：演習",
+    "assets": [
+      "content/exercises/08.md",
+      "content/exercises/08.json"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "08",
+    "scope": "有効研究労働・品質調整・代替と補完・CES・実際の研究成果",
+    "legacy": [
+      6
+    ],
+    "research": [
+      "NBER w35155",
+      "IZA DP 19110",
+      "METR 2026-11-20"
+    ],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ],
+    "count": 5
+  },
+  {
+    "id": "CARD-08",
+    "kind": "card",
+    "title": "AI研究者の内生化：復習カード",
+    "assets": [
+      "content/cards/08.json"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "08",
+    "scope": "有効研究労働・品質調整・代替と補完・CES・実際の研究成果",
+    "legacy": [
+      6
+    ],
+    "research": [
+      "NBER w35155",
+      "IZA DP 19110",
+      "METR 2026-11-20"
+    ],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ],
+    "count": 10
+  },
+  {
+    "id": "LEC-09",
+    "kind": "lecture",
+    "title": "再帰的自己改善と非線形動学",
+    "assets": [
+      "content/lessons/09/index.md",
+      "content/lessons/09/meta.json",
+      "assets/figures/09/"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "09",
+    "scope": "mの三領域・積分判定・有限時間発散・飽和・遅延・離散時間",
+    "legacy": [
+      6,
+      10
+    ],
+    "research": [
+      "NBER w35155",
+      "Annual Review"
+    ],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ]
+  },
+  {
+    "id": "EX-09",
+    "kind": "exercise",
+    "title": "再帰的自己改善と非線形動学：演習",
+    "assets": [
+      "content/exercises/09.md",
+      "content/exercises/09.json"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "09",
+    "scope": "mの三領域・積分判定・有限時間発散・飽和・遅延・離散時間",
+    "legacy": [
+      6,
+      10
+    ],
+    "research": [
+      "NBER w35155",
+      "Annual Review"
+    ],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ],
+    "count": 5
+  },
+  {
+    "id": "CARD-09",
+    "kind": "card",
+    "title": "再帰的自己改善と非線形動学：復習カード",
+    "assets": [
+      "content/cards/09.json"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "09",
+    "scope": "mの三領域・積分判定・有限時間発散・飽和・遅延・離散時間",
+    "legacy": [
+      6,
+      10
+    ],
+    "research": [
+      "NBER w35155",
+      "Annual Review"
+    ],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ],
+    "count": 10
+  },
+  {
+    "id": "LEC-10",
+    "kind": "lecture",
+    "title": "計算資本とAIの経済学",
+    "assets": [
+      "content/lessons/10/index.md",
+      "content/lessons/10/meta.json",
+      "assets/figures/10/"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "10",
+    "scope": "学習と推論・ストックとフロー・資本蓄積・効率・単位",
+    "legacy": [
+      8
+    ],
+    "research": [],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ]
+  },
+  {
+    "id": "EX-10",
+    "kind": "exercise",
+    "title": "計算資本とAIの経済学：演習",
+    "assets": [
+      "content/exercises/10.md",
+      "content/exercises/10.json"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "10",
+    "scope": "学習と推論・ストックとフロー・資本蓄積・効率・単位",
+    "legacy": [
+      8
+    ],
+    "research": [],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ],
+    "count": 5
+  },
+  {
+    "id": "CARD-10",
+    "kind": "card",
+    "title": "計算資本とAIの経済学：復習カード",
+    "assets": [
+      "content/cards/10.json"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "10",
+    "scope": "学習と推論・ストックとフロー・資本蓄積・効率・単位",
+    "legacy": [
+      8
+    ],
+    "research": [],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ],
+    "count": 10
+  },
+  {
+    "id": "LEC-11",
+    "kind": "lecture",
+    "title": "ボトルネックと成長の物理的限界",
+    "assets": [
+      "content/lessons/11/index.md",
+      "content/lessons/11/meta.json",
+      "assets/figures/11/"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "11",
+    "scope": "電力・設備・実験・データ・検証・供給ラグ・代替弾力性",
+    "legacy": [
+      8,
+      10
+    ],
+    "research": [],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ]
+  },
+  {
+    "id": "EX-11",
+    "kind": "exercise",
+    "title": "ボトルネックと成長の物理的限界：演習",
+    "assets": [
+      "content/exercises/11.md",
+      "content/exercises/11.json"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "11",
+    "scope": "電力・設備・実験・データ・検証・供給ラグ・代替弾力性",
+    "legacy": [
+      8,
+      10
+    ],
+    "research": [],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ],
+    "count": 5
+  },
+  {
+    "id": "CARD-11",
+    "kind": "card",
+    "title": "ボトルネックと成長の物理的限界：復習カード",
+    "assets": [
+      "content/cards/11.json"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "11",
+    "scope": "電力・設備・実験・データ・検証・供給ラグ・代替弾力性",
+    "legacy": [
+      8,
+      10
+    ],
+    "research": [],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ],
+    "count": 10
+  },
+  {
+    "id": "LEC-12",
+    "kind": "lecture",
+    "title": "技術拡散と国際経済",
+    "assets": [
+      "content/lessons/12/index.md",
+      "content/lessons/12/meta.json",
+      "assets/figures/12/"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "12",
+    "scope": "知識移転・開放経済・貿易・格差・炭素制約",
+    "legacy": [
+      8
+    ],
+    "research": [],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ]
+  },
+  {
+    "id": "EX-12",
+    "kind": "exercise",
+    "title": "技術拡散と国際経済：演習",
+    "assets": [
+      "content/exercises/12.md",
+      "content/exercises/12.json"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "12",
+    "scope": "知識移転・開放経済・貿易・格差・炭素制約",
+    "legacy": [
+      8
+    ],
+    "research": [],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ],
+    "count": 5
+  },
+  {
+    "id": "CARD-12",
+    "kind": "card",
+    "title": "技術拡散と国際経済：復習カード",
+    "assets": [
+      "content/cards/12.json"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "12",
+    "scope": "知識移転・開放経済・貿易・格差・炭素制約",
+    "legacy": [
+      8
+    ],
+    "research": [],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ],
+    "count": 10
+  },
+  {
+    "id": "LEC-13",
+    "kind": "lecture",
+    "title": "タスクベース生産理論",
+    "assets": [
+      "content/lessons/13/index.md",
+      "content/lessons/13/meta.json",
+      "assets/figures/13/"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "13",
+    "scope": "費用最小化・境界端点・賃金内生化・新規タスク",
+    "legacy": [
+      7
+    ],
+    "research": [
+      "Annual Review",
+      "NBER w35320",
+      "Journal of Economic Growth",
+      "NBER w34781"
+    ],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ]
+  },
+  {
+    "id": "EX-13",
+    "kind": "exercise",
+    "title": "タスクベース生産理論：演習",
+    "assets": [
+      "content/exercises/13.md",
+      "content/exercises/13.json"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "13",
+    "scope": "費用最小化・境界端点・賃金内生化・新規タスク",
+    "legacy": [
+      7
+    ],
+    "research": [
+      "Annual Review",
+      "NBER w35320",
+      "Journal of Economic Growth",
+      "NBER w34781"
+    ],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ],
+    "count": 5
+  },
+  {
+    "id": "CARD-13",
+    "kind": "card",
+    "title": "タスクベース生産理論：復習カード",
+    "assets": [
+      "content/cards/13.json"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "13",
+    "scope": "費用最小化・境界端点・賃金内生化・新規タスク",
+    "legacy": [
+      7
+    ],
+    "research": [
+      "Annual Review",
+      "NBER w35320",
+      "Journal of Economic Growth",
+      "NBER w34781"
+    ],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ],
+    "count": 10
+  },
+  {
+    "id": "LEC-14",
+    "kind": "lecture",
+    "title": "AIと労働市場",
+    "assets": [
+      "content/lessons/14/index.md",
+      "content/lessons/14/meta.json",
+      "assets/figures/14/"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "14",
+    "scope": "雇用・失業・求人・賃金・探索摩擦・新卒と技能形成・日本統計",
+    "legacy": [
+      7
+    ],
+    "research": [
+      "NBER w35320",
+      "Journal of Economic Growth",
+      "NBER w35793",
+      "OECD 2026-12",
+      "NBER w34984",
+      "NBER w34781"
+    ],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ]
+  },
+  {
+    "id": "EX-14",
+    "kind": "exercise",
+    "title": "AIと労働市場：演習",
+    "assets": [
+      "content/exercises/14.md",
+      "content/exercises/14.json"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "14",
+    "scope": "雇用・失業・求人・賃金・探索摩擦・新卒と技能形成・日本統計",
+    "legacy": [
+      7
+    ],
+    "research": [
+      "NBER w35320",
+      "Journal of Economic Growth",
+      "NBER w35793",
+      "OECD 2026-12",
+      "NBER w34984",
+      "NBER w34781"
+    ],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ],
+    "count": 5
+  },
+  {
+    "id": "CARD-14",
+    "kind": "card",
+    "title": "AIと労働市場：復習カード",
+    "assets": [
+      "content/cards/14.json"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "14",
+    "scope": "雇用・失業・求人・賃金・探索摩擦・新卒と技能形成・日本統計",
+    "legacy": [
+      7
+    ],
+    "research": [
+      "NBER w35320",
+      "Journal of Economic Growth",
+      "NBER w35793",
+      "OECD 2026-12",
+      "NBER w34984",
+      "NBER w34781"
+    ],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ],
+    "count": 10
+  },
+  {
+    "id": "LEC-15",
+    "kind": "lecture",
+    "title": "AI資本と市場構造",
+    "assets": [
+      "content/lessons/15/index.md",
+      "content/lessons/15/meta.json",
+      "assets/figures/15/"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "15",
+    "scope": "資本コスト・マークアップ・レント・市場集中・誤配分",
+    "legacy": [
+      3,
+      9
+    ],
+    "research": [],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ]
+  },
+  {
+    "id": "EX-15",
+    "kind": "exercise",
+    "title": "AI資本と市場構造：演習",
+    "assets": [
+      "content/exercises/15.md",
+      "content/exercises/15.json"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "15",
+    "scope": "資本コスト・マークアップ・レント・市場集中・誤配分",
+    "legacy": [
+      3,
+      9
+    ],
+    "research": [],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ],
+    "count": 5
+  },
+  {
+    "id": "CARD-15",
+    "kind": "card",
+    "title": "AI資本と市場構造：復習カード",
+    "assets": [
+      "content/cards/15.json"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "15",
+    "scope": "資本コスト・マークアップ・レント・市場集中・誤配分",
+    "legacy": [
+      3,
+      9
+    ],
+    "research": [],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ],
+    "count": 10
+  },
+  {
+    "id": "LEC-16",
+    "kind": "lecture",
+    "title": "所得分配と資産格差",
+    "assets": [
+      "content/lessons/16/index.md",
+      "content/lessons/16/meta.json",
+      "assets/figures/16/"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "16",
+    "scope": "資本所有・異質的家計・所得分配・移転・厚生",
+    "legacy": [
+      7,
+      9
+    ],
+    "research": [
+      "NBER w35320",
+      "NBER w34781"
+    ],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ]
+  },
+  {
+    "id": "EX-16",
+    "kind": "exercise",
+    "title": "所得分配と資産格差：演習",
+    "assets": [
+      "content/exercises/16.md",
+      "content/exercises/16.json"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "16",
+    "scope": "資本所有・異質的家計・所得分配・移転・厚生",
+    "legacy": [
+      7,
+      9
+    ],
+    "research": [
+      "NBER w35320",
+      "NBER w34781"
+    ],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ],
+    "count": 5
+  },
+  {
+    "id": "CARD-16",
+    "kind": "card",
+    "title": "所得分配と資産格差：復習カード",
+    "assets": [
+      "content/cards/16.json"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "16",
+    "scope": "資本所有・異質的家計・所得分配・移転・厚生",
+    "legacy": [
+      7,
+      9
+    ],
+    "research": [
+      "NBER w35320",
+      "NBER w34781"
+    ],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ],
+    "count": 10
+  },
+  {
+    "id": "LEC-17",
+    "kind": "lecture",
+    "title": "AGI社会の一般均衡",
+    "assets": [
+      "content/lessons/17/index.md",
+      "content/lessons/17/meta.json",
+      "assets/figures/17/"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "17",
+    "scope": "家計・企業・研究・政府・価格・清算・資源制約・存在条件",
+    "legacy": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "research": [
+      "Annual Review",
+      "BIS WP 1381"
+    ],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ]
+  },
+  {
+    "id": "EX-17",
+    "kind": "exercise",
+    "title": "AGI社会の一般均衡：演習",
+    "assets": [
+      "content/exercises/17.md",
+      "content/exercises/17.json"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "17",
+    "scope": "家計・企業・研究・政府・価格・清算・資源制約・存在条件",
+    "legacy": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "research": [
+      "Annual Review",
+      "BIS WP 1381"
+    ],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ],
+    "count": 5
+  },
+  {
+    "id": "CARD-17",
+    "kind": "card",
+    "title": "AGI社会の一般均衡：復習カード",
+    "assets": [
+      "content/cards/17.json"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "17",
+    "scope": "家計・企業・研究・政府・価格・清算・資源制約・存在条件",
+    "legacy": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "research": [
+      "Annual Review",
+      "BIS WP 1381"
+    ],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ],
+    "count": 10
+  },
+  {
+    "id": "LEC-18",
+    "kind": "lecture",
+    "title": "AI時代の最適政策",
+    "assets": [
+      "content/lessons/18/index.md",
+      "content/lessons/18/meta.json",
+      "assets/figures/18/"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "18",
+    "scope": "知識外部性・補助・税の歪み・UBI財源・競争政策",
+    "legacy": [
+      9
+    ],
+    "research": [
+      "BIS WP 1381"
+    ],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ]
+  },
+  {
+    "id": "EX-18",
+    "kind": "exercise",
+    "title": "AI時代の最適政策：演習",
+    "assets": [
+      "content/exercises/18.md",
+      "content/exercises/18.json"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "18",
+    "scope": "知識外部性・補助・税の歪み・UBI財源・競争政策",
+    "legacy": [
+      9
+    ],
+    "research": [
+      "BIS WP 1381"
+    ],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ],
+    "count": 5
+  },
+  {
+    "id": "CARD-18",
+    "kind": "card",
+    "title": "AI時代の最適政策：復習カード",
+    "assets": [
+      "content/cards/18.json"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "18",
+    "scope": "知識外部性・補助・税の歪み・UBI財源・競争政策",
+    "legacy": [
+      9
+    ],
+    "research": [
+      "BIS WP 1381"
+    ],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ],
+    "count": 10
+  },
+  {
+    "id": "LEC-19",
+    "kind": "lecture",
+    "title": "AI能力と研究労働の測定",
+    "assets": [
+      "content/lessons/19/index.md",
+      "content/lessons/19/meta.json",
+      "assets/figures/19/"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "19",
+    "scope": "ベンチマーク・長時間タスク・信頼性・代理変数・測定誤差",
+    "legacy": [
+      6,
+      11
+    ],
+    "research": [
+      "Journal of Economic Growth",
+      "METR 2026-11-20",
+      "OECD 2026-12",
+      "IMF WP 2026/204"
+    ],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ]
+  },
+  {
+    "id": "EX-19",
+    "kind": "exercise",
+    "title": "AI能力と研究労働の測定：演習",
+    "assets": [
+      "content/exercises/19.md",
+      "content/exercises/19.json"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "19",
+    "scope": "ベンチマーク・長時間タスク・信頼性・代理変数・測定誤差",
+    "legacy": [
+      6,
+      11
+    ],
+    "research": [
+      "Journal of Economic Growth",
+      "METR 2026-11-20",
+      "OECD 2026-12",
+      "IMF WP 2026/204"
+    ],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ],
+    "count": 5
+  },
+  {
+    "id": "CARD-19",
+    "kind": "card",
+    "title": "AI能力と研究労働の測定：復習カード",
+    "assets": [
+      "content/cards/19.json"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "19",
+    "scope": "ベンチマーク・長時間タスク・信頼性・代理変数・測定誤差",
+    "legacy": [
+      6,
+      11
+    ],
+    "research": [
+      "Journal of Economic Growth",
+      "METR 2026-11-20",
+      "OECD 2026-12",
+      "IMF WP 2026/204"
+    ],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ],
+    "count": 10
+  },
+  {
+    "id": "LEC-20",
+    "kind": "lecture",
+    "title": "因果推論とAIの経済効果",
+    "assets": [
+      "content/lessons/20/index.md",
+      "content/lessons/20/meta.json",
+      "assets/figures/20/"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "20",
+    "scope": "反実仮想・パネル・固定効果・IV・DiD・識別・クラスタ推論",
+    "legacy": [
+      11,
+      12
+    ],
+    "research": [
+      "Journal of Economic Growth",
+      "NBER w35793",
+      "NBER w34984",
+      "IMF WP 2026/204"
+    ],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ]
+  },
+  {
+    "id": "EX-20",
+    "kind": "exercise",
+    "title": "因果推論とAIの経済効果：演習",
+    "assets": [
+      "content/exercises/20.md",
+      "content/exercises/20.json"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "20",
+    "scope": "反実仮想・パネル・固定効果・IV・DiD・識別・クラスタ推論",
+    "legacy": [
+      11,
+      12
+    ],
+    "research": [
+      "Journal of Economic Growth",
+      "NBER w35793",
+      "NBER w34984",
+      "IMF WP 2026/204"
+    ],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ],
+    "count": 5
+  },
+  {
+    "id": "CARD-20",
+    "kind": "card",
+    "title": "因果推論とAIの経済効果：復習カード",
+    "assets": [
+      "content/cards/20.json"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "20",
+    "scope": "反実仮想・パネル・固定効果・IV・DiD・識別・クラスタ推論",
+    "legacy": [
+      11,
+      12
+    ],
+    "research": [
+      "Journal of Economic Growth",
+      "NBER w35793",
+      "NBER w34984",
+      "IMF WP 2026/204"
+    ],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ],
+    "count": 10
+  },
+  {
+    "id": "LEC-21",
+    "kind": "lecture",
+    "title": "半内生成長モデルの推定",
+    "assets": [
+      "content/lessons/21/index.md",
+      "content/lessons/21/meta.json",
+      "assets/figures/21/"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "21",
+    "scope": "構造形と縮約形・共線性・生成回帰変数・合成指数・共分散・非線形推定",
+    "legacy": [
+      11
+    ],
+    "research": [
+      "IZA DP 19110"
+    ],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ]
+  },
+  {
+    "id": "EX-21",
+    "kind": "exercise",
+    "title": "半内生成長モデルの推定：演習",
+    "assets": [
+      "content/exercises/21.md",
+      "content/exercises/21.json"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "21",
+    "scope": "構造形と縮約形・共線性・生成回帰変数・合成指数・共分散・非線形推定",
+    "legacy": [
+      11
+    ],
+    "research": [
+      "IZA DP 19110"
+    ],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ],
+    "count": 5
+  },
+  {
+    "id": "CARD-21",
+    "kind": "card",
+    "title": "半内生成長モデルの推定：復習カード",
+    "assets": [
+      "content/cards/21.json"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "21",
+    "scope": "構造形と縮約形・共線性・生成回帰変数・合成指数・共分散・非線形推定",
+    "legacy": [
+      11
+    ],
+    "research": [
+      "IZA DP 19110"
+    ],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ],
+    "count": 10
+  },
+  {
+    "id": "LEC-22",
+    "kind": "lecture",
+    "title": "AIによるTFP上昇の実証",
+    "assets": [
+      "content/lessons/22/index.md",
+      "content/lessons/22/meta.json",
+      "assets/figures/22/"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "22",
+    "scope": "成長会計・無形資本・労働品質・ミクロからマクロ・累積反実仮想",
+    "legacy": [
+      2,
+      12
+    ],
+    "research": [
+      "NBER w35793",
+      "OECD 2026-12",
+      "NBER w34984",
+      "IMF WP 2026/204"
+    ],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ]
+  },
+  {
+    "id": "EX-22",
+    "kind": "exercise",
+    "title": "AIによるTFP上昇の実証：演習",
+    "assets": [
+      "content/exercises/22.md",
+      "content/exercises/22.json"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "22",
+    "scope": "成長会計・無形資本・労働品質・ミクロからマクロ・累積反実仮想",
+    "legacy": [
+      2,
+      12
+    ],
+    "research": [
+      "NBER w35793",
+      "OECD 2026-12",
+      "NBER w34984",
+      "IMF WP 2026/204"
+    ],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ],
+    "count": 5
+  },
+  {
+    "id": "CARD-22",
+    "kind": "card",
+    "title": "AIによるTFP上昇の実証：復習カード",
+    "assets": [
+      "content/cards/22.json"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "22",
+    "scope": "成長会計・無形資本・労働品質・ミクロからマクロ・累積反実仮想",
+    "legacy": [
+      2,
+      12
+    ],
+    "research": [
+      "NBER w35793",
+      "OECD 2026-12",
+      "NBER w34984",
+      "IMF WP 2026/204"
+    ],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ],
+    "count": 10
+  },
+  {
+    "id": "LEC-23",
+    "kind": "lecture",
+    "title": "経済的特異点の予測",
+    "assets": [
+      "content/lessons/23/index.md",
+      "content/lessons/23/meta.json",
+      "assets/figures/23/"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "23",
+    "scope": "時変パラメータ・区間と確率・モデル比較・外挿・感度・予測評価",
+    "legacy": [
+      6,
+      10,
+      11
+    ],
+    "research": [
+      "NBER w35155",
+      "METR 2026-11-20"
+    ],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ]
+  },
+  {
+    "id": "EX-23",
+    "kind": "exercise",
+    "title": "経済的特異点の予測：演習",
+    "assets": [
+      "content/exercises/23.md",
+      "content/exercises/23.json"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "23",
+    "scope": "時変パラメータ・区間と確率・モデル比較・外挿・感度・予測評価",
+    "legacy": [
+      6,
+      10,
+      11
+    ],
+    "research": [
+      "NBER w35155",
+      "METR 2026-11-20"
+    ],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ],
+    "count": 5
+  },
+  {
+    "id": "CARD-23",
+    "kind": "card",
+    "title": "経済的特異点の予測：復習カード",
+    "assets": [
+      "content/cards/23.json"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "23",
+    "scope": "時変パラメータ・区間と確率・モデル比較・外挿・感度・予測評価",
+    "legacy": [
+      6,
+      10,
+      11
+    ],
+    "research": [
+      "NBER w35155",
+      "METR 2026-11-20"
+    ],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ],
+    "count": 10
+  },
+  {
+    "id": "LEC-24",
+    "kind": "lecture",
+    "title": "ポストAGI経済と厚生",
+    "assets": [
+      "content/lessons/24/index.md",
+      "content/lessons/24/meta.json",
+      "assets/figures/24/"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "24",
+    "scope": "CRRA・対数効用・厚生積分の収束・世代間分配・制度",
+    "legacy": [
+      1,
+      9,
+      10
+    ],
+    "research": [],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ]
+  },
+  {
+    "id": "EX-24",
+    "kind": "exercise",
+    "title": "ポストAGI経済と厚生：演習",
+    "assets": [
+      "content/exercises/24.md",
+      "content/exercises/24.json"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "24",
+    "scope": "CRRA・対数効用・厚生積分の収束・世代間分配・制度",
+    "legacy": [
+      1,
+      9,
+      10
+    ],
+    "research": [],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ],
+    "count": 5
+  },
+  {
+    "id": "CARD-24",
+    "kind": "card",
+    "title": "ポストAGI経済と厚生：復習カード",
+    "assets": [
+      "content/cards/24.json"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "24",
+    "scope": "CRRA・対数効用・厚生積分の収束・世代間分配・制度",
+    "legacy": [
+      1,
+      9,
+      10
+    ],
+    "research": [],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ],
+    "count": 10
+  },
+  {
+    "id": "LEC-25",
+    "kind": "lecture",
+    "title": "多部門半内生成長理論と研究ネットワーク",
+    "assets": [
+      "content/lessons/25/index.md",
+      "content/lessons/25/meta.json",
+      "assets/figures/25/"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "25",
+    "scope": "多部門知識生産・相互波及・行列・固有値・スペクトル半径の適用条件・爆発的成長と有限時間発散の区別",
+    "legacy": [
+      6,
+      8
+    ],
+    "research": [
+      "NBER w35155",
+      "Annual Review"
+    ],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ]
+  },
+  {
+    "id": "EX-25",
+    "kind": "exercise",
+    "title": "多部門半内生成長理論と研究ネットワーク：演習",
+    "assets": [
+      "content/exercises/25.md",
+      "content/exercises/25.json"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "25",
+    "scope": "多部門知識生産・相互波及・行列・固有値・スペクトル半径の適用条件・爆発的成長と有限時間発散の区別",
+    "legacy": [
+      6,
+      8
+    ],
+    "research": [
+      "NBER w35155",
+      "Annual Review"
+    ],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ],
+    "count": 5
+  },
+  {
+    "id": "CARD-25",
+    "kind": "card",
+    "title": "多部門半内生成長理論と研究ネットワーク：復習カード",
+    "assets": [
+      "content/cards/25.json"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "25",
+    "scope": "多部門知識生産・相互波及・行列・固有値・スペクトル半径の適用条件・爆発的成長と有限時間発散の区別",
+    "legacy": [
+      6,
+      8
+    ],
+    "research": [
+      "NBER w35155",
+      "Annual Review"
+    ],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ],
+    "count": 10
+  },
+  {
+    "id": "LEC-26",
+    "kind": "lecture",
+    "title": "AI研究自動化から爆発的成長への移行動学",
+    "assets": [
+      "content/lessons/26/index.md",
+      "content/lessons/26/meta.json",
+      "assets/figures/26/"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "26",
+    "scope": "潜在能力・導入・研究成果・経済成長の区別・移行体制・遅延・データ蓄積",
+    "legacy": [
+      6,
+      10,
+      11
+    ],
+    "research": [
+      "NBER w35155",
+      "IZA DP 19110",
+      "NBER w35320",
+      "METR 2026-11-20"
+    ],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ]
+  },
+  {
+    "id": "EX-26",
+    "kind": "exercise",
+    "title": "AI研究自動化から爆発的成長への移行動学：演習",
+    "assets": [
+      "content/exercises/26.md",
+      "content/exercises/26.json"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "26",
+    "scope": "潜在能力・導入・研究成果・経済成長の区別・移行体制・遅延・データ蓄積",
+    "legacy": [
+      6,
+      10,
+      11
+    ],
+    "research": [
+      "NBER w35155",
+      "IZA DP 19110",
+      "NBER w35320",
+      "METR 2026-11-20"
+    ],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ],
+    "count": 5
+  },
+  {
+    "id": "CARD-26",
+    "kind": "card",
+    "title": "AI研究自動化から爆発的成長への移行動学：復習カード",
+    "assets": [
+      "content/cards/26.json"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "26",
+    "scope": "潜在能力・導入・研究成果・経済成長の区別・移行体制・遅延・データ蓄積",
+    "legacy": [
+      6,
+      10,
+      11
+    ],
+    "research": [
+      "NBER w35155",
+      "IZA DP 19110",
+      "NBER w35320",
+      "METR 2026-11-20"
+    ],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ],
+    "count": 10
+  },
+  {
+    "id": "LEC-27",
+    "kind": "lecture",
+    "title": "需要制約・補完財・ボトルネック経済学",
+    "assets": [
+      "content/lessons/27/index.md",
+      "content/lessons/27/meta.json",
+      "assets/figures/27/"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "27",
+    "scope": "消費需要・研究費回収・供給制約・一般均衡・価格と所得分配",
+    "legacy": [
+      7,
+      8,
+      9
+    ],
+    "research": [
+      "BIS WP 1381"
+    ],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ]
+  },
+  {
+    "id": "EX-27",
+    "kind": "exercise",
+    "title": "需要制約・補完財・ボトルネック経済学：演習",
+    "assets": [
+      "content/exercises/27.md",
+      "content/exercises/27.json"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "27",
+    "scope": "消費需要・研究費回収・供給制約・一般均衡・価格と所得分配",
+    "legacy": [
+      7,
+      8,
+      9
+    ],
+    "research": [
+      "BIS WP 1381"
+    ],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ],
+    "count": 5
+  },
+  {
+    "id": "CARD-27",
+    "kind": "card",
+    "title": "需要制約・補完財・ボトルネック経済学：復習カード",
+    "assets": [
+      "content/cards/27.json"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "27",
+    "scope": "消費需要・研究費回収・供給制約・一般均衡・価格と所得分配",
+    "legacy": [
+      7,
+      8,
+      9
+    ],
+    "research": [
+      "BIS WP 1381"
+    ],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ],
+    "count": 10
+  },
+  {
+    "id": "LEC-28",
+    "kind": "lecture",
+    "title": "2025～2026年のAI経済学研究の総合比較",
+    "assets": [
+      "content/lessons/28/index.md",
+      "content/lessons/28/meta.json",
+      "assets/figures/28/"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "28",
+    "scope": "新一次研究・査読状況・対立推計・反証可能性・モデル比較・更新時点の追加論文",
+    "legacy": [
+      11,
+      12
+    ],
+    "research": [
+      "Annual Review",
+      "NBER w35793",
+      "OECD 2026-12",
+      "NBER w34984",
+      "IMF WP 2026/204"
+    ],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ]
+  },
+  {
+    "id": "EX-28",
+    "kind": "exercise",
+    "title": "2025～2026年のAI経済学研究の総合比較：演習",
+    "assets": [
+      "content/exercises/28.md",
+      "content/exercises/28.json"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "28",
+    "scope": "新一次研究・査読状況・対立推計・反証可能性・モデル比較・更新時点の追加論文",
+    "legacy": [
+      11,
+      12
+    ],
+    "research": [
+      "Annual Review",
+      "NBER w35793",
+      "OECD 2026-12",
+      "NBER w34984",
+      "IMF WP 2026/204"
+    ],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ],
+    "count": 5
+  },
+  {
+    "id": "CARD-28",
+    "kind": "card",
+    "title": "2025～2026年のAI経済学研究の総合比較：復習カード",
+    "assets": [
+      "content/cards/28.json"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "lesson": "28",
+    "scope": "新一次研究・査読状況・対立推計・反証可能性・モデル比較・更新時点の追加論文",
+    "legacy": [
+      11,
+      12
+    ],
+    "research": [
+      "Annual Review",
+      "NBER w35793",
+      "OECD 2026-12",
+      "NBER w34984",
+      "IMF WP 2026/204"
+    ],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ],
+    "count": 10
+  },
+  {
+    "id": "LAB-01",
+    "kind": "lab",
+    "title": "ソロー・Jones成長シミュレーター",
+    "assets": [
+      "src/labs/01/",
+      "tests/labs/01.test.mjs"
+    ],
+    "depends": [
+      "INFRA-LAB"
+    ],
+    "lessons": [
+      "02",
+      "05"
+    ],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ]
+  },
+  {
+    "id": "LAB-02",
+    "kind": "lab",
+    "title": "AI研究・特異点シミュレーター",
+    "assets": [
+      "src/labs/02/",
+      "tests/labs/02.test.mjs"
+    ],
+    "depends": [
+      "INFRA-LAB"
+    ],
+    "lessons": [
+      "08",
+      "09",
+      "23"
+    ],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ]
+  },
+  {
+    "id": "LAB-03",
+    "kind": "lab",
+    "title": "計算資本・物理制約シミュレーター",
+    "assets": [
+      "src/labs/03/",
+      "tests/labs/03.test.mjs"
+    ],
+    "depends": [
+      "INFRA-LAB"
+    ],
+    "lessons": [
+      "10",
+      "11",
+      "12"
+    ],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ]
+  },
+  {
+    "id": "LAB-04",
+    "kind": "lab",
+    "title": "自動化・労働所得シミュレーター",
+    "assets": [
+      "src/labs/04/",
+      "tests/labs/04.test.mjs"
+    ],
+    "depends": [
+      "INFRA-LAB"
+    ],
+    "lessons": [
+      "13",
+      "14",
+      "16"
+    ],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ]
+  },
+  {
+    "id": "LAB-05",
+    "kind": "lab",
+    "title": "一般均衡・再分配シミュレーター",
+    "assets": [
+      "src/labs/05/",
+      "tests/labs/05.test.mjs"
+    ],
+    "depends": [
+      "INFRA-LAB"
+    ],
+    "lessons": [
+      "17",
+      "18",
+      "24",
+      "27"
+    ],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ]
+  },
+  {
+    "id": "LAB-06",
+    "kind": "lab",
+    "title": "計量推定・TFPシミュレーター",
+    "assets": [
+      "src/labs/06/",
+      "tests/labs/06.test.mjs"
+    ],
+    "depends": [
+      "INFRA-LAB"
+    ],
+    "lessons": [
+      "19",
+      "20",
+      "21",
+      "22",
+      "23"
+    ],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ]
+  },
+  {
+    "id": "LAB-07",
+    "kind": "lab",
+    "title": "多部門研究ネットワークシミュレーター",
+    "assets": [
+      "src/labs/07/",
+      "tests/labs/07.test.mjs"
+    ],
+    "depends": [
+      "INFRA-LAB"
+    ],
+    "lessons": [
+      "25",
+      "26",
+      "27"
+    ],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ]
+  },
+  {
+    "id": "REPORT-01",
+    "kind": "report",
+    "title": "AGI社会の一般均衡・最終課題",
+    "assets": [
+      "content/report/index.md",
+      "content/report/model-answer.md",
+      "content/report/rubric.json"
+    ],
+    "depends": [
+      "INFRA-SCHEMA"
+    ],
+    "releaseDepends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ]
+  },
+  {
+    "id": "AUDIT-MATH",
+    "kind": "audit",
+    "title": "数理・計量・コード全件監査",
+    "assets": [
+      "plan/evidence/math.md"
+    ],
+    "depends": [
+      "LEC-01",
+      "EX-01",
+      "CARD-01",
+      "LEC-02",
+      "EX-02",
+      "CARD-02",
+      "LEC-03",
+      "EX-03",
+      "CARD-03",
+      "LEC-04",
+      "EX-04",
+      "CARD-04",
+      "LEC-05",
+      "EX-05",
+      "CARD-05",
+      "LEC-06",
+      "EX-06",
+      "CARD-06",
+      "LEC-07",
+      "EX-07",
+      "CARD-07",
+      "LEC-08",
+      "EX-08",
+      "CARD-08",
+      "LEC-09",
+      "EX-09",
+      "CARD-09",
+      "LEC-10",
+      "EX-10",
+      "CARD-10",
+      "LEC-11",
+      "EX-11",
+      "CARD-11",
+      "LEC-12",
+      "EX-12",
+      "CARD-12",
+      "LEC-13",
+      "EX-13",
+      "CARD-13",
+      "LEC-14",
+      "EX-14",
+      "CARD-14",
+      "LEC-15",
+      "EX-15",
+      "CARD-15",
+      "LEC-16",
+      "EX-16",
+      "CARD-16",
+      "LEC-17",
+      "EX-17",
+      "CARD-17",
+      "LEC-18",
+      "EX-18",
+      "CARD-18",
+      "LEC-19",
+      "EX-19",
+      "CARD-19",
+      "LEC-20",
+      "EX-20",
+      "CARD-20",
+      "LEC-21",
+      "EX-21",
+      "CARD-21",
+      "LEC-22",
+      "EX-22",
+      "CARD-22",
+      "LEC-23",
+      "EX-23",
+      "CARD-23",
+      "LEC-24",
+      "EX-24",
+      "CARD-24",
+      "LEC-25",
+      "EX-25",
+      "CARD-25",
+      "LEC-26",
+      "EX-26",
+      "CARD-26",
+      "LEC-27",
+      "EX-27",
+      "CARD-27",
+      "LEC-28",
+      "EX-28",
+      "CARD-28",
+      "LAB-01",
+      "LAB-02",
+      "LAB-03",
+      "LAB-04",
+      "LAB-05",
+      "LAB-06",
+      "LAB-07",
+      "REPORT-01"
+    ]
+  },
+  {
+    "id": "AUDIT-SOURCES",
+    "kind": "audit",
+    "title": "出典・範囲・旧教材継承監査",
+    "assets": [
+      "plan/evidence/coverage.md"
+    ],
+    "depends": [
+      "LEC-01",
+      "EX-01",
+      "CARD-01",
+      "LEC-02",
+      "EX-02",
+      "CARD-02",
+      "LEC-03",
+      "EX-03",
+      "CARD-03",
+      "LEC-04",
+      "EX-04",
+      "CARD-04",
+      "LEC-05",
+      "EX-05",
+      "CARD-05",
+      "LEC-06",
+      "EX-06",
+      "CARD-06",
+      "LEC-07",
+      "EX-07",
+      "CARD-07",
+      "LEC-08",
+      "EX-08",
+      "CARD-08",
+      "LEC-09",
+      "EX-09",
+      "CARD-09",
+      "LEC-10",
+      "EX-10",
+      "CARD-10",
+      "LEC-11",
+      "EX-11",
+      "CARD-11",
+      "LEC-12",
+      "EX-12",
+      "CARD-12",
+      "LEC-13",
+      "EX-13",
+      "CARD-13",
+      "LEC-14",
+      "EX-14",
+      "CARD-14",
+      "LEC-15",
+      "EX-15",
+      "CARD-15",
+      "LEC-16",
+      "EX-16",
+      "CARD-16",
+      "LEC-17",
+      "EX-17",
+      "CARD-17",
+      "LEC-18",
+      "EX-18",
+      "CARD-18",
+      "LEC-19",
+      "EX-19",
+      "CARD-19",
+      "LEC-20",
+      "EX-20",
+      "CARD-20",
+      "LEC-21",
+      "EX-21",
+      "CARD-21",
+      "LEC-22",
+      "EX-22",
+      "CARD-22",
+      "LEC-23",
+      "EX-23",
+      "CARD-23",
+      "LEC-24",
+      "EX-24",
+      "CARD-24",
+      "LEC-25",
+      "EX-25",
+      "CARD-25",
+      "LEC-26",
+      "EX-26",
+      "CARD-26",
+      "LEC-27",
+      "EX-27",
+      "CARD-27",
+      "LEC-28",
+      "EX-28",
+      "CARD-28",
+      "LAB-01",
+      "LAB-02",
+      "LAB-03",
+      "LAB-04",
+      "LAB-05",
+      "LAB-06",
+      "LAB-07",
+      "REPORT-01",
+      "EVID-CLASSICS",
+      "EVID-AI",
+      "EVID-PROD",
+      "EVID-LABOR",
+      "EVID-FRONTIER"
+    ]
+  },
+  {
+    "id": "AUDIT-READABILITY",
+    "kind": "audit",
+    "title": "全教材の可読性・導入順・実表示",
+    "assets": [
+      "plan/evidence/readability.md"
+    ],
+    "depends": [
+      "LEC-01",
+      "EX-01",
+      "CARD-01",
+      "LEC-02",
+      "EX-02",
+      "CARD-02",
+      "LEC-03",
+      "EX-03",
+      "CARD-03",
+      "LEC-04",
+      "EX-04",
+      "CARD-04",
+      "LEC-05",
+      "EX-05",
+      "CARD-05",
+      "LEC-06",
+      "EX-06",
+      "CARD-06",
+      "LEC-07",
+      "EX-07",
+      "CARD-07",
+      "LEC-08",
+      "EX-08",
+      "CARD-08",
+      "LEC-09",
+      "EX-09",
+      "CARD-09",
+      "LEC-10",
+      "EX-10",
+      "CARD-10",
+      "LEC-11",
+      "EX-11",
+      "CARD-11",
+      "LEC-12",
+      "EX-12",
+      "CARD-12",
+      "LEC-13",
+      "EX-13",
+      "CARD-13",
+      "LEC-14",
+      "EX-14",
+      "CARD-14",
+      "LEC-15",
+      "EX-15",
+      "CARD-15",
+      "LEC-16",
+      "EX-16",
+      "CARD-16",
+      "LEC-17",
+      "EX-17",
+      "CARD-17",
+      "LEC-18",
+      "EX-18",
+      "CARD-18",
+      "LEC-19",
+      "EX-19",
+      "CARD-19",
+      "LEC-20",
+      "EX-20",
+      "CARD-20",
+      "LEC-21",
+      "EX-21",
+      "CARD-21",
+      "LEC-22",
+      "EX-22",
+      "CARD-22",
+      "LEC-23",
+      "EX-23",
+      "CARD-23",
+      "LEC-24",
+      "EX-24",
+      "CARD-24",
+      "LEC-25",
+      "EX-25",
+      "CARD-25",
+      "LEC-26",
+      "EX-26",
+      "CARD-26",
+      "LEC-27",
+      "EX-27",
+      "CARD-27",
+      "LEC-28",
+      "EX-28",
+      "CARD-28",
+      "LAB-01",
+      "LAB-02",
+      "LAB-03",
+      "LAB-04",
+      "LAB-05",
+      "LAB-06",
+      "LAB-07",
+      "REPORT-01",
+      "INFRA-RENDER",
+      "REV-DESIGN-01"
+    ]
+  },
+  {
+    "id": "AUDIT-RELEASE",
+    "kind": "audit",
+    "title": "正式公開監査",
+    "assets": [
+      "plan/evidence/release.md"
+    ],
+    "depends": [
+      "AUDIT-MATH",
+      "AUDIT-SOURCES",
+      "AUDIT-READABILITY",
+      "INFRA-PAGES",
+      "REV-HYGIENE-01"
+    ]
+  },
+  {
+    "id": "REV-HYGIENE-01",
+    "kind": "rev",
+    "title": "独立リポジトリの履歴分離と公開前安全性ゲート",
+    "assets": [
+      "plan/evidence/release-security.md",
+      "plan/evidence/migration-source.json",
+      "plan/evidence/migration-security.md",
+      "scripts/check-clean-history.mjs",
+      "tests/clean-history.test.mjs"
+    ],
+    "depends": [
+      "INFRA-HYGIENE",
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ]
+  },
+  {
+    "id": "REV-DESIGN-01",
+    "kind": "rev",
+    "title": "DESIGN.mdに基づく共通UI整備と実表示監査",
+    "assets": [
+      "public/assets/reader.css",
+      "src/render/",
+      "tests/e2e/"
+    ],
+    "depends": [
+      "INFRA-RENDER",
+      "INFRA-CI"
+    ]
+  }
+]

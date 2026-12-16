@@ -1,0 +1,88 @@
+{
+  "lessonId": "LEC-01",
+  "status": "complete",
+  "revision": 2,
+  "sourceIds": [
+    "SMITH-1776",
+    "SOLOW-1957",
+    "PROD-BLR-2025",
+    "PROD-METR-2025"
+  ],
+  "items": [
+    {
+      "id": "EX-01-01",
+      "questionSection": "q1",
+      "answerSection": "a1",
+      "basisSection": "gdp",
+      "legacyRefs": [],
+      "kind": "concept"
+    },
+    {
+      "id": "EX-01-02",
+      "questionSection": "q2",
+      "answerSection": "a2",
+      "basisSection": "real-nominal",
+      "legacyRefs": [],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-01-03",
+      "questionSection": "q3",
+      "answerSection": "a3",
+      "basisSection": "capital-accumulation",
+      "legacyRefs": [
+        "第2回 演習1・5の準備"
+      ],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-01-04",
+      "questionSection": "q4",
+      "answerSection": "a4",
+      "basisSection": "growth-accounting-proof",
+      "legacyRefs": [
+        "第2回 補講 成長会計"
+      ],
+      "kind": "proof"
+    },
+    {
+      "id": "EX-01-05",
+      "questionSection": "q5",
+      "answerSection": "a5",
+      "basisSection": "concavity",
+      "legacyRefs": [],
+      "kind": "counterexample"
+    },
+    {
+      "id": "EX-01-06",
+      "questionSection": "q6",
+      "answerSection": "a6",
+      "basisSection": "intertemporal-welfare",
+      "legacyRefs": [
+        "第1回 演習1〜3の準備"
+      ],
+      "kind": "proof"
+    },
+    {
+      "id": "EX-01-07",
+      "questionSection": "q7",
+      "answerSection": "a7",
+      "basisSection": "history",
+      "legacyRefs": [
+        "第1・2回 思想史接続チェックポイント"
+      ],
+      "kind": "concept"
+    },
+    {
+      "id": "EX-01-08",
+      "questionSection": "q8",
+      "answerSection": "a8",
+      "basisSection": "empirical-evidence",
+      "legacyRefs": [
+        "第1回 演習4の準備",
+        "第1・2回 AI接続チェックポイント"
+      ],
+      "kind": "empirical-policy"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "LEC-01",
+  "title": "成長理論の哲学と測定",
+  "summary": "GDP・厚生・資本・知識・生産性を区別し、成長率と成長会計の導出からAIの経済効果の測定限界まで学ぶ。",
+  "prerequisites": [],
+  "objectives": [
+    "名目・実質GDPと総量・一人当たり量を区別する",
+    "資本蓄積式と成長会計を導出する",
+    "凹効用による厚生評価と時間選好を説明する",
+    "AI能力・タスク生産性・マクロTFPの測定を区別する"
+  ],
+  "legacyRefs": [
+    "第1回_講義資料_演習解答付.md",
+    "第2回_講義資料_演習解答付.md"
+  ],
+  "sourceIds": [
+    "SMITH-1776",
+    "SOLOW-1957",
+    "PROD-OECD-MANUAL-2001",
+    "PROD-BLR-2025",
+    "PROD-METR-2025",
+    "PROD-METR-2026",
+    "PROD-OECD-OUTLOOK-2026"
+  ],
+  "status": "complete",
+  "revision": 3,
+  "terms": [
+    {
+      "term": "国内総生産（GDP）",
+      "definition": "一定期間に国内で生産された付加価値の集計量。",
+      "sectionId": "gdp"
+    },
+    {
+      "term": "瞬間成長率",
+      "definition": "正の微分可能な量の時間微分をその量で割ったもの。",
+      "sectionId": "growth-rates"
+    },
+    {
+      "term": "非競合性",
+      "definition": "ある人の利用によって別の人の利用可能性が必ずしも減らない性質。",
+      "sectionId": "stocks-flows"
+    },
+    {
+      "term": "比較静学",
+      "definition": "他の条件を固定し、パラメータを変えた場合の均衡や定常値を比較する方法。",
+      "sectionId": "capital-accumulation"
+    },
+    {
+      "term": "全要素生産性（TFP）",
+      "definition": "仮定した生産関数で測定投入から説明されない産出を表す生産性指標。",
+      "sectionId": "growth-accounting"
+    },
+    {
+      "term": "内生変数",
+      "definition": "モデル内の方程式によって決まる変数。",
+      "sectionId": "endogeneity"
+    },
+    {
+      "term": "厚生",
+      "definition": "人々の生活の望ましさを評価する概念。",
+      "sectionId": "welfare"
+    },
+    {
+      "term": "純粋時間選好率",
+      "definition": "将来の効用を現在の効用に比べ割り引く率。",
+      "sectionId": "intertemporal-welfare"
+    }
+  ]
+}
