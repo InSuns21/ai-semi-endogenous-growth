@@ -106,11 +106,6 @@ try {
           const link=page.locator('a[href="#'+id+'"]').first();
           assert.equal(await link.count(),1);
           await link.click();assert.ok(page.url().endsWith('#'+id));
-          if(['euler','saddle','numerical-example'].includes(id)){
-            await page.evaluate(id=>document.getElementById(id).scrollIntoView({block:'start'}),id);
-            const png=await page.screenshot();
-            console.log('LEC03_VISUAL '+viewport.width+' '+id+' '+png.toString('base64'));
-          }
         }
         if(viewport.width===360){
           const result=await page.locator('.table-scroll').evaluateAll(nodes=>{const wide=nodes.filter(n=>n.scrollWidth>n.clientWidth);return wide.length>0&&wide.every(n=>{n.focus();n.scrollLeft=n.scrollWidth;return n.scrollLeft>0&&document.activeElement===n;});});

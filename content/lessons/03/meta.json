@@ -22,8 +22,8 @@
     "CASS-1965",
     "PROD-OECD-OUTLOOK-2026"
   ],
-  "status": "reviewed",
-  "revision": 1,
+  "status": "complete",
+  "revision": 2,
   "terms": [
     {
       "term": "人口重み",
