@@ -1,0 +1,54 @@
+{
+  "id": "LEC-07",
+  "title": "研究難化とアイデア生産",
+  "summary": "発見確率・探索空間・重複研究・知識波及を数式で分析し、研究生産性の実証とAI研究の評価を学びます。",
+  "prerequisites": [
+    "LEC-05",
+    "LEC-06"
+  ],
+  "objectives": [
+    "発見確率と比較静学を導く",
+    "期間内の期待増分と連続時間のドリフトを区別する",
+    "知識・研究投入の弾力性と半内生パラメータを導く",
+    "探索次元と研究難化の同値主張に反例を構成する",
+    "重複探索の期待数を求め、研究生産性の測定とAI効果の限界を説明する"
+  ],
+  "legacyRefs": [
+    "第5回_講義資料_演習解答付.md"
+  ],
+  "sourceIds": [
+    "JONES-1995",
+    "BLOOM-2020",
+    "ALSTON-PARDEY-2026",
+    "PROD-SOCSCI-RCT-2026"
+  ],
+  "status": "complete",
+  "revision": 1,
+  "terms": [
+    {
+      "term": "探索空間",
+      "definition": "研究で検討する仮説・設計・候補の集合。",
+      "sectionId": "search-space"
+    },
+    {
+      "term": "研究生産性",
+      "definition": "定義した研究成果を研究投入で規格化した指標。成果の水準増分と成長率では異なる。",
+      "sectionId": "measurement"
+    },
+    {
+      "term": "知識の波及",
+      "definition": "既存の知識が後続研究の効率や成果に影響すること。",
+      "sectionId": "elasticity"
+    },
+    {
+      "term": "重複研究",
+      "definition": "複数の探索で同じ候補を調べること。再現性の確認など有用な場合もある。",
+      "sectionId": "duplication"
+    },
+    {
+      "term": "弾力性",
+      "definition": "一方の変数の微小な比例変化に対する他方の比例変化の比。",
+      "sectionId": "elasticity"
+    }
+  ]
+}

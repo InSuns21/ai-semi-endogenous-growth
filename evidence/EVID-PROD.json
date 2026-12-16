@@ -1,6 +1,6 @@
 {
   "collection": "EVID-PROD",
-  "revision": 1,
+  "revision": 2,
   "checkedAt": "2026-12-13",
   "scope": "生産性と因果実証の一次文献候補。効果量・測定・集計・反証を区別。",
   "statusDefinitions": {
@@ -466,6 +466,40 @@
       ],
       "license": "書誌リンク・自作要約のみ。原文・図表・データの再配布条件は個別精査待ち。",
       "checkedAt": "2026-12-13",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false
+    },
+    {
+      "id": "PROD-SOCSCI-RCT-2026",
+      "authors": [
+        "Thomas Lyttelton",
+        "Maxim Massenkoff",
+        "Nathan Wilmers"
+      ],
+      "title": "Can coding agents accelerate social science?",
+      "published": "2026-12",
+      "type": "technical_report",
+      "peerReview": "not_established_by_public_report",
+      "doi": null,
+      "url": "https://www.anthropic.com/research/social-science-rct",
+      "version": "The Anthropic Institute, December 2026",
+      "locator": "研究デザイン、導入状況、Discussion",
+      "method": "研究活動中の非利用社会科学者960人をアクセス付与400人・対照560人に無作為割付。既利用者248人を割付外とした。",
+      "estimand": "アクセス割付による研究開始、論文投稿・公開、品質等への効果",
+      "observationPeriod": "2026年3月から10月の調査、約6か月の成果観測",
+      "limitations": "対象の募集・自己選択、対照群のAI利用増、観測期間、LLMによる品質評価、企業提供技術報告。論文件数・品質の増加は検出されず、長期効果がゼロと結論できない。",
+      "lessonIds": [
+        "LEC-07",
+        "LEC-08",
+        "LEC-19",
+        "LEC-20",
+        "LEC-28"
+      ],
+      "related": [
+        "PROD-METR-2026"
+      ],
+      "license": "書誌リンク・独自の要約のみ。原文・図表・データは転載しない。",
+      "checkedAt": "2026-12-16",
       "reviewStatus": "bibliography_or_abstract_checked",
       "fullTextAudit": false
     }
