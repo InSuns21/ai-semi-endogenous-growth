@@ -13,6 +13,6 @@
 - [ ] 新リポジトリのREV-HYGIENE-01完了・移行監査証拠を確認するまで公開設定変更・デプロイを行わない。毎回のアップロード直前に最新checkoutのREVのdone状態・`plan/evidence/migration-security.md` の新リポジトリ向け判定、`node scripts/check-clean-history.mjs`、許可リスト、内容検査、`node scripts/check-release-hygiene.mjs dist` の成功を要求し、失敗時は公開を停止する。実公開された資産を照合し、禁止資産がないことを確認する。
 
 ## 作業記録
-claim PR / 実装PR / head / CI / 検証 / 未済 / 障害 / 次候補: 未着手
+claim PR / 実装PR / head / CI / 検証 / 未済 / 障害 / 次候補: 2026-12-16 新repoのPR #1マージ・main CI成功・REV done確認。Pages未有効。dist限定の安全な公開workflowを準備し、設定有効化と実URL検証までは進行中を維持する。
 
 公開予定: https://insuns21.github.io/ai-semi-endogenous-growth/ 。旧リポジトリからの公開・リンクによる旧履歴の露出拡大は行わない。旧資料への導線は新リポジトリ内の検査済み保存資料に限定する。未完成教材はその旨を明示する。
