@@ -148,6 +148,11 @@ try {
         assert.equal(await visible.getByRole('link',{name:'根拠節'}).getAttribute('href'),'../../lessons/'+deck.lessonId+'/#'+item.basisSection);
         await visible.locator('summary').focus();await page.keyboard.press('Enter');
         assert.equal(await visible.locator('details').evaluate(e=>e.open),true);
+        if(deck.lessonId==='LEC-02' && [9,21].includes(i)){
+          assert.ok(await visible.locator('math').count()>0);
+          const png=await visible.screenshot({type:'png'});
+          console.log('CARD02_VISUAL '+viewport.width+' '+item.id+' '+png.toString('base64'));
+        }
         await page.keyboard.press('Space');assert.equal(await visible.locator('details').evaluate(e=>e.open),false);
       }
       const last=deck.items.at(-1),penultimate=deck.items.at(-2);
