@@ -11,4 +11,4 @@
 - [ ] 自由移動・自己評価・表示確認
 
 ## 作業記録
-claim PR / 実装PR / head / CI / 検証 / 未済 / 障害 / 次候補: 未着手
+claim PR / 実装PR / head / CI / 検証 / 未済 / 障害 / 次候補: 2026-12-16 09:17 JST 着手。INFRA-SCHEMA/RENDER/CI done確認、LEC-02本文を根拠とする。CARD-02専有、他計画の資産は変更しない。
