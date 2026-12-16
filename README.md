@@ -8,4 +8,4 @@
 - [旧12講のシラバス](シラバス.md)、[結合版](講義資料_全12回_結合.md)、[旧講義PDF](lectures_all12.pdf) は保全資料。旧教材の誤りは改訂計画で扱う。生成キャッシュは移行しない。
 
 ## 移行と公開安全性
-旧履歴を引き継がず、検査した現行ファイルのみを移行した。[新リポジトリの移行監査](plan/evidence/migration-security.md) を参照。旧リポジトリの露出対応は未完であり、新リポジトリに再取り込みしない。Pagesは公開ゲート完了後に別途検証する。正式な全講義の完成までは開発中と明示する。
+旧履歴を引き継がず、検査した現行ファイルのみを移行した。[新リポジトリの移行監査](plan/evidence/migration-security.md) を参照。旧リポジトリの露出対応は未完であり、新リポジトリに再取り込みしない。Pagesは公開ゲートと内容検査を通過したdistだけを配信する。初回は Settings → Pages → Source: GitHub Actions を有効にし、Actions の Verified Pages を main で Run workflow。mainへのpush時もPages有効フラグが確認できる場合は自動デプロイする。無効時はビルド検証のみ。実URL検証が完了するまではINFRA-PAGESを進行中とする。正式な全講義の完成までは開発中と明示する。
