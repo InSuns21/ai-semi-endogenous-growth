@@ -1,0 +1,314 @@
+{
+  "lessonId": "LEC-08",
+  "status": "complete",
+  "revision": 1,
+  "sourceIds": [
+    "JONES-1995",
+    "FR-DHHK-2026",
+    "FR-NAUDE-2026",
+    "FR-METR-2026",
+    "PROD-SOCSCI-RCT-2026"
+  ],
+  "items": [
+    {
+      "id": "CARD-08-01",
+      "question": "有効研究労働を人数やAIエージェントの台数ではなく何で測りますか。",
+      "answer": "基準となる人間研究者の品質調整済み研究時間（人時/年）で測ります。",
+      "basisSection": "effective-labor"
+    },
+    {
+      "id": "CARD-08-02",
+      "question": "品質調整係数 $q$ の単位は何ですか。",
+      "answer": "人時/エージェント時です。",
+      "basisSection": "effective-labor"
+    },
+    {
+      "id": "CARD-08-03",
+      "question": "AIの稼働量 $h_{\\mathrm{AI}}$ を有効研究労働に変換する式は何ですか。",
+      "answer": "$C=qh_{\\mathrm{AI}}$ です。",
+      "basisSection": "effective-labor"
+    },
+    {
+      "id": "CARD-08-04",
+      "question": "同じ検証済み成果を人間100時間とAI10エージェント時で得た場合、この比較における $q$ は何ですか。",
+      "answer": "$q=10$ です。同じタスク集合・成果品質・検証条件に限定した値です。",
+      "basisSection": "effective-labor"
+    },
+    {
+      "id": "CARD-08-05",
+      "question": "候補生成速度が10倍になれば、有効研究労働も必ず10倍になりますか。",
+      "answer": "いいえ。検証済み成果の品質、検証に必要な人間時間、重複などを確認する必要があります。",
+      "basisSection": "effective-labor"
+    },
+    {
+      "id": "CARD-08-06",
+      "question": "加法型モデルで人間とAIの研究投入はどのように集計しますか。",
+      "answer": "$R=H+C$ です。品質調整後の完全代替を仮定します。",
+      "basisSection": "additive-feedback"
+    },
+    {
+      "id": "CARD-08-07",
+      "question": "AI研究投入 $C=\\theta A^\\psi$ の $\\psi$ は何を表しますか。",
+      "answer": "知識指数 $A$ に対するAI研究投入の弾力性です。",
+      "basisSection": "additive-feedback"
+    },
+    {
+      "id": "CARD-08-08",
+      "question": "加法型自己強化モデルの知識生産関数は何ですか。",
+      "answer": "$\\dot A=\\delta A^\\phi(H+\\theta A^\\psi)^\\lambda$ です。",
+      "basisSection": "additive-feedback"
+    },
+    {
+      "id": "CARD-08-09",
+      "question": "加法型自己強化モデルで知識生産量の局所的な知識弾力性は何ですか。",
+      "answer": "$\\phi+\\lambda\\psi C/(H+C)$ です。$C=\\theta A^\\psi$ とします。",
+      "basisSection": "additive-feedback"
+    },
+    {
+      "id": "CARD-08-10",
+      "question": "AI投入と人間投入が等しい場合の局所知識弾力性は何ですか。",
+      "answer": "$\\phi+\\lambda\\psi/2$ です。",
+      "basisSection": "additive-feedback"
+    },
+    {
+      "id": "CARD-08-11",
+      "question": "局所知識弾力性が1を超えると何がいえますか。",
+      "answer": "その点で知識成長率 $g_A=\\dot A/A$ が知識水準とともに増加します。",
+      "basisSection": "additive-feedback"
+    },
+    {
+      "id": "CARD-08-12",
+      "question": "固定パラメータの加法型モデルにおける漸近べき指数 $m$ は何ですか。",
+      "answer": "$m=\\phi+\\lambda\\psi$ です。$H,\\theta,\\lambda,\\psi>0$ を固定します。",
+      "basisSection": "time-integral"
+    },
+    {
+      "id": "CARD-08-13",
+      "question": "有限時間発散の判定に使う広義積分は何ですか。",
+      "answer": "$T=\\int_{A_0}^\\infty da/[\\delta a^\\phi(H+\\theta a^\\psi)^\\lambda]$ です。",
+      "basisSection": "time-integral"
+    },
+    {
+      "id": "CARD-08-14",
+      "question": "加法型モデルの有限時間発散の必要十分条件は何ですか。",
+      "answer": "固定された $H,\\delta,\\theta,\\lambda,\\psi>0$、$A_0>0$ の下で $m=\\phi+\\lambda\\psi>1$ です。",
+      "basisSection": "time-integral"
+    },
+    {
+      "id": "CARD-08-15",
+      "question": "なぜ加法型モデルの発散判定に $\\int_{A_0}^\\infty a^{-m}da$ を使えるのですか。",
+      "answer": "$\\dot A/(Ka^m)=(1+H/(\\theta a^\\psi))^\\lambda$ が正の定数1と $B$ の間にあるため、積分比較ができます。",
+      "basisSection": "time-integral"
+    },
+    {
+      "id": "CARD-08-16",
+      "question": "純AIモデル $\\dot A=KA^m$ の $m=1$ の解は何ですか。",
+      "answer": "$A(t)=A_0e^{Kt}$ です。有限時間には発散しません。",
+      "basisSection": "time-integral"
+    },
+    {
+      "id": "CARD-08-17",
+      "question": "純AIモデル $\\dot A=KA^m$ の $m\\ne1$ の解は何ですか。",
+      "answer": "$A(t)=[A_0^{1-m}+(1-m)Kt]^{1/(1-m)}$ です。括弧が正の範囲で成立します。",
+      "basisSection": "time-integral"
+    },
+    {
+      "id": "CARD-08-18",
+      "question": "純AIモデルの $m>1$ の発散時刻は何ですか。",
+      "answer": "$T_{\\mathrm{AI}}=A_0^{1-m}/[(m-1)K]$ です。",
+      "basisSection": "time-integral"
+    },
+    {
+      "id": "CARD-08-19",
+      "question": "加法型モデルの人間投入 $H>0$ を無視すると発散時刻はどう変わりますか。",
+      "answer": "$m>1$ のとき純AIモデルの時刻 $T_{\\mathrm{AI}}$ は元の発散時刻より遅くなります。",
+      "basisSection": "time-integral"
+    },
+    {
+      "id": "CARD-08-20",
+      "question": "加法型モデルの合成数値例で純AIモデルと人間投入込みモデルの発散時刻はどう違いますか。",
+      "answer": "指定された合成値ではそれぞれ40年と約27.0204年です。実測・AGI予測ではありません。",
+      "basisSection": "time-integral"
+    },
+    {
+      "id": "CARD-08-21",
+      "question": "加法型モデルで $\\theta$ を増やしたとき、他を固定し $m>1$ なら発散時刻はどう変わりますか。",
+      "answer": "早まります。時間積分の被積分関数が全域で小さくなるためです。",
+      "basisSection": "time-integral"
+    },
+    {
+      "id": "CARD-08-22",
+      "question": "固定重みCES型の研究投入集計関数は何ですか。",
+      "answer": "$X=(wC^\\rho+(1-w)H^\\rho)^{1/\\rho}$ です。$C,H>0,\\ 0<w<1,\\ \\rho<1,\\ \\rho\\ne0$ とします。",
+      "basisSection": "ces"
+    },
+    {
+      "id": "CARD-08-23",
+      "question": "CES型の $\\rho\\to0$ の極限は何ですか。",
+      "answer": "$X=C^wH^{1-w}$ というCobb–Douglas型です。",
+      "basisSection": "ces"
+    },
+    {
+      "id": "CARD-08-24",
+      "question": "CES型の代替弾力性 $\\sigma$ は何ですか。",
+      "answer": "$\\sigma=1/(1-\\rho)$ です。",
+      "basisSection": "ces"
+    },
+    {
+      "id": "CARD-08-25",
+      "question": "固定重みCES型におけるAI投入の局所弾力性 $\\varepsilon_C$ は何ですか。",
+      "answer": "$\\varepsilon_C=wC^\\rho/[wC^\\rho+(1-w)H^\\rho]$ です。",
+      "basisSection": "ces"
+    },
+    {
+      "id": "CARD-08-26",
+      "question": "固定重みCES型の人間投入弾力性はAI投入弾力性とどう関係しますか。",
+      "answer": "$\\varepsilon_H=1-\\varepsilon_C$ です。",
+      "basisSection": "ces"
+    },
+    {
+      "id": "CARD-08-27",
+      "question": "知識生産関数 $\\dot A=\\delta A^\\phi X^\\lambda$ のAI投入経由の弾力性は何ですか。",
+      "answer": "$\\lambda\\varepsilon_C$ です。知識指数を固定した偏弾力性です。",
+      "basisSection": "ces"
+    },
+    {
+      "id": "CARD-08-28",
+      "question": "固定した $H>0$ と $\\rho<0$ のCES型で $C\\to\\infty$ のとき $X$ は何に収束しますか。",
+      "answer": "$(1-w)^{1/\\rho}H$ に収束します。",
+      "basisSection": "ces-limits"
+    },
+    {
+      "id": "CARD-08-29",
+      "question": "固定した $H>0$ と $\\rho<0$ のCES型で $C\\to\\infty$ のとき $\\varepsilon_C$ は何に収束しますか。",
+      "answer": "0です。固定された人間投入がボトルネックになります。",
+      "basisSection": "ces-limits"
+    },
+    {
+      "id": "CARD-08-30",
+      "question": "Cobb–Douglas型で $C\\to\\infty$ のとき $\\varepsilon_C$ は何に収束しますか。",
+      "answer": "常に $w$ です。",
+      "basisSection": "ces-limits"
+    },
+    {
+      "id": "CARD-08-31",
+      "question": "$0<\\rho<1$ のCES型で $C\\to\\infty$ のとき $X$ はどのように振る舞いますか。",
+      "answer": "$w^{1/\\rho}C$ と漸近同値になります。",
+      "basisSection": "ces-limits"
+    },
+    {
+      "id": "CARD-08-32",
+      "question": "固定重みCES型の $\\rho<0$ で有限時間発散を判定する漸近指数は何ですか。",
+      "answer": "$m_{\\mathrm{CES}}=\\phi$ です。$H$ を固定し $C=\\theta A^\\psi$ とする設定に限ります。",
+      "basisSection": "ces-limits"
+    },
+    {
+      "id": "CARD-08-33",
+      "question": "固定重みCES型の $\\rho=0$ で有限時間発散を判定する漸近指数は何ですか。",
+      "answer": "$m_{\\mathrm{CES}}=\\phi+\\lambda w\\psi$ です。",
+      "basisSection": "ces-limits"
+    },
+    {
+      "id": "CARD-08-34",
+      "question": "固定重みCES型の $0<\\rho<1$ で有限時間発散を判定する漸近指数は何ですか。",
+      "answer": "$m_{\\mathrm{CES}}=\\phi+\\lambda\\psi$ です。",
+      "basisSection": "ces-limits"
+    },
+    {
+      "id": "CARD-08-35",
+      "question": "$\\phi=0.5,\\lambda=1,\\psi=1,w=0.5$ のとき、固定重みCobb–Douglas型は有限時間発散しますか。",
+      "answer": "いいえ。漸近指数は1であり、発散には1超が必要です。",
+      "basisSection": "ces-limits"
+    },
+    {
+      "id": "CARD-08-36",
+      "question": "自動化可能なタスク割合 $\\alpha$ とAI投入の弾力性は同じですか。",
+      "answer": "異なります。投入弾力性は自動化可能割合に加えて投入比と代替弾力性にも依存します。",
+      "basisSection": "frontier"
+    },
+    {
+      "id": "CARD-08-37",
+      "question": "自動化フロンティアモデルの $\\alpha=0.5,\\rho=-1,C/H=10$ の場合のAI投入弾力性は何ですか。",
+      "answer": "$1/11$（約9.1%）です。",
+      "basisSection": "frontier"
+    },
+    {
+      "id": "CARD-08-38",
+      "question": "$\\alpha=1-(1-\\alpha_0)e^{-\\chi(A-A_0)}$ の時間微分は何ですか。",
+      "answer": "$\\dot\\alpha=\\chi(1-\\alpha)Ag_A$ です。",
+      "basisSection": "frontier"
+    },
+    {
+      "id": "CARD-08-39",
+      "question": "$\\rho<0$ の場合、AI資本の増加と自動化可能割合の増加はAI投入弾力性にどう作用しますか。",
+      "answer": "他の条件を固定すると、前者は低下、後者は上昇させます。動学では両者が競合します。",
+      "basisSection": "frontier"
+    },
+    {
+      "id": "CARD-08-40",
+      "question": "知識成長率 $g_A=\\theta X^\\lambda A^{-\\beta}$ を対数微分すると何が得られますか。",
+      "answer": "$\\dot g_A/g_A=\\lambda g_X-\\beta g_A$ です。正の一定効率係数と正の変数を前提とします。",
+      "basisSection": "frontier"
+    },
+    {
+      "id": "CARD-08-41",
+      "question": "$\\lambda g_X-\\beta g_A>0$ だけで有限時間発散は証明できますか。",
+      "answer": "できません。知識成長率がその時点で増加する条件であり、将来の軌道全体の積分判定が必要です。",
+      "basisSection": "frontier"
+    },
+    {
+      "id": "CARD-08-42",
+      "question": "イノベーションネットワークの波及行列の非対角要素は何ですか。",
+      "answer": "本講の原論文設定では $F^A_{ij}=\\phi_{ij}/\\beta_i$（$i\\ne j$）です。対角要素は0です。",
+      "basisSection": "evidence-network"
+    },
+    {
+      "id": "CARD-08-43",
+      "question": "行列のスペクトル半径とは何ですか。",
+      "answer": "固有値の絶対値の最大です。",
+      "basisSection": "evidence-network"
+    },
+    {
+      "id": "CARD-08-44",
+      "question": "2部門の波及行列の対角が0、非対角要素が $a,b\\geq0$ の場合のスペクトル半径は何ですか。",
+      "answer": "$\\sqrt{ab}$ です。",
+      "basisSection": "evidence-network"
+    },
+    {
+      "id": "CARD-08-45",
+      "question": "波及行列のスペクトル半径1は無条件に経済全体の有限時間発散を意味しますか。",
+      "answer": "いいえ。論文のモデルでは境界であり、判定には仮定と適用対象の確認が必要です。",
+      "basisSection": "evidence-network"
+    },
+    {
+      "id": "CARD-08-46",
+      "question": "AI能力の時間地平線とは何ですか。",
+      "answer": "指定の成功確率でAIが遂行できるタスクを人間の所要時間で表した能力指標です。",
+      "basisSection": "evidence-metr"
+    },
+    {
+      "id": "CARD-08-47",
+      "question": "時間地平線の増加率を知識生産モデルの $\\psi$ に直接代入できますか。",
+      "answer": "できません。能力指標と品質調整済み研究投入の対応関係を識別する必要があります。",
+      "basisSection": "evidence-metr"
+    },
+    {
+      "id": "CARD-08-48",
+      "question": "研究開始数が増えることは検証済み研究成果の同率増加を意味しますか。",
+      "answer": "意味しません。研究開始、論文提出、公開、検証・再現、費用を区別します。",
+      "basisSection": "evidence-metr"
+    },
+    {
+      "id": "CARD-08-49",
+      "question": "哲学的な自己媒介の比喩は発散条件の数理的な証明になりますか。",
+      "answer": "なりません。モデルの仮定・微分方程式・積分判定を別途示します。",
+      "basisSection": "history"
+    },
+    {
+      "id": "CARD-08-50",
+      "question": "AIによる仮説生成が高速化しても実験能力が固定される場合、何を測る必要がありますか。",
+      "answer": "実験の待ち時間や能力、検証・再現の品質、研究工程全体の費用などです。",
+      "basisSection": "history"
+    }
+  ]
+}
