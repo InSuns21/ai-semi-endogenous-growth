@@ -172,7 +172,7 @@ try {
       }
       if(lesson.id==='LEC-07'){
         const source=await readFile(join(root,'content/lessons/07/index.md'),'utf8');
-        const delimiters=source.split('\n').filter(line=>line.trim()==='$').length;
+        const delimiters=source.split('\n').filter(line=>line.trim()==='$$').length;
         assert.equal(delimiters%2,0);
         assert.equal(await page.locator('main .katex-display').count(),delimiters/2);
         assert.equal(await page.locator('main .katex-error').count(),0);
