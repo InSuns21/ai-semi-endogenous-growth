@@ -52,6 +52,8 @@ jobs:
       - run: npm audit --audit-level=low
       - run: node scripts/validate.mjs
       - run: npm test
+      - name: Verify post-deploy checker syntax
+        run: python3 -c "import ast; ast.parse(open('scripts/verify-published-pages.py', encoding='utf-8').read())"
       - run: npm run build
       - run: node scripts/validate.mjs --dist
       - run: node scripts/audit-release-content.mjs
