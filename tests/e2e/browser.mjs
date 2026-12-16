@@ -189,11 +189,6 @@ try {
           assert.equal(card.id,item.id);
           if(card.question.includes('$')||card.answer.includes('$'))assert.ok(await visible.locator('math').count()>0,item.id+' math missing');
           assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),item.id+' opened card overflow');
-          if([7,15,20,28,34].includes(i)){
-            await visible.evaluate(el=>el.scrollIntoView({block:'start'}));
-            const png=await page.screenshot();
-            console.log('CARD03_VISUAL '+viewport.width+' '+item.id+' '+png.toString('base64'));
-          }
         }
         await page.keyboard.press('Space');assert.equal(await visible.locator('details').evaluate(e=>e.open),false);
       }
