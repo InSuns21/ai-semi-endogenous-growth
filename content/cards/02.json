@@ -1,7 +1,7 @@
 {
   "lessonId": "LEC-02",
-  "status": "reviewed",
-  "revision": 1,
+  "status": "complete",
+  "revision": 2,
   "sourceIds": [
     "SOLOW-1956",
     "SOLOW-1957",
@@ -29,7 +29,7 @@
     {
       "id": "CARD-02-04",
       "question": "資本蓄積式の $(n+g)k$ は何を表すか。",
-      "answer": "人口・技術の成長による有効労働の増加に伴う資本の希薄化。物理的な資本減耗 $\\delta k$ とは異なる。",
+      "answer": "人口と技術の変化による有効労働の希薄化項。$n+g>0$ なら資本の希薄化、$n+g<0$ なら逆方向に働く。物理的な減耗 $\\delta k$ とは異なる。",
       "basisSection": "capital-dynamics"
     },
     {
@@ -76,7 +76,7 @@
     },
     {
       "id": "CARD-02-12",
-      "question": "AK型 $f(k)=Bk$ で資本が持続的に成長する条件は何か。",
+      "question": "AK型 $f(k)=Bk$ で有効労働当たり資本が持続的に成長する条件は何か。",
       "answer": "$\\dot k=(sB-\\lambda)k$。正の初期値では $sB>\\lambda$ なら指数成長し、限界生産力逓減を仮定した標準モデルと異なる。",
       "basisSection": "boundaries"
     },
