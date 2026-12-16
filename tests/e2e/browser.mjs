@@ -141,7 +141,11 @@ try {
       assert.equal(await page.locator('main h1').count(),1);
       const details=page.locator('main details');
       assert.equal(await details.count(),exercise.items.length);
-      if(exercise.lessonId==='LEC-03'){
+      if(exercise.lessonId==='LEC-04'){
+      assert.equal(exercise.items.length,7);
+      assert.equal(await page.locator('main .katex-display').count(),18);
+    }
+    if(exercise.lessonId==='LEC-03'){
         const source=await readFile(join(root,'content/exercises/03.md'),'utf8');
         const lines=source.split('\n');
         assert.ok(!lines.some(line=>line.trim()==='$'),'single-dollar display delimiter');
@@ -175,14 +179,18 @@ try {
             assert.ok(result,item.id+' wide table must be locally scrollable and focusable');
           }
         }
-        if(exercise.lessonId==='LEC-03'&&viewport.width===360){
+        if(['LEC-03','LEC-04'].includes(exercise.lessonId)&&viewport.width===360){
           const result=await details.nth(i).locator('.math-scroll').evaluateAll(nodes=>nodes.filter(n=>n.scrollWidth>n.clientWidth+1).every(n=>{
             n.scrollLeft=n.scrollWidth;
             return n.scrollLeft>0;
           }));
           assert.ok(result,item.id+' wide display math must be locally scrollable');
         }
-        await summary.focus();await page.keyboard.press('Space');
+        if(exercise.lessonId==='LEC-04'&&[1,3,5].includes(i)){
+        await answer.scrollIntoViewIfNeeded();
+        const png=await page.screenshot();console.log('EX04_VISUAL '+viewport.width+' '+item.id+' '+png.toString('base64'));
+      }
+      await summary.focus();await page.keyboard.press('Space');
         assert.equal(await answer.isVisible(),false);
       }
       console.log('Actual exercise '+exercise.lessonId+' at '+viewport.width+'px checked');

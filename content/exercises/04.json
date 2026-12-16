@@ -1,0 +1,79 @@
+{
+  "lessonId": "LEC-04",
+  "status": "reviewed",
+  "revision": 1,
+  "sourceIds": [
+    "ROMER-1990",
+    "JONES-1995",
+    "LUINTEL-POURPOURIDES-2026",
+    "PROD-OECD-OUTLOOK-2026"
+  ],
+  "items": [
+    {
+      "id": "EX-04-01",
+      "questionSection": "q1",
+      "answerSection": "a1",
+      "basisSection": "goods",
+      "legacyRefs": [],
+      "kind": "concept"
+    },
+    {
+      "id": "EX-04-02",
+      "questionSection": "q2",
+      "answerSection": "a2",
+      "basisSection": "markup",
+      "legacyRefs": [
+        "第3回 演習1"
+      ],
+      "kind": "proof"
+    },
+    {
+      "id": "EX-04-03",
+      "questionSection": "q3",
+      "answerSection": "a3",
+      "basisSection": "patent-value",
+      "legacyRefs": [],
+      "kind": "proof"
+    },
+    {
+      "id": "EX-04-04",
+      "questionSection": "q4",
+      "answerSection": "a4",
+      "basisSection": "balanced-growth",
+      "legacyRefs": [
+        "第3回 演習2"
+      ],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-04-05",
+      "questionSection": "q5",
+      "answerSection": "a5",
+      "basisSection": "scale-effects",
+      "legacyRefs": [
+        "第3回 演習2",
+        "第3回 演習3",
+        "第3回 演習4"
+      ],
+      "kind": "counterexample"
+    },
+    {
+      "id": "EX-04-06",
+      "questionSection": "q6",
+      "answerSection": "a6",
+      "basisSection": "planner",
+      "legacyRefs": [],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-04-07",
+      "questionSection": "q7",
+      "answerSection": "a7",
+      "basisSection": "evidence",
+      "legacyRefs": [
+        "第3回 演習4"
+      ],
+      "kind": "empirical-policy"
+    }
+  ]
+}
