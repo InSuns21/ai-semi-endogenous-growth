@@ -12,7 +12,9 @@
     "content/lessons/02/meta.json": "a44396611113039e6e5126c4decc8eb04133c21b0a9b3b240e38714724112c63",
     "content/exercises/02.md": "9bb36f2c07c242435d6e99d7c180ff2b687a3be6c940f0dab0d0a8ef2c1f80eb",
     "content/exercises/02.json": "ca9b02e88244afe6a9cd41d351b1568c1bb39a8735b75eedca7ca43020048205",
-    "content/cards/02.json": "296022739ff2159e5621b6492864640eab6db29fa5abdbc6805532696b731828"
+    "content/cards/02.json": "296022739ff2159e5621b6492864640eab6db29fa5abdbc6805532696b731828",
+    "content/lessons/03/index.md": "835de3d1e33c2ec3fc7585d201f8d6db9bce7b91cc02360bd283fc10c6df0900",
+    "content/lessons/03/meta.json": "28c140d86bd8e68549c746ea8663176db5ce3d97fc625f481e966800ea86ad42"
   },
   "sourceIds": [
     "SMITH-1776",
@@ -22,6 +24,8 @@
     "PROD-METR-2025",
     "PROD-METR-2026",
     "PROD-OECD-OUTLOOK-2026",
-    "SOLOW-1956"
+    "SOLOW-1956",
+    "RAMSEY-1928",
+    "CASS-1965"
   ]
 }

@@ -94,6 +94,24 @@ try {
           assert.ok(result,'LEC-02 wide tables must be locally scrollable and focusable');
         }
       }
+      if(lesson.id==='LEC-03'){
+        const source=await readFile(join(root,'content/lessons/03/index.md'),'utf8');
+        const lines=source.split('\n');
+        assert.ok(!lines.some(line=>line.trim()==='$'),'single-dollar display delimiter');
+        const delimiters=lines.filter(line=>line.trim()==='$$').length;
+        assert.equal(delimiters%2,0,'unpaired display delimiter');
+        assert.equal(await page.locator('main .katex-display').count(),delimiters/2,'LEC-03 display math count mismatch');
+        assert.ok(await page.locator('table').count()>=8);
+        for(const id of ['welfare-weights','euler','transversality','saddle','numerical-example']){
+          const link=page.locator('a[href="#'+id+'"]').first();
+          assert.equal(await link.count(),1);
+          await link.click();assert.ok(page.url().endsWith('#'+id));
+        }
+        if(viewport.width===360){
+          const result=await page.locator('.table-scroll').evaluateAll(nodes=>{const wide=nodes.filter(n=>n.scrollWidth>n.clientWidth);return wide.length>0&&wide.every(n=>{n.focus();n.scrollLeft=n.scrollWidth;return n.scrollLeft>0&&document.activeElement===n;});});
+          assert.ok(result,'LEC-03 wide tables must be locally scrollable and focusable');
+        }
+      }
       console.log('Actual lesson '+lesson.id+' at '+viewport.width+'px checked');
     }
     for(const exercise of actualIndex.exercises){

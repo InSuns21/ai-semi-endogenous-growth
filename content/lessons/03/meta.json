@@ -1,0 +1,59 @@
+{
+  "id": "LEC-03",
+  "title": "ラムゼイ成長モデル",
+  "summary": "消費・貯蓄を内生化する動学最適化を、人口重み、Euler方程式、横断性条件、鞍点安定性から学ぶ。",
+  "prerequisites": [
+    "LEC-01",
+    "LEC-02"
+  ],
+  "objectives": [
+    "資源制約と人口重みから厚生問題を定式化する",
+    "現在価値HamiltonianとEuler方程式を導く",
+    "凹性と横断性条件による十分性を証明する",
+    "修正黄金律、鞍点と比較静学を計算する",
+    "AI設備投資の資源制約と外部性を区別する"
+  ],
+  "legacyRefs": [
+    "第1回_講義資料_演習解答付.md",
+    "第9回_講義資料_演習解答付.md"
+  ],
+  "sourceIds": [
+    "RAMSEY-1928",
+    "CASS-1965",
+    "PROD-OECD-OUTLOOK-2026"
+  ],
+  "status": "complete",
+  "revision": 2,
+  "terms": [
+    {
+      "term": "人口重み",
+      "definition": "各時点の人口に応じて効用の社会的評価を変える重み。",
+      "sectionId": "welfare-weights"
+    },
+    {
+      "term": "共状態変数",
+      "definition": "動学最適化における状態変数の限界的な影の価値を表す乗数。",
+      "sectionId": "hamiltonian"
+    },
+    {
+      "term": "Euler方程式",
+      "definition": "異時点間の消費選択の一階条件。本講では最適消費の成長率を定める。",
+      "sectionId": "euler"
+    },
+    {
+      "term": "横断性条件",
+      "definition": "無限期間の端点で、割引済み影の価値と資本の積がゼロに収束する条件。",
+      "sectionId": "transversality"
+    },
+    {
+      "term": "修正黄金律",
+      "definition": "割引効用最大化の内点定常状態で成立する限界生産物の条件。",
+      "sectionId": "steady-state"
+    },
+    {
+      "term": "鞍点安定性",
+      "definition": "局所的な安定方向と不安定方向を持つ性質。本講の二変数系では固有値の符号が異なる。",
+      "sectionId": "saddle"
+    }
+  ]
+}
