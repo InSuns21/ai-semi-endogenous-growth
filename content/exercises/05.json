@@ -1,0 +1,69 @@
+{
+  "lessonId": "LEC-05",
+  "status": "complete",
+  "revision": 1,
+  "sourceIds": [
+    "JONES-1995",
+    "JONES-2022-REVIEW",
+    "LUINTEL-POURPOURIDES-2026",
+    "FR-TK-2026"
+  ],
+  "items": [
+    {
+      "id": "EX-05-01",
+      "questionSection": "q1",
+      "answerSection": "a1",
+      "basisSection": "research-labor",
+      "legacyRefs": [],
+      "kind": "concept"
+    },
+    {
+      "id": "EX-05-02",
+      "questionSection": "q2",
+      "answerSection": "a2",
+      "basisSection": "growth-dynamics",
+      "legacyRefs": [
+        "第4回 演習1"
+      ],
+      "kind": "proof"
+    },
+    {
+      "id": "EX-05-03",
+      "questionSection": "q3",
+      "answerSection": "a3",
+      "basisSection": "comparative-statics",
+      "legacyRefs": [
+        "第4回 演習2"
+      ],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-05-04",
+      "questionSection": "q4",
+      "answerSection": "a4",
+      "basisSection": "exact-solution",
+      "legacyRefs": [],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-05-05",
+      "questionSection": "q5",
+      "answerSection": "a5",
+      "basisSection": "population-cases",
+      "legacyRefs": [
+        "第4回 演習3"
+      ],
+      "kind": "counterexample"
+    },
+    {
+      "id": "EX-05-06",
+      "questionSection": "q6",
+      "answerSection": "a6",
+      "basisSection": "ai-research",
+      "legacyRefs": [
+        "第4回 演習4"
+      ],
+      "kind": "empirical-policy"
+    }
+  ]
+}

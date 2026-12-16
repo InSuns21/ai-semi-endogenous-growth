@@ -25,7 +25,9 @@
     "content/cards/04.json": "dfc0b5ee7c9a33cb2c19f6bf48b480a8cf8b14cb0f71c975afbc8bc544a7d579",
     "evidence/EVID-FRONTIER.json": "39a80a2a3504ddf748dec639eeb4cfb48840fecafeab90f9f86bbe23d84a9ff3",
     "content/lessons/05/index.md": "bdb3636dae638f67ed03bd0497307a5eedbd6d310a9e4f7c19e88e108c8298df",
-    "content/lessons/05/meta.json": "39ed57424f116efa128ecb5cb11a7b85919c23ae16b053859c9948d14626f5e9"
+    "content/lessons/05/meta.json": "39ed57424f116efa128ecb5cb11a7b85919c23ae16b053859c9948d14626f5e9",
+    "content/exercises/05.md": "f3b51799b9e6b4b3e9d20d92f6f65d4cf68ef56bc820ce1bda0382a5ac53c586",
+    "content/exercises/05.json": "147780b16d1226419791ccf5ede3f07668d4c875b1bde468cc9d0180c5fd4d6c"
   },
   "sourceIds": [
     "SMITH-1776",

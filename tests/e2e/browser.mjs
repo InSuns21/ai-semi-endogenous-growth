@@ -159,6 +159,14 @@ try {
       assert.equal(await page.locator('main h1').count(),1);
       const details=page.locator('main details');
       assert.equal(await details.count(),exercise.items.length);
+      if(exercise.lessonId==='LEC-05'){
+        const source=await readFile(join(root,'content/exercises/05.md'),'utf8');
+        const delimiters=source.split('\n').filter(line=>line.trim()==='$$').length;
+        assert.equal(delimiters%2,0);
+        assert.equal(exercise.items.length,6);
+        assert.equal(await page.locator('main .katex-display').count(),delimiters/2,'EX-05 display math count mismatch');
+        assert.equal(await page.locator('main .katex-error').count(),0);
+      }
       if(exercise.lessonId==='LEC-04'){
         assert.equal(exercise.items.length,7);
         assert.equal(await page.locator('main .katex-display').count(),18,'EX-04 display math count mismatch');
@@ -197,7 +205,7 @@ try {
             assert.ok(result,item.id+' wide table must be locally scrollable and focusable');
           }
         }
-        if(['LEC-03','LEC-04'].includes(exercise.lessonId)&&viewport.width===360){
+        if(['LEC-03','LEC-04','LEC-05'].includes(exercise.lessonId)&&viewport.width===360){
           const result=await details.nth(i).locator('.math-scroll').evaluateAll(nodes=>nodes.filter(n=>n.scrollWidth>n.clientWidth+1).every(n=>{
             n.scrollLeft=n.scrollWidth;
             return n.scrollLeft>0;
