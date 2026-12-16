@@ -1,0 +1,267 @@
+{
+  "lessonId": "LEC-05",
+  "status": "complete",
+  "revision": 1,
+  "sourceIds": [
+    "JONES-1995",
+    "JONES-2022-REVIEW",
+    "JONES-2022-POP",
+    "LUINTEL-POURPOURIDES-2026",
+    "FR-TK-2026",
+    "FR-JT-2026"
+  ],
+  "items": [
+    {
+      "id": "CARD-05-01",
+      "question": "半内生的成長理論で「半内生的」とは何を指しますか。",
+      "answer": "知識は研究によって内生的に蓄積しますが、正の長期成長率は外生的な研究投入の増加率などに依存します。",
+      "basisSection": "knowledge-production"
+    },
+    {
+      "id": "CARD-05-02",
+      "question": "Jones型の知識生産式は何ですか。",
+      "answer": "$\\dot A=\\delta R^\\lambda A^\\phi$。$A$ は知識ストック、$R$ は有効研究投入、$\\delta>0$ は研究効率、$\\lambda>0$、$\\phi<1$ です。",
+      "basisSection": "knowledge-production"
+    },
+    {
+      "id": "CARD-05-03",
+      "question": "$\\lambda$ は何を測りますか。",
+      "answer": "知識水準を固定したときの新規知識生産 $\\dot A$ の研究投入弾力性です。$0<\\lambda<1$ なら研究投入の限界生産は逓減します。",
+      "basisSection": "knowledge-production"
+    },
+    {
+      "id": "CARD-05-04",
+      "question": "$\\phi<1$ は新規知識の絶対量が減ることを意味しますか。",
+      "answer": "意味しません。固定研究投入で知識の比例的成長率は低下しますが、$0<\\phi<1$ なら $\\dot A$ は知識水準に対して増加します。",
+      "basisSection": "knowledge-production"
+    },
+    {
+      "id": "CARD-05-05",
+      "question": "研究効率 $\\delta$ の単位は何ですか。",
+      "answer": "知識単位の $1-\\phi$ 乗を、研究投入単位の $\\lambda$ 乗と時間の積で割ったものです。知識や投入の測定尺度を変えると $\\delta$ も変わります。",
+      "basisSection": "knowledge-production"
+    },
+    {
+      "id": "CARD-05-06",
+      "question": "$b=1-\\phi>0$ とした知識の瞬間成長率は何ですか。",
+      "answer": "$g_A=\\dot A/A=\\delta R^\\lambda A^{-b}$。時間を年で測るなら単位は年の逆数です。",
+      "basisSection": "knowledge-production"
+    },
+    {
+      "id": "CARD-05-07",
+      "question": "研究配分比率 $s_R$ と労働人口 $L$ から $R$ を表すにはどのような仮定が必要ですか。",
+      "answer": "全員の研究生産性が等しく、研究者換算の尺度が一定なら $R=s_RL$ と書けます。研究者の品質変化などは別に考慮します。",
+      "basisSection": "research-labor"
+    },
+    {
+      "id": "CARD-05-08",
+      "question": "$R=s_R L$ のとき、研究投入成長率 $n_R$ は何ですか。",
+      "answer": "$n_R=\\dot R/R=n+\\dot s_R/s_R$、$n=\\dot L/L$。配分比率が一定なら $n_R=n$ です。",
+      "basisSection": "research-labor"
+    },
+    {
+      "id": "CARD-05-09",
+      "question": "研究配分比率の正の一定成長率を永久に仮定できない理由は何ですか。",
+      "answer": "$s_R\\leq1$ なので、正の初期配分が一定の正の率で増え続けると有限時間で上限を超えるためです。",
+      "basisSection": "research-labor"
+    },
+    {
+      "id": "CARD-05-10",
+      "question": "知識成長率の動学方程式は何ですか。",
+      "answer": "$\\dot g_A=g_A(\\lambda n_R-bg_A)$。$A,R,\\delta>0$、$\\delta,\\lambda,b$ が定数であり、対数微分可能な研究投入を仮定します。",
+      "basisSection": "growth-dynamics"
+    },
+    {
+      "id": "CARD-05-11",
+      "question": "研究投入が一定の正の率で成長するときの正の均斉知識成長率は何ですか。",
+      "answer": "$g_A^*=\\lambda n_R/b$。$n_R>0$、$\\lambda>0$、$b=1-\\phi>0$ が条件です。",
+      "basisSection": "growth-dynamics"
+    },
+    {
+      "id": "CARD-05-12",
+      "question": "正の均斉知識成長率はなぜ安定ですか。",
+      "answer": "$0<g_A<g_A^*$ なら $\\dot g_A>0$、$g_A>g_A^*$ なら $\\dot g_A<0$。解の一意性により定常点を横切らず、有界で単調な経路は $g_A^*$ に収束します。",
+      "basisSection": "growth-dynamics"
+    },
+    {
+      "id": "CARD-05-13",
+      "question": "成長率方程式の定常解 $g_A=0$ は有限時刻の正の知識生産と両立しますか。",
+      "answer": "$A,R,\\delta$ が有限かつ正なら $g_A=\\delta R^\\lambda A^{-b}>0$ なので両立しません。極限や研究投入ゼロの別条件では0になり得ます。",
+      "basisSection": "growth-dynamics"
+    },
+    {
+      "id": "CARD-05-14",
+      "question": "厳密解を求めるための変数変換は何ですか。",
+      "answer": "$B=A^b$、$b=1-\\phi>0$ と置きます。連鎖律で $\\dot B=b\\delta R^\\lambda$ となり、研究投入の経路が与えられれば積分できます。",
+      "basisSection": "exact-solution"
+    },
+    {
+      "id": "CARD-05-15",
+      "question": "$R(t)=R_0 e^{n_Rt}$、$D=\\delta R_0^\\lambda$、$n_R\\ne0$ の厳密解は何ですか。",
+      "answer": "$A(t)^b=A_0^b+bD(e^{\\lambda n_Rt}-1)/(\\lambda n_R)$。正の初期値と $t\\geq0$ の下で右辺は正です。",
+      "basisSection": "exact-solution"
+    },
+    {
+      "id": "CARD-05-16",
+      "question": "$n_R>0$ のとき、初期時点から厳密に均斉成長する条件は何ですか。",
+      "answer": "$A_0^b=D/g_A^*=bD/(\\lambda n_R)$。これ以外の初期値では均斉成長経路へ漸近する移行過程が生じます。",
+      "basisSection": "exact-solution"
+    },
+    {
+      "id": "CARD-05-17",
+      "question": "$B=A^b$ とした均斉成長経路との比の乖離はどの速度で収束しますか。",
+      "answer": "$B(t)/B^*(t)-1=(B(0)/B^*(0)-1)e^{-\\lambda n_Rt}$。$n_R>0$ なら半減期は $\\log 2/(\\lambda n_R)$ です。",
+      "basisSection": "exact-solution"
+    },
+    {
+      "id": "CARD-05-18",
+      "question": "一般の外生研究投入の経路で有限時間発散が生じない十分条件は何ですか。",
+      "answer": "各有限時刻 $t$ で $\\int_0^t R(u)^\\lambda du$ が有限なら、$A(t)^b=A_0^b+b\\delta\\int_0^t R(u)^\\lambda du$ も有限です。$b>0$ なので $A(t)$ は有限です。",
+      "basisSection": "exact-solution"
+    },
+    {
+      "id": "CARD-05-19",
+      "question": "一定の正の研究投入の下での知識水準の厳密解は何ですか。",
+      "answer": "$A(t)=(A_0^b+bDt)^{1/b}$。$D=\\delta R_0^\\lambda>0$、$b=1-\\phi>0$ です。",
+      "basisSection": "population-cases"
+    },
+    {
+      "id": "CARD-05-20",
+      "question": "研究投入が一定なら、長期知識成長率と知識水準はどうなりますか。",
+      "answer": "$g_A(t)=D/(A_0^b+bDt)\\to0$ ですが、$A(t)$ は無限大へ増加します。成長率がゼロに近づくことと知識水準が停止することは異なります。",
+      "basisSection": "population-cases"
+    },
+    {
+      "id": "CARD-05-21",
+      "question": "研究投入が一定の負の率 $n_R$ で減少する場合の長期知識水準は何ですか。",
+      "answer": "$A_\\infty=(A_0^b+bD/(-\\lambda n_R))^{1/b}$。研究投入の累積が有限となり、知識の成長率は正の側から0へ収束します。",
+      "basisSection": "population-cases"
+    },
+    {
+      "id": "CARD-05-22",
+      "question": "人口減少のとき、知識水準は必ず減りますか。",
+      "answer": "減りません。本講のモデルは知識の陳腐化を含まず、$R\\geq0$ なら $\\dot A\\geq0$。人口減少と研究投入の減少も同一とは限りません。",
+      "basisSection": "population-cases"
+    },
+    {
+      "id": "CARD-05-23",
+      "question": "$A_0=R_0=1,\\delta=0.02,\\lambda=1,\\phi=0.5,n_R=-0.02$ の知識水準の上限は何ですか。",
+      "answer": "$(1+0.5(0.02)/0.02)^2=2.25$。合成値による計算例です。",
+      "basisSection": "numerical-example"
+    },
+    {
+      "id": "CARD-05-24",
+      "question": "$n_R>0$ の正の均斉成長率の $n_R$ に関する偏微分は何ですか。",
+      "answer": "$\\partial g_A^*/\\partial n_R=\\lambda/b>0$。他のパラメータを固定した比較です。",
+      "basisSection": "comparative-statics"
+    },
+    {
+      "id": "CARD-05-25",
+      "question": "$n_R>0$ の正の均斉成長率の $\\lambda$ に関する偏微分は何ですか。",
+      "answer": "$\\partial g_A^*/\\partial\\lambda=n_R/b>0$。政策によって $\\lambda$ だけを動かせるという意味ではありません。",
+      "basisSection": "comparative-statics"
+    },
+    {
+      "id": "CARD-05-26",
+      "question": "$n_R>0$ の正の均斉成長率の $\\phi$ に関する偏微分は何ですか。",
+      "answer": "$\\partial g_A^*/\\partial\\phi=\\lambda n_R/(1-\\phi)^2>0$。$\\phi<1$ の領域に限ります。",
+      "basisSection": "comparative-statics"
+    },
+    {
+      "id": "CARD-05-27",
+      "question": "一定の正の $n_R$ の下で、研究効率 $\\delta$ の恒久的な水準上昇は長期成長率を変えますか。",
+      "answer": "変えません。$\\partial g_A^*/\\partial\\delta=0$。ただし移行過程の成長率と知識水準は変わります。",
+      "basisSection": "comparative-statics"
+    },
+    {
+      "id": "CARD-05-28",
+      "question": "同じ正の $n_R$ を持つ研究投入経路全体を $q>1$ 倍にした場合の長期知識水準比は何ですか。",
+      "answer": "$q^{\\lambda/b}$ に収束します。均斉成長率は不変です。",
+      "basisSection": "comparative-statics"
+    },
+    {
+      "id": "CARD-05-29",
+      "question": "研究効率だけを $q>1$ 倍にした場合の長期知識水準比は何ですか。",
+      "answer": "同じ正の一定 $n_R$ の下で $q^{1/b}$ に収束します。",
+      "basisSection": "comparative-statics"
+    },
+    {
+      "id": "CARD-05-30",
+      "question": "$\\phi=1$ で研究投入一定の場合の知識成長率は何ですか。",
+      "answer": "$g_A=D=\\delta R_0^\\lambda$。$A(t)=A_0e^{Dt}$ となり、研究投入水準に依存する正の長期成長率を持ちます。",
+      "basisSection": "romer-comparison"
+    },
+    {
+      "id": "CARD-05-31",
+      "question": "$\\phi=1,n_R>0$ の二重指数的増加は有限時間発散と同じですか。",
+      "answer": "異なります。$A(t)=A_0\\exp[D(e^{\\lambda n_Rt}-1)/(\\lambda n_R)]$ はどの有限時刻でも有限です。",
+      "basisSection": "romer-comparison"
+    },
+    {
+      "id": "CARD-05-32",
+      "question": "一人当たり産出を $y=(1-s_R)A^\\sigma$ と正規化したときの成長率は何ですか。",
+      "answer": "$g_y=\\sigma g_A-\\dot s_R/(1-s_R)$。$0<s_R<1$、$\\sigma>0$ を仮定します。一定の配分比率なら $g_y=\\sigma g_A$ です。",
+      "basisSection": "output-growth"
+    },
+    {
+      "id": "CARD-05-33",
+      "question": "労働人口が全人口と一致し、研究配分一定で $n_R=n>0$ のとき、一人当たり産出の均斉成長率は何ですか。",
+      "answer": "$g_y^*=\\sigma\\lambda n/b$。総産出の成長率は $n+g_y^*$ です。この単純な産出関数の条件付き結論です。",
+      "basisSection": "output-growth"
+    },
+    {
+      "id": "CARD-05-34",
+      "question": "モデルの知識ストックは測定されたTFPやAI能力と同じですか。",
+      "answer": "同じではありません。産出への変換、生産関数、資本、労働品質、技術普及、測定方法を明示して結び付ける必要があります。",
+      "basisSection": "output-growth"
+    },
+    {
+      "id": "CARD-05-35",
+      "question": "Jones（1995）の規模効果の問題は何ですか。",
+      "answer": "研究開発投入の規模が長期的に増加したのに、生産性成長率が同じように持続的に加速したとは言いにくいことです。単純な強い規模効果への反証の出発点ですが、全てのモデルや国を否定する証明ではありません。",
+      "basisSection": "evidence"
+    },
+    {
+      "id": "CARD-05-36",
+      "question": "研究者数と生産性成長率の相関から知識生産の弾力性を直接識別できますか。",
+      "answer": "できません。研究成果の質、研究資本、移行動学、成果の普及、逆因果などを考慮する必要があります。国群による推定結果の違いも普遍的な係数を確定しません。",
+      "basisSection": "evidence"
+    },
+    {
+      "id": "CARD-05-37",
+      "question": "国内人口の減少だけから国内知識成長率を推定できない理由は何ですか。",
+      "answer": "研究知識の国際移転や共同研究があり、国内人口と世界の有効研究投入の成長率は一致するとは限らないためです。",
+      "basisSection": "evidence"
+    },
+    {
+      "id": "CARD-05-38",
+      "question": "加算型のAI研究投入モデルは何ですか。",
+      "answer": "$R=L_H+\\chi L_{AI}$。$\\chi>0$ はAI稼働量を人間換算の研究投入に変換する係数です。両者が代替可能なタスクの近似です。",
+      "basisSection": "ai-research"
+    },
+    {
+      "id": "CARD-05-39",
+      "question": "$R=L_H+\\chi L_{AI}$ のとき、換算済みAI投入の瞬間成長率は何ですか。",
+      "answer": "$\\dot\\chi/\\chi+\\dot L_{AI}/L_{AI}$。各量が正なら積の対数微分で得られます。",
+      "basisSection": "ai-research"
+    },
+    {
+      "id": "CARD-05-40",
+      "question": "有効研究投入の成長率は人間とAIの成長率の単純な平均ですか。",
+      "answer": "いいえ。$L_H/R$ と $\\chi L_{AI}/R$ を重みとする加重平均です。換算済みAI投入の成長率には換算係数の変化も含みます。",
+      "basisSection": "ai-research"
+    },
+    {
+      "id": "CARD-05-41",
+      "question": "AI研究投入が知識に依存し $R\\sim aA^\\psi$ となる場合の知識生産の有効指数は何ですか。",
+      "answer": "$\\phi+\\lambda\\psi$。ただし $a>0$ でこの近似が成立する範囲に限り、研究投入を外生とした元のモデルから外れます。指数だけで現実の発散を予測できません。",
+      "basisSection": "ai-research"
+    },
+    {
+      "id": "CARD-05-42",
+      "question": "AIによる財生産の自動化と研究開発の自動化を区別する理由は何ですか。",
+      "answer": "財生産の代替可能性、知識生産の構造、残存タスク、計算・設備等の資源制約が異なるためです。片方の自動化がもう片方の完全自動化を保証しません。",
+      "basisSection": "frontier"
+    }
+  ]
+}
