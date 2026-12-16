@@ -1,0 +1,81 @@
+{
+  "lessonId": "LEC-03",
+  "status": "reviewed",
+  "revision": 1,
+  "sourceIds": [
+    "RAMSEY-1928",
+    "CASS-1965",
+    "PROD-OECD-OUTLOOK-2026"
+  ],
+  "items": [
+    {
+      "id": "EX-03-01",
+      "questionSection": "q1",
+      "answerSection": "a1",
+      "basisSection": "welfare-weights",
+      "legacyRefs": [
+        "第1回 演習1"
+      ],
+      "kind": "concept"
+    },
+    {
+      "id": "EX-03-02",
+      "questionSection": "q2",
+      "answerSection": "a2",
+      "basisSection": "euler",
+      "legacyRefs": [
+        "第1回 演習1",
+        "第1回 演習2"
+      ],
+      "kind": "proof"
+    },
+    {
+      "id": "EX-03-03",
+      "questionSection": "q3",
+      "answerSection": "a3",
+      "basisSection": "transversality",
+      "legacyRefs": [
+        "第1回 演習1"
+      ],
+      "kind": "counterexample"
+    },
+    {
+      "id": "EX-03-04",
+      "questionSection": "q4",
+      "answerSection": "a4",
+      "basisSection": "comparative-statics",
+      "legacyRefs": [
+        "第1回 演習3"
+      ],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-03-05",
+      "questionSection": "q5",
+      "answerSection": "a5",
+      "basisSection": "saddle",
+      "legacyRefs": [],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-03-06",
+      "questionSection": "q6",
+      "answerSection": "a6",
+      "basisSection": "ai-capital",
+      "legacyRefs": [
+        "第1回 演習4"
+      ],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-03-07",
+      "questionSection": "q7",
+      "answerSection": "a7",
+      "basisSection": "history",
+      "legacyRefs": [
+        "第9回 社会計画・政策導入"
+      ],
+      "kind": "empirical-policy"
+    }
+  ]
+}
