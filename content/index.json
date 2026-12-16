@@ -38,7 +38,9 @@
     "content/lessons/07/meta.json": "812b047eea50396a00c65b263d5c8a2d2f3df31a0573f5415fae7f6df1f3f6fc",
     "content/exercises/07.md": "416ecb40b0b80be1d8a13888cdd2014df2102807179fe776d36d0dee7b66ba59",
     "content/exercises/07.json": "d51d04e9b03418c0cf8a5a9483d67525284bc2c8f2a16efa9d7ec124f5e94b30",
-    "content/cards/07.json": "8f03268d25bf106c62750d875a448315d726778a05ec39d2ef0a7f55ff3411dc"
+    "content/cards/07.json": "8f03268d25bf106c62750d875a448315d726778a05ec39d2ef0a7f55ff3411dc",
+    "content/lessons/08/index.md": "95103cb236400e8d584f9d653b4addd04cd44992b29ee72127f7700590e49ce8",
+    "content/lessons/08/meta.json": "849d1675680a90d8fce3369375a8822349f04215d8ad8b596245445a40e8d6bc"
   },
   "sourceIds": [
     "SMITH-1776",
@@ -61,6 +63,9 @@
     "AGHION-HOWITT-1992",
     "BLOOM-2020",
     "ALSTON-PARDEY-2026",
-    "PROD-SOCSCI-RCT-2026"
+    "PROD-SOCSCI-RCT-2026",
+    "FR-DHHK-2026",
+    "FR-NAUDE-2026",
+    "FR-METR-2026"
   ]
 }

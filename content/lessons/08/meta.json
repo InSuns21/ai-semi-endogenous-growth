@@ -1,0 +1,55 @@
+{
+  "id": "LEC-08",
+  "title": "AI研究者の内生化",
+  "summary": "品質調整済み研究投入、自己強化の加法型モデル、CESによる代替・補完、内生的自動化と研究成果の評価を学びます。",
+  "prerequisites": [
+    "LEC-05",
+    "LEC-07"
+  ],
+  "objectives": [
+    "AI研究投入を品質調整し、測定上の制約を説明する",
+    "加法型モデルの局所弾力性、発散条件、時刻の上下界を導く",
+    "CESの代替弾力性・AI投入弾力性と漸近挙動を導く",
+    "内生的自動化割合と投入弾力性の違いを説明する",
+    "研究ネットワークと能力評価の原典を仮定・限界とともに読む"
+  ],
+  "legacyRefs": [
+    "第6回_講義資料_演習解答付.md"
+  ],
+  "sourceIds": [
+    "JONES-1995",
+    "FR-DHHK-2026",
+    "FR-NAUDE-2026",
+    "FR-METR-2026",
+    "PROD-SOCSCI-RCT-2026"
+  ],
+  "status": "complete",
+  "revision": 1,
+  "terms": [
+    {
+      "term": "有効研究労働",
+      "definition": "基準となる研究者の品質調整済み研究時間で測った研究投入。",
+      "sectionId": "effective-labor"
+    },
+    {
+      "term": "有限時間発散",
+      "definition": "ある有限時刻に状態変数が無限大へ向かう現象。",
+      "sectionId": "time-integral"
+    },
+    {
+      "term": "CES",
+      "definition": "代替弾力性が一定の集計関数。",
+      "sectionId": "ces"
+    },
+    {
+      "term": "自動化フロンティア",
+      "definition": "ある知識水準で自動化できるタスクの範囲。",
+      "sectionId": "frontier"
+    },
+    {
+      "term": "時間地平線",
+      "definition": "指定成功確率でAIが遂行できるタスクを人間の所要時間で表した能力指標。",
+      "sectionId": "evidence-metr"
+    }
+  ]
+}
