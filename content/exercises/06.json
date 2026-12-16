@@ -1,0 +1,76 @@
+{
+  "lessonId": "LEC-06",
+  "status": "complete",
+  "revision": 1,
+  "sourceIds": [
+    "AGHION-HOWITT-1992",
+    "FR-TK-2026",
+    "PROD-OECD-OUTLOOK-2026"
+  ],
+  "items": [
+    {
+      "id": "EX-06-01",
+      "questionSection": "q1",
+      "answerSection": "a1",
+      "basisSection": "poisson",
+      "legacyRefs": [],
+      "kind": "concept"
+    },
+    {
+      "id": "EX-06-02",
+      "questionSection": "q2",
+      "answerSection": "a2",
+      "basisSection": "growth-moments",
+      "legacyRefs": [],
+      "kind": "proof"
+    },
+    {
+      "id": "EX-06-03",
+      "questionSection": "q3",
+      "answerSection": "a3",
+      "basisSection": "numerical-example",
+      "legacyRefs": [],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-06-04",
+      "questionSection": "q4",
+      "answerSection": "a4",
+      "basisSection": "patent-value",
+      "legacyRefs": [],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-06-05",
+      "questionSection": "q5",
+      "answerSection": "a5",
+      "basisSection": "research-entry",
+      "legacyRefs": [],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-06-06",
+      "questionSection": "q6",
+      "answerSection": "a6",
+      "basisSection": "welfare",
+      "legacyRefs": [],
+      "kind": "counterexample"
+    },
+    {
+      "id": "EX-06-07",
+      "questionSection": "q7",
+      "answerSection": "a7",
+      "basisSection": "semi-endogenous",
+      "legacyRefs": [],
+      "kind": "proof"
+    },
+    {
+      "id": "EX-06-08",
+      "questionSection": "q8",
+      "answerSection": "a8",
+      "basisSection": "evidence",
+      "legacyRefs": [],
+      "kind": "empirical-policy"
+    }
+  ]
+}
