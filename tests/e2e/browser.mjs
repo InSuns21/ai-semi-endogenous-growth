@@ -131,8 +131,12 @@ try {
           }
         }
         if(viewport.width===360){
-          const result=await page.locator('.table-scroll').evaluateAll(nodes=>{const wide=nodes.filter(n=>n.scrollWidth>n.clientWidth);return wide.length>0&&wide.every(n=>{n.focus();n.scrollLeft=n.scrollWidth;return n.scrollLeft>0&&document.activeElement===n;});});
-          assert.ok(result,'LEC-04 wide tables must be locally scrollable and focusable');
+          const result=await page.locator('.table-scroll').evaluateAll(nodes=>{const wide=nodes.filter(n=>n.scrollWidth>n.clientWidth);return {count:nodes.length,wide:wide.length,ok:wide.every(n=>{n.focus();n.scrollLeft=n.scrollWidth;return n.scrollLeft>0&&document.activeElement===n;})};});
+          assert.equal(result.count,await page.locator('main table').count());
+          assert.ok(result.ok,'LEC-04 wide tables must be locally scrollable and focusable when present');
+          const math=await page.locator('.math-scroll').evaluateAll(nodes=>{const wide=nodes.filter(n=>n.scrollWidth>n.clientWidth);return {wide:wide.length,ok:wide.every(n=>{n.scrollLeft=n.scrollWidth;return n.scrollLeft>0;})};});
+          assert.ok(math.ok,'LEC-04 wide display math must be locally scrollable');
+          console.log('LEC04_LOCAL_SCROLL '+JSON.stringify({tables:result,math}));
         }
       }
       console.log('Actual lesson '+lesson.id+' at '+viewport.width+'px checked');
