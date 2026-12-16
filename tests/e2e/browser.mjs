@@ -161,7 +161,7 @@ try {
       assert.equal(await details.count(),exercise.items.length);
       if(exercise.lessonId==='LEC-05'){
         const source=await readFile(join(root,'content/exercises/05.md'),'utf8');
-        const delimiters=source.split('\n').filter(line=>line.trim()==='$').length;
+        const delimiters=source.split('\n').filter(line=>line.trim()==='$$').length;
         assert.equal(delimiters%2,0);
         assert.equal(exercise.items.length,6);
         assert.equal(await page.locator('main .katex-display').count(),delimiters/2,'EX-05 display math count mismatch');
