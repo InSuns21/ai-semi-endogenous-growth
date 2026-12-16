@@ -15,4 +15,4 @@
 - [ ] 全式・符号・単位・境界・仮定・出典を検算、読者が主張と限界を単独で再現できるかPC/スマホで確認
 
 ## 作業記録
-claim PR / 実装PR / head / CI / 検証 / 未済 / 障害 / 次候補: 未着手
+claim PR / 実装PR / head / CI / 検証 / 未済 / 障害 / 次候補: 2026-12-16 20:12 JST claim。INFRA-SCHEMA・INFRA-RENDER・INFRA-CI・LEC-08・EX-08完了済。LEC-09の講義資産を専有。
