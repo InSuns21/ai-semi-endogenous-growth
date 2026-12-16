@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "files": {
     "evidence/EVID-CLASSICS.json": "a48693d8f5b6f6a43662c559b4de60e365fa74e8d54feeda92839ef928184be4",
-    "evidence/EVID-PROD.json": "858746767519f233dc74515740f435cdfde064c1be483d43352fa1bf750feb9d",
+    "evidence/EVID-PROD.json": "29337f5d6545c68d894d71089afeb4fbc60a10dd3d28ff47d7d77aa9fbd716d4",
     "content/lessons/01/index.md": "672f0aedec0439ee12e899b8f3d27fbfc1825c513c5e2b1463580d95331e694b",
     "content/lessons/01/meta.json": "f5cd9965eed2e3c107242220452c2eb9a13d30ecd584c7bf3ba951602704b0ce",
     "content/exercises/01.md": "b1308130f6c7b0069e09b1676c2d032a89e6f8d77b2fc19fe27bd30edbf93ba5",
@@ -33,7 +33,9 @@
     "content/lessons/06/meta.json": "05ae9e0d27e697d4bec19ba175b66d0ca80a412723851f1226bc9755ade9a18b",
     "content/exercises/06.md": "6f77a78ab6052814c2c1e7f6111feed90d6e088778db1a421583dbcad1b95f20",
     "content/exercises/06.json": "860c1b1d3ca5227f9befe78bf68cc5ce6513b2f2a910e18987961293933cfa2a",
-    "content/cards/06.json": "809054c4ffcf2611e4ceb35f06ddb4eb3252fc69f41ef7bc9d6059e62700387c"
+    "content/cards/06.json": "809054c4ffcf2611e4ceb35f06ddb4eb3252fc69f41ef7bc9d6059e62700387c",
+    "content/lessons/07/index.md": "19571d4587b6e231aaa435cac25741857bf85ceff139f60bf6266f893a3f4730",
+    "content/lessons/07/meta.json": "812b047eea50396a00c65b263d5c8a2d2f3df31a0573f5415fae7f6df1f3f6fc"
   },
   "sourceIds": [
     "SMITH-1776",
@@ -53,6 +55,9 @@
     "JONES-2022-POP",
     "FR-TK-2026",
     "FR-JT-2026",
-    "AGHION-HOWITT-1992"
+    "AGHION-HOWITT-1992",
+    "BLOOM-2020",
+    "ALSTON-PARDEY-2026",
+    "PROD-SOCSCI-RCT-2026"
   ]
 }
