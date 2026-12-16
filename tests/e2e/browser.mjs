@@ -197,6 +197,8 @@ try {
       const cards=page.locator('[data-card]'), visible=page.locator('[data-card]:visible');
       assert.equal(await cards.count(),deck.items.length);
       if(deck.lessonId==='LEC-03')assert.equal(deck.items.length,37);
+      if(deck.lessonId==='LEC-04')assert.equal(deck.items.length,41);
+      const cardSource=['LEC-03','LEC-04'].includes(deck.lessonId)?JSON.parse(await readFile(join(root,'content/cards',deck.lessonId.slice(-2)+'.json'),'utf8')):null;
       assert.equal(await visible.count(),1);
       const select=page.locator('#card-position');
       assert.ok(await page.locator('[data-card-prev]').isDisabled());
@@ -208,9 +210,8 @@ try {
         assert.equal(await visible.getByRole('link',{name:'根拠節'}).getAttribute('href'),'../../lessons/'+deck.lessonId+'/#'+item.basisSection);
         await visible.locator('summary').focus();await page.keyboard.press('Enter');
         assert.equal(await visible.locator('details').evaluate(e=>e.open),true);
-        if(deck.lessonId==='LEC-03'){
-          const source=JSON.parse(await readFile(join(root,'content/cards/03.json'),'utf8'));
-          const card=source.items[i];
+        if(cardSource){
+          const card=cardSource.items[i];
           assert.equal(card.id,item.id);
           if(card.question.includes('$')||card.answer.includes('$'))assert.ok(await visible.locator('math').count()>0,item.id+' math missing');
           assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),item.id+' opened card overflow');

@@ -1,0 +1,259 @@
+{
+  "lessonId": "LEC-04",
+  "status": "complete",
+  "revision": 1,
+  "sourceIds": [
+    "ROMER-1990",
+    "JONES-1995",
+    "LUINTEL-POURPOURIDES-2026",
+    "PROD-OECD-OUTLOOK-2026"
+  ],
+  "items": [
+    {
+      "id": "CARD-04-01",
+      "question": "非競合性とは何ですか。",
+      "answer": "ある主体の利用が他主体の利用可能量を減らさない性質です。設計図そのものが例です。",
+      "basisSection": "goods"
+    },
+    {
+      "id": "CARD-04-02",
+      "question": "排除可能性とは何ですか。",
+      "answer": "技術や制度によって特定の主体の利用を制限できる性質です。非競合的な設計図も特許で排除可能になります。",
+      "basisSection": "goods"
+    },
+    {
+      "id": "CARD-04-03",
+      "question": "知識の非競合性は、知識を実行する設備も非競合的であることを意味しますか。",
+      "answer": "意味しません。設計図・モデル重みの複製可能性と、GPUや電力などの競合的な資源を区別します。",
+      "basisSection": "goods"
+    },
+    {
+      "id": "CARD-04-04",
+      "question": "知識の複製の限界費用がゼロに近いとき、研究の固定費を回収する上で何が問題になりますか。",
+      "answer": "限界費用だけを価格として受け取ると固定費を回収できません。特許による独占利潤、公的研究、補助金などの仕組みが考えられます。",
+      "basisSection": "goods"
+    },
+    {
+      "id": "CARD-04-05",
+      "question": "Romerモデルの独占的競争とはどのような市場構造ですか。",
+      "answer": "異なる品目を供給する企業が、それぞれ自社品目について価格設定力を持つ市場構造です。",
+      "basisSection": "goods"
+    },
+    {
+      "id": "CARD-04-06",
+      "question": "人的資本の部門間配分の制約は何ですか。",
+      "answer": "$H_Y+H_A=H$ です。総人的資本は固定で、最終財部門と研究部門に配分します。$H_Y>0,H_A\\geq0$ とします。",
+      "basisSection": "notation"
+    },
+    {
+      "id": "CARD-04-07",
+      "question": "中間財の産出指数 $s$ と逆需要の指数 $z$ の関係は何ですか。",
+      "answer": "$z=\\alpha+\\beta$、$s=1-z$ です。$\\alpha,\\beta>0$、$0<z<1$ のため $0<s<1$ です。",
+      "basisSection": "notation"
+    },
+    {
+      "id": "CARD-04-08",
+      "question": "最終財部門の生産関数は何ですか。",
+      "answer": "$Y=H_Y^\\alpha L^\\beta\\int_0^A x(i)^s\\,di$。$A$ は設計図の種類数、$x(i)$ は品目 $i$ の中間財利用量です。",
+      "basisSection": "model"
+    },
+    {
+      "id": "CARD-04-09",
+      "question": "設計図数を固定したとき、競合的な投入に対して収穫一定になる理由は何ですか。",
+      "answer": "$H_Y,L,x(i)$ を同じ倍率で増やすと、産出はその倍率の $\\alpha+\\beta+s=1$ 乗で増えるためです。",
+      "basisSection": "model"
+    },
+    {
+      "id": "CARD-04-10",
+      "question": "Romerの基本的な知識生産式は何ですか。",
+      "answer": "$\\dot A=\\delta H_A A$。研究効率 $\\delta>0$ と研究人的資本 $H_A$ を通じて、既存知識が新設計図の生産に比例的に寄与します。",
+      "basisSection": "model"
+    },
+    {
+      "id": "CARD-04-11",
+      "question": "知識が非競合的なら、研究生産性が既存知識に比例することは自動的に導かれますか。",
+      "answer": "導かれません。既存知識の非競合性とは別に、研究技術における比例性を仮定しています。",
+      "basisSection": "model"
+    },
+    {
+      "id": "CARD-04-12",
+      "question": "物的資本の定義と資源制約は何ですか。",
+      "answer": "減耗なしでは $K=\\nu\\int_0^A x(i)\\,di$、$\\dot K=Y-C$ です。$\\nu$ は中間財1単位を製造するのに必要な最終財ストックです。",
+      "basisSection": "model"
+    },
+    {
+      "id": "CARD-04-13",
+      "question": "最終財企業の中間財への逆需要は何ですか。",
+      "answer": "正の内点で $p(i)=sH_Y^\\alpha L^\\beta x(i)^{-z}$ です。連続体の許容摂動に関する方向微分から得られます。",
+      "basisSection": "demand"
+    },
+    {
+      "id": "CARD-04-14",
+      "question": "中間財需要の価格弾力性の絶対値は何ですか。",
+      "answer": "$\\varepsilon=1/z>1$。逆需要の対数を取ると、$\\log p$ に対する $\\log x$ の傾きは $-1/z$ です。",
+      "basisSection": "demand"
+    },
+    {
+      "id": "CARD-04-15",
+      "question": "中間財レンタル供給の限界費用は何ですか。",
+      "answer": "物的資本の減耗がなく、製造係数が $\\nu$、利子率が $r>0$ なら $r\\nu$ です。取得済みの特許費用は固定費です。",
+      "basisSection": "markup"
+    },
+    {
+      "id": "CARD-04-16",
+      "question": "品目別独占企業の最適な中間財利用量は何ですか。",
+      "answer": "$\\bar x=(s^2H_Y^\\alpha L^\\beta/(r\\nu))^{1/z}$。利潤の一階条件と厳密な凹性から得られる唯一の正の最大点です。",
+      "basisSection": "markup"
+    },
+    {
+      "id": "CARD-04-17",
+      "question": "独占企業の価格とマークアップは何ですか。",
+      "answer": "$\\bar p=r\\nu/s$、価格と限界費用の比は $1/s>1$ です。",
+      "basisSection": "markup"
+    },
+    {
+      "id": "CARD-04-18",
+      "question": "一品目の独占利潤は何ですか。",
+      "answer": "$\\pi=(\\bar p-r\\nu)\\bar x=z\\bar p\\bar x$。最適価格の関係 $r\\nu=s\\bar p$ を用います。",
+      "basisSection": "markup"
+    },
+    {
+      "id": "CARD-04-19",
+      "question": "対称均衡における集計生産関数は何ですか。",
+      "answer": "$Y=\\nu^{-s}H_Y^\\alpha L^\\beta A^zK^s$。$K=\\nu A\\bar x$ を最終財生産関数に代入します。",
+      "basisSection": "aggregation"
+    },
+    {
+      "id": "CARD-04-20",
+      "question": "資本の限界生産物と市場利子率は一致しますか。",
+      "answer": "本モデルでは $F_K=sY/K$ に対して $r=s^2Y/K$ です。独占価格に由来する差があります。",
+      "basisSection": "aggregation"
+    },
+    {
+      "id": "CARD-04-21",
+      "question": "人的資本・通常労働への支払いは何ですか。",
+      "answer": "最終財部門では $w_HH_Y=\\alpha Y$、$w_LL=\\beta Y$ です。残りの $sY$ は中間財へのレンタル支払いです。",
+      "basisSection": "aggregation"
+    },
+    {
+      "id": "CARD-04-22",
+      "question": "特許の価値を決める資産価格方程式は何ですか。",
+      "answer": "失効・陳腐化・リスクを無視し、割引利潤が積分可能なら $rV=\\pi+\\dot V$。保有収益には利潤だけでなく資産価格の変化も含まれます。",
+      "basisSection": "patent-value"
+    },
+    {
+      "id": "CARD-04-23",
+      "question": "特許価値を $V=\\pi/r$ と書けるのはどのような場合ですか。",
+      "answer": "利子率 $r>0$ と一品目当たり利潤 $\\pi$ が将来にわたり一定のときです。非定常経路では一般に $\\dot V$ を無視できません。",
+      "basisSection": "patent-value"
+    },
+    {
+      "id": "CARD-04-24",
+      "question": "両部門が活動する内点で研究人的資本の自由移動条件は何ですか。",
+      "answer": "$w_H=\\delta AV=\\alpha Y/H_Y$ です。人的資本1単位の研究収入と最終財部門の賃金が一致します。",
+      "basisSection": "patent-value"
+    },
+    {
+      "id": "CARD-04-25",
+      "question": "Romerモデルの内点BGPで共通の率 $g$ で成長する変数は何ですか。",
+      "answer": "$A,K,Y,C$ です。$H_A,H_Y,L,r,\\bar x,V$ が一定の経路を構成しています。",
+      "basisSection": "balanced-growth"
+    },
+    {
+      "id": "CARD-04-26",
+      "question": "知識成長率 $g=\\delta H_A$ だけで研究配分を内生的に決められますか。",
+      "answer": "決められません。$H_A$ は配分の結果です。研究賃金の条件と家計のEuler式を追加します。",
+      "basisSection": "balanced-growth"
+    },
+    {
+      "id": "CARD-04-27",
+      "question": "$\\Lambda=\\alpha/(zs)$ と置くと、市場の内点研究配分条件はどうなりますか。",
+      "answer": "$H_Y=\\Lambda r/\\delta$、したがって $g=\\delta H-\\Lambda r$ です。",
+      "basisSection": "balanced-growth"
+    },
+    {
+      "id": "CARD-04-28",
+      "question": "家計のCRRA効用から得るBGP上の利子率と成長率の関係は何ですか。",
+      "answer": "$r=\\rho+\\theta g$。人口一定・代表家計・完全な資産市場・内点消費の仮定の下で成り立ちます。",
+      "basisSection": "balanced-growth"
+    },
+    {
+      "id": "CARD-04-29",
+      "question": "市場の内点BGP候補の成長率は何ですか。",
+      "answer": "$g=(\\delta H-\\Lambda\\rho)/(1+\\Lambda\\theta)$。研究配分条件とEuler式の連立解です。",
+      "basisSection": "balanced-growth"
+    },
+    {
+      "id": "CARD-04-30",
+      "question": "正の研究配分を持つ内点候補の条件は何ですか。",
+      "answer": "$\\delta H>\\Lambda\\rho$ です。満たさなければ内点式は非正となり、研究ゼロの境界候補を賃金不等式で検証します。",
+      "basisSection": "balanced-growth"
+    },
+    {
+      "id": "CARD-04-31",
+      "question": "BGP候補の消費比率は何ですか。",
+      "answer": "$C/Y=1-s^2g/r$。資本蓄積式と $rK=s^2Y$ から導きます。",
+      "basisSection": "balanced-growth"
+    },
+    {
+      "id": "CARD-04-32",
+      "question": "正の成長率を持つBGPで家計の横断性条件が成立する十分な割引条件は何ですか。",
+      "answer": "$\\rho>(1-\\theta)g$。資産 $W=K+AV$ と消費が率 $g$ で成長すると、割引済みの限界効用と資産の積がゼロに収束します。",
+      "basisSection": "balanced-growth"
+    },
+    {
+      "id": "CARD-04-33",
+      "question": "内点BGPの構成は任意の初期値からの収束を証明していますか。",
+      "answer": "証明していません。初期の $K/A$ がBGPと一致する経路の構成であり、移行経路の大域的一意性も別問題です。",
+      "basisSection": "balanced-growth"
+    },
+    {
+      "id": "CARD-04-34",
+      "question": "$\\delta H=0.1,\\Lambda=1.25,\\rho=0.02,\\theta=2$ の市場BGP候補の成長率は何ですか。",
+      "answer": "$(0.1-1.25(0.02))/(1+1.25(2))=0.02142857\\ldots$、年率約2.14%です。合成パラメータによる例であって予測値ではありません。",
+      "basisSection": "numerical-example"
+    },
+    {
+      "id": "CARD-04-35",
+      "question": "$\\Theta=\\alpha/z$ とすると、社会計画者の内点BGP必要条件が与える成長率は何ですか。",
+      "answer": "$g_P=(\\delta H-\\Theta\\rho)/(1-\\Theta+\\Theta\\theta)$。実物資源制約の下での一階必要条件です。",
+      "basisSection": "planner"
+    },
+    {
+      "id": "CARD-04-36",
+      "question": "市場と計画者の内点BGP候補を比較するとどうなりますか。",
+      "answer": "市場の内点条件を満たし、両方が実行可能な内点候補なら $\\Lambda=\\Theta/s>\\Theta$ から $g_P>g>0$ です。大域的最適性の証明とは区別します。",
+      "basisSection": "planner"
+    },
+    {
+      "id": "CARD-04-37",
+      "question": "Romerモデルにおける水準の規模効果とは何ですか。",
+      "answer": "他のパラメータを固定した内点BGPでは人的資本 $H$ の恒久的増加が成長率を上げます。通常労働 $L$ のみの増加では成長率は上がりません。",
+      "basisSection": "scale-effects"
+    },
+    {
+      "id": "CARD-04-38",
+      "question": "$\\dot A=\\delta H_A A^\\phi$、一定 $H_A>0$、$0<\\phi<1$ に変更したときの長期知識成長率は何ですか。",
+      "answer": "$g_A(t)=\\delta H_A/[A_0^{1-\\phi}+(1-\\phi)\\delta H_A t]$ はゼロに収束します。知識の非競合性を保っても長期の規模効果は消えます。",
+      "basisSection": "scale-effects"
+    },
+    {
+      "id": "CARD-04-39",
+      "question": "規模効果についての統計的非有意は、厳密なゼロを証明しますか。",
+      "answer": "証明しません。推定の不確実性や識別の問題があり、有意な推定値も理論の定常的規模効果をそのまま識別したとは限りません。",
+      "basisSection": "evidence"
+    },
+    {
+      "id": "CARD-04-40",
+      "question": "$\\dot A=D(Q)H_AA$、$D'(Q)>0$ なら、計算資源増加の条件付き効果は何ですか。",
+      "answer": "研究配分を固定すれば $\\partial g_A/\\partial Q=D'(Q)H_A>0$。配分の変更や設備の蓄積費用を含む均衡効果は別途求めます。",
+      "basisSection": "ai-research"
+    },
+    {
+      "id": "CARD-04-41",
+      "question": "品質が革新ごとに $\\gamma>1$ 倍となるPoissonモデルで、期待対数成長率は何ですか。",
+      "answer": "一定の革新到着強度 $\\lambda$ の下で $\\lambda\\log\\gamma$ です。水準の期待成長率 $\\lambda(\\gamma-1)$ とは異なります。",
+      "basisSection": "quality-ladder"
+    }
+  ]
+}
