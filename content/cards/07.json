@@ -1,0 +1,265 @@
+{
+  "lessonId": "LEC-07",
+  "status": "complete",
+  "revision": 1,
+  "sourceIds": [
+    "JONES-1995",
+    "BLOOM-2020",
+    "ALSTON-PARDEY-2026",
+    "PROD-SOCSCI-RCT-2026"
+  ],
+  "items": [
+    {
+      "id": "CARD-07-01",
+      "question": "固定期間の発見確率モデルの基本仮定は何ですか。",
+      "answer": "有効候補の到着数が平均 $x=\\eta R/D(A)$ のPoisson分布に従うと仮定します。",
+      "basisSection": "search-probability"
+    },
+    {
+      "id": "CARD-07-02",
+      "question": "少なくとも一度の発見確率は何ですか。",
+      "answer": "$P=1-e^{-x}$ です。0回の余事象を使います。",
+      "basisSection": "search-probability"
+    },
+    {
+      "id": "CARD-07-03",
+      "question": "投入 $R$ と投入率の違いは何ですか。",
+      "answer": "このモデルの投入は固定期間内の総量です。投入率は単位時間当たりの量です。",
+      "basisSection": "search-probability"
+    },
+    {
+      "id": "CARD-07-04",
+      "question": "難易度指数 $D(A)=A$ は必然ですか。",
+      "answer": "いいえ。知識指数と難易度が比例するという追加仮定です。",
+      "basisSection": "search-probability"
+    },
+    {
+      "id": "CARD-07-05",
+      "question": "投入に関する発見確率の1階偏微分は何ですか。",
+      "answer": "$\\partial P/\\partial R=(\\eta/D)e^{-x}>0$ です。",
+      "basisSection": "comparative-statics"
+    },
+    {
+      "id": "CARD-07-06",
+      "question": "投入に関する発見確率の2階偏微分は何ですか。",
+      "answer": "$\\partial^2P/\\partial R^2=-(\\eta/D)^2e^{-x}<0$ です。",
+      "basisSection": "comparative-statics"
+    },
+    {
+      "id": "CARD-07-07",
+      "question": "知識増加による直接の難化効果が負になる条件は何ですか。",
+      "answer": "$R>0$、$D'(A)>0$ かつ効率を固定することです。",
+      "basisSection": "comparative-statics"
+    },
+    {
+      "id": "CARD-07-08",
+      "question": "投入ゼロのとき知識指数と効率の偏微分はどうなりますか。",
+      "answer": "両方とも0です。",
+      "basisSection": "comparative-statics"
+    },
+    {
+      "id": "CARD-07-09",
+      "question": "目標確率 $p^*$ に必要な最小投入は何ですか。",
+      "answer": "$R^*=-(D/\\eta)\\log(1-p^*)$ です。$0\\leq p^*<1$ とします。",
+      "basisSection": "comparative-statics"
+    },
+    {
+      "id": "CARD-07-10",
+      "question": "有限投入で成功確率1を実現できますか。",
+      "answer": "できません。目標確率が1に近づくと必要投入は発散します。",
+      "basisSection": "comparative-statics"
+    },
+    {
+      "id": "CARD-07-11",
+      "question": "期間内の期待知識増分 $F$ は何ですか。",
+      "answer": "$F=\\beta A(1-e^{-x})$ です。1回以上成功した場合に一定の改善幅を得るモデルです。",
+      "basisSection": "idea-production"
+    },
+    {
+      "id": "CARD-07-12",
+      "question": "期間内の期待知識増分を年平均流量にする方法は何ですか。",
+      "answer": "期間長 $\\tau$ 年で割り、$F/\\tau$ とします。",
+      "basisSection": "idea-production"
+    },
+    {
+      "id": "CARD-07-13",
+      "question": "発見確率の線形近似の誤差上限は何ですか。",
+      "answer": "$0\\leq x-(1-e^{-x})\\leq x^2/2$ です。",
+      "basisSection": "idea-production"
+    },
+    {
+      "id": "CARD-07-14",
+      "question": "線形近似が適切かどうかを決める指標は何ですか。",
+      "answer": "$x=\\eta R/D$ の大きさです。知識蓄積の初期か後期かではありません。",
+      "basisSection": "idea-production"
+    },
+    {
+      "id": "CARD-07-15",
+      "question": "微小時間の総投入はどう表せますか。",
+      "answer": "$R=r\\Delta t$ です。$r$ は投入率です。",
+      "basisSection": "continuous-time"
+    },
+    {
+      "id": "CARD-07-16",
+      "question": "条件付き期待ドリフトは何ですか。",
+      "answer": "$\\beta\\eta r A/D(A)$ です。",
+      "basisSection": "continuous-time"
+    },
+    {
+      "id": "CARD-07-17",
+      "question": "条件付き期待ドリフトから確率過程の平均ODEを直ちに得られますか。",
+      "answer": "一般に得られません。非線形関数と期待値の交換には追加条件が必要です。",
+      "basisSection": "continuous-time"
+    },
+    {
+      "id": "CARD-07-18",
+      "question": "難易度 $D=A^\\nu$ かつ効率一定の場合の半内生指数は何ですか。",
+      "answer": "この簡約ドリフトでは $\\phi=1-\\nu$ です。",
+      "basisSection": "continuous-time"
+    },
+    {
+      "id": "CARD-07-19",
+      "question": "投入弾力性は何ですか。",
+      "answer": "$\\varepsilon_R=x/(e^x-1)$ です。$R>0$ とします。",
+      "basisSection": "elasticity"
+    },
+    {
+      "id": "CARD-07-20",
+      "question": "投入弾力性は $x$ の増加に対してどう変わりますか。",
+      "answer": "単調減少し、$x\\to0$ で1、$x\\to\\infty$ で0へ近づきます。",
+      "basisSection": "elasticity"
+    },
+    {
+      "id": "CARD-07-21",
+      "question": "効率一定かつ $D=A^\\nu$ の有限期間知識弾力性は何ですか。",
+      "answer": "$\\varepsilon_A=1-\\nu\\varepsilon_R$ です。",
+      "basisSection": "elasticity"
+    },
+    {
+      "id": "CARD-07-22",
+      "question": "波及効果が $\\eta(A)=\\eta_0A^\\kappa$ のときの半内生指数は何ですか。",
+      "answer": "条件付きドリフトでは $\\phi=1+\\kappa-\\nu$ です。",
+      "basisSection": "elasticity"
+    },
+    {
+      "id": "CARD-07-23",
+      "question": "波及と難化が相殺する条件は何ですか。",
+      "answer": "$\\kappa=\\nu$ です。このモデルの知識弾力性は1です。",
+      "basisSection": "elasticity"
+    },
+    {
+      "id": "CARD-07-24",
+      "question": "難易度が増加しても比例成長を加速させ得る条件は何ですか。",
+      "answer": "$\\kappa>\\nu$ です。波及が難化を上回ります。",
+      "basisSection": "elasticity"
+    },
+    {
+      "id": "CARD-07-25",
+      "question": "各変数が $b$ 通りの値を取る $d$ 次元探索空間の候補数は何ですか。",
+      "answer": "$M=b^d$ です。",
+      "basisSection": "search-space"
+    },
+    {
+      "id": "CARD-07-26",
+      "question": "成功候補が $s$ 個ある一様独立復元抽出の1試行成功確率は何ですか。",
+      "answer": "$p=s/M$ です。",
+      "basisSection": "search-space"
+    },
+    {
+      "id": "CARD-07-27",
+      "question": "独立な復元抽出 $n$ 回の少なくとも1回成功する確率は何ですか。",
+      "answer": "$1-(1-p)^n$ です。",
+      "basisSection": "search-space"
+    },
+    {
+      "id": "CARD-07-28",
+      "question": "探索次元の増大だけで研究難化が証明できますか。",
+      "answer": "できません。成功候補の割合、探索方策、発見の改善幅なども必要です。",
+      "basisSection": "search-space"
+    },
+    {
+      "id": "CARD-07-29",
+      "question": "探索次元が一定でも研究難化は起こり得ますか。",
+      "answer": "起こり得ます。例えば成功候補数が減ると一様探索の成功確率は低下します。",
+      "basisSection": "search-space"
+    },
+    {
+      "id": "CARD-07-30",
+      "question": "独立な一様復元抽出を $n$ 回行った異なる候補数の期待値は何ですか。",
+      "answer": "$E[U_n]=M[1-(1-1/M)^n]$ です。",
+      "basisSection": "duplication"
+    },
+    {
+      "id": "CARD-07-31",
+      "question": "異なる候補数の期待値の導出に各候補の指示変数の独立性は必要ですか。",
+      "answer": "不要です。期待値の線形性を使います。",
+      "basisSection": "duplication"
+    },
+    {
+      "id": "CARD-07-32",
+      "question": "次の1回で未探索候補を選ぶ無条件確率は何ですか。",
+      "answer": "$(1-1/M)^n$ です。",
+      "basisSection": "duplication"
+    },
+    {
+      "id": "CARD-07-33",
+      "question": "重複試行数の期待値は何ですか。",
+      "answer": "$n-E[U_n]$ です。",
+      "basisSection": "duplication"
+    },
+    {
+      "id": "CARD-07-34",
+      "question": "成功候補が $s$ 個の場合、異なる成功候補数の期待値は何ですか。",
+      "answer": "$s[1-(1-1/M)^n]$ です。",
+      "basisSection": "duplication"
+    },
+    {
+      "id": "CARD-07-35",
+      "question": "完全に重複を回避した場合、異なる候補数は何ですか。",
+      "answer": "$\\min(n,M)$ です。",
+      "basisSection": "duplication"
+    },
+    {
+      "id": "CARD-07-36",
+      "question": "研究の重複はすべて社会的に無駄ですか。",
+      "answer": "いいえ。再現性の確認や独立検証には価値があり、協調にも費用がかかります。",
+      "basisSection": "duplication"
+    },
+    {
+      "id": "CARD-07-37",
+      "question": "比例成長率を有効研究者数で割る研究生産性指標は何ですか。",
+      "answer": "$g_A/S=(\\dot A/A)/S$ です。",
+      "basisSection": "measurement"
+    },
+    {
+      "id": "CARD-07-38",
+      "question": "水準増分の研究生産性指標と比例成長率の指標は同じですか。",
+      "answer": "異なります。$\\dot A/S$ と $g_A/S$ は分子が異なります。",
+      "basisSection": "measurement"
+    },
+    {
+      "id": "CARD-07-39",
+      "question": "半内生的モデルで $g_A/S$ が低下する理由は知識難化だけですか。",
+      "answer": "いいえ。$\\lambda<1$ による投入の逓減や効率の時間変化でも起こり得ます。",
+      "basisSection": "measurement"
+    },
+    {
+      "id": "CARD-07-40",
+      "question": "短期間に論文成果の増加を検出できないことは長期効果ゼロを意味しますか。",
+      "answer": "意味しません。発見から論文公開までの時間差、測定精度、検出力などを区別します。",
+      "basisSection": "measurement"
+    },
+    {
+      "id": "CARD-07-41",
+      "question": "難易度固定のもとで投入と効率の同率の増加は何をもたらしますか。",
+      "answer": "$x$ の同じ比率の増加と同じ成功確率変化をもたらします。",
+      "basisSection": "ai-research"
+    },
+    {
+      "id": "CARD-07-42",
+      "question": "投入増と効率向上の費用対効果を確率モデルだけで比較できますか。",
+      "answer": "できません。費用、持続性、補完資源、成果価値などを追加する必要があります。",
+      "basisSection": "ai-research"
+    }
+  ]
+}
