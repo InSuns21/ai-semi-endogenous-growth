@@ -16,3 +16,8 @@
 claim PR / 実装PR / head / CI / 検証 / 未済 / 障害 / 次候補: 2026-12-16 新repoのPR #1マージ・main CI成功・REV done確認。Pages未有効。dist限定の安全な公開workflowを準備し、設定有効化と実URL検証までは進行中を維持する。
 
 公開予定: https://insuns21.github.io/ai-semi-endogenous-growth/ 。旧リポジトリからの公開・リンクによる旧履歴の露出拡大は行わない。旧資料への導線は新リポジトリ内の検査済み保存資料に限定する。未完成教材はその旨を明示する。
+
+### 実装・公開待ち
+- claim PR #2 はCI成功後にマージ。infra/pagesで実装。新repo限定のREV証拠・全履歴・内容・distの検査、最小権限のbuild/deploy分離、main限定のアップロード、最新main照合、実公開ファイルのSHA-256照合と禁止パスのHTTP確認を定義する。PRではビルド・検査だけを行う。
+- 旧版への導線は新repo内の旧シラバス・監査済み旧PDFに限定し、PDF自体はdistへ入れない。開発版であることを明示する。
+- Pages設定未有効（has_pages=false）。初回は Settings → Pages → Source: GitHub Actions、有効化後 Verified Pages の main 手動実行。main pushでも有効フラグが確認できれば公開。設定有効化・実URL検証・公開成果物照合が未完なのでdoneにしない。

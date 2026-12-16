@@ -1,0 +1,129 @@
+name: Verified Pages
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+  pull_request:
+    paths:
+      - '.github/workflows/pages.yml'
+      - 'scripts/check-pages-gate.mjs'
+      - 'scripts/verify-published-pages.py'
+      - 'tests/pages-gate.test.mjs'
+      - 'src/render/page.mjs'
+      - 'plan/evidence/migration-security.md'
+      - 'plan_done/REV-HYGIENE-01.md'
+permissions:
+  contents: read
+concurrency:
+  group: verified-pages-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  build:
+    if: github.event_name != 'workflow_dispatch' || github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      pages: read
+    outputs:
+      manifest: ${{ steps.manifest.outputs.manifest }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Require independent history and migration evidence
+        run: node scripts/check-pages-gate.mjs
+      - name: PDF parser tools
+        run: |
+          if ! command -v pdftotext >/dev/null || ! command -v pdfdetach >/dev/null || ! command -v pdfimages >/dev/null || ! command -v pdfinfo >/dev/null; then
+            if [ -f /etc/apt/sources.list.d/ubuntu.sources ]; then
+              sudo apt-get -o Dir::Etc::sourcelist=sources.list.d/ubuntu.sources -o Dir::Etc::sourceparts=- update
+              sudo apt-get -o Dir::Etc::sourcelist=sources.list.d/ubuntu.sources -o Dir::Etc::sourceparts=- install -y poppler-utils
+            else
+              sudo apt-get update
+              sudo apt-get install -y poppler-utils
+            fi
+          fi
+      - run: npm ci --ignore-scripts
+      - run: npm audit --audit-level=low
+      - run: node scripts/validate.mjs
+      - run: npm test
+      - name: Verify post-deploy checker syntax
+        run: python3 -c "import ast; ast.parse(open('scripts/verify-published-pages.py', encoding='utf-8').read())"
+      - run: npm run build
+      - run: node scripts/validate.mjs --dist
+      - run: node scripts/audit-release-content.mjs
+      - name: Final gate on latest checkout and exact output
+        run: |
+          node scripts/check-pages-gate.mjs
+          node scripts/check-release-hygiene.mjs dist
+      - name: Generate public-file digests for verification
+        id: manifest
+        run: |
+          node --input-type=module <<'JS'
+          import { readdirSync, readFileSync, appendFileSync } from 'node:fs';
+          import { createHash } from 'node:crypto';
+          import { join } from 'node:path';
+          const manifest={};
+          function walk(dir,prefix=''){
+            for(const e of readdirSync(dir,{withFileTypes:true})){
+              const p=prefix+e.name;
+              if(e.isDirectory())walk(join(dir,e.name),p+'/');
+              else if(e.isFile())manifest[p]=createHash('sha256').update(readFileSync(join(dir,e.name))).digest('hex');
+              else throw Error('Unexpected asset');
+            }
+          }
+          walk('dist');
+          if(!manifest['index.html'])throw Error('Missing index');
+          appendFileSync(process.env.GITHUB_OUTPUT,'manifest='+JSON.stringify(manifest)+'\n');
+          JS
+      - name: Configure already enabled Pages
+        if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || github.event.repository.has_pages == true)
+        uses: actions/configure-pages@v5
+      - name: Reject stale deployment and repeat gate
+        if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || github.event.repository.has_pages == true)
+        run: |
+          test "$(git rev-parse HEAD)" = "$(git ls-remote origin refs/heads/main | cut -f1)"
+          node scripts/check-pages-gate.mjs
+          node scripts/validate.mjs --dist
+          node scripts/check-release-hygiene.mjs dist
+      - name: Upload only inspected dist
+        if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || github.event.repository.has_pages == true)
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: dist
+  deploy:
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || github.event.repository.has_pages == true)
+    needs: build
+    runs-on: ubuntu-24.04
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    outputs:
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy verified artifact
+        id: deployment
+        uses: actions/deploy-pages@v4
+  verify:
+    needs: [build, deploy]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify live assets and forbidden-path responses
+        env:
+          EXPECTED_MANIFEST: ${{ needs.build.outputs.manifest }}
+          DEPLOYED_URL: ${{ needs.deploy.outputs.url }}
+        run: python3 scripts/verify-published-pages.py

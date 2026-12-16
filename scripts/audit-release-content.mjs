@@ -99,7 +99,7 @@ async function inspect(base,p,scope){
       return;
     }
     if(/\.(?:png|jpe?g|webp)$/i.test(p)){scope.otherBinary++;return;}
-    if(/\.(?:md|json|html|css|js|mjs|txt|csv|svg|xml|ya?ml)$/i.test(p)||/(?:^|\/)(?:\.gitignore|\.nojekyll|LICENSE|README)$/.test(p)){
+    if(/\.(?:md|json|html|css|js|mjs|py|txt|csv|svg|xml|ya?ml)$/i.test(p)||/(?:^|\/)(?:\.gitignore|\.nojekyll|LICENSE|README)$/.test(p)){
       scope.text++;
       if(bytes.includes(0))scope.unknownFormat++;
       return;

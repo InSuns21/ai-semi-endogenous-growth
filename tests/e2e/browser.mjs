@@ -52,6 +52,7 @@ try {
     const page=await browser.newPage({viewport});
     const errors=[];page.on('pageerror',()=>errors.push('page error'));
     await page.goto(base+'/site/');assert.equal(await page.locator('main h1').count(),1);
+    assert.equal(await page.getByRole('link',{name:'旧講義PDF（保存版）'}).getAttribute('href'),'https://github.com/InSuns21/ai-semi-endogenous-growth/blob/main/lectures_all12.pdf');
     assert.equal(await page.locator('html').getAttribute('lang'),'ja');
     // Validate actual approved lessons, not only the synthetic fixture.
     const actualIndex=JSON.parse(await readFile(join(root,'dist/index.json'),'utf8'));
