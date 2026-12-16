@@ -1,0 +1,85 @@
+{
+  "lessonId": "LEC-07",
+  "status": "complete",
+  "revision": 1,
+  "sourceIds": [
+    "JONES-1995",
+    "BLOOM-2020",
+    "ALSTON-PARDEY-2026",
+    "PROD-SOCSCI-RCT-2026"
+  ],
+  "items": [
+    {
+      "id": "EX-07-01",
+      "questionSection": "q1",
+      "answerSection": "a1",
+      "basisSection": "comparative-statics",
+      "legacyRefs": [
+        "第5回 演習1"
+      ],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-07-02",
+      "questionSection": "q2",
+      "answerSection": "a2",
+      "basisSection": "comparative-statics",
+      "legacyRefs": [
+        "第5回 演習2"
+      ],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-07-03",
+      "questionSection": "q3",
+      "answerSection": "a3",
+      "basisSection": "idea-production",
+      "legacyRefs": [
+        "第5回 演習3"
+      ],
+      "kind": "proof"
+    },
+    {
+      "id": "EX-07-04",
+      "questionSection": "q4",
+      "answerSection": "a4",
+      "basisSection": "ai-research",
+      "legacyRefs": [
+        "第5回 演習4"
+      ],
+      "kind": "empirical-policy"
+    },
+    {
+      "id": "EX-07-05",
+      "questionSection": "q5",
+      "answerSection": "a5",
+      "basisSection": "elasticity",
+      "legacyRefs": [],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-07-06",
+      "questionSection": "q6",
+      "answerSection": "a6",
+      "basisSection": "search-space",
+      "legacyRefs": [],
+      "kind": "counterexample"
+    },
+    {
+      "id": "EX-07-07",
+      "questionSection": "q7",
+      "answerSection": "a7",
+      "basisSection": "duplication",
+      "legacyRefs": [],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-07-08",
+      "questionSection": "q8",
+      "answerSection": "a8",
+      "basisSection": "measurement",
+      "legacyRefs": [],
+      "kind": "empirical-policy"
+    }
+  ]
+}
