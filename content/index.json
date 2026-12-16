@@ -28,7 +28,9 @@
     "content/lessons/05/meta.json": "39ed57424f116efa128ecb5cb11a7b85919c23ae16b053859c9948d14626f5e9",
     "content/exercises/05.md": "f3b51799b9e6b4b3e9d20d92f6f65d4cf68ef56bc820ce1bda0382a5ac53c586",
     "content/exercises/05.json": "147780b16d1226419791ccf5ede3f07668d4c875b1bde468cc9d0180c5fd4d6c",
-    "content/cards/05.json": "9f64d4de658e4317f90696e442c9b9fd84e94c88e607180720a44fbd34d3729f"
+    "content/cards/05.json": "9f64d4de658e4317f90696e442c9b9fd84e94c88e607180720a44fbd34d3729f",
+    "content/lessons/06/index.md": "0316cbf3cee816c02f3763acbdbe07443413db730d7ccd2ff322c4775e7804f8",
+    "content/lessons/06/meta.json": "05ae9e0d27e697d4bec19ba175b66d0ca80a412723851f1226bc9755ade9a18b"
   },
   "sourceIds": [
     "SMITH-1776",
@@ -47,6 +49,7 @@
     "JONES-2022-REVIEW",
     "JONES-2022-POP",
     "FR-TK-2026",
-    "FR-JT-2026"
+    "FR-JT-2026",
+    "AGHION-HOWITT-1992"
   ]
 }
