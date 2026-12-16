@@ -1,0 +1,51 @@
+{
+  "id": "LEC-06",
+  "title": "シュンペーター型成長理論",
+  "summary": "確率的な品質階梯から成長率と分散を導き、創造的破壊による独占利潤の消滅、研究参入、厚生、AI研究と半内生的成長への接続を学びます。",
+  "prerequisites": [
+    "LEC-01",
+    "LEC-04",
+    "LEC-05"
+  ],
+  "objectives": [
+    "品質階梯の確率過程を定義する",
+    "期待対数成長率・平均水準成長率・分散を導く",
+    "独占権の価値と研究参入の内点・境界条件を求める",
+    "市場の研究誘因と社会的厚生を区別する",
+    "状態依存の到着強度と半内生モデル・AI研究を接続する"
+  ],
+  "legacyRefs": [
+    "第3回_講義資料_演習解答付.md"
+  ],
+  "sourceIds": [
+    "AGHION-HOWITT-1992",
+    "ROMER-1990",
+    "JONES-1995",
+    "FR-TK-2026",
+    "PROD-OECD-OUTLOOK-2026"
+  ],
+  "status": "complete",
+  "revision": 1,
+  "terms": [
+    {
+      "term": "品質階梯",
+      "definition": "同じ品目の品質が革新のたびに段階的に上昇する構造。",
+      "sectionId": "quality-ladder"
+    },
+    {
+      "term": "創造的破壊",
+      "definition": "新技術が既存技術を置き換え、旧技術の収益機会が失われる過程。",
+      "sectionId": "quality-ladder"
+    },
+    {
+      "term": "到着強度",
+      "definition": "連続時間での革新の発生頻度を表す単位時間当たりの率。",
+      "sectionId": "poisson"
+    },
+    {
+      "term": "事業奪取",
+      "definition": "新規企業の利潤獲得の一部が既存企業からの収益移転となる効果。",
+      "sectionId": "welfare"
+    }
+  ]
+}
