@@ -1,0 +1,168 @@
+{
+  "lessonId": "LEC-02",
+  "status": "complete",
+  "revision": 2,
+  "sourceIds": [
+    "SOLOW-1956",
+    "SOLOW-1957",
+    "PROD-OECD-OUTLOOK-2026"
+  ],
+  "items": [
+    {
+      "id": "CARD-02-01",
+      "question": "有効労働 $E$ はどのように定義するか。",
+      "answer": "$E=A_LL$。$A_L$ は労働増大的技術、$L$ は労働者数。有効労働当たり資本は $k=K/E$。",
+      "basisSection": "production"
+    },
+    {
+      "id": "CARD-02-02",
+      "question": "生産関数が規模に関して収穫一定なら、有効労働当たり産出はどう表せるか。",
+      "answer": "$Y=F(K,E)=EF(K/E,1)$ より $y=Y/E=f(k)$。一次同次性を使う。",
+      "basisSection": "production"
+    },
+    {
+      "id": "CARD-02-03",
+      "question": "有効労働当たり資本の蓄積式を示せ。",
+      "answer": "$\\dot k=sf(k)-(n+g+\\delta)k$。$k=K/(A_LL)$ の時間微分から得る。",
+      "basisSection": "capital-dynamics"
+    },
+    {
+      "id": "CARD-02-04",
+      "question": "資本蓄積式の $(n+g)k$ は何を表すか。",
+      "answer": "人口と技術の変化による有効労働の希薄化項。$n+g>0$ なら資本の希薄化、$n+g<0$ なら逆方向に働く。物理的な減耗 $\\delta k$ とは異なる。",
+      "basisSection": "capital-dynamics"
+    },
+    {
+      "id": "CARD-02-05",
+      "question": "正の定常資本 $k^*$ が満たす条件は何か。",
+      "answer": "$sf(k^*)=\\lambda k^*$、$\\lambda=n+g+\\delta$。有効労働当たり資本が一定になる条件であり、総資本が一定とは限らない。",
+      "basisSection": "steady-state"
+    },
+    {
+      "id": "CARD-02-06",
+      "question": "正の定常状態の存在・一意性の証明で用いる $f(k)/k$ の性質は何か。",
+      "answer": "$f(0)=0$、厳密な凹性、イナダ条件の下で連続・狭義単調減少、両端の極限は無限大とゼロ。$\\lambda/s>0$ と一度だけ交わる。",
+      "basisSection": "existence-uniqueness"
+    },
+    {
+      "id": "CARD-02-07",
+      "question": "標準ソローモデルで正の初期資本が定常値に収束する理由は何か。",
+      "answer": "$0<k<k^*$ では $\\dot k>0$、$k>k^*$ では $\\dot k<0$。正の領域の解の一意性から定常値を越えず、単調有界な解の極限は唯一の正の定常値になる。",
+      "basisSection": "stability"
+    },
+    {
+      "id": "CARD-02-08",
+      "question": "$f(k)=k^\\alpha$ の場合の正の定常資本を求めよ。",
+      "answer": "$k^*=(s/\\lambda)^{1/(1-\\alpha)}$。$0<\\alpha<1,\\ s>0,\\ \\lambda>0$ が条件。",
+      "basisSection": "exact-solution"
+    },
+    {
+      "id": "CARD-02-09",
+      "question": "コブ＝ダグラス型の非線形資本蓄積式を線形化する変数変換は何か。",
+      "answer": "正の $k$ に対して $x=k^{1-\\alpha}$ と置くと $\\dot x=(1-\\alpha)(s-\\lambda x)$ になる。",
+      "basisSection": "exact-solution"
+    },
+    {
+      "id": "CARD-02-10",
+      "question": "$\\alpha=0.3,\\ \\lambda=0.08$/年 のとき、変換変数 $x=k^{1-\\alpha}$ の定常値との距離の半減期は何年か。",
+      "answer": "$\\beta=(1-\\alpha)\\lambda=0.056$/年。$\\log 2/\\beta\\approx12.38$ 年。$k$ の距離の半減期としては定常状態近傍の近似。",
+      "basisSection": "transition-example"
+    },
+    {
+      "id": "CARD-02-11",
+      "question": "$s>0,\\ \\lambda=0$ のコブ＝ダグラス型で正の有限定常状態は存在するか。",
+      "answer": "存在しない。正の初期値なら $x(t)=x_0+(1-\\alpha)st$ と増え続ける。",
+      "basisSection": "boundaries"
+    },
+    {
+      "id": "CARD-02-12",
+      "question": "AK型 $f(k)=Bk$ で有効労働当たり資本が持続的に成長する条件は何か。",
+      "answer": "$\\dot k=(sB-\\lambda)k$。正の初期値では $sB>\\lambda$ なら指数成長し、限界生産力逓減を仮定した標準モデルと異なる。",
+      "basisSection": "boundaries"
+    },
+    {
+      "id": "CARD-02-13",
+      "question": "標準ソローモデルの均斉成長経路で、労働者一人当たり産出の成長率は何か。",
+      "answer": "$g$。$k$ と $y$ は一定で $Y/L=A_Lf(k^*)$ だから。総産出の成長率は $n+g$。",
+      "basisSection": "balanced-growth"
+    },
+    {
+      "id": "CARD-02-14",
+      "question": "技術進歩率 $g$ を固定して貯蓄率 $s$ を恒久的に上げると、長期の一人当たり産出成長率はどうなるか。",
+      "answer": "不変。定常資本・産出水準が上がり、移行期間の成長率は変わるが、均斉成長経路の一人当たり成長率は $g$ のまま。",
+      "basisSection": "comparative-statics"
+    },
+    {
+      "id": "CARD-02-15",
+      "question": "コブ＝ダグラス型で定常資本の貯蓄率に対する弾力性は何か。",
+      "answer": "$1/(1-\\alpha)$。$\\log k^*=(\\log s-\\log\\lambda)/(1-\\alpha)$ を $\\log s$ で微分する（他の条件は固定）。",
+      "basisSection": "comparative-statics"
+    },
+    {
+      "id": "CARD-02-16",
+      "question": "黄金律資本の条件は何か。",
+      "answer": "$f'(k_{\\rm GR})=\\lambda$。厳密な凹性とイナダ条件等の下で定常消費 $f(k)-\\lambda k$ を一意に最大化する。",
+      "basisSection": "golden-rule-proof"
+    },
+    {
+      "id": "CARD-02-17",
+      "question": "コブ＝ダグラス型の黄金律貯蓄率はいくらか。",
+      "answer": "$s_{\\rm GR}=\\alpha$。定常条件と黄金律条件を組み合わせる。一般の生産関数にこの等式は成立するとは限らない。",
+      "basisSection": "golden-rule-proof"
+    },
+    {
+      "id": "CARD-02-18",
+      "question": "黄金律が移行期間を含む割引厚生の最大化を保証しないのはなぜか。",
+      "answer": "定常消費だけを比較し、初期消費の犠牲や時間選好を考慮しないため。",
+      "basisSection": "golden-rule-example"
+    },
+    {
+      "id": "CARD-02-19",
+      "question": "定常状態近傍の局所収束速度 $D$ は何か。",
+      "answer": "$D=\\lambda-sf'(k^*)>0$。コブ＝ダグラス型では $D=(1-\\alpha)\\lambda$。線形近似では資本の定常値との差が指数的に減衰する。",
+      "basisSection": "convergence"
+    },
+    {
+      "id": "CARD-02-20",
+      "question": "条件付き収束とは何か。",
+      "answer": "定常状態を決める条件を揃えた場合、初期所得が低いほどその後の成長率が高いという予測。すべての国の所得が同じになるという意味ではない。",
+      "basisSection": "conditional-convergence"
+    },
+    {
+      "id": "CARD-02-21",
+      "question": "AI導入率の収束回帰係数が正ならAIの因果効果は識別できたか。",
+      "answer": "できない。初期所得や他の観測変数を調整しても、逆因果・交絡等が残り得る。別途、識別仮定や研究設計が必要。",
+      "basisSection": "ai-convergence-regression"
+    },
+    {
+      "id": "CARD-02-22",
+      "question": "労働増大的技術 $A_L$ とTFPの関係は何か。",
+      "answer": "$Y=K^\\alpha(A_LL)^{1-\\alpha}$ では $A_{\\rm TFP}=A_L^{1-\\alpha}$。一定の $\\alpha$ の下で $g_{A_{\\rm TFP}}=(1-\\alpha)g_{A_L}$。",
+      "basisSection": "growth-accounting"
+    },
+    {
+      "id": "CARD-02-23",
+      "question": "資本弾力性が0.3、労働増大的技術進歩率が年2%のとき、TFP成長率は何%か。",
+      "answer": "$(1-0.3)\\times2\\%=1.4\\%$/年。技術進歩率そのものとは異なる。",
+      "basisSection": "accounting-example"
+    },
+    {
+      "id": "CARD-02-24",
+      "question": "AI用計算設備への投資増加は、標準ソローモデルで必ず長期成長率を上げるか。",
+      "answer": "上げるとは限らない。設備蓄積による水準効果と外生的技術進歩率の上昇を区別する。研究自動化が進歩率を変える経路は別のモデルが必要。",
+      "basisSection": "ai-capital"
+    },
+    {
+      "id": "CARD-02-25",
+      "question": "通常資本と計算資本の二資本モデルに、一変数ソローモデルの安定性証明をそのまま適用できるか。",
+      "answer": "できない。連立微分方程式になり、相互作用を含めて定常状態の存在・一意性・安定性を別に検証する必要がある。",
+      "basisSection": "ai-two-capital"
+    },
+    {
+      "id": "CARD-02-26",
+      "question": "AI導入による生産性のJカーブは何を意味する仮説か。",
+      "answer": "補完的な無形資本の蓄積や調整費用で初期の測定生産性が弱く、後から改善が表れる可能性。すべての企業で同じ時期に正の効果が出る保証ではない。",
+      "basisSection": "empirical-evidence"
+    }
+  ]
+}
