@@ -1,16 +1,18 @@
 {
   "collection": "EVID-LABOR",
-  "revision": 2,
-  "checkedAt": "2026-12-17",
+  "revision": 3,
+  "checkedAt": "2026-12-18",
   "scope": "労働市場、求人、賃金、計算資本、電力設備、税・移転、国際比較の公的統計と一次研究の候補台帳。固定版の全文・原表・原データ精査は別途必要。",
   "statusDefinitions": {
-    "bibliography_or_abstract_checked": "公開書誌・概要・検索結果の確認。全文・原データ・利用条件未精査。"
+    "bibliography_or_abstract_checked": "公開書誌・概要・検索結果の確認。全文・原データ・利用条件未精査。",
+    "selected_sections_checked": "指定本文・図表を確認。全文・原データ・独立再現未監査。"
   },
   "searchLog": [
     "2026-12-14: 日本の2026年10月労働力調査、職業紹介、毎月勤労、2027年卒内定、所得再分配、決算",
     "2026-12-14: OECD 2026 unemployment, Taxing Wages, SOCX, BLS JOLTS, BEA fixed assets, 内閣府固定資本",
     "2026-12-14: Stanford Canaries 2026 revision, Humlum Vestergaard NBER 33777, ILO 2025/2026 exposure, Epoch AI compute, IEA 2025/2026, OCCTO 2026供給計画",
-    "2026-12-17: Epoch AI 10/29・11/18記事、Korinek–McKelvey WP 26-9（本文一部・表1/2）、IEA 2026-04概要、Rice 2026刊行版概要、BEA固定資産統計の区分を照合。"
+    "2026-12-17: Epoch AI 10/29・11/18記事、Korinek–McKelvey WP 26-9（本文一部・表1/2）、IEA 2026-04概要、Rice 2026刊行版概要、BEA固定資産統計の区分を照合。",
+    "2026-12-18: IEA Powering Artificial Intelligence (2026-10-14) executive summary の接続待ち、設備制約、非確約接続の条件を再確認。"
   ],
   "modelingCautions": [
     "就業者・失業者・非労働力人口は別。失業率=失業者/労働力人口。求人倍率のストックと求人・採用フローを区別。求人数減少は解雇数増加と等しくない。",
@@ -512,11 +514,11 @@
       "doi": null,
       "url": "https://www.iea.org/reports/powering-artificial-intelligence",
       "version": "2026年版",
-      "locator": "About this report",
-      "method": "世界のデータセンター容量の90%を占める34法域の政策・規制・企業戦略の調査",
-      "estimand": "系統統合・価格・供給制約の政策比較",
+      "locator": "Executive summary: policy landscape, demand visibility, non-firm grid connections",
+      "method": "世界のデータセンター容量の約90%をカバーする34以上の法域の政策・規制・企業戦略の調査、134政策・規制の整理",
+      "estimand": "接続待ち、設備供給、需要予測、非確約接続等。条件付き接続による750–900 GWの世界の追加系統接続余力は分析上の可能性。",
       "observationPeriod": "2026年公表時点、法域別基準日は未精査",
-      "limitations": "調査対象容量割合は電力消費割合ではない。政策導入の因果効果を識別しない。",
+      "limitations": "容量割合は電力消費割合ではない。申請は重複・投機的計画を含む。追加接続余力はAI専用稼働容量ではない。政策因果効果・法域別原データ未検証。",
       "lessonIds": [
         "LEC-11",
         "LEC-12",
@@ -527,8 +529,8 @@
         "LABOR-OCCTO-2026"
       ],
       "license": "CC BY 4.0（公開報告の表示。第三者素材は別確認）",
-      "checkedAt": "2026-12-14",
-      "reviewStatus": "bibliography_or_abstract_checked",
+      "checkedAt": "2026-12-18",
+      "reviewStatus": "selected_sections_checked",
       "fullTextAudit": false
     },
     {

@@ -1,14 +1,16 @@
 {
   "collection": "EVID-AI",
-  "revision": 1,
-  "checkedAt": "2026-12-13",
+  "revision": 2,
+  "checkedAt": "2026-12-18",
   "scope": "能力・研究自動化の代理指標、実際の業務生産性・企業研究加速に関する候補。因果推定・ベンチマーク・専門家評価・説明仮説を区別する。",
   "statusDefinitions": {
-    "bibliography_or_abstract_checked": "公開書誌・概要・検索結果の確認。全文・データ・数式未精査。"
+    "bibliography_or_abstract_checked": "公開書誌・概要・検索結果の確認。全文・データ・数式未精査。",
+    "selected_sections_checked": "指定の本文・図表・注記を確認。全文、原データ、独立再現は未監査。"
   },
   "searchLog": [
     "2026-12-13: METR time horizon, RE-Bench, PaperBench, developer productivity, AI R&D acceleration",
-    "2026-12-13: 直近45日 METR評価、2026年12月5日の研究ノートを確認"
+    "2026-12-13: 直近45日 METR評価、2026年12月5日の研究ノートを確認",
+    "2026-12-18: AI in Science: Early Insights v2 (2026-12-15) の概要・調査方法・図15/16と注記を確認。"
   ],
   "modelingCautions": [
     "成功率pのtime horizonは人間所要時間を難度の代理変数とした測度であり、AI稼働時間・研究労働人数ではない。",
@@ -383,6 +385,39 @@
       "license": "書誌リンク・自作要約のみ。データ・図表・原文の再配布条件は個別に確認する。",
       "checkedAt": "2026-12-13",
       "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false
+    },
+    {
+      "id": "AI-SCIENCE-CODREANU-2026",
+      "authors": [
+        "Mihai Codreanu",
+        "Alex Imas",
+        "Juan Mateos-Garcia",
+        "ほか"
+      ],
+      "title": "AI in Science: Early Insights, v2",
+      "published": "2026-12-15",
+      "type": "research_report",
+      "peerReview": "not_established_by_public_report",
+      "doi": null,
+      "url": "https://ai.google/static/documents/AIinScience2.0.pdf",
+      "version": "2026-12-15 v2",
+      "locator": "概要、調査方法、Figure 15–16（印刷ページ36）と注記",
+      "method": "科学関連AI利用記録、専門AIツール一覧、研究者調査2波（637人、1010人）",
+      "estimand": "自己申告の工程制約、未検証仮説、確認作業の時間割合。図15A 下流への制約移動35.9%、ほぼ不変50.2%。図15B 未検証仮説増加36.9%、減少27.6%。図15C 節約時間の25%超を確認等に使用49.9%（表示2区分の合計）。",
+      "observationPeriod": "2026年の2波の調査、図15Aは過去2年、図15Bは3年前との自己申告比較。",
+      "limitations": "標本選択、自己申告、調査波の対象差、図ごとの分母差と質問経路による欠落。AIの因果効果や全研究者の割合を識別しない。個票・全文の独立監査未実施。",
+      "lessonIds": [
+        "LEC-11",
+        "LEC-19",
+        "LEC-28"
+      ],
+      "related": [
+        "METR-DOMAIN-2025"
+      ],
+      "license": "リンク・独自要約と報告数値の比較のみ。原図・原データの転載なし。",
+      "checkedAt": "2026-12-18",
+      "reviewStatus": "selected_sections_checked",
       "fullTextAudit": false
     }
   ]
