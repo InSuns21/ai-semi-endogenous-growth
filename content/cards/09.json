@@ -1,0 +1,338 @@
+{
+  "lessonId": "LEC-09",
+  "status": "complete",
+  "revision": 1,
+  "sourceIds": [
+    "JONES-1995",
+    "FR-DHHK-2026",
+    "FR-TK-2026",
+    "FR-RSI-2026",
+    "FR-METR-2026"
+  ],
+  "items": [
+    {
+      "id": "CARD-09-01",
+      "question": "知識指数 $A$ の単位は何ですか。",
+      "answer": "基準時点で規格化した無次元の指数です。",
+      "basisSection": "notation"
+    },
+    {
+      "id": "CARD-09-02",
+      "question": "べき乗モデルの $K$ の次元は何ですか。",
+      "answer": "時間の逆数です。知識指数を無次元としています。",
+      "basisSection": "notation"
+    },
+    {
+      "id": "CARD-09-03",
+      "question": "自己強化のべき指数 $m$ は何を表しますか。",
+      "answer": "知識の増分 $\\dot A$ の知識水準 $A$ に対する弾力性です。",
+      "basisSection": "notation"
+    },
+    {
+      "id": "CARD-09-04",
+      "question": "瞬間知識成長率はどのように定義しますか。",
+      "answer": "$g_A=\\dot A/A$ です。",
+      "basisSection": "notation"
+    },
+    {
+      "id": "CARD-09-05",
+      "question": "$\\dot A=KA^m$、$m\\ne1$ の厳密解は何ですか。",
+      "answer": "$A(t)=[A_0^{1-m}+(1-m)Kt]^{1/(1-m)}$ です。括弧が正の範囲で成立します。",
+      "basisSection": "power-law"
+    },
+    {
+      "id": "CARD-09-06",
+      "question": "$m=1$ の厳密解は何ですか。",
+      "answer": "$A(t)=A_0e^{Kt}$ です。",
+      "basisSection": "power-law"
+    },
+    {
+      "id": "CARD-09-07",
+      "question": "$m<1$ の長期の瞬間成長率はどうなりますか。",
+      "answer": "$g_A=KA^{m-1}$ は0に収束します。",
+      "basisSection": "power-law"
+    },
+    {
+      "id": "CARD-09-08",
+      "question": "$m=1$ の瞬間成長率はどうなりますか。",
+      "answer": "常に $K$ です。",
+      "basisSection": "power-law"
+    },
+    {
+      "id": "CARD-09-09",
+      "question": "$m>1$ の発散時刻は何ですか。",
+      "answer": "$T=A_0^{1-m}/[(m-1)K]$ です。$A_0,K>0$ とします。",
+      "basisSection": "power-law"
+    },
+    {
+      "id": "CARD-09-10",
+      "question": "発散時刻を使って $m>1$ の厳密解を書くとどうなりますか。",
+      "answer": "$A(t)=[(m-1)K(T-t)]^{-1/(m-1)}$ です。$0\\le t<T$ に限ります。",
+      "basisSection": "power-law"
+    },
+    {
+      "id": "CARD-09-11",
+      "question": "一般の自律方程式 $\\dot A=f(A)$ の発散判定に使う積分は何ですか。",
+      "answer": "$T=\\int_{A_0}^{\\infty} dx/f(x)$ です。正の領域で $f>0$ かつ局所リプシッツ連続とします。",
+      "basisSection": "integral-test"
+    },
+    {
+      "id": "CARD-09-12",
+      "question": "大きな $x$ で $f(x)\\ge cx^p$、$c>0,p>1$ ならどうなりますか。",
+      "answer": "積分比較により有限時間発散します。",
+      "basisSection": "integral-test"
+    },
+    {
+      "id": "CARD-09-13",
+      "question": "大きな $x$ で $0<f(x)\\le Cx$ ならどうなりますか。",
+      "answer": "積分が発散するため、有限時間発散しません。",
+      "basisSection": "integral-test"
+    },
+    {
+      "id": "CARD-09-14",
+      "question": "$f(x)=x(\\log x)^q$、$x>1$ の発散条件は何ですか。",
+      "answer": "$q>1$ です。$u=\\log x$ と置くと $\\int u^{-q}du$ の収束判定になります。",
+      "basisSection": "integral-test"
+    },
+    {
+      "id": "CARD-09-15",
+      "question": "$m>1$ のとき初期値に関する発散時刻の偏微分は何ですか。",
+      "answer": "$\\partial T/\\partial A_0=-A_0^{-m}/K<0$ です。",
+      "basisSection": "comparative-statics"
+    },
+    {
+      "id": "CARD-09-16",
+      "question": "$m>1$ のとき研究効率に関する発散時刻の偏微分は何ですか。",
+      "answer": "$\\partial T/\\partial K=-T/K<0$ です。",
+      "basisSection": "comparative-statics"
+    },
+    {
+      "id": "CARD-09-17",
+      "question": "指数 $m$ に関する発散時刻の偏微分は何ですか。",
+      "answer": "$\\partial T/\\partial m=T[-\\log A_0-1/(m-1)]$ です。$A_0,K$ を固定します。",
+      "basisSection": "comparative-statics"
+    },
+    {
+      "id": "CARD-09-18",
+      "question": "指数 $m$ を大きくすれば必ず発散は早まりますか。",
+      "answer": "いいえ。例えば $A_0=0.1,m=2,K=1$ では偏微分は正です。",
+      "basisSection": "comparative-statics"
+    },
+    {
+      "id": "CARD-09-19",
+      "question": "発散時刻の指数比較で知識の規格化を明示するのはなぜですか。",
+      "answer": "初期値の数値と係数の較正が変わると、指数だけを変える比較の意味も変わるためです。",
+      "basisSection": "comparative-statics"
+    },
+    {
+      "id": "CARD-09-20",
+      "question": "非負の時変係数 $k(t)$ を持つ $m>1$ のべき乗モデルの積分形は何ですか。",
+      "answer": "$A(t)^{1-m}=A_0^{1-m}-(m-1)\\int_0^t k(s)ds$ です。",
+      "basisSection": "time-varying"
+    },
+    {
+      "id": "CARD-09-21",
+      "question": "時変投入モデルの有限時間発散条件は何ですか。",
+      "answer": "累積投入が閾値 $A_0^{1-m}/(m-1)$ に有限時刻で達することです。",
+      "basisSection": "time-varying"
+    },
+    {
+      "id": "CARD-09-22",
+      "question": "累積投入が閾値に無限時間で漸近するだけなら発散しますか。",
+      "answer": "有限時間発散しません。有限時刻では括弧が正です。",
+      "basisSection": "time-varying"
+    },
+    {
+      "id": "CARD-09-23",
+      "question": "定数係数べき乗モデルの成長率の微分は何ですか。",
+      "answer": "$\\dot g_A=(m-1)g_A^2$ です。",
+      "basisSection": "time-varying"
+    },
+    {
+      "id": "CARD-09-24",
+      "question": "成長率が増加しても有限時間発散しない例は何ですか。",
+      "answer": "$A(t)=\\exp(e^t-1)$ です。$g_A=e^t$ ですが全ての有限時刻で水準は有限です。",
+      "basisSection": "time-varying"
+    },
+    {
+      "id": "CARD-09-25",
+      "question": "飽和モデル $\\dot A=KA^m/[1+(A/B)^{m-1}]$ の成長率の上界は何ですか。",
+      "answer": "$KB^{m-1}$ です。$K,B>0,m>1$ とします。",
+      "basisSection": "constraints"
+    },
+    {
+      "id": "CARD-09-26",
+      "question": "飽和モデルに有限時間発散がない理由は何ですか。",
+      "answer": "成長率の上界から $A(t)\\le A_0\\exp(KB^{m-1}t)$ が従うためです。",
+      "basisSection": "constraints"
+    },
+    {
+      "id": "CARD-09-27",
+      "question": "固定遅延モデルではどのような初期条件が必要ですか。",
+      "answer": "区間 $[-\\tau,0]$ 全体の連続かつ正の初期履歴です。",
+      "basisSection": "constraints"
+    },
+    {
+      "id": "CARD-09-28",
+      "question": "固定遅延 $\\tau>0$ が有限時間発散を防ぐ理由は何ですか。",
+      "answer": "各長さ $\\tau$ の区間の右辺は直前区間の有界な解で決まり、有限個の区間を順次積分できるためです。",
+      "basisSection": "constraints"
+    },
+    {
+      "id": "CARD-09-29",
+      "question": "遅延が能力とともにゼロへ近づく場合にも固定遅延の証明は使えますか。",
+      "answer": "そのままでは使えません。一定の正の区間長で順次構成できるという仮定が失われます。",
+      "basisSection": "constraints"
+    },
+    {
+      "id": "CARD-09-30",
+      "question": "固定刻み $h>0$ の陽的更新式は何ですか。",
+      "answer": "$A_{n+1}=A_n+hKA_n^m$ です。",
+      "basisSection": "constraints"
+    },
+    {
+      "id": "CARD-09-31",
+      "question": "固定刻みの更新式で有限ステップ発散がない理由は何ですか。",
+      "answer": "有限な正数のべき乗と加算を有限回繰り返すからです。",
+      "basisSection": "constraints"
+    },
+    {
+      "id": "CARD-09-32",
+      "question": "離散更新で有限ステップ発散がないことは連続モデルの非発散を証明しますか。",
+      "answer": "いいえ。固定刻みのモデルと刻みをゼロへ近づける極限は異なります。",
+      "basisSection": "constraints"
+    },
+    {
+      "id": "CARD-09-33",
+      "question": "浮動小数点のオーバーフローは数学的な発散と同じですか。",
+      "answer": "いいえ。計算機の表現範囲を超えたことは数学的な無限大の証明ではありません。",
+      "basisSection": "constraints"
+    },
+    {
+      "id": "CARD-09-34",
+      "question": "2026年12月版RSI研究で $\\beta$ は何を表しますか。",
+      "answer": "能力向上に伴う研究難化の強さです。",
+      "basisSection": "rsi-growth-rate"
+    },
+    {
+      "id": "CARD-09-35",
+      "question": "能力成長率モデルで $s_C$ は何を表しますか。",
+      "answer": "有効研究投入 $R$ の計算投入 $C$ に対する局所弾力性です。",
+      "basisSection": "rsi-growth-rate"
+    },
+    {
+      "id": "CARD-09-36",
+      "question": "収穫一定の集計関数 $R=F(QC,L)$ の成長率は何ですか。",
+      "answer": "$g_R=s_C(g_Q+g_C)+(1-s_C)g_L$ です。",
+      "basisSection": "rsi-growth-rate"
+    },
+    {
+      "id": "CARD-09-37",
+      "question": "成長率方程式 $\\dot g_Q=ag_Q+bg_Q^2$ の自己強化係数 $b$ は何ですか。",
+      "answer": "$b=\\lambda s_C-\\beta$ です。",
+      "basisSection": "rsi-growth-rate"
+    },
+    {
+      "id": "CARD-09-38",
+      "question": "成長率方程式を線形化する変数変換は何ですか。",
+      "answer": "$u=1/g_Q$ とすれば $\\dot u=-au-b$ になります。",
+      "basisSection": "rsi-growth-rate"
+    },
+    {
+      "id": "CARD-09-39",
+      "question": "定数係数 $a>0$ の成長率方程式の解は何ですか。",
+      "answer": "$g_Q=g_0e^{at}/D(t)$、$D(t)=1-(bg_0/a)(e^{at}-1)$ です。$D>0$ に限ります。",
+      "basisSection": "rsi-growth-rate"
+    },
+    {
+      "id": "CARD-09-40",
+      "question": "$a>0,b<0,g_0>0$ の成長率の極限は何ですか。",
+      "answer": "$-a/b$ です。",
+      "basisSection": "rsi-growth-rate"
+    },
+    {
+      "id": "CARD-09-41",
+      "question": "$a>0,b=0$ のとき能力水準はどのように成長しますか。",
+      "answer": "$Q/Q_0=\\exp[(g_0/a)(e^{at}-1)]$ の二重指数成長です。有限時間発散はありません。",
+      "basisSection": "rsi-growth-rate"
+    },
+    {
+      "id": "CARD-09-42",
+      "question": "$a>0,b>0,g_0>0$ の発散時刻は何ですか。",
+      "answer": "$T=a^{-1}\\log(1+a/(bg_0))$ です。",
+      "basisSection": "rsi-growth-rate"
+    },
+    {
+      "id": "CARD-09-43",
+      "question": "$b\\ne0$ の能力水準の厳密解は何ですか。",
+      "answer": "$Q/Q_0=D(t)^{-1/b}$ です。$D(t)>0$ の区間に限ります。",
+      "basisSection": "rsi-growth-rate"
+    },
+    {
+      "id": "CARD-09-44",
+      "question": "研究ネットワーク行列のスペクトル半径とは何ですか。",
+      "answer": "固有値の絶対値の最大です。",
+      "basisSection": "evidence-network"
+    },
+    {
+      "id": "CARD-09-45",
+      "question": "Davidsonらの命題2で $\\rho(F)<1$ なら何が成立しますか。",
+      "answer": "同命題の仮定の下で均斉成長経路が存在します。",
+      "basisSection": "evidence-network"
+    },
+    {
+      "id": "CARD-09-46",
+      "question": "同命題で $\\rho(F)=1$ なら何が成立しますか。",
+      "answer": "均斉成長経路はなく、有限時間発散もしません。",
+      "basisSection": "evidence-network"
+    },
+    {
+      "id": "CARD-09-47",
+      "question": "同命題で $\\rho(F)>1$ なら何が成立しますか。",
+      "answer": "少なくとも一つの変数が有限時間発散します。全変数の同時発散とは限りません。",
+      "basisSection": "evidence-network"
+    },
+    {
+      "id": "CARD-09-48",
+      "question": "研究投入の資本代替モデルで固定労働と $C\\propto A$ を仮定した場合のべき指数は何ですか。",
+      "answer": "$m=1+\\lambda-\\beta$ です。追加の生産・資源制約で結論が変わり得ます。",
+      "basisSection": "evidence-network"
+    },
+    {
+      "id": "CARD-09-49",
+      "question": "能力ベンチマークの加速は世界GDPの有限時間発散を証明しますか。",
+      "answer": "いいえ。能力と産出は異なる変数であり、資源・導入・測定上の制約があります。",
+      "basisSection": "measurement"
+    },
+    {
+      "id": "CARD-09-50",
+      "question": "シナリオの割合は実証的に較正された発生確率ですか。",
+      "answer": "必ずしもそうではありません。仮定と確率モデルの根拠を確認します。",
+      "basisSection": "measurement"
+    },
+    {
+      "id": "CARD-09-51",
+      "question": "消費 $c=A^\\eta$ のCRRA効用の発散近傍の指数 $q$ は何ですか。",
+      "answer": "$q=\\eta(1-\\sigma)/(m-1)$ です。$m>1$ とします。",
+      "basisSection": "welfare-bridge"
+    },
+    {
+      "id": "CARD-09-52",
+      "question": "有限時刻 $T$ までのCRRA効用積分が収束する条件は何ですか。",
+      "answer": "$q<1$ です。$q=1$ は対数発散します。",
+      "basisSection": "welfare-bridge"
+    },
+    {
+      "id": "CARD-09-53",
+      "question": "$\\sigma=1$ の対数効用積分は発散時刻まで収束しますか。",
+      "answer": "はい。発散近傍で $\\log(1/(T-t))$ は積分可能です。",
+      "basisSection": "welfare-bridge"
+    },
+    {
+      "id": "CARD-09-54",
+      "question": "知識水準が有限時間発散すれば厚生も必ず発散しますか。",
+      "answer": "いいえ。消費への変換と効用の曲率で厚生積分の収束条件が変わります。",
+      "basisSection": "welfare-bridge"
+    }
+  ]
+}
