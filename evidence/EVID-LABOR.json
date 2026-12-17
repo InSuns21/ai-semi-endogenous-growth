@@ -1,7 +1,7 @@
 {
   "collection": "EVID-LABOR",
-  "revision": 1,
-  "checkedAt": "2026-12-14",
+  "revision": 2,
+  "checkedAt": "2026-12-17",
   "scope": "労働市場、求人、賃金、計算資本、電力設備、税・移転、国際比較の公的統計と一次研究の候補台帳。固定版の全文・原表・原データ精査は別途必要。",
   "statusDefinitions": {
     "bibliography_or_abstract_checked": "公開書誌・概要・検索結果の確認。全文・原データ・利用条件未精査。"
@@ -9,7 +9,8 @@
   "searchLog": [
     "2026-12-14: 日本の2026年10月労働力調査、職業紹介、毎月勤労、2027年卒内定、所得再分配、決算",
     "2026-12-14: OECD 2026 unemployment, Taxing Wages, SOCX, BLS JOLTS, BEA fixed assets, 内閣府固定資本",
-    "2026-12-14: Stanford Canaries 2026 revision, Humlum Vestergaard NBER 33777, ILO 2025/2026 exposure, Epoch AI compute, IEA 2025/2026, OCCTO 2026供給計画"
+    "2026-12-14: Stanford Canaries 2026 revision, Humlum Vestergaard NBER 33777, ILO 2025/2026 exposure, Epoch AI compute, IEA 2025/2026, OCCTO 2026供給計画",
+    "2026-12-17: Epoch AI 10/29・11/18記事、Korinek–McKelvey WP 26-9（本文一部・表1/2）、IEA 2026-04概要、Rice 2026刊行版概要、BEA固定資産統計の区分を照合。"
   ],
   "modelingCautions": [
     "就業者・失業者・非労働力人口は別。失業率=失業者/労働力人口。求人倍率のストックと求人・採用フローを区別。求人数減少は解雇数増加と等しくない。",
@@ -680,6 +681,154 @@
       "checkedAt": "2026-12-14",
       "reviewStatus": "bibliography_or_abstract_checked",
       "fullTextAudit": false
+    },
+    {
+      "checkedAt": "2026-12-17",
+      "fullTextAudit": false,
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "id": "LABOR-EPOCH-ADDITIONS-2026",
+      "authors": [
+        "Isabel Juniewicz",
+        "Josh You"
+      ],
+      "title": "New global AI computing capacity is doubling every 9 months",
+      "published": "2026-10-29",
+      "type": "evaluation_report",
+      "peerReview": "not_established_by_public_report",
+      "doi": null,
+      "url": "https://epoch.ai/data-insights/ai-computing-capacity-additions-doubling",
+      "version": "2026-10-29公開記事",
+      "locator": "Analysis; Data; quarterly additions",
+      "method": "販売量推計をH100換算し10四半期の対数線形回帰",
+      "estimand": "四半期の販売分計算能力の年2.5倍のトレンド（90% CI 2.3–2.7）",
+      "observationPeriod": "2024Q1–2026Q2",
+      "limitations": "販売フローであり実際の稼働ストックではない。将来予測ではない。原データによる再推計未実施。",
+      "lessonIds": [
+        "LEC-10",
+        "LEC-11"
+      ],
+      "related": [
+        "LABOR-EPOCH-COMPUTE"
+      ],
+      "license": "CC BY（原サイト表示）; 自作要約のみ"
+    },
+    {
+      "checkedAt": "2026-12-17",
+      "fullTextAudit": false,
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "id": "LABOR-EPOCH-INFERENCE-2026",
+      "authors": [
+        "Jason Li"
+      ],
+      "title": "Agentic inference capacity grew 4.6× in a year, versus 2.6× for compute capacity",
+      "published": "2026-11-18",
+      "type": "evaluation_report",
+      "peerReview": "not_established_by_public_report",
+      "doi": null,
+      "url": "https://epoch.ai/data-insights/agentic-inference-capacity-growth",
+      "version": "2026-11-18公開記事",
+      "locator": "Data; Analysis; Assumptions and limitations",
+      "method": "累積販売数に固定エージェント負荷の機種別IPIとピーク8ビット性能を掛けて比較",
+      "estimand": "推論能力4.6倍、ピーク計算能力2.6倍",
+      "observationPeriod": "2025Q2–2026Q2",
+      "limitations": "稼働や実タスク件数、ソフトウェア効率を測らない。不確実性区間はIPIそのものの誤差を含まない。",
+      "lessonIds": [
+        "LEC-10",
+        "LEC-19"
+      ],
+      "related": [
+        "LABOR-EPOCH-ADDITIONS-2026"
+      ],
+      "license": "CC BY（原サイト表示）; 自作要約のみ"
+    },
+    {
+      "checkedAt": "2026-12-17",
+      "fullTextAudit": false,
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "id": "LABOR-PIIE-AIGDP-2026",
+      "authors": [
+        "Anton Korinek",
+        "Patrick McKelvey"
+      ],
+      "title": "Measuring the AI Economy",
+      "published": "2026-05",
+      "type": "working_paper",
+      "peerReview": "working_paper",
+      "doi": null,
+      "url": "https://www.piie.com/publications/working-papers/2026/measuring-ai-economy",
+      "version": "PIIE WP 26-9, 2026-05",
+      "locator": "本文第2・3節、表1・2、第6節の一部（PDF pp.4,8–9,11等）",
+      "method": "電力・設備特性とGPU賃借価格から米国計算量・支出を推計、固定性能API価格とアルゴリズム効率で品質調整",
+      "estimand": "2024・2025年の品質調整済みAI産出指数の成長率は各年2000%超",
+      "observationPeriod": "米国2023–2025年（成長率2024・2025年）",
+      "limitations": "研究・推論への配分仮定、品質指標と経済価値の差、通常GDPと異なる。付録・原データ未再現。",
+      "lessonIds": [
+        "LEC-10",
+        "LEC-22"
+      ],
+      "related": [
+        "LABOR-BEA-K-2026",
+        "LABOR-EPOCH-ADDITIONS-2026"
+      ],
+      "license": "書誌と自作要約のみ。原データ再利用条件未精査。"
+    },
+    {
+      "checkedAt": "2026-12-17",
+      "fullTextAudit": false,
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "id": "LABOR-IEA-QUESTIONS-2026",
+      "authors": [
+        "IEA"
+      ],
+      "title": "Key Questions on Energy and AI",
+      "published": "2026-04",
+      "type": "official_report",
+      "peerReview": "institutional_publication",
+      "doi": null,
+      "url": "https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary",
+      "version": "2026年4月版",
+      "locator": "Executive summary, updated electricity demand outlook",
+      "method": "世界データセンター電力需要推計と条件別将来シナリオ",
+      "estimand": "2025年485 TWh、2030年中心予測950 TWh（全データセンター）",
+      "observationPeriod": "2025年推計・2030年予測",
+      "limitations": "AI専用電力とは異なる。予測は条件付き。全文・地域別原表未精査。",
+      "lessonIds": [
+        "LEC-10",
+        "LEC-11"
+      ],
+      "related": [
+        "LABOR-IEA-2025"
+      ],
+      "license": "CC BY 4.0（報告書表示）; 自作要約のみ"
+    },
+    {
+      "checkedAt": "2026-12-17",
+      "fullTextAudit": false,
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "id": "LABOR-RICE-CAPITAL-2026",
+      "authors": [
+        "Jonathan Rice"
+      ],
+      "title": "The macroeconomics of AI capacity: insights from a two-asset growth model",
+      "published": "2026-03-26",
+      "type": "journal_article",
+      "peerReview": "published_journal_article",
+      "doi": "10.1017/S1365100526100911",
+      "url": "https://doi.org/10.1017/S1365100526100911",
+      "version": "Macroeconomic Dynamics 30, e22",
+      "locator": "刊行版公開概要",
+      "method": "AI設備と通常資本の二資産成長モデルの先進経済向け較正",
+      "estimand": "AI容量の調整半減期約7四半期、通常資本は約10年で調整",
+      "observationPeriod": "較正モデル; 実測時系列の推定ではない",
+      "limitations": "物理寿命とは異なる。全文・較正値未取得、独立再現未実施。",
+      "lessonIds": [
+        "LEC-10",
+        "LEC-15"
+      ],
+      "related": [
+        "LABOR-BEA-K-2026"
+      ],
+      "license": "書誌と自作要約のみ。全文再利用条件未精査。"
     }
   ]
 }

@@ -48,7 +48,10 @@
     "content/lessons/09/meta.json": "5b7005592df007b0191a9a475f5d5bc0d0fc58cd29319a59018733e7704ca7a1",
     "content/exercises/09.md": "14e3428ac66f1ab6e8b034037262e66e3e08a947101cffed1569c04543f0a2e6",
     "content/exercises/09.json": "dcfa458b5d2b9a775651a54e361e151d5d2d2a9b60187cc39dd1c052b5e579ba",
-    "content/cards/09.json": "c84251823d9684b871604c4c9acc3b5b8b26df2298c4914bcbf6f24b11e5cbc9"
+    "content/cards/09.json": "c84251823d9684b871604c4c9acc3b5b8b26df2298c4914bcbf6f24b11e5cbc9",
+    "content/lessons/10/index.md": "dfe53b262e233810d172ad3d8399f345222739ad1df15cdf1efe845a2c3c342f",
+    "content/lessons/10/meta.json": "010f8ce3a2f4b5e23ae2483add990653cebccd72d512881496fe20ae90da6514",
+    "evidence/EVID-LABOR.json": "c2a056e41e19a7bd87583c9b164c0f76e5c3148f118f1ec9cca77bc1231354a8"
   },
   "sourceIds": [
     "SMITH-1776",
@@ -75,6 +78,12 @@
     "FR-DHHK-2026",
     "FR-NAUDE-2026",
     "FR-METR-2026",
-    "FR-RSI-2026"
+    "FR-RSI-2026",
+    "LABOR-EPOCH-ADDITIONS-2026",
+    "LABOR-EPOCH-INFERENCE-2026",
+    "LABOR-PIIE-AIGDP-2026",
+    "LABOR-IEA-QUESTIONS-2026",
+    "LABOR-RICE-CAPITAL-2026",
+    "LABOR-BEA-K-2026"
   ]
 }

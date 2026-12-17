@@ -1,0 +1,64 @@
+{
+  "id": "LEC-10",
+  "title": "計算資本とAIの経済学",
+  "summary": "計算設備・学習・推論の単位と資本蓄積、計算サービス入り半内生的成長の厳密解、効率・電力制約と2026年のAI経済測定を学びます。",
+  "prerequisites": [
+    "LEC-02",
+    "LEC-05",
+    "LEC-08",
+    "LEC-09"
+  ],
+  "objectives": [
+    "計算設備ストック・計算量・研究サービスの単位を区別する",
+    "投資・減耗の動学と学習推論の容量制約を導く",
+    "計算投入を含む知識成長モデルの三領域を証明する",
+    "効率と投入弾力性、電力水準制約と長期成長率を区別する",
+    "2026年の原典の測定範囲、仮定、不確実性を説明する"
+  ],
+  "legacyRefs": [
+    "第8回_講義資料_演習解答付.md"
+  ],
+  "sourceIds": [
+    "JONES-1995",
+    "LABOR-EPOCH-ADDITIONS-2026",
+    "LABOR-EPOCH-INFERENCE-2026",
+    "LABOR-PIIE-AIGDP-2026",
+    "LABOR-IEA-QUESTIONS-2026",
+    "LABOR-RICE-CAPITAL-2026",
+    "LABOR-BEA-K-2026"
+  ],
+  "status": "complete",
+  "revision": 1,
+  "terms": [
+    {
+      "term": "計算資本",
+      "definition": "計算サービスを生む稼働可能な設備のストック。性能換算の基準を明示する。",
+      "sectionId": "notation"
+    },
+    {
+      "term": "FLOP",
+      "definition": "浮動小数点演算1回。FLOP/sは単位時間当たりの演算回数。",
+      "sectionId": "notation"
+    },
+    {
+      "term": "モデル資本",
+      "definition": "学習等によって形成され、将来の推論で利用できる無形資産。",
+      "sectionId": "allocation"
+    },
+    {
+      "term": "減耗率",
+      "definition": "単位期間当たりに失われる資本の割合または連続時間の減少率。",
+      "sectionId": "accumulation"
+    },
+    {
+      "term": "PUE",
+      "definition": "施設全体の消費電力をIT設備の消費電力で割った比率。",
+      "sectionId": "power"
+    },
+    {
+      "term": "品質調整",
+      "definition": "性能や品質の差を調整して価格・数量・産出を比較する方法。",
+      "sectionId": "evidence"
+    }
+  ]
+}
