@@ -11,4 +11,4 @@
 - [ ] 自由移動・自己評価・表示確認
 
 ## 作業記録
-claim PR / 実装PR / head / CI / 検証 / 未済 / 障害 / 次候補: 未着手
+2026-12-18 07:08 JST: CARD-10 を claim。LEC-10・EX-10 完了、INFRA-SCHEMA/RENDER/CI 完了、open PR なし。INFRA-PAGES の作業範囲には触れない。claim PR / 実装PR / head / CI / 検証 / 未済 / 障害 / 次候補: 実装時に追記。
