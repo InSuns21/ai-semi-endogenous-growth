@@ -1,0 +1,361 @@
+{
+  "lessonId": "LEC-11",
+  "status": "complete",
+  "revision": 1,
+  "sourceIds": [
+    "JONES-1995",
+    "LABOR-IEA-2026",
+    "LABOR-IEA-QUESTIONS-2026",
+    "AI-SCIENCE-CODREANU-2026"
+  ],
+  "items": [
+    {
+      "id": "CARD-11-01",
+      "question": "ボトルネックとは何ですか。",
+      "answer": "工程全体の処理能力を制約する要素です。",
+      "basisSection": "overview"
+    },
+    {
+      "id": "CARD-11-02",
+      "question": "設備ストックと計算速度はどう違いますか。",
+      "answer": "設備は換算台数、計算速度は単位時間当たりの演算量（FLOP/s）です。",
+      "basisSection": "power"
+    },
+    {
+      "id": "CARD-11-03",
+      "question": "PUEとは何ですか。",
+      "answer": "施設全体の消費電力をIT設備の消費電力で割った比率です。",
+      "basisSection": "power"
+    },
+    {
+      "id": "CARD-11-04",
+      "question": "設備側の計算速度上界は何ですか。",
+      "answer": "$upK$ です。$u$ は実効利用割合、$p$ は基準装置のピーク性能、$K$ は換算台数です。",
+      "basisSection": "power"
+    },
+    {
+      "id": "CARD-11-05",
+      "question": "電力側の計算速度上界は何ですか。",
+      "answer": "$\\epsilon P/\\chi$ です。$\\epsilon$ はIT設備のFLOP/J、$P$ は施設電力W、$\\chi$ はPUEです。",
+      "basisSection": "power"
+    },
+    {
+      "id": "CARD-11-06",
+      "question": "設備・電力両方の計算速度上界は何ですか。",
+      "answer": "$V\\le\\min(upK,\\epsilon P/\\chi)$ です。",
+      "basisSection": "power"
+    },
+    {
+      "id": "CARD-11-07",
+      "question": "速度上界まで必ず稼働できるとは限らないのはなぜですか。",
+      "answer": "通信、メモリ、冷却、故障、資源配分、需要などの追加制約があるためです。",
+      "basisSection": "power"
+    },
+    {
+      "id": "CARD-11-08",
+      "question": "一定の計算速度 $V$ で $H$ 秒稼働した演算量は何ですか。",
+      "answer": "$VH$ FLOPです。FLOP/sとFLOPを区別します。",
+      "basisSection": "power"
+    },
+    {
+      "id": "CARD-11-09",
+      "question": "工程の資源量 $z_i$ と候補当たり必要量 $a_i>0$ から処理容量をどう求めますか。",
+      "answer": "$z_i/a_i$ です。例えば時間/月を時間/件で割ると件/月です。",
+      "basisSection": "pipeline"
+    },
+    {
+      "id": "CARD-11-10",
+      "question": "固定比率型の4工程モデルの処理能力は何ですか。",
+      "answer": "$F(c,e,d,v)=\\min(c,e,d,v)$ です。",
+      "basisSection": "pipeline"
+    },
+    {
+      "id": "CARD-11-11",
+      "question": "固定比率型の上界を実現する条件は何ですか。",
+      "answer": "十分な均質候補、固定投入必要量、共通期間、時間差や在庫制約なし、連続量として処理できることなどです。",
+      "basisSection": "pipeline"
+    },
+    {
+      "id": "CARD-11-12",
+      "question": "$F=\\min(12,7,10,5)$ の値と拘束的工程は何ですか。",
+      "answer": "5件/月で検証工程が拘束的です。",
+      "basisSection": "pipeline"
+    },
+    {
+      "id": "CARD-11-13",
+      "question": "唯一の最小容量が検証 $v$ なら計算容量 $c$ の限界効果は何ですか。",
+      "answer": "近傍で $\\partial F/\\partial c=0$ です。固定比率・必要量固定の結果です。",
+      "basisSection": "pipeline"
+    },
+    {
+      "id": "CARD-11-14",
+      "question": "最小容量が複数一致する場合に注意することは何ですか。",
+      "answer": "通常の偏微分が存在しない場合があり、一つだけ増やしても残る制約のため産出が増えません。",
+      "basisSection": "pipeline"
+    },
+    {
+      "id": "CARD-11-15",
+      "question": "計算能力の増加が実験必要時間を減らす場合、固定比率型の結論はどうなりますか。",
+      "answer": "候補当たり必要量 $a_i$ 自体が変わるため、固定した容量での限界効果をそのまま使えません。",
+      "basisSection": "pipeline"
+    },
+    {
+      "id": "CARD-11-16",
+      "question": "データのストックと新規観測フローはどう違いますか。",
+      "answer": "既存データは繰り返し参照可能ですが、新規観測は期間当たりの追加情報です。複製は独立情報の追加とは限りません。",
+      "basisSection": "queues"
+    },
+    {
+      "id": "CARD-11-17",
+      "question": "利用可能データの単純な離散蓄積式は何ですか。",
+      "answer": "$D_{t+1}=(1-\\delta_D)D_t+J_t^D$ です。",
+      "basisSection": "queues"
+    },
+    {
+      "id": "CARD-11-18",
+      "question": "一定追加量 $J^D$、正の利用不能割合 $\\delta_D$ の定常データ水準は何ですか。",
+      "answer": "$D^*=J^D/\\delta_D$ です。品質等を調整した同一尺度を仮定します。",
+      "basisSection": "queues"
+    },
+    {
+      "id": "CARD-11-19",
+      "question": "未処理候補の保存式は何ですか。",
+      "answer": "$B_{t+1}=B_t+h_t-x_t$ です。$h_t$ は新候補、$x_t$ は当月処理件数です。",
+      "basisSection": "queues"
+    },
+    {
+      "id": "CARD-11-20",
+      "question": "実験・データ・検証の容量制約下の処理件数は何ですか。",
+      "answer": "$x_t=\\min(B_t+h_t,e_t,d_t,v_t)$ です。廃棄・再試行なしで当月の新候補を処理可能とします。",
+      "basisSection": "queues"
+    },
+    {
+      "id": "CARD-11-21",
+      "question": "処理件数 $x_t$ と検証を通過した有効成果件数の関係は何ですか。",
+      "answer": "通過割合 $q_t\\in[0,1]$ なら $q_t x_t$ です。成果の品質差は別に扱います。",
+      "basisSection": "queues"
+    },
+    {
+      "id": "CARD-11-22",
+      "question": "毎月12候補、処理容量5、初期未処理0なら6か月後の未処理は何件ですか。",
+      "answer": "$B_6=6(12-5)=42$ 件です。",
+      "basisSection": "queues"
+    },
+    {
+      "id": "CARD-11-23",
+      "question": "処理容量9、新候補4、未処理2の月には何件処理できますか。",
+      "answer": "6件です。利用可能な候補が容量を下回り、未処理は0になります。",
+      "basisSection": "queues"
+    },
+    {
+      "id": "CARD-11-24",
+      "question": "処理量とレイテンシはどう違いますか。",
+      "answer": "処理量は期間当たりの完了件数、レイテンシは個々の完了までの時間です。",
+      "basisSection": "queues"
+    },
+    {
+      "id": "CARD-11-25",
+      "question": "供給ラグとは何ですか。",
+      "answer": "発注・投資決定から実際に設備を利用できるまでの時間差です。",
+      "basisSection": "supply-lag"
+    },
+    {
+      "id": "CARD-11-26",
+      "question": "期間 $t$ の発注が期間 $t+\\ell$ の期末に納入される場合の資本蓄積式は何ですか。",
+      "answer": "$K_{t+1}=(1-\\delta_K)K_t+J_{t-\\ell}$ です。",
+      "basisSection": "supply-lag"
+    },
+    {
+      "id": "CARD-11-27",
+      "question": "正の供給ラグがあるモデルに必要な初期条件は何ですか。",
+      "answer": "初期設備 $K_0$ と過去の発注 $J_{-\\ell},\\ldots,J_{-1}$ です。",
+      "basisSection": "supply-lag"
+    },
+    {
+      "id": "CARD-11-28",
+      "question": "恒常発注 $\\bar J$ と正の減耗割合の定常設備量は何ですか。",
+      "answer": "$K^*=\\bar J/\\delta_K$ です。定常的な発注履歴を仮定すればラグに依存しません。",
+      "basisSection": "supply-lag"
+    },
+    {
+      "id": "CARD-11-29",
+      "question": "供給ラグが正なら必ず景気循環が発生しますか。",
+      "answer": "いいえ。発注の内生的反応やフィードバックなどを含むモデルが別途必要です。",
+      "basisSection": "supply-lag"
+    },
+    {
+      "id": "CARD-11-30",
+      "question": "CES生産関数の定義は何ですか。",
+      "answer": "$F=[\\alpha x^\\rho+(1-\\alpha)y^\\rho]^{1/\\rho}$、$x,y>0,0<\\alpha<1,\\rho<1,\\rho\\ne0$ です。",
+      "basisSection": "ces"
+    },
+    {
+      "id": "CARD-11-31",
+      "question": "CESの規模に関する収穫一定性とは何ですか。",
+      "answer": "任意の $s>0$ で $F(sx,sy)=sF(x,y)$ が成立することです。",
+      "basisSection": "ces"
+    },
+    {
+      "id": "CARD-11-32",
+      "question": "$S=\\alpha x^\\rho+(1-\\alpha)y^\\rho$ とした場合の $F_x$ は何ですか。",
+      "answer": "$F_x=\\alpha x^{\\rho-1}S^{1/\\rho-1}$ です。",
+      "basisSection": "ces"
+    },
+    {
+      "id": "CARD-11-33",
+      "question": "CESの限界生産物の比は何ですか。",
+      "answer": "$F_x/F_y=[\\alpha/(1-\\alpha)](x/y)^{\\rho-1}$ です。",
+      "basisSection": "ces"
+    },
+    {
+      "id": "CARD-11-34",
+      "question": "所定産出を実現する内点の費用最小化条件は何ですか。",
+      "answer": "$F_x/F_y=p_x/p_y$ です。正の価格・投入を仮定します。",
+      "basisSection": "ces"
+    },
+    {
+      "id": "CARD-11-35",
+      "question": "CESの最適投入比は何ですか。",
+      "answer": "$x/y=[\\alpha p_y/((1-\\alpha)p_x)]^{1/(1-\\rho)}$ です。",
+      "basisSection": "ces"
+    },
+    {
+      "id": "CARD-11-36",
+      "question": "CESの代替弾力性は何ですか。",
+      "answer": "$\\sigma=d\\log(x/y)/d\\log(p_y/p_x)=1/(1-\\rho)$ です。",
+      "basisSection": "ces"
+    },
+    {
+      "id": "CARD-11-37",
+      "question": "$\\rho\\to0$ のCES極限は何ですか。",
+      "answer": "Cobb-Douglas型 $x^\\alpha y^{1-\\alpha}$ です。代替弾力性は1です。",
+      "basisSection": "ces"
+    },
+    {
+      "id": "CARD-11-38",
+      "question": "$\\rho\\to-\\infty$ のCES極限は何ですか。",
+      "answer": "固定比率型 $\\min(x,y)$ です。代替弾力性は0に近づきます。",
+      "basisSection": "ces"
+    },
+    {
+      "id": "CARD-11-39",
+      "question": "$\\rho\\to1$ のCES極限は何ですか。",
+      "answer": "完全代替型 $\\alpha x+(1-\\alpha)y$ です。費用最小化では端点解に注意します。",
+      "basisSection": "ces"
+    },
+    {
+      "id": "CARD-11-40",
+      "question": "$\\rho<0$ のとき代替弾力性はどの範囲ですか。",
+      "answer": "$0<\\sigma<1$ です。",
+      "basisSection": "ces"
+    },
+    {
+      "id": "CARD-11-41",
+      "question": "$0<\\rho<1$ のとき代替弾力性はどの範囲ですか。",
+      "answer": "$\\sigma>1$ です。",
+      "basisSection": "ces"
+    },
+    {
+      "id": "CARD-11-42",
+      "question": "$y>0$ を固定したCESで $\\rho<0$ の場合の $x\\to\\infty$ の上限は何ですか。",
+      "answer": "$(1-\\alpha)^{1/\\rho}y$ です。",
+      "basisSection": "ces-limit"
+    },
+    {
+      "id": "CARD-11-43",
+      "question": "Cobb-Douglas型で固定正投入 $y$ は有限の産出上限を与えますか。",
+      "answer": "いいえ。$x\\to\\infty$ で $x^\\alpha y^{1-\\alpha}\\to\\infty$ です。他の物理制約は別です。",
+      "basisSection": "ces-limit"
+    },
+    {
+      "id": "CARD-11-44",
+      "question": "$0<\\rho<1$ のCESで $x\\to\\infty$ の $F/x$ は何に収束しますか。",
+      "answer": "$\\alpha^{1/\\rho}>0$ に収束します。",
+      "basisSection": "ces-limit"
+    },
+    {
+      "id": "CARD-11-45",
+      "question": "研究投入 $F(t)$ を含む半内生的知識生産式は何ですか。",
+      "answer": "$\\dot A=\\zeta A^\\phi F(t)^\\lambda$。$A_0>0,0<\\phi<1,\\lambda,\\zeta>0$ とします。",
+      "basisSection": "growth-bound"
+    },
+    {
+      "id": "CARD-11-46",
+      "question": "知識生産式の積分に使う変数変換は何ですか。",
+      "answer": "$r=1-\\phi$、$B=A^r$ と置くと $\\dot B=r\\zeta F(t)^\\lambda$ です。",
+      "basisSection": "growth-bound"
+    },
+    {
+      "id": "CARD-11-47",
+      "question": "有限区間で有界な研究投入の下での知識の厳密解は何ですか。",
+      "answer": "$A(t)=[A_0^r+r\\zeta\\int_0^t F(s)^\\lambda ds]^{1/r}$ です。",
+      "basisSection": "growth-bound"
+    },
+    {
+      "id": "CARD-11-48",
+      "question": "研究投入が有限区間で有界なら任意の知識生産モデルで発散を否定できますか。",
+      "answer": "いいえ。例えば $F=1,\\dot A=A^2,A_0=1$ は $A=1/(1-t)$ で有限時間発散します。",
+      "basisSection": "growth-bound"
+    },
+    {
+      "id": "CARD-11-49",
+      "question": "$\\dot A\\le kA$、$k\\ge0$ を全時点で仮定した場合の上界は何ですか。",
+      "answer": "$A(t)\\le A_0e^{kt}$ です。有限時間発散はありません。",
+      "basisSection": "growth-bound"
+    },
+    {
+      "id": "CARD-11-50",
+      "question": "水準制約 $C\\le\\kappa E$ だけで瞬間成長率の制約を導けますか。",
+      "answer": "一般には導けません。上限に達していない間に利用率を増やせます。",
+      "basisSection": "growth-rate"
+    },
+    {
+      "id": "CARD-11-51",
+      "question": "正の指数 $C,\\kappa,E$ が一定率で無期限に成長する場合の必要条件は何ですか。",
+      "answer": "$g_C\\le g_\\kappa+g_E$ です。初期比率も1以下である必要があります。",
+      "basisSection": "growth-rate"
+    },
+    {
+      "id": "CARD-11-52",
+      "question": "正のBGP存在条件下の知識成長率の上界は何ですか。",
+      "answer": "$g_A^*\\le[\\lambda_R n+\\eta(g_\\kappa+g_E)]/(1-\\phi)$ です。",
+      "basisSection": "growth-rate"
+    },
+    {
+      "id": "CARD-11-53",
+      "question": "IEAの接続待ち容量を実稼働容量とみなせないのはなぜですか。",
+      "answer": "申請には重複・投機的計画が含まれ得て、契約・設置・稼働時期とも異なるためです。",
+      "basisSection": "evidence-power"
+    },
+    {
+      "id": "CARD-11-54",
+      "question": "条件付き系統接続による750–900 GWは何を示しますか。",
+      "answer": "IEAの分析上の世界の追加系統接続余力の可能性であり、AI専用の稼働容量ではありません。",
+      "basisSection": "evidence-power"
+    },
+    {
+      "id": "CARD-11-55",
+      "question": "2026年12月の研究者調査で未検証仮説の増加と減少の回答割合はどれくらいですか。",
+      "answer": "Codreanuら図15Bで増加36.9%、減少27.6%です。自己申告の割合です。",
+      "basisSection": "evidence-science"
+    },
+    {
+      "id": "CARD-11-56",
+      "question": "AIで節約した時間の25%超を確認等に使う回答割合はどれくらいですか。",
+      "answer": "同報告図15Cの有効回答で36.0%+13.9%=49.9%です。全研究者の時間割合ではありません。",
+      "basisSection": "evidence-science"
+    },
+    {
+      "id": "CARD-11-57",
+      "question": "研究者調査の集計だけからAIの因果効果を求められますか。",
+      "answer": "いいえ。標本選択、自己申告、分野差、質問経路、他の環境変化を区別する必要があります。",
+      "basisSection": "evidence-science"
+    },
+    {
+      "id": "CARD-11-58",
+      "question": "研究工程の速度と有効成果を区別するには何を測りますか。",
+      "answer": "工程別の処理量・時間・費用、検証済み成果、品質、誤り率、再試行率などです。",
+      "basisSection": "evidence-policy"
+    }
+  ]
+}
