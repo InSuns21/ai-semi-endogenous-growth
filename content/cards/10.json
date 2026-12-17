@@ -1,0 +1,334 @@
+{
+  "lessonId": "LEC-10",
+  "status": "complete",
+  "revision": 1,
+  "sourceIds": [
+    "JONES-1995",
+    "LABOR-EPOCH-ADDITIONS-2026",
+    "LABOR-EPOCH-INFERENCE-2026",
+    "LABOR-PIIE-AIGDP-2026",
+    "LABOR-IEA-QUESTIONS-2026",
+    "LABOR-RICE-CAPITAL-2026",
+    "LABOR-BEA-K-2026"
+  ],
+  "items": [
+    {
+      "id": "CARD-10-01",
+      "question": "ストックとフローの違いは何ですか。",
+      "answer": "ストックはある時点の量、フローは期間中の量または単位時間当たりの量です。",
+      "basisSection": "notation"
+    },
+    {
+      "id": "CARD-10-02",
+      "question": "FLOPとFLOP/sはどう違いますか。",
+      "answer": "FLOPは浮動小数点演算の回数、FLOP/sは単位時間当たりの演算回数です。",
+      "basisSection": "notation"
+    },
+    {
+      "id": "CARD-10-03",
+      "question": "異なる世代のGPU台数を単純に比較できないのはなぜですか。",
+      "answer": "性能、演算精度、疎性などが異なるため、共通の基準で換算する必要があります。",
+      "basisSection": "notation"
+    },
+    {
+      "id": "CARD-10-04",
+      "question": "学習と推論の違いは何ですか。",
+      "answer": "学習はモデルのパラメータを更新する過程、推論は学習済みモデルから出力を得る過程です。",
+      "basisSection": "allocation"
+    },
+    {
+      "id": "CARD-10-05",
+      "question": "実効計算速度 $V$ は何ですか。",
+      "answer": "$V=upK$ です。$u$ は利用割合、$p$ は基準装置のピーク性能、$K$ は換算台数です。",
+      "basisSection": "allocation"
+    },
+    {
+      "id": "CARD-10-06",
+      "question": "研究と推論が同じ設備を使う場合の期間内の容量制約は何ですか。",
+      "answer": "$T+Nf\\le VH$ です。期間中の速度 $V$ が一定で、同じ演算尺度を用います。",
+      "basisSection": "allocation"
+    },
+    {
+      "id": "CARD-10-07",
+      "question": "研究用推論を $T$ に含める場合、$N$ は何を数えますか。",
+      "answer": "研究用以外の推論件数です。研究用推論を二重に数えません。",
+      "basisSection": "allocation"
+    },
+    {
+      "id": "CARD-10-08",
+      "question": "$VH=1.8\\times10^{21}$、$T=1.2\\times10^{21}$、$f=3\\times10^{15}$ のとき推論件数の上限は何ですか。",
+      "answer": "$(VH-T)/f=200000$ 件です。演算量以外の制約を無視した上限です。",
+      "basisSection": "allocation"
+    },
+    {
+      "id": "CARD-10-09",
+      "question": "モデル資本は計算設備そのものですか。",
+      "answer": "いいえ。学習等で形成され、将来の推論で繰り返し利用できる無形資産です。",
+      "basisSection": "allocation"
+    },
+    {
+      "id": "CARD-10-10",
+      "question": "計算設備の連続時間の蓄積式は何ですか。",
+      "answer": "$\\dot K=I_K-\\delta_K K$ です。投資フローから減耗を引きます。",
+      "basisSection": "accumulation"
+    },
+    {
+      "id": "CARD-10-11",
+      "question": "貨幣表示の産出 $Y$ と設備への投資率 $s_K$ から追加設備フローを求める式は何ですか。",
+      "answer": "$I_K=s_KY/P_K$ です。$P_K$ は設置済み基準装置の価格で、設置遅延を無視します。",
+      "basisSection": "accumulation"
+    },
+    {
+      "id": "CARD-10-12",
+      "question": "$K>0$ の瞬間資本成長率は何ですか。",
+      "answer": "$g_K=I_K/K-\\delta_K$ です。",
+      "basisSection": "accumulation"
+    },
+    {
+      "id": "CARD-10-13",
+      "question": "一定の投資 $I>0$、減耗率 $\\delta_K>0$ の定常資本水準は何ですか。",
+      "answer": "$K^*=I/\\delta_K$ です。",
+      "basisSection": "accumulation"
+    },
+    {
+      "id": "CARD-10-14",
+      "question": "一定投資・正の一定減耗率の厳密解は何ですか。",
+      "answer": "$K(t)=I/\\delta_K+(K_0-I/\\delta_K)e^{-\\delta_Kt}$ です。",
+      "basisSection": "accumulation"
+    },
+    {
+      "id": "CARD-10-15",
+      "question": "減耗率がゼロで一定投資 $I>0$ のとき資本はどうなりますか。",
+      "answer": "$K(t)=K_0+It$ となり、有限の定常水準は存在しません。",
+      "basisSection": "accumulation"
+    },
+    {
+      "id": "CARD-10-16",
+      "question": "年間減耗割合 $d_K$ と追加量 $J_t$ の離散時間蓄積式は何ですか。",
+      "answer": "$K_{t+1}=(1-d_K)K_t+J_t$ です。",
+      "basisSection": "accumulation"
+    },
+    {
+      "id": "CARD-10-17",
+      "question": "連続時間減耗率 $\\delta_K$ に対応する年間既存設備減耗割合は何ですか。",
+      "answer": "$d_K=1-e^{-\\delta_K}$ です。期間中の投資タイミングまで一致するとは限りません。",
+      "basisSection": "accumulation"
+    },
+    {
+      "id": "CARD-10-18",
+      "question": "計算サービスを含む知識生産関数は何ですか。",
+      "answer": "$\\dot A=\\zeta A^\\phi R^\\lambda C^\\eta$ です。$A,R,C>0$、$0<\\phi<1$、$\\zeta,\\lambda,\\eta>0$ とします。",
+      "basisSection": "growth-model"
+    },
+    {
+      "id": "CARD-10-19",
+      "question": "知識成長率 $g_A$ は何ですか。",
+      "answer": "$g_A=\\dot A/A=\\zeta A^{\\phi-1}R^\\lambda C^\\eta$ です。",
+      "basisSection": "growth-model"
+    },
+    {
+      "id": "CARD-10-20",
+      "question": "知識成長率の対数微分は何ですか。",
+      "answer": "$\\dot g_A/g_A=(\\phi-1)g_A+\\lambda g_R+\\eta g_C$ です。",
+      "basisSection": "growth-model"
+    },
+    {
+      "id": "CARD-10-21",
+      "question": "指数的な外生投入経路で $d$ と $r$ は何ですか。",
+      "answer": "$d=\\lambda n+\\eta g_C$、$r=1-\\phi>0$ です。",
+      "basisSection": "growth-model"
+    },
+    {
+      "id": "CARD-10-22",
+      "question": "定数の $d,r$ の下で知識成長率の動学は何ですか。",
+      "answer": "$\\dot g_A=g_A(d-rg_A)$ です。",
+      "basisSection": "growth-model"
+    },
+    {
+      "id": "CARD-10-23",
+      "question": "正の均斉成長率の候補は何ですか。",
+      "answer": "$d>0$ なら $g_A^*=d/r=(\\lambda n+\\eta g_C)/(1-\\phi)$ です。",
+      "basisSection": "growth-model"
+    },
+    {
+      "id": "CARD-10-24",
+      "question": "知識の均斉成長率を導けば一般均衡の存在も証明できますか。",
+      "answer": "いいえ。家計・企業の最適化や市場清算を別途検討する必要があります。",
+      "basisSection": "growth-model"
+    },
+    {
+      "id": "CARD-10-25",
+      "question": "知識の微分方程式を積分するための変数変換は何ですか。",
+      "answer": "$B=A^r$ と置くと $\\dot B=rZe^{dt}$ です。$Z=\\zeta R_0^\\lambda C_0^\\eta$ とします。",
+      "basisSection": "growth-proof"
+    },
+    {
+      "id": "CARD-10-26",
+      "question": "$d\\ne0$ のとき $B(t)$ の厳密解は何ですか。",
+      "answer": "$B(t)=A_0^r+rZ(e^{dt}-1)/d$ です。",
+      "basisSection": "growth-proof"
+    },
+    {
+      "id": "CARD-10-27",
+      "question": "$d=0$ のとき $B(t)$ の厳密解は何ですか。",
+      "answer": "$B(t)=A_0^r+rZt$ です。",
+      "basisSection": "growth-proof"
+    },
+    {
+      "id": "CARD-10-28",
+      "question": "$d>0$ の長期知識成長率はどうなりますか。",
+      "answer": "$g_A\\to d/r$ となり、知識水準は漸近的に指数成長します。",
+      "basisSection": "growth-proof"
+    },
+    {
+      "id": "CARD-10-29",
+      "question": "$d=0$ の長期知識成長はどうなりますか。",
+      "answer": "知識水準はべき関数的に増加し、瞬間成長率はゼロに収束します。",
+      "basisSection": "growth-proof"
+    },
+    {
+      "id": "CARD-10-30",
+      "question": "$d<0$ の長期知識水準は何ですか。",
+      "answer": "$(A_0^r-rZ/d)^{1/r}$ に収束し、瞬間成長率はゼロに収束します。",
+      "basisSection": "growth-proof"
+    },
+    {
+      "id": "CARD-10-31",
+      "question": "$d<0$ のとき $d/r$ を長期知識成長率にできないのはなぜですか。",
+      "answer": "$\\dot A>0$ という仮定に反します。正のBGPは存在せず、成長率の極限はゼロです。",
+      "basisSection": "growth-proof"
+    },
+    {
+      "id": "CARD-10-32",
+      "question": "外生投入が一定率で指数成長する $0<\\phi<1$ のモデルで有限時間発散は起きますか。",
+      "answer": "いいえ。厳密解の $B(t)$ は任意の有限の非負時刻で正かつ有限です。",
+      "basisSection": "growth-proof"
+    },
+    {
+      "id": "CARD-10-33",
+      "question": "有効計算サービス $C$ の規格化式は何ですか。",
+      "answer": "$C=q\\theta upK/C_{\\rm ref}$ です。$q$ は単位演算当たりの有効研究サービス、$\\theta$ は研究配分割合です。",
+      "basisSection": "efficiency"
+    },
+    {
+      "id": "CARD-10-34",
+      "question": "基準性能 $p$ と規格化基準を固定すると $g_C$ は何ですか。",
+      "answer": "$g_C=g_q+g_\\theta+g_u+g_K$ です。各変数が正の区間で成立します。",
+      "basisSection": "efficiency"
+    },
+    {
+      "id": "CARD-10-35",
+      "question": "$q$ が一度だけ倍増した場合、以後の投入成長率が同じなら長期知識成長率は変わりますか。",
+      "answer": "変わりません。水準の変化と持続的な成長率の変化を区別します。",
+      "basisSection": "efficiency"
+    },
+    {
+      "id": "CARD-10-36",
+      "question": "正のBGP内で $g_C$ に関する比較静学は何ですか。",
+      "answer": "$\\partial g_A^*/\\partial g_C=\\eta/(1-\\phi)>0$ です。",
+      "basisSection": "efficiency"
+    },
+    {
+      "id": "CARD-10-37",
+      "question": "正のBGP内で $\\eta$ に関する比較静学は何ですか。",
+      "answer": "$\\partial g_A^*/\\partial\\eta=g_C/(1-\\phi)$ です。符号は $g_C$ に依存します。",
+      "basisSection": "efficiency"
+    },
+    {
+      "id": "CARD-10-38",
+      "question": "正のBGP内で $\\phi$ に関する比較静学は何ですか。",
+      "answer": "$\\partial g_A^*/\\partial\\phi=d/(1-\\phi)^2>0$ です。$\\phi=1$ はこの式の適用外です。",
+      "basisSection": "efficiency"
+    },
+    {
+      "id": "CARD-10-39",
+      "question": "PUEは何を測る指標ですか。",
+      "answer": "施設全体の消費電力をIT設備の消費電力で割った比率です。",
+      "basisSection": "power"
+    },
+    {
+      "id": "CARD-10-40",
+      "question": "施設電力上限 $P_{\\max}$ とPUE $\\chi$ による計算速度上限は何ですか。",
+      "answer": "$V\\le\\epsilon P_{\\max}/\\chi$ です。$\\epsilon$ はIT設備の消費エネルギー当たりの実効演算量（FLOP/J）です。",
+      "basisSection": "power"
+    },
+    {
+      "id": "CARD-10-41",
+      "question": "施設電力10 MW、PUE 1.25のときIT設備の電力上限は何ですか。",
+      "answer": "$10/1.25=8$ MWです。",
+      "basisSection": "power"
+    },
+    {
+      "id": "CARD-10-42",
+      "question": "10 MWで8760時間稼働すると消費電力量はいくらですか。",
+      "answer": "87600 MWh（87.6 GWh）です。",
+      "basisSection": "power"
+    },
+    {
+      "id": "CARD-10-43",
+      "question": "水準制約 $C\\le\\kappa E$ だけから短期でも $g_C\\le g_E$ といえますか。",
+      "answer": "いいえ。例えば $E=1,\\kappa=1,C=0.5+0.25(1-e^{-t})$ では水準制約を満たしながら $g_C>g_E=0$ です。",
+      "basisSection": "power"
+    },
+    {
+      "id": "CARD-10-44",
+      "question": "永続的な水準制約の下で $C,E,\\kappa$ が一定率で成長するときの必要条件は何ですか。",
+      "answer": "$g_C\\le g_E+g_\\kappa$ です。初期時点での水準制約も必要です。",
+      "basisSection": "power"
+    },
+    {
+      "id": "CARD-10-45",
+      "question": "正のBGPと一定の $\\kappa$ を仮定した長期知識成長率の上限は何ですか。",
+      "answer": "$g_A^*\\le(\\lambda n+\\eta g_E)/(1-\\phi)$ です。右辺が非正ならその条件で正のBGPは存在しません。",
+      "basisSection": "power"
+    },
+    {
+      "id": "CARD-10-46",
+      "question": "外国知識アクセス $D^\\xi$ を知識生産関数に加え、各投入が一定率で成長する場合の正のBGP候補は何ですか。",
+      "answer": "$g_A^*=(\\lambda n+\\eta g_C+\\xi g_D)/(1-\\phi)$ です。分子が正の場合です。",
+      "basisSection": "extensions"
+    },
+    {
+      "id": "CARD-10-47",
+      "question": "炭素価格の全額転嫁を仮定した電力価格の式は何ですか。",
+      "answer": "$p_E=p_E^0+e_E\\tau_{\\rm CO2}$ です。$e_E$ は排出原単位です。",
+      "basisSection": "extensions"
+    },
+    {
+      "id": "CARD-10-48",
+      "question": "排出原単位0.0004 t-CO2/kWh、炭素価格10000円/t-CO2のとき全額転嫁による価格上昇はいくらですか。",
+      "answer": "4円/kWhです。",
+      "basisSection": "extensions"
+    },
+    {
+      "id": "CARD-10-49",
+      "question": "四半期に販売されたチップの換算能力の伸びは稼働設備ストックの伸びを示しますか。",
+      "answer": "いいえ。販売・設置・稼働開始・廃棄は異なる時点で起きます。",
+      "basisSection": "evidence"
+    },
+    {
+      "id": "CARD-10-50",
+      "question": "推論性能を調整した累積販売能力は実際の推論件数ですか。",
+      "answer": "いいえ。実際の稼働や需要、タスク構成、ソフトウェア効率を直接測るものではありません。",
+      "basisSection": "evidence"
+    },
+    {
+      "id": "CARD-10-51",
+      "question": "品質調整済みAI産出指数の成長率は通常のGDP成長率ですか。",
+      "answer": "いいえ。異なる測定対象であり、その指数を通常のGDPへ直接加算できません。",
+      "basisSection": "evidence"
+    },
+    {
+      "id": "CARD-10-52",
+      "question": "データセンター全体の電力消費はAIだけの消費ですか。",
+      "answer": "いいえ。従来型のデータセンター負荷も含まれます。",
+      "basisSection": "evidence"
+    },
+    {
+      "id": "CARD-10-53",
+      "question": "AI資本のモデル上の調整半減期は装置寿命を表しますか。",
+      "answer": "いいえ。較正モデルのストック調整速度であり、個々の装置の物理寿命とは異なります。",
+      "basisSection": "evidence"
+    }
+  ]
+}
