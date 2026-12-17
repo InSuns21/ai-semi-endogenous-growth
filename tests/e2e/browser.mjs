@@ -206,7 +206,7 @@ try {
       }
       if(lesson.id==='LEC-10'){
         const source=await readFile(join(root,'content/lessons/10/index.md'),'utf8');
-        const delimiters=source.split('\n').filter(line=>line.trim()==='$').length;
+        const delimiters=source.split('\n').filter(line=>line.trim()==='$$').length;
         assert.equal(delimiters%2,0);
         assert.equal(await page.locator('main .katex-display').count(),delimiters/2);
         assert.equal(await page.locator('main .katex-error').count(),0);
@@ -223,7 +223,7 @@ try {
       }
       if(lesson.id==='LEC-11'){
         const source=await readFile(join(root,'content/lessons/11/index.md'),'utf8');
-        const delimiters=source.split('\n').filter(line=>line.trim()==='$').length;
+        const delimiters=source.split('\n').filter(line=>line.trim()==='$$').length;
         assert.equal(delimiters%2,0);
         assert.equal(await page.locator('main .katex-display').count(),delimiters/2);
         assert.equal(await page.locator('main .katex-error').count(),0);
@@ -273,7 +273,7 @@ try {
       }
       if(exercise.lessonId==='LEC-10'){
         const source=await readFile(join(root,'content/exercises/10.md'),'utf8');
-        const delimiters=source.split('\n').filter(line=>line.trim()==='$').length;
+        const delimiters=source.split('\n').filter(line=>line.trim()==='$$').length;
         assert.equal(delimiters%2,0);
         assert.equal(exercise.items.length,8);
         assert.equal(await page.locator('main .katex-display').count(),delimiters/2,'EX-10 display math count mismatch');
@@ -281,7 +281,7 @@ try {
       }
       if(exercise.lessonId==='LEC-11'){
         const source=await readFile(join(root,'content/exercises/11.md'),'utf8');
-        const delimiters=source.split('\n').filter(line=>line.trim()==='$').length;
+        const delimiters=source.split('\n').filter(line=>line.trim()==='$$').length;
         assert.equal(delimiters%2,0);
         assert.equal(exercise.items.length,9);
         assert.equal(await page.locator('main .katex-display').count(),delimiters/2,'EX-11 display math count mismatch');
