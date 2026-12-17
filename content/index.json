@@ -43,7 +43,9 @@
     "content/lessons/08/meta.json": "849d1675680a90d8fce3369375a8822349f04215d8ad8b596245445a40e8d6bc",
     "content/cards/08.json": "84ced7d2b9c40c2d8fda16f0710ddabe34eb72d852231849b6a01d2e5b0c04b6",
     "content/exercises/08.md": "4b85c0340b93458ae40e3dc4af4f109e7089a3046b0297e96dcad7f9060cb37c",
-    "content/exercises/08.json": "0a62be4cbb2dbe833054cb2b7e032072b78dc263e38509aee6a90e42dc31f847"
+    "content/exercises/08.json": "0a62be4cbb2dbe833054cb2b7e032072b78dc263e38509aee6a90e42dc31f847",
+    "content/lessons/09/index.md": "098a5cac2bfa2392879c43de1ff914f6c8473f22b8d5a9fb20cdb37bbb4f1451",
+    "content/lessons/09/meta.json": "5b7005592df007b0191a9a475f5d5bc0d0fc58cd29319a59018733e7704ca7a1"
   },
   "sourceIds": [
     "SMITH-1776",
@@ -69,6 +71,7 @@
     "PROD-SOCSCI-RCT-2026",
     "FR-DHHK-2026",
     "FR-NAUDE-2026",
-    "FR-METR-2026"
+    "FR-METR-2026",
+    "FR-RSI-2026"
   ]
 }

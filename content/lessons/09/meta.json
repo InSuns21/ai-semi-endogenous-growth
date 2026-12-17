@@ -1,0 +1,51 @@
+{
+  "id": "LEC-09",
+  "title": "再帰的自己改善と非線形動学",
+  "summary": "べき乗型自己強化の厳密解、積分による有限時間発散判定、飽和・遅延・離散化の反例、研究ネットワークとAI能力成長率の動学を学びます。",
+  "prerequisites": [
+    "LEC-05",
+    "LEC-08"
+  ],
+  "objectives": [
+    "べき乗モデルの三領域と発散時刻を導出する",
+    "広義積分で一般の発散を判定し比較静学を検算する",
+    "飽和・遅延・離散時間の反例を証明する",
+    "AI能力の成長率モデルを導出し三領域を比較する",
+    "研究ネットワーク・厚生・能力評価の結論を区別する"
+  ],
+  "legacyRefs": [
+    "第6回_講義資料_演習解答付.md",
+    "第10回_講義資料_演習解答付.md"
+  ],
+  "sourceIds": [
+    "JONES-1995",
+    "FR-DHHK-2026",
+    "FR-TK-2026",
+    "FR-RSI-2026",
+    "FR-METR-2026"
+  ],
+  "status": "complete",
+  "revision": 1,
+  "terms": [
+    {
+      "term": "有限時間発散",
+      "definition": "有限な時刻に正の状態変数が無限大へ向かう現象。",
+      "sectionId": "integral-test"
+    },
+    {
+      "term": "再帰的自己改善",
+      "definition": "研究能力の向上が次の研究能力の向上を促す自己強化過程。",
+      "sectionId": "rsi-growth-rate"
+    },
+    {
+      "term": "スペクトル半径",
+      "definition": "行列の固有値の絶対値の最大。",
+      "sectionId": "evidence-network"
+    },
+    {
+      "term": "二重指数成長",
+      "definition": "指数関数の指数に指数関数が入る形の成長。有限時間発散とは異なる。",
+      "sectionId": "rsi-growth-rate"
+    }
+  ]
+}
