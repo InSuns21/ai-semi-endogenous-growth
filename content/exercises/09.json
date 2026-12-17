@@ -1,0 +1,102 @@
+{
+  "lessonId": "LEC-09",
+  "status": "complete",
+  "revision": 1,
+  "sourceIds": [
+    "JONES-1995",
+    "FR-DHHK-2026",
+    "FR-TK-2026",
+    "FR-RSI-2026",
+    "FR-METR-2026"
+  ],
+  "items": [
+    {
+      "id": "EX-09-01",
+      "questionSection": "q1",
+      "answerSection": "a1",
+      "basisSection": "power-law",
+      "legacyRefs": [
+        "第10回 演習1"
+      ],
+      "kind": "proof"
+    },
+    {
+      "id": "EX-09-02",
+      "questionSection": "q2",
+      "answerSection": "a2",
+      "basisSection": "time-varying",
+      "legacyRefs": [
+        "第10回 演習2"
+      ],
+      "kind": "concept"
+    },
+    {
+      "id": "EX-09-03",
+      "questionSection": "q3",
+      "answerSection": "a3",
+      "basisSection": "welfare-bridge",
+      "legacyRefs": [
+        "第10回 演習3"
+      ],
+      "kind": "proof"
+    },
+    {
+      "id": "EX-09-04",
+      "questionSection": "q4",
+      "answerSection": "a4",
+      "basisSection": "comparative-statics",
+      "legacyRefs": [
+        "第10回 演習4"
+      ],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-09-05",
+      "questionSection": "q5",
+      "answerSection": "a5",
+      "basisSection": "integral-test",
+      "legacyRefs": [],
+      "kind": "proof"
+    },
+    {
+      "id": "EX-09-06",
+      "questionSection": "q6",
+      "answerSection": "a6",
+      "basisSection": "time-varying",
+      "legacyRefs": [],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-09-07",
+      "questionSection": "q7",
+      "answerSection": "a7",
+      "basisSection": "constraints",
+      "legacyRefs": [],
+      "kind": "counterexample"
+    },
+    {
+      "id": "EX-09-08",
+      "questionSection": "q8",
+      "answerSection": "a8",
+      "basisSection": "constraints",
+      "legacyRefs": [],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-09-09",
+      "questionSection": "q9",
+      "answerSection": "a9",
+      "basisSection": "rsi-growth-rate",
+      "legacyRefs": [],
+      "kind": "proof"
+    },
+    {
+      "id": "EX-09-10",
+      "questionSection": "q10",
+      "answerSection": "a10",
+      "basisSection": "measurement",
+      "legacyRefs": [],
+      "kind": "empirical-policy"
+    }
+  ]
+}
