@@ -1,0 +1,89 @@
+{
+  "lessonId": "LEC-11",
+  "status": "complete",
+  "revision": 1,
+  "sourceIds": [
+    "JONES-1995",
+    "LABOR-IEA-2026",
+    "LABOR-IEA-QUESTIONS-2026",
+    "AI-SCIENCE-CODREANU-2026"
+  ],
+  "items": [
+    {
+      "id": "EX-11-01",
+      "questionSection": "q1",
+      "answerSection": "a1",
+      "basisSection": "power",
+      "legacyRefs": [],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-11-02",
+      "questionSection": "q2",
+      "answerSection": "a2",
+      "basisSection": "pipeline",
+      "legacyRefs": [],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-11-03",
+      "questionSection": "q3",
+      "answerSection": "a3",
+      "basisSection": "queues",
+      "legacyRefs": [],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-11-04",
+      "questionSection": "q4",
+      "answerSection": "a4",
+      "basisSection": "supply-lag",
+      "legacyRefs": [],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-11-05",
+      "questionSection": "q5",
+      "answerSection": "a5",
+      "basisSection": "ces",
+      "legacyRefs": [],
+      "kind": "proof"
+    },
+    {
+      "id": "EX-11-06",
+      "questionSection": "q6",
+      "answerSection": "a6",
+      "basisSection": "ces-limit",
+      "legacyRefs": [],
+      "kind": "counterexample"
+    },
+    {
+      "id": "EX-11-07",
+      "questionSection": "q7",
+      "answerSection": "a7",
+      "basisSection": "growth-bound",
+      "legacyRefs": [
+        "第10回 演習1（発散条件の再検討）"
+      ],
+      "kind": "proof"
+    },
+    {
+      "id": "EX-11-08",
+      "questionSection": "q8",
+      "answerSection": "a8",
+      "basisSection": "growth-rate",
+      "legacyRefs": [
+        "第8回 演習3（物理制約の再検討）"
+      ],
+      "kind": "counterexample"
+    },
+    {
+      "id": "EX-11-09",
+      "questionSection": "q9",
+      "answerSection": "a9",
+      "basisSection": "evidence",
+      "legacyRefs": [],
+      "kind": "empirical-policy"
+    }
+  ]
+}
