@@ -1,0 +1,88 @@
+{
+  "lessonId": "LEC-10",
+  "status": "complete",
+  "revision": 1,
+  "sourceIds": [
+    "JONES-1995",
+    "LABOR-EPOCH-ADDITIONS-2026",
+    "LABOR-EPOCH-INFERENCE-2026",
+    "LABOR-PIIE-AIGDP-2026",
+    "LABOR-IEA-QUESTIONS-2026",
+    "LABOR-RICE-CAPITAL-2026",
+    "LABOR-BEA-K-2026"
+  ],
+  "items": [
+    {
+      "id": "EX-10-01",
+      "questionSection": "q1",
+      "answerSection": "a1",
+      "basisSection": "growth-proof",
+      "legacyRefs": [
+        "第8回 演習1"
+      ],
+      "kind": "proof"
+    },
+    {
+      "id": "EX-10-02",
+      "questionSection": "q2",
+      "answerSection": "a2",
+      "basisSection": "efficiency",
+      "legacyRefs": [
+        "第8回 演習2"
+      ],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-10-03",
+      "questionSection": "q3",
+      "answerSection": "a3",
+      "basisSection": "power",
+      "legacyRefs": [
+        "第8回 演習3"
+      ],
+      "kind": "counterexample"
+    },
+    {
+      "id": "EX-10-04",
+      "questionSection": "q4",
+      "answerSection": "a4",
+      "basisSection": "efficiency",
+      "legacyRefs": [
+        "第8回 演習4"
+      ],
+      "kind": "empirical-policy"
+    },
+    {
+      "id": "EX-10-05",
+      "questionSection": "q5",
+      "answerSection": "a5",
+      "basisSection": "accumulation",
+      "legacyRefs": [],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-10-06",
+      "questionSection": "q6",
+      "answerSection": "a6",
+      "basisSection": "allocation",
+      "legacyRefs": [],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-10-07",
+      "questionSection": "q7",
+      "answerSection": "a7",
+      "basisSection": "extensions",
+      "legacyRefs": [],
+      "kind": "concept"
+    },
+    {
+      "id": "EX-10-08",
+      "questionSection": "q8",
+      "answerSection": "a8",
+      "basisSection": "evidence",
+      "legacyRefs": [],
+      "kind": "empirical-policy"
+    }
+  ]
+}
