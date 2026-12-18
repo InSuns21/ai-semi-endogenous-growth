@@ -15,4 +15,4 @@
 - [ ] 全式・符号・単位・境界・仮定・出典を検算、読者が主張と限界を単独で再現できるかPC/スマホで確認
 
 ## 作業記録
-claim PR / 実装PR / head / CI / 検証 / 未済 / 障害 / 次候補: 未着手
+claim PR / 実装PR / head / CI / 検証 / 未済 / 障害 / 次候補: 2026-12-18 20:40 JST claim / 基点 fd09bef / 担当: ChatGPT / INFRA-SCHEMA・release依存確認済 / REV-DESIGN-01の共通UI変更なし
