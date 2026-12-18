@@ -1,0 +1,61 @@
+{
+  "id": "LEC-21",
+  "title": "半内生成長モデルの推定",
+  "summary": "構造形と縮約形、識別、生成回帰変数、合成指数、共分散と非線形推定を通じてAI研究投入と成長指数を評価します。",
+  "prerequisites": [
+    "LEC-05",
+    "LEC-07",
+    "LEC-19",
+    "LEC-20"
+  ],
+  "objectives": [
+    "構造係数と縮約形の発散指数を区別する",
+    "共線性と識別の関係を導出する",
+    "生成回帰変数と合成指数の測定誤差を説明する",
+    "共分散を含むデルタ法で区間を計算する",
+    "非線形推定を合成データで再現する",
+    "自動化フロンティアの較正と実測を区別する"
+  ],
+  "legacyRefs": [
+    "第11回"
+  ],
+  "sourceIds": [
+    "JONES-1995",
+    "BLOOM-2020",
+    "FR-NAUDE-2026"
+  ],
+  "status": "complete",
+  "revision": 1,
+  "terms": [
+    {
+      "term": "構造形",
+      "definition": "理論上の技術や行動の関係を直接表す方程式です。",
+      "sectionId": "structural"
+    },
+    {
+      "term": "縮約形",
+      "definition": "内生的な関係を代入して観測変数の関係を表す方程式です。",
+      "sectionId": "reduced-form"
+    },
+    {
+      "term": "完全共線性",
+      "definition": "説明変数の間に厳密な線形関係が存在する状態です。",
+      "sectionId": "identification"
+    },
+    {
+      "term": "生成回帰変数",
+      "definition": "先行する推定で得た値を説明変数として使用するものです。",
+      "sectionId": "generated-regressor"
+    },
+    {
+      "term": "デルタ法",
+      "definition": "滑らかな関数の一次展開から推定量の分散を近似する手法です。",
+      "sectionId": "covariance"
+    },
+    {
+      "term": "非線形最小二乗法",
+      "definition": "パラメータについて非線形な平均関数の残差平方和を最小化する方法です。",
+      "sectionId": "nonlinear"
+    }
+  ]
+}
