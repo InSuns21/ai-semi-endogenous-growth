@@ -1,0 +1,430 @@
+{
+  "lessonId": "LEC-19",
+  "status": "complete",
+  "revision": 1,
+  "sourceIds": [
+    "SOLOW-1957",
+    "ROMER-1990",
+    "JONES-1995",
+    "FR-METR-2026",
+    "FR-NKM-2026",
+    "FR-OECD-2026",
+    "FR-IMF-2026"
+  ],
+  "items": [
+    {
+      "id": "CARD-19-01",
+      "question": "AIの課題達成能力と有効研究労働は同じ量ですか。",
+      "answer": "違います。課題達成能力は評価条件下の成功率など、有効研究労働は稼働量・品質・重複などを調整した基準研究者時間です。",
+      "basisSection": "question"
+    },
+    {
+      "id": "CARD-19-02",
+      "question": "知識ストックとTFPを区別する理由は何ですか。",
+      "answer": "知識ストックは蓄積された知識量の指標、TFPは測定された投入では説明されない産出の効率の指標です。測定方法と単位が異なります。",
+      "basisSection": "question"
+    },
+    {
+      "id": "CARD-19-03",
+      "question": "ベンチマークとは何ですか。",
+      "answer": "課題集合、採点基準、実行条件を固定した比較評価です。",
+      "basisSection": "benchmark"
+    },
+    {
+      "id": "CARD-19-04",
+      "question": "外的妥当性とは何ですか。",
+      "answer": "ある評価対象で得た結果を別の対象へ適用できる範囲です。",
+      "basisSection": "benchmark"
+    },
+    {
+      "id": "CARD-19-05",
+      "question": "課題種別の成功率 $p_j$ と目標分布の重み $w_j$ から平均成功率をどう求めますか。",
+      "answer": "$\\bar p=\\sum_j w_jp_j$ です。重みは非負で合計1です。",
+      "basisSection": "benchmark"
+    },
+    {
+      "id": "CARD-19-06",
+      "question": "課題別成功率が同じでも平均成功率が変わるのはなぜですか。",
+      "answer": "評価集合で各課題種別が占める比率が変わるためです。",
+      "basisSection": "benchmark"
+    },
+    {
+      "id": "CARD-19-07",
+      "question": "成功率と連続得点の平均は同じですか。",
+      "answer": "二値の成功指標なら一致しますが、部分点を含む連続得点なら一般には一致しません。",
+      "basisSection": "benchmark"
+    },
+    {
+      "id": "CARD-19-08",
+      "question": "AI能力を比較する際、課題以外に何を固定しますか。",
+      "answer": "ツール、推論予算、時間制限、再試行、人的介入、採点方法などの実行条件を固定します。",
+      "basisSection": "benchmark"
+    },
+    {
+      "id": "CARD-19-09",
+      "question": "時間地平線の単位は何ですか。",
+      "answer": "指定された成功確率に対応する人間専門家の課題所要時間です。AI自身の稼働時間ではありません。",
+      "basisSection": "horizon"
+    },
+    {
+      "id": "CARD-19-10",
+      "question": "ロジスティックモデルで地平線を求める式は何ですか。",
+      "answer": "$H_q=d_0\\exp[(\\alpha-\\log(q/(1-q)))/\\beta]$ です。$d_0,\\beta>0$、$0<q<1$ を仮定します。",
+      "basisSection": "horizon"
+    },
+    {
+      "id": "CARD-19-11",
+      "question": "地平線 $H_q$ が一意になる理由は何ですか。",
+      "answer": "$\\beta>0$ なら成功確率は所要時間について厳密に減少し、0から無限大までの時間に対して確率が1から0へ変化するためです。",
+      "basisSection": "horizon"
+    },
+    {
+      "id": "CARD-19-12",
+      "question": "50%地平線を $d_0,\\alpha,\\beta$ で表してください。",
+      "answer": "$H_{.5}=d_0e^{\\alpha/\\beta}$ です。50%の対数オッズは0です。",
+      "basisSection": "horizon"
+    },
+    {
+      "id": "CARD-19-13",
+      "question": "同じロジスティック曲線の80%地平線と50%地平線の比は何ですか。",
+      "answer": "$H_{.8}/H_{.5}=4^{-1/\\beta}$ です。",
+      "basisSection": "horizon"
+    },
+    {
+      "id": "CARD-19-14",
+      "question": "$H_{.5}=16$ 時間、$\\beta=2$ のとき80%地平線は何時間ですか。",
+      "answer": "8時間です。人間の課題所要時間を表します。",
+      "basisSection": "horizon"
+    },
+    {
+      "id": "CARD-19-15",
+      "question": "$\\log H_{.5,t}=c+gt$、$g>0$ の倍加時間は何ですか。",
+      "answer": "$\\log2/g$ です。単位は $t$ と同じです。",
+      "basisSection": "horizon"
+    },
+    {
+      "id": "CARD-19-16",
+      "question": "時間地平線の指数関数的増加は成長率の加速を意味しますか。",
+      "answer": "意味しません。対数線形トレンドなら対数成長率は一定です。",
+      "basisSection": "horizon"
+    },
+    {
+      "id": "CARD-19-17",
+      "question": "独立な全工程の成功確率は何ですか。",
+      "answer": "$\\prod_i p_i$ です。各工程がすべて成功する必要があり、独立性を仮定します。",
+      "basisSection": "reliability"
+    },
+    {
+      "id": "CARD-19-18",
+      "question": "10工程が独立で各成功率0.9の場合の全成功確率は何ですか。",
+      "answer": "$0.9^{10}\\simeq.349$ です。",
+      "basisSection": "reliability"
+    },
+    {
+      "id": "CARD-19-19",
+      "question": "工程間の独立性が未知の場合、全成功確率の下限は何ですか。",
+      "answer": "$\\max(0,\\sum_i p_i-n+1)$ です。失敗事象の和の上界から導きます。",
+      "basisSection": "reliability"
+    },
+    {
+      "id": "CARD-19-20",
+      "question": "工程間の独立性が未知の場合、全成功確率の上限は何ですか。",
+      "answer": "$\\min_i p_i$ です。全成功は各個別成功の部分事象だからです。",
+      "basisSection": "reliability"
+    },
+    {
+      "id": "CARD-19-21",
+      "question": "各試行の成功確率 $p$ が一定で独立なら、最大 $k$ 回の成功確率は何ですか。",
+      "answer": "$1-(1-p)^k$ です。少なくとも一度成功する確率です。",
+      "basisSection": "reliability"
+    },
+    {
+      "id": "CARD-19-22",
+      "question": "再試行の成功確率を独立モデルで過大評価するのはどのような場合ですか。",
+      "answer": "同じ誤解や共通の障害が各試行に残る場合です。独立性が崩れます。",
+      "basisSection": "reliability"
+    },
+    {
+      "id": "CARD-19-23",
+      "question": "項目反応理論（IRT）とは何ですか。",
+      "answer": "課題ごとの難度・識別力と評価対象の潜在能力を得点から推定する枠組みです。",
+      "basisSection": "irt"
+    },
+    {
+      "id": "CARD-19-24",
+      "question": "2パラメータ・ロジスティックIRTの成功確率は何ですか。",
+      "answer": "$p_{mj}=1/[1+\\exp(-a_j(\\theta_m-b_j))]$ です。$a_j>0$ とします。",
+      "basisSection": "irt"
+    },
+    {
+      "id": "CARD-19-25",
+      "question": "IRTの識別力 $a_j$ は何を表しますか。",
+      "answer": "能力と難度の差に対して成功確率がどれだけ敏感に変化するかを表します。",
+      "basisSection": "irt"
+    },
+    {
+      "id": "CARD-19-26",
+      "question": "IRTで予測確率が不変となる尺度変換は何ですか。",
+      "answer": "$\\theta'_m=u\\theta_m+v,b'_j=ub_j+v,a'_j=a_j/u$ です。$u>0$ とします。",
+      "basisSection": "irt"
+    },
+    {
+      "id": "CARD-19-27",
+      "question": "能力指数の比をそのまま労働時間の比にできない理由は何ですか。",
+      "answer": "能力尺度の原点と単位に任意性があり、実際の研究投入への換算も別途必要なためです。",
+      "basisSection": "irt"
+    },
+    {
+      "id": "CARD-19-28",
+      "question": "平均得点を能力比較に用いる際の注意点は何ですか。",
+      "answer": "課題集合の構成と得点の飽和に敏感であることです。",
+      "basisSection": "irt"
+    },
+    {
+      "id": "CARD-19-29",
+      "question": "有効AI研究労働を集計する基本式は何ですか。",
+      "answer": "$L_{AI}=\\sum_j n_jh_jp_jq_je_j$ です。試行数、基準時間、採用確率、品質係数、重複を除く寄与率を用います。",
+      "basisSection": "labor"
+    },
+    {
+      "id": "CARD-19-30",
+      "question": "有効研究労働の単位は何ですか。",
+      "answer": "基準研究者時間/期間です。月単位と年単位を混在させません。",
+      "basisSection": "labor"
+    },
+    {
+      "id": "CARD-19-31",
+      "question": "品質係数 $q_j$ は1を超えてよいですか。",
+      "answer": "よいです。採用成果が基準研究者の成果より高品質なら1を超え得ます。確率とは異なります。",
+      "basisSection": "labor"
+    },
+    {
+      "id": "CARD-19-32",
+      "question": "寄与率 $e_j$ を用いる目的は何ですか。",
+      "answer": "複数試行や並列エージェントによる同一成果の重複計上を減らすためです。",
+      "basisSection": "labor"
+    },
+    {
+      "id": "CARD-19-33",
+      "question": "採用確率と品質係数の関係で注意することは何ですか。",
+      "answer": "同じ品質不足を両方で二重に割り引かないことです。",
+      "basisSection": "labor"
+    },
+    {
+      "id": "CARD-19-34",
+      "question": "総人間研究時間 $L_H^{gross}$ と監督時間 $V$ から直接研究時間をどう求めますか。",
+      "answer": "$L_H=L_H^{gross}-V$ です。AI成果の換算が監督込みである加算モデルを前提とします。",
+      "basisSection": "labor"
+    },
+    {
+      "id": "CARD-19-35",
+      "question": "AI導入による有効研究投入の純増は何ですか。",
+      "answer": "総人間時間が同じで加算可能なモデルなら $L_{AI}-V$ です。",
+      "basisSection": "labor"
+    },
+    {
+      "id": "CARD-19-36",
+      "question": "有効AI研究労働240時間、監督60時間なら有効投入の純増は何時間ですか。",
+      "answer": "180時間です。基準研究者時間としての純増であり、知識や利益の純増ではありません。",
+      "basisSection": "labor"
+    },
+    {
+      "id": "CARD-19-37",
+      "question": "試行費用100円、採用確率0.8のとき期待費用を期待採用件数で割るといくらですか。",
+      "answer": "125円/採用件です。人的監督費や固定費を除く計算です。",
+      "basisSection": "labor"
+    },
+    {
+      "id": "CARD-19-38",
+      "question": "知識生産式の局所産出弾力性 $m_{loc}$ は何ですか。",
+      "answer": "$d\\log\\dot A/d\\log A$ です。知識ストックが微小に変化したときの知識産出の比例反応です。",
+      "basisSection": "growth-link"
+    },
+    {
+      "id": "CARD-19-39",
+      "question": "$L_{AI}=\\vartheta A^\\psi$ の加算型知識生産式で局所指数を表してください。",
+      "answer": "$m_{loc}=\\phi+\\lambda\\psi L_{AI}/(L_H+L_{AI})$ です。他のパラメータを固定します。",
+      "basisSection": "growth-link"
+    },
+    {
+      "id": "CARD-19-40",
+      "question": "AI有効労働が支配的になる極限で局所指数は何に近づきますか。",
+      "answer": "$\\phi+\\lambda\\psi$ です。人間投入とその他のパラメータを固定した場合の極限です。",
+      "basisSection": "growth-link"
+    },
+    {
+      "id": "CARD-19-41",
+      "question": "局所指数が1を超えれば有限時間発散が保証されますか。",
+      "answer": "その時点の局所指数だけでは保証されません。将来の関数形、資源制約、飽和、パラメータ変化などを確認します。",
+      "basisSection": "growth-link"
+    },
+    {
+      "id": "CARD-19-42",
+      "question": "$L_{AI}=cuQ^\\gamma$ の対数弾力性を $A$ に関して表してください。",
+      "answer": "$c$ 固定なら $d\\log L_{AI}/d\\log A=d\\log u/d\\log A+\\gamma d\\log Q/d\\log A$ です。",
+      "basisSection": "growth-link"
+    },
+    {
+      "id": "CARD-19-43",
+      "question": "能力 $Q$ が2倍、利用強度 $u$ が半分、$\\gamma=1$ の場合、AI投入はどうなりますか。",
+      "answer": "他の条件が同じなら変わりません。",
+      "basisSection": "growth-link"
+    },
+    {
+      "id": "CARD-19-44",
+      "question": "代理変数とは何ですか。",
+      "answer": "直接観測できない変数の代わりに用いる観測変数です。",
+      "basisSection": "measurement-error"
+    },
+    {
+      "id": "CARD-19-45",
+      "question": "古典的加法測定誤差の単回帰の主な仮定は何ですか。",
+      "answer": "測定誤差が真の説明変数および回帰誤差と無相関で、有限二次モーメントを持つことなどです。",
+      "basisSection": "measurement-error"
+    },
+    {
+      "id": "CARD-19-46",
+      "question": "古典的測定誤差の減衰係数は何ですか。",
+      "answer": "$\\sigma_x^2/(\\sigma_x^2+\\sigma_u^2)$ です。切片付き単回帰の所定の仮定で成立します。",
+      "basisSection": "measurement-error"
+    },
+    {
+      "id": "CARD-19-47",
+      "question": "真の傾き0.8、真の説明変数の分散4、誤差分散1の場合の観測回帰傾きは何ですか。",
+      "answer": "0.64です。古典的測定誤差の仮定を用います。",
+      "basisSection": "measurement-error"
+    },
+    {
+      "id": "CARD-19-48",
+      "question": "$u=-x/2$ の場合に観測回帰傾きが減衰しないのはなぜですか。",
+      "answer": "$w=x/2$ なので傾きは $2\\beta$ になります。測定誤差が真の説明変数と相関しています。",
+      "basisSection": "measurement-error"
+    },
+    {
+      "id": "CARD-19-49",
+      "question": "複数説明変数を含む回帰でも単回帰の減衰係数で補正できますか。",
+      "answer": "一般にはできません。説明変数間の相関と誤差の構造を考慮します。",
+      "basisSection": "measurement-error"
+    },
+    {
+      "id": "CARD-19-50",
+      "question": "知識成長率 $g_A$ の構造回帰で $\\log A$ の係数は何ですか。",
+      "answer": "$b_1=\\phi-1$ です。研究労働を別の説明変数として識別でき、研究効率を固定した場合です。",
+      "basisSection": "identification"
+    },
+    {
+      "id": "CARD-19-51",
+      "question": "同じ構造回帰の $\\log(L_H+L_{AI})$ の係数は何ですか。",
+      "answer": "$b_2=\\lambda$ です。研究労働に対する知識産出の弾力性です。",
+      "basisSection": "identification"
+    },
+    {
+      "id": "CARD-19-52",
+      "question": "AI支配下の構造係数から成長指数 $m$ をどう求めますか。",
+      "answer": "$m=1+b_1+b_2\\psi$ です。$1+b_1$ だけでは投入を通じた効果が抜けます。",
+      "basisSection": "identification"
+    },
+    {
+      "id": "CARD-19-53",
+      "question": "縮約形の $\\log A$ の傾きが $m-1$ になるのはどのような場合ですか。",
+      "answer": "AI支配下で研究投入の関係を吸収し、他の条件を固定できる場合です。",
+      "basisSection": "identification"
+    },
+    {
+      "id": "CARD-19-54",
+      "question": "AI支配下で構造係数の分離識別が困難になる理由は何ですか。",
+      "answer": "$\\log A$ と $\\log(L_H+L_{AI})$ がほぼ線形従属となり、独立した変動を得られない場合があるためです。",
+      "basisSection": "identification"
+    },
+    {
+      "id": "CARD-19-55",
+      "question": "生成された説明変数を用いる二段階推定で何を考慮しますか。",
+      "answer": "第1段階の推定誤差が第2段階の係数と区間推定に伝わることです。",
+      "basisSection": "identification"
+    },
+    {
+      "id": "CARD-19-56",
+      "question": "対数予測値を指数に戻せば条件付き平均になりますか。",
+      "answer": "一般にはなりません。残差の指数の条件付き期待値も考慮する必要があります。",
+      "basisSection": "identification"
+    },
+    {
+      "id": "CARD-19-57",
+      "question": "METRの2026年11月20日報告で、TH1.1とTH2を組み合わせた地平線倍加時間は何か月ですか。",
+      "answer": "3.61か月です。95%区間は2.08–4.94か月で、評価課題に依存する推定です。",
+      "basisSection": "metr"
+    },
+    {
+      "id": "CARD-19-58",
+      "question": "同報告でTH2の検証可能課題だけの倍加時間は何か月ですか。",
+      "answer": "1.65か月です。95%区間は0.79–3.99か月で、課題集合は結合系列と異なります。",
+      "basisSection": "metr"
+    },
+    {
+      "id": "CARD-19-59",
+      "question": "METRの地平線倍加時間から実際の研究速度の倍加を直接推定できますか。",
+      "answer": "できません。実務での利用量、品質、監督、補完投入、評価集合の違いを調べる必要があります。",
+      "basisSection": "metr"
+    },
+    {
+      "id": "CARD-19-60",
+      "question": "Nakamuraら（2026）の自動化度の定義は何ですか。",
+      "answer": "資本が実行するタスクの比率です。特定の技術を導入した企業の割合ではありません。",
+      "basisSection": "nkm"
+    },
+    {
+      "id": "CARD-19-61",
+      "question": "正規化CESのパラメータ $\\rho$ と代替弾力性の関係は何ですか。",
+      "answer": "$\\sigma=1/(1+\\rho)$ です。$\\rho>-1$ を仮定します。",
+      "basisSection": "nkm"
+    },
+    {
+      "id": "CARD-19-62",
+      "question": "同論文の所定のタスク技術分布で $\\rho<0$ の自動化度は何ですか。",
+      "answer": "$a(k)=sk^{-\\rho}/[sk^{-\\rho}+1-s]$ です。正規化資本労働比 $k>0$、$0<s<1$ です。",
+      "basisSection": "nkm"
+    },
+    {
+      "id": "CARD-19-63",
+      "question": "上記の $\\rho<0$ の場合、$\\beta=-\\rho$ とすると $da/d\\log k$ は何ですか。",
+      "answer": "$\\beta a(1-a)>0$ です。資本深化に伴う自動化度の変化です。",
+      "basisSection": "nkm"
+    },
+    {
+      "id": "CARD-19-64",
+      "question": "Nakamuraら（2026）の標準CES推定で日本の製造業52業種の自動化度はどう変化しましたか。",
+      "answer": "1994年の0.407から2020年の0.426へ増加しました。生成AI普及後の実測値ではありません。",
+      "basisSection": "nkm"
+    },
+    {
+      "id": "CARD-19-65",
+      "question": "OECDの2026年12月Economic Outlookの0.2–0.6パーセントポイントは何の数値ですか。",
+      "answer": "現時点までのAI導入が生み得る年率MFP成長寄与の試算です。実現した因果効果ではありません。",
+      "basisSection": "macro-evidence"
+    },
+    {
+      "id": "CARD-19-66",
+      "question": "IMF WP 2026/204はどのような代理変数でAI技術革新を測定しましたか。",
+      "answer": "2000–2017年のOECD諸国のAI関連特許データです。特許と実際の生成AI利用は別の測定対象です。",
+      "basisSection": "macro-evidence"
+    },
+    {
+      "id": "CARD-19-67",
+      "question": "特許データで研究労働を直接測れない理由は何ですか。",
+      "answer": "出願の選択、特許の質、普及の時間差、国際波及などが特許数に影響し、研究時間を直接観測していないためです。",
+      "basisSection": "macro-evidence"
+    },
+    {
+      "id": "CARD-19-68",
+      "question": "生産性水準の上昇率と年率成長への寄与は同じですか。",
+      "answer": "同じではありません。水準差と期間当たりの成長率差を区別し、観測期間をそろえて比較します。",
+      "basisSection": "macro-evidence"
+    },
+    {
+      "id": "CARD-19-69",
+      "question": "能力指標から成長モデルに接続するときに区別すべき段階は何ですか。",
+      "answer": "課題達成能力、利用量、品質調整された有効研究労働、知識生産、経済全体の生産性を区別します。",
+      "basisSection": "takeaways"
+    }
+  ]
+}
