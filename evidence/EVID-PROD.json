@@ -4,12 +4,14 @@
   "checkedAt": "2026-12-18",
   "scope": "生産性と因果実証の一次文献候補。効果量・測定・集計・反証を区別。",
   "statusDefinitions": {
-    "bibliography_or_abstract_checked": "公開書誌・概要・検索結果の確認。全文・原データ・利用条件未精査。"
+    "bibliography_or_abstract_checked": "公開書誌・概要・検索結果の確認。全文・原データ・利用条件未精査。",
+    "selected_sections_checked": "取得可能な本文指定節・表・式を確認。全証明・元データ・改訂差分の監査済みを意味しない。"
   },
   "searchLog": [
     "2026-12-13: AI productivity randomized field experiment, NBER, OECD growth accounting, software developer productivity",
     "2026-12-13: 直近60日・2026年12月OECD Economic OutlookとECB Research Bulletin確認",
-    "2026-12-18 LEC-20: AIR 1996、Callaway/Sant’Anna 2021、Sun/Abraham 2021、Cameron/Miller 2015、Renault/Bergeaud/Bosquet 2026の公開書誌・概要を照合。全証明・元データ再現は未実施。"
+    "2026-12-18 LEC-20: AIR 1996、Callaway/Sant’Anna 2021、Sun/Abraham 2021、Cameron/Miller 2015、Renault/Bergeaud/Bosquet 2026の公開書誌・概要を照合。全証明・元データ再現は未実施。",
+    "2026-12-18 LEC-20: w34984の10月30日刊行版 Wiley §4.1–4.2・図4を照合し独立IDで登録。"
   ],
   "modelingCautions": [
     "RCTでは割付効果（ITT）と利用者効果を区別。準実験では並行トレンド・先取り・波及・異質な導入時期を検証し、クラスタ単位で推論する。",
@@ -640,6 +642,45 @@
       "checkedAt": "2026-12-18",
       "reviewStatus": "bibliography_or_abstract_checked",
       "fullTextAudit": false
+    },
+    {
+      "id": "PROD-EXEC-JFI-2026",
+      "authors": [
+        "Salomé Baslandze",
+        "Zachary Edwards",
+        "John R. Graham",
+        "Ty McClure",
+        "Michael Sparks",
+        "Brent Meyer",
+        "Sonya Ravindranath Waddell",
+        "Daniel Weitz"
+      ],
+      "title": "Artificial Intelligence, Productivity, and the Workforce: Evidence From Corporate Executives",
+      "published": "2026-10-30",
+      "type": "journal_article",
+      "peerReview": "published_journal_article",
+      "doi": "10.1002/jfi2.70004",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/jfi2.70004",
+      "version": "Journal of Finance: Insights and Perspectives, 2026-10-30",
+      "locator": "§4.1 Figure 4, §4.2",
+      "method": "734人の企業幹部調査。AIによる売上・雇用変化の自己申告から労働生産性を構成し直接回答と比較",
+      "estimand": "売上/労働者のAI寄与の調査ベース推計および直接回答",
+      "observationPeriod": "2025年の評価・2026年の期待",
+      "limitations": "自己申告・期待を独立の観測や反実仮想の識別と混同しない。売上ベースのため価格・中間投入・実質付加価値に注意。",
+      "lessonIds": [
+        "LEC-20",
+        "LEC-22",
+        "LEC-28"
+      ],
+      "related": [
+        "FR-EXEC-2026"
+      ],
+      "license": "書誌リンク・独自要約のみ。",
+      "checkedAt": "2026-12-18",
+      "reviewStatus": "selected_sections_checked",
+      "fullTextAudit": false,
+      "conclusion": "2025年の算出平均0.6%、2026年期待1.8%（雇用等で重み付け1.9%）。直接回答の方が大きい。",
+      "revisionNotes": "3月WPの直接回答と10月刊行版の算出指標を区別。全付録・個票・版間全差分は未精査。"
     }
   ]
 }
