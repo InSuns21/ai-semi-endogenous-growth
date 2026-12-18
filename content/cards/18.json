@@ -1,0 +1,466 @@
+{
+  "lessonId": "LEC-18",
+  "status": "complete",
+  "revision": 1,
+  "sourceIds": [
+    "RAMSEY-1928",
+    "ROMER-1990",
+    "AGHION-HOWITT-1992",
+    "HSIEH-KLENOW-2009",
+    "LABOR-OECD-AI-COMPETITION-2026",
+    "LABOR-JP-REDIST-2025",
+    "FR-BIS-2026"
+  ],
+  "items": [
+    {
+      "id": "CARD-18-01",
+      "question": "研究投入の最大化と政策の厚生最大化は同じですか。",
+      "answer": "同じではありません。外部便益、実物資源費用、徴税の追加損失、所得分配を考慮する必要があります。",
+      "basisSection": "question"
+    },
+    {
+      "id": "CARD-18-02",
+      "question": "外部性とは何ですか。",
+      "answer": "主体の行動が価格や契約で補償されない形で他者の便益・費用に影響することです。",
+      "basisSection": "externality"
+    },
+    {
+      "id": "CARD-18-03",
+      "question": "知識の非競合性だけで正の純外部性が保証されますか。",
+      "answer": "保証されません。便益の回収、重複探索、創造的破壊、計算資源の外部費用などを考慮します。",
+      "basisSection": "externality"
+    },
+    {
+      "id": "CARD-18-04",
+      "question": "私的総便益 $P(R)$ と外部総便益 $E(R)$ から社会的限界便益をどう表しますか。",
+      "answer": "$P'(R)+E'(R)$ です。",
+      "basisSection": "externality"
+    },
+    {
+      "id": "CARD-18-05",
+      "question": "政策くさび $\\Xi(R)=E'(R)$ の単位は何ですか。",
+      "answer": "研究投入1単位当たりの最終財です。無次元の補助率ではありません。",
+      "basisSection": "externality"
+    },
+    {
+      "id": "CARD-18-06",
+      "question": "私的限界便益5、社会的限界便益8なら外部便益のくさびはいくらですか。",
+      "answer": "$8-5=3$ です。",
+      "basisSection": "externality"
+    },
+    {
+      "id": "CARD-18-07",
+      "question": "単位費用 $c>0$、単位補助 $s$ の補助率は何ですか。",
+      "answer": "$s/c$ です。",
+      "basisSection": "subsidy"
+    },
+    {
+      "id": "CARD-18-08",
+      "question": "本講の徴税の追加厚生損失はどのように定義しますか。",
+      "answer": "補助支出 $sR$ に対し $\\kappa sR$ です。$\\kappa\\ge0$ は税収1単位当たりの追加損失です。",
+      "basisSection": "subsidy"
+    },
+    {
+      "id": "CARD-18-09",
+      "question": "本講の限界財政費用の倍率は何ですか。",
+      "answer": "$1+\\kappa$ です。",
+      "basisSection": "subsidy"
+    },
+    {
+      "id": "CARD-18-10",
+      "question": "二次の私的便益 $P(R)=aR-bR^2/2$ の補助モデルで研究投入は何ですか。",
+      "answer": "$R(s)=(a-c+s)/b$ です。$a>c>0,b>0,0\\le s\\le c$ の下で一意の正の解です。",
+      "basisSection": "subsidy"
+    },
+    {
+      "id": "CARD-18-11",
+      "question": "補助に対する研究投入の変化率は何ですか。",
+      "answer": "$R'(s)=1/b>0$ です。",
+      "basisSection": "subsidy"
+    },
+    {
+      "id": "CARD-18-12",
+      "question": "補助モデルの社会厚生は何ですか。",
+      "answer": "$W(s)=(a-c+e)R(s)-bR(s)^2/2-\\kappa sR(s)$ です。",
+      "basisSection": "subsidy"
+    },
+    {
+      "id": "CARD-18-13",
+      "question": "補助支出を厚生から実物費用として再度引かないのはなぜですか。",
+      "answer": "同じ経済内の補助受取と納税は移転として相殺されるためです。ただし徴税の追加損失は残ります。",
+      "basisSection": "subsidy"
+    },
+    {
+      "id": "CARD-18-14",
+      "question": "補助モデルの厚生の一階微分は何ですか。",
+      "answer": "$W'(s)=[e-\\kappa(a-c)-(1+2\\kappa)s]/b$ です。",
+      "basisSection": "subsidy"
+    },
+    {
+      "id": "CARD-18-15",
+      "question": "最適補助が一意である根拠は何ですか。",
+      "answer": "$W''(s)=-(1+2\\kappa)/b<0$ なので、閉区間 $[0,c]$ 上で厳密凹です。",
+      "basisSection": "subsidy"
+    },
+    {
+      "id": "CARD-18-16",
+      "question": "端点を含めた最適単位補助は何ですか。",
+      "answer": "$s^*=\\min\\{c,\\max\\{0,[e-\\kappa(a-c)]/(1+2\\kappa)\\}\\}$ です。",
+      "basisSection": "subsidy"
+    },
+    {
+      "id": "CARD-18-17",
+      "question": "徴税の追加損失がなく $0\\le e\\le c$ のとき最適補助はいくらですか。",
+      "answer": "$s^*=e$ です。",
+      "basisSection": "subsidy"
+    },
+    {
+      "id": "CARD-18-18",
+      "question": "外部便益が正でも最適補助がゼロとなる条件は何ですか。",
+      "answer": "$e\\le\\kappa(a-c)$ です。既存研究への補助にも徴税の追加損失が生じます。",
+      "basisSection": "subsidy"
+    },
+    {
+      "id": "CARD-18-19",
+      "question": "最適補助の上限 $s^*=c$ に達する条件は何ですか。",
+      "answer": "$e-\\kappa(a-c)\\ge(1+2\\kappa)c$ です。",
+      "basisSection": "subsidy"
+    },
+    {
+      "id": "CARD-18-20",
+      "question": "内点で外部便益 $e$ が増えると最適補助はどうなりますか。",
+      "answer": "$\\partial s^*/\\partial e=1/(1+2\\kappa)>0$ です。端点では一定になる場合があります。",
+      "basisSection": "subsidy"
+    },
+    {
+      "id": "CARD-18-21",
+      "question": "内点で徴税の追加損失係数 $\\kappa$ が増えると最適補助はどうなりますか。",
+      "answer": "$\\partial s^*/\\partial\\kappa=-(a-c+2e)/(1+2\\kappa)^2<0$ です。",
+      "basisSection": "subsidy"
+    },
+    {
+      "id": "CARD-18-22",
+      "question": "合成例 $a=6,c=4,b=2,e=3,\\kappa=.25$ の最適単位補助は何ですか。",
+      "answer": "$5/3$ です。補助率は $5/12$ です。",
+      "basisSection": "subsidy"
+    },
+    {
+      "id": "CARD-18-23",
+      "question": "同じ合成例で最適補助下の研究投入はいくらですか。",
+      "answer": "$R=(6-4+5/3)/2=11/6$ です。",
+      "basisSection": "subsidy"
+    },
+    {
+      "id": "CARD-18-24",
+      "question": "同じ合成例で最適補助の財源はいくらですか。",
+      "answer": "$sR=(5/3)(11/6)=55/18$ です。",
+      "basisSection": "subsidy"
+    },
+    {
+      "id": "CARD-18-25",
+      "question": "同じ合成例で最適補助の厚生はいくらですか。",
+      "answer": "$121/24$ です。補助なしの厚生4を上回ります。",
+      "basisSection": "subsidy"
+    },
+    {
+      "id": "CARD-18-26",
+      "question": "ピグー税の単位税はどの数量の限界外部費用に合わせますか。",
+      "answer": "社会的最適数量における限界外部費用です。税収の還元に歪みがないなどの仮定を置きます。",
+      "basisSection": "pigou"
+    },
+    {
+      "id": "CARD-18-27",
+      "question": "限界便益 $100-q$、私的限界費用 $20+q$ の市場数量は何ですか。",
+      "answer": "$q_m=40$ です。",
+      "basisSection": "pigou"
+    },
+    {
+      "id": "CARD-18-28",
+      "question": "同じ市場で限界外部費用が $q$ なら社会的最適数量は何ですか。",
+      "answer": "$100-q=20+2q$ より $q^*=80/3$ です。",
+      "basisSection": "pigou"
+    },
+    {
+      "id": "CARD-18-29",
+      "question": "同じ市場の最適な一定単位税はいくらですか。",
+      "answer": "$t^*=80/3$ です。課税前数量40ではなく最適数量で評価します。",
+      "basisSection": "pigou"
+    },
+    {
+      "id": "CARD-18-30",
+      "question": "社会計画者の現在時点ハミルトニアンは何ですか。",
+      "answer": "$\\mathcal H=u(C)+p_AG+p_K(Y-C-R-\\delta_KK)$ です。状態変数は知識と資本です。",
+      "basisSection": "planner"
+    },
+    {
+      "id": "CARD-18-31",
+      "question": "内点の消費選択に関する必要条件は何ですか。",
+      "answer": "$u'(C)=p_K$ です。",
+      "basisSection": "planner"
+    },
+    {
+      "id": "CARD-18-32",
+      "question": "内点の研究選択に関する必要条件は何ですか。",
+      "answer": "$p_AG_R=p_K$ です。研究の限界社会価値と最終財の限界価値を等しくします。",
+      "basisSection": "planner"
+    },
+    {
+      "id": "CARD-18-33",
+      "question": "知識の現在時点共役変数の運動方程式は何ですか。",
+      "answer": "$\\dot p_A=\\rho p_A-p_AG_A-p_KY_A$ です。",
+      "basisSection": "planner"
+    },
+    {
+      "id": "CARD-18-34",
+      "question": "資本の現在時点共役変数の運動方程式は何ですか。",
+      "answer": "$\\dot p_K=(\\rho+\\delta_K-Y_K)p_K$ です。",
+      "basisSection": "planner"
+    },
+    {
+      "id": "CARD-18-35",
+      "question": "内点のハミルトニアン必要条件だけで無限期間の最適経路は保証されますか。",
+      "answer": "保証されません。実行可能性、凹性、横断性条件、効用積分の収束などを別に確認します。",
+      "basisSection": "planner"
+    },
+    {
+      "id": "CARD-18-36",
+      "question": "知識生産 $G=\\eta A^\\phi R^\\lambda$ のもとで補助 $s$ に対する瞬間的知識成長率の偏微分は何ですか。",
+      "answer": "$\\partial g_A/\\partial s=\\lambda\\eta A^{\\phi-1}R^{\\lambda-1}R'(s)$ です。正の投入と状態固定を仮定します。",
+      "basisSection": "planner"
+    },
+    {
+      "id": "CARD-18-37",
+      "question": "補助によって瞬間的知識成長率が上がれば長期厚生も改善しますか。",
+      "answer": "必ずしも改善しません。資源配分、資本蓄積、将来の税負担、知識の難化などが変化します。",
+      "basisSection": "planner"
+    },
+    {
+      "id": "CARD-18-38",
+      "question": "税基盤とは何ですか。",
+      "answer": "税率を適用する所得・資産・取引などの課税対象です。",
+      "basisSection": "tax"
+    },
+    {
+      "id": "CARD-18-39",
+      "question": "税の帰着とは何ですか。",
+      "answer": "価格・賃金などの調整を通じて最終的に税を負担する主体を指します。法律上の納税者とは限りません。",
+      "basisSection": "tax"
+    },
+    {
+      "id": "CARD-18-40",
+      "question": "比例資本所得税を含む家計の消費のオイラー条件は何ですか。",
+      "answer": "$\\dot C/C=[(1-\\tau_K)r-\\rho]/\\sigma$ です。純収益に課税し利子率などを所与とします。",
+      "basisSection": "tax"
+    },
+    {
+      "id": "CARD-18-41",
+      "question": "固定要素への純粋なレント税と限界投資に影響する税は同じですか。",
+      "answer": "同じではありません。後者は限界投資の税引後収益率を変え、投資判断に影響し得ます。",
+      "basisSection": "tax"
+    },
+    {
+      "id": "CARD-18-42",
+      "question": "税基盤 $X=X_0(1-\\tau)^\\nu$、固定GDPの下で税収のGDP比は何ですか。",
+      "answer": "$B(\\tau)=\\omega_0\\tau(1-\\tau)^\\nu$ です。$\\omega_0=X_0/Y>0,\\nu>0$ です。",
+      "basisSection": "tax"
+    },
+    {
+      "id": "CARD-18-43",
+      "question": "同じ税基盤モデルで税収を最大化する税率は何ですか。",
+      "answer": "$\\tau^*=1/(1+\\nu)$ です。内点で微分の符号が正から負に変わり、両端で税収はゼロです。",
+      "basisSection": "tax"
+    },
+    {
+      "id": "CARD-18-44",
+      "question": "$\\omega_0=.5,\\nu=1$ の合成例の最大税収GDP比は何ですか。",
+      "answer": "$.5(.5)(.5)=.125$ です。15%の給付はこの税だけでは賄えません。",
+      "basisSection": "tax"
+    },
+    {
+      "id": "CARD-18-45",
+      "question": "労働所得比率が低下すると労働所得税収は必ず減少しますか。",
+      "answer": "必ずしも減少しません。GDPや税率の変化により労働所得額・税収額が増える場合があります。",
+      "basisSection": "tax"
+    },
+    {
+      "id": "CARD-18-46",
+      "question": "UBIとは何ですか。",
+      "answer": "普遍的基礎所得（Universal Basic Income）です。所得や就労にかかわらず対象者に定期的な現金給付を行います。",
+      "basisSection": "ubi"
+    },
+    {
+      "id": "CARD-18-47",
+      "question": "給付総額 $H=Nh$ をGDP比 $b$ で表し、固定税基盤の比率が $\\omega_X=X/Y$ なら必要税率は何ですか。",
+      "answer": "$\\tau_X=b/\\omega_X$ です。$0\\le\\tau_X\\le1$ の下で $b\\le\\omega_X$ が必要です。",
+      "basisSection": "ubi"
+    },
+    {
+      "id": "CARD-18-48",
+      "question": "UBIの直接反応モデルにおける研究投入は何ですか。",
+      "answer": "$R(b)=Y[s_R(1-b/\\omega_X)+\\chi b]$ です。GDPと税基盤比率を固定した合成モデルです。",
+      "basisSection": "ubi"
+    },
+    {
+      "id": "CARD-18-49",
+      "question": "同じモデルでUBIが研究投入を増やす条件は何ですか。",
+      "answer": "$dR/db=Y(\\chi-s_R/\\omega_X)>0$、すなわち $\\chi>s_R/\\omega_X$ です。",
+      "basisSection": "ubi"
+    },
+    {
+      "id": "CARD-18-50",
+      "question": "正の研究投入で知識成長率の給付比に対する偏微分の符号は何で決まりますか。",
+      "answer": "$\\eta,\\lambda,A,Y,R>0$ の下で $\\chi-s_R/\\omega_X$ の符号に一致します。",
+      "basisSection": "ubi"
+    },
+    {
+      "id": "CARD-18-51",
+      "question": "$0<\\lambda<1$ のとき研究投入ゼロでも内点の微分をそのまま使えますか。",
+      "answer": "使えません。$R^{\\lambda-1}$ が発散するので境界として分析します。",
+      "basisSection": "ubi"
+    },
+    {
+      "id": "CARD-18-52",
+      "question": "$s_R=.2,\\omega_X=.5$ の例で研究投入の増減が切り替わる反応係数はいくらですか。",
+      "answer": "$\\chi=.4$ です。",
+      "basisSection": "ubi"
+    },
+    {
+      "id": "CARD-18-53",
+      "question": "同じ例で研究投入が20から19に減り $\\lambda=.6$ のとき知識成長率の倍率は何ですか。",
+      "answer": "$(19/20)^{.6}\\simeq .9697$ です。状態と他のパラメータを固定します。",
+      "basisSection": "ubi"
+    },
+    {
+      "id": "CARD-18-54",
+      "question": "給付額だけ追加の実物資源が生じますか。",
+      "answer": "生じません。給付は移転です。消費、粗投資、研究、政府購入の合計が産出以下である必要があります。",
+      "basisSection": "ubi"
+    },
+    {
+      "id": "CARD-18-55",
+      "question": "BIS WP1381の需要制約は失業の直接予測ですか。",
+      "answer": "いいえ。完全雇用・伸縮価格のモデルで消費製品のレントが研究参入を支える条件を分析します。",
+      "basisSection": "bis"
+    },
+    {
+      "id": "CARD-18-56",
+      "question": "消費率 $\\mu$ を所与としたBIS型の研究到着率は何ですか。",
+      "answer": "$\\iota_x=\\max\\{0,\\mu/(\\varepsilon\\eta_x)-(\\rho+d_x)\\}$ です。対数効用の均斉成長経路での条件です。",
+      "basisSection": "bis"
+    },
+    {
+      "id": "CARD-18-57",
+      "question": "BIS型の正の研究参入に必要な消費率は何ですか。",
+      "answer": "$\\mu>\\widehat\\mu_x=\\varepsilon\\eta_x(\\rho+d_x)$ です。等号では参入率ゼロです。",
+      "basisSection": "bis"
+    },
+    {
+      "id": "CARD-18-58",
+      "question": "研究費用の補助率 $u_x$ とレント税率 $\\tau_x$ を導入すると実効研究費用係数は何ですか。",
+      "answer": "$\\eta_x(1-u_x)/(1-\\tau_x)$ です。両率は0以上1未満とし、他の条件を固定します。",
+      "basisSection": "bis"
+    },
+    {
+      "id": "CARD-18-59",
+      "question": "補助とレント税を導入したときの消費率閾値は何ですか。",
+      "answer": "$\\widehat\\mu_x=\\varepsilon\\eta_x(\\rho+d_x)(1-u_x)/(1-\\tau_x)$ です。",
+      "basisSection": "bis"
+    },
+    {
+      "id": "CARD-18-60",
+      "question": "補助率とレント税率が等しいと参入条件はどうなりますか。",
+      "answer": "固定消費率・他条件一定なら実効研究費用係数が変わらず、直接効果は相殺されます。財政中立を保証しません。",
+      "basisSection": "bis"
+    },
+    {
+      "id": "CARD-18-61",
+      "question": "$\\varepsilon=5,\\eta_A=.4,\\rho=.04,d_A=.16,\\mu=.35$ の例で費用補助なしの到着率は何ですか。",
+      "answer": "閾値は .4 なので到着率はゼロです。",
+      "basisSection": "bis"
+    },
+    {
+      "id": "CARD-18-62",
+      "question": "同じ例で費用補助率20%、レント税なしの到着率は何ですか。",
+      "answer": "$\\max\\{0,.35/[5(.4)(.8)]-.2\\}=.01875$（年当たり）です。",
+      "basisSection": "bis"
+    },
+    {
+      "id": "CARD-18-63",
+      "question": "固定消費率での参入式だけで財政中立な最適政策を評価できますか。",
+      "answer": "できません。税収、補助支出、実物資源費用、市場清算、消費率の内生的変化を同時に解く必要があります。",
+      "basisSection": "bis"
+    },
+    {
+      "id": "CARD-18-64",
+      "question": "研究費用が能力の $-\\gamma$ 乗に比例し、$\\gamma=1.27$ のとき能力倍増後の費用倍率は何ですか。",
+      "answer": "$2^{-1.27}\\simeq .415$ です。係数は論文の較正上の境界であり実測した一般的閾値ではありません。",
+      "basisSection": "bis"
+    },
+    {
+      "id": "CARD-18-65",
+      "question": "需要の価格弾力性 $\\varepsilon>1$、限界費用 $m$ が一定の単一財独占の内点価格は何ですか。",
+      "answer": "$p=m\\varepsilon/(\\varepsilon-1)$ です。",
+      "basisSection": "competition"
+    },
+    {
+      "id": "CARD-18-66",
+      "question": "誤配分とは何ですか。",
+      "answer": "同じ資源量を別の用途に配分すると、より大きな価値を得られる状態です。",
+      "basisSection": "competition"
+    },
+    {
+      "id": "CARD-18-67",
+      "question": "同質財の生産技術 $Y_i=z_i\\sqrt{K_i}$、合計資本 $K$ の2社で効率的な配分条件は何ですか。",
+      "answer": "$z_1/(2\\sqrt{K_1})=z_2/(2\\sqrt{K_2})$ と $K_1+K_2=K$ です。",
+      "basisSection": "competition"
+    },
+    {
+      "id": "CARD-18-68",
+      "question": "同じ2社モデルの効率的な資本配分は何ですか。",
+      "answer": "$K_i^*=Kz_i^2/(z_1^2+z_2^2)$ です。正の生産性と固定総資本の下で一意です。",
+      "basisSection": "competition"
+    },
+    {
+      "id": "CARD-18-69",
+      "question": "$K=5,z_1=2,z_2=1$ の効率的な資本配分は何ですか。",
+      "answer": "$(K_1,K_2)=(4,1)$ です。",
+      "basisSection": "competition"
+    },
+    {
+      "id": "CARD-18-70",
+      "question": "同じ例で均等配分による効率的産出からの損失率は何ですか。",
+      "answer": "$1-3\\sqrt{2.5}/5\\simeq .0513$、約5.13%です。",
+      "basisSection": "competition"
+    },
+    {
+      "id": "CARD-18-71",
+      "question": "計算資源が一部企業に集中していれば誤配分の証拠になりますか。",
+      "answer": "集中度だけでは判定できません。限界生産性、価格、品質、アクセス制限、規模の経済を調べます。",
+      "basisSection": "competition"
+    },
+    {
+      "id": "CARD-18-72",
+      "question": "OECDの2026年7月のAI競争研究では、AI利用企業と開発企業を区別する理由は何ですか。",
+      "answer": "AI導入と市場支配力の関係が、技術開発・特許とマークアップの関係と同じとは限らないためです。",
+      "basisSection": "evidence"
+    },
+    {
+      "id": "CARD-18-73",
+      "question": "所得再分配調査の再分配前後のジニ係数の差はUBI導入の因果効果ですか。",
+      "answer": "違います。既存の税・社会保障制度下の会計的比較であり、UBIの導入・非導入の反実仮想を比較したものではありません。",
+      "basisSection": "evidence"
+    },
+    {
+      "id": "CARD-18-74",
+      "question": "研究外部性の実証で研究支出と他社生産性の相関だけでは不十分なのはなぜですか。",
+      "answer": "同時ショック、研究対象の選択、波及の時間差などが相関を生じさせる可能性があるためです。",
+      "basisSection": "evidence"
+    },
+    {
+      "id": "CARD-18-75",
+      "question": "研究参入の条件付き比較静学と一般均衡の政策効果はどう違いますか。",
+      "answer": "前者は消費率などを固定した直接効果です。後者は価格、所得、財政、資源配分も内生的に変化する効果です。",
+      "basisSection": "takeaways"
+    }
+  ]
+}
