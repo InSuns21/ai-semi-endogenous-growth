@@ -34,7 +34,7 @@
         widths.set(host,host.clientWidth-parseFloat(style.paddingLeft)-parseFloat(style.paddingRight));
       }
       const available=widths.get(host);
-      const groups=[...formula.querySelectorAll('.katex-html > .base,.katex-html > .tag')];
+      const groups=[...formula.querySelectorAll('.katex-base,.base,.katex-tag,.tag')].filter(g=>!g.parentElement.closest('.katex-base,.base,.katex-tag,.tag'));
       const longest=Math.max(0,...groups.map(g=>Math.max(g.getBoundingClientRect().width,g.scrollWidth)));
       const scale=available>3&&longest>available-3?(available-3)/longest:1;
       fits.push({formula,block,host,groups,available,scale});
@@ -46,8 +46,7 @@
     // Some grouped inline expressions remain wider than their inline box after
     // wrapping (e.g. punctuation or nested aligned groups). Fit actual extents too.
     const adjustments=[];
-    for(const {formula,block,host,groups,available,scale} of fits){
-      const rect=(block||formula).getBoundingClientRect();
+    for(const {formula,block,groups,available,scale} of fits){
       const style=getComputedStyle(block||formula);
       const innerWidth=(block||formula).clientWidth-parseFloat(style.paddingLeft)-parseFloat(style.paddingRight);
       const capacity=Math.min(available,innerWidth||available);

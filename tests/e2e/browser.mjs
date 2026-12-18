@@ -58,8 +58,8 @@ try {
         const style=getComputedStyle(host),rect=host.getBoundingClientRect();
         const left=rect.left+host.clientLeft+parseFloat(style.paddingLeft);
         const right=rect.left+host.clientLeft+host.clientWidth-parseFloat(style.paddingRight);
-        const groups=[...n.querySelectorAll('.katex-html > .base,.katex-html > .tag')];
-        return getComputedStyle(block||n).overflowX==='visible'&&groups.every(g=>{
+        const groups=[...n.querySelectorAll('.katex-base,.base,.katex-tag,.tag')].filter(g=>!g.parentElement.closest('.katex-base,.base,.katex-tag,.tag'));
+        return groups.length>0&&getComputedStyle(block||n).overflowX==='visible'&&groups.every(g=>{
           const r=g.getBoundingClientRect();return r.left>=left-2&&r.right<=right+2;
         });
       });
@@ -84,7 +84,7 @@ try {
         const width=document.documentElement.scrollWidth;
         if(width<=innerWidth+1)return null;
         const elements=[...document.querySelectorAll('main *')].filter(n=>{
-          if(n.closest('.table-scroll,pre,.katex-mathml'))return false;
+          if(n.closest('.table-scroll,pre,.katex-mathml,svg'))return false;
           const r=n.getBoundingClientRect();return r.width>0&&(r.right>innerWidth+1||r.left<-1);
         }).slice(0,12).map(n=>({tag:n.tagName,cls:String(n.className),text:n.textContent.slice(0,80),left:n.getBoundingClientRect().left,right:n.getBoundingClientRect().right}));
         return {width,viewport:innerWidth,elements};

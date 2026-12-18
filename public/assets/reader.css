@@ -33,7 +33,7 @@ th{background:#edf1f4}
 .math-scroll>.katex-display{width:auto;min-width:0}
 /* KaTeX emits safe line-break groups at top-level operators. Do not split fractions or matrices. */
 .katex-display>.katex{white-space:normal}
-.katex-display>.katex>.katex-html>.tag{position:static;display:inline-block;margin-inline-start:.5em}
+.katex-display>.katex>.katex-html>:is(.tag,.katex-tag){position:static;display:inline-block;margin-inline-start:.5em}
 .math-scroll.math-fitted{overflow:visible;overscroll-behavior-inline:auto}
 .katex.math-fitted{font-size:calc(1.21em * var(--math-scale,1))}
 .katex:not(.katex-display .katex){display:inline-block;max-width:100%;overflow-x:auto;vertical-align:middle}
