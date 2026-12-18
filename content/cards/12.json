@@ -1,0 +1,374 @@
+{
+  "lessonId": "LEC-12",
+  "status": "complete",
+  "revision": 1,
+  "sourceIds": [
+    "JONES-1995",
+    "LABOR-WDR-2026",
+    "LABOR-WTO-GTOS-2026",
+    "LABOR-ILO-DIVIDE-2026",
+    "LABOR-IEA-2026"
+  ],
+  "items": [
+    {
+      "id": "CARD-12-01",
+      "question": "技術拡散とは何ですか。",
+      "answer": "ある場所で開発された技術が別の場所で利用可能となり、現地の生産・研究に取り込まれる過程です。",
+      "basisSection": "channels"
+    },
+    {
+      "id": "CARD-12-02",
+      "question": "吸収能力とは何ですか。",
+      "answer": "外部の知識を認識し、学習し、自らの活動に利用する能力です。",
+      "basisSection": "channels"
+    },
+    {
+      "id": "CARD-12-03",
+      "question": "AIサービスへのアクセスと国内知識の蓄積は同じですか。",
+      "answer": "異なります。外部の推論サービスを利用できても、その設計知識や開発能力が国内に移転したとは限りません。",
+      "basisSection": "channels"
+    },
+    {
+      "id": "CARD-12-04",
+      "question": "財貿易による技術移転の例は何ですか。",
+      "answer": "半導体や機械に体化された技術の輸入です。設置・保守・電力などの補完条件が必要です。",
+      "basisSection": "channels"
+    },
+    {
+      "id": "CARD-12-05",
+      "question": "サービス貿易による技術移転の例は何ですか。",
+      "answer": "遠隔のAI推論や計算サービスの利用です。通信や契約、データ保護が制約となります。",
+      "basisSection": "channels"
+    },
+    {
+      "id": "CARD-12-06",
+      "question": "暗黙知の移転にはどのような経路がありますか。",
+      "answer": "研究者の移動や共同研究などを通じて実践上の手順・技能を学ぶ経路があります。",
+      "basisSection": "channels"
+    },
+    {
+      "id": "CARD-12-07",
+      "question": "知識の非競合性は計算設備の非競合性を意味しますか。",
+      "answer": "意味しません。知識を複数者が使えても、計算設備・電力・熟練労働には利用容量の制約があります。",
+      "basisSection": "channels"
+    },
+    {
+      "id": "CARD-12-08",
+      "question": "技術フロンティアとは何ですか。",
+      "answer": "到達可能な最先端の知識・技術水準です。",
+      "basisSection": "catchup"
+    },
+    {
+      "id": "CARD-12-09",
+      "question": "追随モデル $\\dot A=\\mu(F-A)$ の $\\mu$ は何を表しますか。",
+      "answer": "吸収・拡散速度です。時間を年で測る場合は年の逆数を単位とします。",
+      "basisSection": "catchup"
+    },
+    {
+      "id": "CARD-12-10",
+      "question": "$F=F_0e^{ft}$、$q=A/F$ のとき $\\dot q$ はどうなりますか。",
+      "answer": "$\\dot q=\\mu-(\\mu+f)q$ です。商の微分でフロンティア成長分 $fq$ を控除します。",
+      "basisSection": "catchup"
+    },
+    {
+      "id": "CARD-12-11",
+      "question": "$\\mu+f>0$ の追随モデルの定常比率は何ですか。",
+      "answer": "$q^*=\\mu/(\\mu+f)$ です。",
+      "basisSection": "catchup"
+    },
+    {
+      "id": "CARD-12-12",
+      "question": "相対技術水準の厳密解は何ですか。",
+      "answer": "$q(t)=q^*+(q_0-q^*)e^{-(\\mu+f)t}$ です。$\\mu+f>0$ が条件です。",
+      "basisSection": "catchup"
+    },
+    {
+      "id": "CARD-12-13",
+      "question": "定常比率までの距離の半減期は何ですか。",
+      "answer": "$\\log 2/(\\mu+f)$ です。$\\mu+f>0$、初期比率が定常値と異なる場合です。",
+      "basisSection": "catchup"
+    },
+    {
+      "id": "CARD-12-14",
+      "question": "追随国とフロンティアの成長率が長期に一致する条件は何ですか。",
+      "answer": "一定の $f\\ge0$ と $\\mu>0$ の下では $q^*>0$ へ収束し、$g_A\\to f$ です。",
+      "basisSection": "catchup"
+    },
+    {
+      "id": "CARD-12-15",
+      "question": "成長率の一致は技術水準の一致を意味しますか。",
+      "answer": "意味しません。$\\mu>0,f>0$ の場合は $0<q^*<1$ です。",
+      "basisSection": "catchup"
+    },
+    {
+      "id": "CARD-12-16",
+      "question": "$\\mu=0,f>0$ では相対水準と成長率はどうなりますか。",
+      "answer": "$A$ は一定、$q=q_0e^{-ft}\\to0$、$g_A=0$ です。",
+      "basisSection": "catchup"
+    },
+    {
+      "id": "CARD-12-17",
+      "question": "$f=0,\\mu>0$ の場合、技術格差はどうなりますか。",
+      "answer": "$q^*=1$ なので追随国は固定されたフロンティアへ収束します。",
+      "basisSection": "catchup"
+    },
+    {
+      "id": "CARD-12-18",
+      "question": "$\\mu=f=0$ の場合に唯一の定常比率はありますか。",
+      "answer": "ありません。$\\dot q=0$ で任意の初期比率が一定です。",
+      "basisSection": "catchup"
+    },
+    {
+      "id": "CARD-12-19",
+      "question": "定常比率の $\\mu$ による偏微分は何ですか。",
+      "answer": "$f/(\\mu+f)^2$ です。$f>0$ なら正です。",
+      "basisSection": "catchup"
+    },
+    {
+      "id": "CARD-12-20",
+      "question": "定常比率の $f$ による偏微分は何ですか。",
+      "answer": "$-\\mu/(\\mu+f)^2$ です。$\\mu>0$ なら負です。",
+      "basisSection": "catchup"
+    },
+    {
+      "id": "CARD-12-21",
+      "question": "国外知識を含む半内生的知識生産式は何ですか。",
+      "answer": "$\\dot A=\\zeta A^\\phi R^\\lambda C^\\eta D^\\xi$ です。各投入は正、$0<\\phi<1$、各弾力性と $\\zeta$ は正とします。",
+      "basisSection": "growth-model"
+    },
+    {
+      "id": "CARD-12-22",
+      "question": "$D$ は何を表しますか。",
+      "answer": "国外知識への有効アクセスを規格化した指数です。国内知識の蓄積とは別に定義します。",
+      "basisSection": "growth-model"
+    },
+    {
+      "id": "CARD-12-23",
+      "question": "指数投入経路の加重成長率 h は何ですか。",
+      "answer": "$h=\\lambda n+\\eta c+\\xi d$ です。$n,c,d$ は研究労働・計算サービス・国外知識アクセスの成長率です。",
+      "basisSection": "growth-model"
+    },
+    {
+      "id": "CARD-12-24",
+      "question": "知識生産式を積分するための変数変換は何ですか。",
+      "answer": "$r=1-\\phi$ とすると $\\frac{d}{dt}A^r=rZe^{ht}$ となります。",
+      "basisSection": "growth-model"
+    },
+    {
+      "id": "CARD-12-25",
+      "question": "正のBGPにおける知識成長率は何ですか。",
+      "answer": "$g_A^*=h/(1-\\phi)$ です。$h>0$、正の初期値と指数投入経路が条件です。",
+      "basisSection": "growth-model"
+    },
+    {
+      "id": "CARD-12-26",
+      "question": "$h=0$ のとき知識は一定になりますか。",
+      "answer": "一定ではありません。$A^r=A_0^r+rZt$ で増え続けますが、$g_A\\to0$ です。",
+      "basisSection": "growth-model"
+    },
+    {
+      "id": "CARD-12-27",
+      "question": "$h<0$ で知識成長率が負に収束しますか。",
+      "answer": "いいえ。$\\dot A>0$ であり、$A$ は正の有限値に収束し、$g_A\\to0$ です。",
+      "basisSection": "growth-model"
+    },
+    {
+      "id": "CARD-12-28",
+      "question": "指数投入と逓減する知識弾力性の下で有限時間発散は起きますか。",
+      "answer": "起きません。$A^r=A_0^r+rZ\\int_0^t e^{hu}du$ は有限の $t$ で有限です。",
+      "basisSection": "growth-model"
+    },
+    {
+      "id": "CARD-12-29",
+      "question": "正のBGP導出は家計・企業を含む一般均衡の証明ですか。",
+      "answer": "違います。外生的な投入経路を与えた知識生産の部分モデルの結論です。",
+      "basisSection": "growth-model"
+    },
+    {
+      "id": "CARD-12-30",
+      "question": "$D=sF$ を対数微分した関係は何ですか。",
+      "answer": "$g_D=g_s+g_F$ です。正で微分可能な区間の関係です。",
+      "basisSection": "access"
+    },
+    {
+      "id": "CARD-12-31",
+      "question": "アクセス割合が正の一定成長率で永続的に上昇できますか。",
+      "answer": "できません。$0<s\\le1$ なので正の指数成長は有限時間で上限を超えます。",
+      "basisSection": "access"
+    },
+    {
+      "id": "CARD-12-32",
+      "question": "同じ $A,R,C$ の下で $D$ を一度だけ2倍にすると知識生産フローは何倍になりますか。",
+      "answer": "$2^\\xi$ 倍です。以後の $d$ が同じなら正の長期成長率は変わりません。",
+      "basisSection": "access"
+    },
+    {
+      "id": "CARD-12-33",
+      "question": "正のBGP領域で $d$ の限界効果は何ですか。",
+      "answer": "$\\partial g_A^*/\\partial d=\\xi/(1-\\phi)$ です。",
+      "basisSection": "access"
+    },
+    {
+      "id": "CARD-12-34",
+      "question": "正のBGP領域で $\\xi$ の限界効果は常に正ですか。",
+      "answer": "いいえ。$\\partial g_A^*/\\partial\\xi=d/(1-\\phi)$ なので $d$ の符号に依存します。",
+      "basisSection": "access"
+    },
+    {
+      "id": "CARD-12-35",
+      "question": "比較優位とは何ですか。",
+      "answer": "他国と比べて特定の財の生産機会費用が低いことです。",
+      "basisSection": "trade"
+    },
+    {
+      "id": "CARD-12-36",
+      "question": "絶対優位と比較優位はどう違いますか。",
+      "answer": "絶対優位は同じ投入での生産量、比較優位は別の財を断念する機会費用で比較します。",
+      "basisSection": "trade"
+    },
+    {
+      "id": "CARD-12-37",
+      "question": "単位必要労働時間 $a_X,a_Y$ の下で $X$ の機会費用は何ですか。",
+      "answer": "$a_X/a_Y$ 単位の $Y$ です。",
+      "basisSection": "trade"
+    },
+    {
+      "id": "CARD-12-38",
+      "question": "両国の $X$ の機会費用が0.5と0.75なら、双方に厳密な交換利益をもたらし得る相対価格は何ですか。",
+      "answer": "$0.5<p_X/p_Y<0.75$ です。需要供給の清算や取引費用の仮定も必要です。",
+      "basisSection": "trade"
+    },
+    {
+      "id": "CARD-12-39",
+      "question": "技術進歩は比較優位を逆転させることがありますか。",
+      "answer": "あります。各財の必要投入が異なる割合で変われば、相対的な機会費用も変わります。",
+      "basisSection": "trade"
+    },
+    {
+      "id": "CARD-12-40",
+      "question": "GDPの支出恒等式は何ですか。",
+      "answer": "$Y=C_H+I+G+X-M$ です。",
+      "basisSection": "open-economy"
+    },
+    {
+      "id": "CARD-12-41",
+      "question": "GDPの支出恒等式で輸入を引く理由は何ですか。",
+      "answer": "消費・投資などに含まれる外国生産分を国内生産へ加算しないためです。輸入の因果効果を表す式ではありません。",
+      "basisSection": "open-economy"
+    },
+    {
+      "id": "CARD-12-42",
+      "question": "純輸出と経常収支の違いは何ですか。",
+      "answer": "純輸出は $NX=X-M$、経常収支は $CA=NX+NPI+NSI$ です。",
+      "basisSection": "open-economy"
+    },
+    {
+      "id": "CARD-12-43",
+      "question": "国民総可処分所得はGDPからどう求めますか。",
+      "answer": "$Y_N=Y+NPI+NSI$ です。同一の会計範囲を使用します。",
+      "basisSection": "open-economy"
+    },
+    {
+      "id": "CARD-12-44",
+      "question": "国民総貯蓄と投資から経常収支を表す式は何ですか。",
+      "answer": "$CA=S-I$ です。$S=Y_N-C_H-G$ を代入すると導けます。",
+      "basisSection": "open-economy"
+    },
+    {
+      "id": "CARD-12-45",
+      "question": "経常収支は対外純資産残高の変化と必ず一致しますか。",
+      "answer": "一致しません。評価替えや資本勘定等も残高を変える場合があります。",
+      "basisSection": "open-economy"
+    },
+    {
+      "id": "CARD-12-46",
+      "question": "交易条件とは何ですか。",
+      "answer": "輸出価格を輸入価格で割った比率です。",
+      "basisSection": "open-economy"
+    },
+    {
+      "id": "CARD-12-47",
+      "question": "炭素価格の単位は何ですか。",
+      "answer": "貨幣/t-CO2です。電力価格の貨幣/MWhとは異なります。",
+      "basisSection": "carbon"
+    },
+    {
+      "id": "CARD-12-48",
+      "question": "炭素価格を電力価格に反映する式は何ですか。",
+      "answer": "全額転嫁なら $p_j=p_j^0+e_j\\tau$ です。$e_j$ の単位はt-CO2/MWhです。",
+      "basisSection": "carbon"
+    },
+    {
+      "id": "CARD-12-49",
+      "question": "同品質の計算1件にかかる電力費は何ですか。",
+      "answer": "$k_j=Q_j(p_j^0+e_j\\tau)$ です。$Q_j$ は施設電力量（MWh/件）です。",
+      "basisSection": "carbon"
+    },
+    {
+      "id": "CARD-12-50",
+      "question": "平均排出原単位と限界排出原単位は同じですか。",
+      "answer": "同じとは限りません。限界排出原単位は追加電力需要に伴う排出変化を測ります。",
+      "basisSection": "carbon"
+    },
+    {
+      "id": "CARD-12-51",
+      "question": "炭素リーケージとは何ですか。",
+      "answer": "一地域の排出規制強化に伴い、他地域の排出が増加することです。",
+      "basisSection": "carbon"
+    },
+    {
+      "id": "CARD-12-52",
+      "question": "国内排出が100減少し国外排出が60増加したときの世界排出の変化は何ですか。",
+      "answer": "40 t-CO2の減少です。リーケージ率は60%です。",
+      "basisSection": "carbon"
+    },
+    {
+      "id": "CARD-12-53",
+      "question": "World Bank WDR 2026が区別するAIの段階は何ですか。",
+      "answer": "既存技術の採用、現地への適応、自国での開発です。全ての国が最先端モデル開発を必要とするわけではありません。",
+      "basisSection": "evidence"
+    },
+    {
+      "id": "CARD-12-54",
+      "question": "WTOの2026年上半期に関する47%は何の割合ですか。",
+      "answer": "AI関連財が世界財貿易の名目金額増加に占める寄与割合です。全財貿易の構成比やGDPの成長率ではありません。",
+      "basisSection": "evidence-data"
+    },
+    {
+      "id": "CARD-12-55",
+      "question": "WTOの14.8%は何の割合ですか。",
+      "answer": "2026年上半期の世界財貿易の名目金額に占めるAI関連財の割合です。",
+      "basisSection": "evidence-data"
+    },
+    {
+      "id": "CARD-12-56",
+      "question": "WTOの2026年通年の財貿易量成長率3.9%は確定実績ですか。",
+      "answer": "違います。2026年10月更新時点の予測です。",
+      "basisSection": "evidence-data"
+    },
+    {
+      "id": "CARD-12-57",
+      "question": "ILOの潜在的AI曝露は実際の失業率を表しますか。",
+      "answer": "表しません。タスクや通信接続などを考慮した潜在的曝露で、実際の導入・雇用変化とは異なります。",
+      "basisSection": "evidence-data"
+    },
+    {
+      "id": "CARD-12-58",
+      "question": "IEAの電力網接続申請は稼働設備を表しますか。",
+      "answer": "表しません。申請・接続待ち・稼働済み設備は区別します。",
+      "basisSection": "evidence-data"
+    },
+    {
+      "id": "CARD-12-59",
+      "question": "AI技術の普及が国際所得格差を縮めたか確認する指標は何ですか。",
+      "answer": "価格基準を揃えた実質一人当たり所得の相対水準や分布です。AIの利用率だけでは判断できません。",
+      "basisSection": "evidence-policy"
+    },
+    {
+      "id": "CARD-12-60",
+      "question": "通信投資の生産性効果の識別に必要な比較は何ですか。",
+      "answer": "政策前後と比較可能な対照を検討し、元の成長傾向、同時期の投資等の交絡を考慮します。",
+      "basisSection": "evidence-policy"
+    }
+  ]
+}
