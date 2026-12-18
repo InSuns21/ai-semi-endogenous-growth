@@ -472,6 +472,14 @@ try {
         assert.equal(await page.locator('main .katex-display').count(),delimiters/2,'EX-11 display math count mismatch');
         assert.equal(await page.locator('main .katex-error').count(),0);
       }
+      if(exercise.lessonId==='LEC-19'){
+        const source=await readFile(join(root,'content/exercises/19.md'),'utf8');
+        const delimiters=source.split('\n').filter(line=>line.trim()==='$$').length;
+        assert.equal(delimiters,22);
+        assert.equal(exercise.items.length,9);
+        assert.equal(await page.locator('main .katex-display').count(),delimiters/2,'EX-19 display math count mismatch');
+        assert.equal(await page.locator('main .katex-error').count(),0);
+      }
       if(exercise.lessonId==='LEC-18'){
         const source=await readFile(join(root,'content/exercises/18.md'),'utf8');
         const delimiters=source.split('\n').filter(line=>line.trim()==='$$').length;

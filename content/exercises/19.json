@@ -1,0 +1,95 @@
+{
+  "lessonId": "LEC-19",
+  "status": "complete",
+  "revision": 1,
+  "sourceIds": [
+    "FR-METR-2026",
+    "FR-OECD-2026",
+    "JONES-1995"
+  ],
+  "items": [
+    {
+      "id": "EX-19-01",
+      "questionSection": "q1",
+      "answerSection": "a1",
+      "basisSection": "benchmark",
+      "legacyRefs": [],
+      "kind": "concept"
+    },
+    {
+      "id": "EX-19-02",
+      "questionSection": "q2",
+      "answerSection": "a2",
+      "basisSection": "horizon",
+      "legacyRefs": [],
+      "kind": "proof"
+    },
+    {
+      "id": "EX-19-03",
+      "questionSection": "q3",
+      "answerSection": "a3",
+      "basisSection": "reliability",
+      "legacyRefs": [],
+      "kind": "proof"
+    },
+    {
+      "id": "EX-19-04",
+      "questionSection": "q4",
+      "answerSection": "a4",
+      "basisSection": "irt",
+      "legacyRefs": [],
+      "kind": "proof"
+    },
+    {
+      "id": "EX-19-05",
+      "questionSection": "q5",
+      "answerSection": "a5",
+      "basisSection": "labor",
+      "legacyRefs": [
+        "第11回 演習4（代理変数の構成）"
+      ],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-19-06",
+      "questionSection": "q6",
+      "answerSection": "a6",
+      "basisSection": "growth-link",
+      "legacyRefs": [
+        "第6回 演習1・2・4（近似・分岐・比較静学）",
+        "第11回 演習1・3（構造式・比較静学）"
+      ],
+      "kind": "proof"
+    },
+    {
+      "id": "EX-19-07",
+      "questionSection": "q7",
+      "answerSection": "a7",
+      "basisSection": "measurement-error",
+      "legacyRefs": [
+        "第11回 演習4（識別）"
+      ],
+      "kind": "counterexample"
+    },
+    {
+      "id": "EX-19-08",
+      "questionSection": "q8",
+      "answerSection": "a8",
+      "basisSection": "metr",
+      "legacyRefs": [
+        "第11回 演習5（設計）"
+      ],
+      "kind": "empirical-policy"
+    },
+    {
+      "id": "EX-19-09",
+      "questionSection": "q9",
+      "answerSection": "a9",
+      "basisSection": "identification",
+      "legacyRefs": [
+        "第11回 演習2（検定）"
+      ],
+      "kind": "calculation"
+    }
+  ]
+}
