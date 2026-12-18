@@ -1,0 +1,64 @@
+{
+  "id": "LEC-24",
+  "title": "ポストAGI経済と厚生",
+  "summary": "CRRAと対数効用、有限時間・無限期間の厚生収束、世代間と家計間の分配、AI時代の制度評価を導出します。",
+  "prerequisites": [
+    "LEC-03",
+    "LEC-09",
+    "LEC-16",
+    "LEC-18",
+    "LEC-23"
+  ],
+  "objectives": [
+    "CRRA効用の曲率と対数極限を導出する",
+    "有限時間発散における厚生積分の収束条件を証明する",
+    "無限期間の消費成長と有効割引率の収束条件を比較する",
+    "二期間の消費配分と家計間の移転条件を導出する",
+    "総産出・人間消費・厚生・制度を区別する"
+  ],
+  "legacyRefs": [
+    "第1回_講義資料_演習解答付.md",
+    "第9回_講義資料_演習解答付.md",
+    "第10回_講義資料_演習解答付.md"
+  ],
+  "sourceIds": [
+    "RAMSEY-1928",
+    "FR-TK-2026",
+    "FR-BIS-2026",
+    "LABOR-JP-REDIST-2025"
+  ],
+  "status": "complete",
+  "revision": 1,
+  "terms": [
+    {
+      "term": "CRRA効用",
+      "definition": "相対的危険回避度が一定となる効用関数です。",
+      "sectionId": "utility"
+    },
+    {
+      "term": "有効な割引率",
+      "definition": "時間選好と人口重みを組み合わせた割引率です。",
+      "sectionId": "discount"
+    },
+    {
+      "term": "厚生積分",
+      "definition": "効用を時点ごとの重み付きで積分した量です。",
+      "sectionId": "discount"
+    },
+    {
+      "term": "広義積分",
+      "definition": "発散する端点や無限の積分区間に対し極限で定義する積分です。",
+      "sectionId": "finite-welfare"
+    },
+    {
+      "term": "消費平準化",
+      "definition": "限界効用逓減の下で時点間の消費の偏りを抑える配分です。",
+      "sectionId": "generations"
+    },
+    {
+      "term": "消費等価水準",
+      "definition": "実際の配分と同じ平均効用を与える全員共通の消費水準です。",
+      "sectionId": "distribution"
+    }
+  ]
+}
