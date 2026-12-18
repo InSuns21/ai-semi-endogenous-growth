@@ -1,0 +1,113 @@
+{
+  "lessonId": "LEC-21",
+  "status": "complete",
+  "revision": 1,
+  "sourceIds": [
+    "FR-NAUDE-2026"
+  ],
+  "items": [
+    {
+      "id": "EX-21-01",
+      "questionSection": "q1",
+      "answerSection": "a1",
+      "basisSection": "reduced-form",
+      "legacyRefs": [
+        "第11回 演習1",
+        "第11回 演習3"
+      ],
+      "kind": "proof"
+    },
+    {
+      "id": "EX-21-02",
+      "questionSection": "q2",
+      "answerSection": "a2",
+      "basisSection": "local-exponent",
+      "legacyRefs": [],
+      "kind": "counterexample"
+    },
+    {
+      "id": "EX-21-03",
+      "questionSection": "q3",
+      "answerSection": "a3",
+      "basisSection": "identification",
+      "legacyRefs": [
+        "第11回 演習4"
+      ],
+      "kind": "proof"
+    },
+    {
+      "id": "EX-21-04",
+      "questionSection": "q4",
+      "answerSection": "a4",
+      "basisSection": "generated-regressor",
+      "legacyRefs": [
+        "第11回 演習4"
+      ],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-21-05",
+      "questionSection": "q5",
+      "answerSection": "a5",
+      "basisSection": "composite-index",
+      "legacyRefs": [
+        "第11回 演習4"
+      ],
+      "kind": "concept"
+    },
+    {
+      "id": "EX-21-06",
+      "questionSection": "q6",
+      "answerSection": "a6",
+      "basisSection": "covariance",
+      "legacyRefs": [
+        "第11回 演習2"
+      ],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-21-07",
+      "questionSection": "q7",
+      "answerSection": "a7",
+      "basisSection": "covariance",
+      "legacyRefs": [
+        "第11回 演習2"
+      ],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-21-08",
+      "questionSection": "q8",
+      "answerSection": "a8",
+      "basisSection": "nonlinear",
+      "legacyRefs": [],
+      "kind": "proof"
+    },
+    {
+      "id": "EX-21-09",
+      "questionSection": "q9",
+      "answerSection": "a9",
+      "basisSection": "nonlinear",
+      "legacyRefs": [],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-21-10",
+      "questionSection": "q10",
+      "answerSection": "a10",
+      "basisSection": "evidence",
+      "legacyRefs": [],
+      "kind": "empirical-policy"
+    },
+    {
+      "id": "EX-21-11",
+      "questionSection": "q11",
+      "answerSection": "a11",
+      "basisSection": "takeaways",
+      "legacyRefs": [
+        "第11回 演習5"
+      ],
+      "kind": "empirical-policy"
+    }
+  ]
+}
