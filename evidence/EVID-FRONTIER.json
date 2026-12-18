@@ -1,6 +1,6 @@
 {
   "collection": "EVID-FRONTIER",
-  "revision": 2,
+  "revision": 3,
   "checkedAt": "2026-12-18",
   "scope": "2025年以降のAI成長理論・対立する実証と較正。初期候補12件を含む。原文の指定節を確認した記録と未精査候補を分離。学部上級〜修士水準。 台帳初版の完了は候補の登録・確認範囲の明示・主要モデルの比較を指す。講義採用前の全文・再現監査は別工程。",
   "statusDefinitions": {
@@ -12,7 +12,8 @@
     "2026-12-14: semi-endogenous growth AI research automation December 2026; Jones author page; Gans December revision; NBER, IZA, BIS, OECD, IMF, METR, Annual Reviews, Springer",
     "NBERの直接取得が失敗する場合は著者PDF・公開概要で代替し、未取得を記録。網羅的システマティックレビューではない。",
     "2026-12-14 追加検索: NBER w36050, Tonetti著者PDF（テキスト・画像の版不一致）, Atlanta Fed WP2026-4原文, IMF公式書誌, METR Q4本文, arXiv:2609.15802v1, Gans w33907 revision date。",
-    "2026-12-18 LEC-13: Restrepo 2024 official/author PDF, DDA 2026-06-02 author PDF, JEG 2026 published HTML/PDF, Agrawal et al. January author PDF and author page; selected equations and page images checked; full proofs, all revision diffs and raw-data replication not completed."
+    "2026-12-18 LEC-13: Restrepo 2024 official/author PDF, DDA 2026-06-02 author PDF, JEG 2026 published HTML/PDF, Agrawal et al. January author PDF and author page; selected equations and page images checked; full proofs, all revision diffs and raw-data replication not completed.",
+    "2026-12-18: LEC-14向けw35793の2026-09-14著者版・Prop.1–3・較正、w34984のAtlanta Fed版§5.1図8、OECD 12月4日図2.12を照合。w35320/JEG/w34781はLEC-13で確認済みの該当式・版に依拠。"
   ],
   "modelingCautions": [
     "能力Q、知識A、TFP、GDP、賃金を分離する。超指数成長と有限時間発散を区別する。",
@@ -439,12 +440,12 @@
       "peerReview": "not_established_working_paper",
       "doi": "10.3386/w35793",
       "url": "https://www.nber.org/papers/w35793",
-      "version": "NBER 35793; CEPR DP21944",
-      "locator": "公開書誌・概要",
+      "version": "NBER 35793 / 2026-09-14著者版",
+      "locator": "著者版表紙、§3.4、Prop.1–3、基本較正・研究開発拡張",
       "method": "市場評価を用いたソフトウェア生産性の期待値推計",
       "estimand": "将来の生産性増加の市場期待現在価値",
       "observationPeriod": "2022-11〜2025-12",
-      "limitations": "恒久的32.6%増加相当という市場期待は実現した生産性ではない。割引率・期待・識別の本文未精査。",
+      "limitations": "恒久的32.6%増加相当は市場期待であり実現した生産性・雇用効果ではない。識別・割引・リスク要因、局所近似、労働供給・一般均衡仮定に依存。全証明・元データ・全改訂比較は未実施。",
       "lessonIds": [
         "LEC-14",
         "LEC-20",
@@ -455,11 +456,12 @@
         "FR-OECD-2026"
       ],
       "license": "書誌リンクと独自の要約・数式の検算のみ。原文・図表・データの再配布条件は個別確認。",
-      "checkedAt": "2026-12-14",
-      "reviewStatus": "bibliography_or_abstract_checked",
+      "checkedAt": "2026-12-18",
+      "reviewStatus": "selected_sections_checked",
       "fullTextAudit": false,
-      "conclusion": "ソフトウェア経路の期待効果を定量化。",
-      "revisionNotes": "NBER/CEPR書誌を確認。原文未取得。"
+      "conclusion": "基準較正のGDP水準効果約3.61%、R&D拡張約6.5%。年成長率ではない。",
+      "revisionNotes": "2026-09-14著者版の該当節・命題・数値を照合。NBER配布版との完全差分は未確認。",
+      "fullTextUrl": "https://alexblumenfeld.com/files/AI_Software_Main.pdf"
     },
     {
       "id": "FR-METR-2026",
@@ -549,7 +551,7 @@
       "doi": "10.3386/w34984",
       "url": "https://www.nber.org/papers/w34984",
       "version": "Atlanta Fed WP 2026-4 March 2026 / NBER WP34984",
-      "locator": "§3, Table 1, abstract",
+      "locator": "Atlanta Fed 2026-4、§3、§5.1、図8、表紙",
       "method": "約750人の企業幹部調査",
       "estimand": "企業のAI生産性・人員への影響評価",
       "observationPeriod": "2025-11-11〜12-16 (603件)、2025年12月中旬〜2026年1月中旬 (145件)",
@@ -564,13 +566,13 @@
         "FR-OECD-2026"
       ],
       "license": "書誌リンクと独自の要約・数式の検算のみ。原文・図表・データの再配布条件は個別確認。",
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-18",
       "reviewStatus": "selected_sections_checked",
       "fullTextAudit": false,
       "fullTextUrl": "https://www.atlantafed.org/-/media/Project/Atlanta/FRBA/Documents/research-and-data/publications/working-papers/2026/03/25/04-artificial-intelligence-productivity-and-the-workforce-evidence-from-corporate-executives.pdf",
-      "conclusion": "AIに起因すると回答した労働生産性の平均増加は2025年1.8%、2026年期待3.0%。自己申告であり実現した因果効果ではない。",
+      "conclusion": "自己申告の2025年労働生産性1.8%増、2026年期待3.0%増。規模重み付きの2026年期待人員減は0.4%未満。",
       "falsifiability": "企業財務・雇用の事後データで期待と実績を比較し、非導入企業との差を別途識別。",
-      "revisionNotes": "Atlanta Fed原文表紙・§3を照合。DOI 10.29338/wp2026-04は別配布版。"
+      "revisionNotes": "2026-03-25 Atlanta Fed版の該当節・図・書誌を照合。全改訂差分と個票再現未実施。"
     },
     {
       "id": "FR-AUG-2026",
