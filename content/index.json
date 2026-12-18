@@ -71,10 +71,12 @@
     "content/lessons/13/meta.json": "1a4903b69f587285eab40a8099b45fa9d7a19d25b0783fa107934c4b891a7b1b",
     "content/lessons/14/index.md": "33fb97cfaa6a4415ad04a3ea1d09281aa04265ecb2525e53e0f64d39f71034c3",
     "content/lessons/14/meta.json": "0b0b53ef63716cb843f3fe07488850ec5a5b287b6a5874982c7b368072c949c4",
+    "content/lessons/15/index.md": "984e0b2e233358f25422a57e0f73601734991365d852ae842e9d7104e518f9e9",
+    "content/lessons/15/meta.json": "b479f14bcb5056348f329a4c982b088237887e10d751cb17d33afcada0db8544",
     "evidence/EVID-AI.json": "0e4b4e1b2781493f39d589ab017160f77b925ecb9abfe1ff022760e4c8ef5059",
-    "evidence/EVID-CLASSICS.json": "a48693d8f5b6f6a43662c559b4de60e365fa74e8d54feeda92839ef928184be4",
-    "evidence/EVID-FRONTIER.json": "4f8ddceb8004d7264b6015554089c0d4776279192bb1127417293b852a54e464",
-    "evidence/EVID-LABOR.json": "dc5727331ab3371cc1e0458b47a8241b99a830f49afc52a1e30cd3c1dd4217c7",
+    "evidence/EVID-CLASSICS.json": "2e355e2ccfa4acba3f7fdb9109371849d5488e83c77ed9d4121e9d5dbbd44697",
+    "evidence/EVID-FRONTIER.json": "fd7443cba7da64166279b8fcf9172f8c608b61049f46cbc2057e0d10162141d8",
+    "evidence/EVID-LABOR.json": "640a723da8fcd908566a3dd5f94afc3ae66ebe278a1f3a048f5e700912ebeb75",
     "evidence/EVID-PROD.json": "29337f5d6545c68d894d71089afeb4fbc60a10dd3d28ff47d7d77aa9fbd716d4"
   },
   "sourceIds": [
@@ -131,6 +133,10 @@
     "LABOR-CANARIES-2026",
     "LABOR-HV-2026",
     "LABOR-ILO-2026",
-    "LABOR-OECD-AI-EMP-2026"
+    "LABOR-OECD-AI-EMP-2026",
+    "HSIEH-KLENOW-2009",
+    "DELOECKER-EECKHOUT-UNGER-2020",
+    "LABOR-OECD-AI-MARKETS-2026",
+    "LABOR-OECD-AI-COMPETITION-2026"
   ]
 }

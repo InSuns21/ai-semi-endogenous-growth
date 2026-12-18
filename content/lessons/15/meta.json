@@ -1,0 +1,89 @@
+{
+  "id": "LEC-15",
+  "title": "AI資本と市場構造",
+  "summary": "資本の利用者費用、マークアップ、レント、市場集中、垂直統合と資本の誤配分を導出し、AI市場の実証資料を比較します。",
+  "prerequisites": [
+    "LEC-04",
+    "LEC-06",
+    "LEC-10",
+    "LEC-13",
+    "LEC-14"
+  ],
+  "objectives": [
+    "資本の利用者費用と稼働率を計算する",
+    "独占価格とマークアップの成立条件を導出する",
+    "経済的レントと革新誘因を区別する",
+    "市場集中・垂直統合と社会的余剰を比較する",
+    "資本の最適配分とくさびによる産出損失を導出する",
+    "AI市場の費用・価格・支配力を識別するためのデータを説明する"
+  ],
+  "legacyRefs": [
+    "第3回_講義資料_演習解答付.md",
+    "第9回_講義資料_演習解答付.md"
+  ],
+  "sourceIds": [
+    "ROMER-1990",
+    "AGHION-HOWITT-1992",
+    "LABOR-BEA-K-2026",
+    "LABOR-RICE-CAPITAL-2026",
+    "FR-OECD-2026",
+    "HSIEH-KLENOW-2009",
+    "DELOECKER-EECKHOUT-UNGER-2020",
+    "LABOR-OECD-AI-MARKETS-2026",
+    "LABOR-OECD-AI-COMPETITION-2026"
+  ],
+  "status": "complete",
+  "revision": 1,
+  "terms": [
+    {
+      "term": "資本の利用者費用",
+      "definition": "資本を1単位保有し使用する機会費用。",
+      "sectionId": "capital-cost"
+    },
+    {
+      "term": "限界費用",
+      "definition": "産出を追加1単位増やす費用。",
+      "sectionId": "markup"
+    },
+    {
+      "term": "マークアップ",
+      "definition": "価格を限界費用で割った比。",
+      "sectionId": "markup"
+    },
+    {
+      "term": "ラーナー指数",
+      "definition": "価格と限界費用の差を価格で割った比。",
+      "sectionId": "markup"
+    },
+    {
+      "term": "死荷重",
+      "definition": "効率的配分からの乖離によって失われる社会的余剰。",
+      "sectionId": "monopoly"
+    },
+    {
+      "term": "経済的レント",
+      "definition": "投入を現在の用途に留めるための機会費用を超える報酬。",
+      "sectionId": "rents"
+    },
+    {
+      "term": "HHI",
+      "definition": "定義された市場の企業シェアの二乗和。",
+      "sectionId": "concentration"
+    },
+    {
+      "term": "垂直統合",
+      "definition": "異なる供給連鎖の層を単一企業が担うこと。",
+      "sectionId": "concentration"
+    },
+    {
+      "term": "誤配分",
+      "definition": "総資源一定の下で配分変更により産出・厚生を改善できる状態。",
+      "sectionId": "misallocation"
+    },
+    {
+      "term": "資本費用のくさび",
+      "definition": "共通の資本価格と企業が負担する価格の差を表す倍率。",
+      "sectionId": "misallocation"
+    }
+  ]
+}

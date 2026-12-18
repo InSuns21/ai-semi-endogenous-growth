@@ -1,7 +1,7 @@
 {
   "collection": "EVID-CLASSICS",
-  "revision": 1,
-  "checkedAt": "2026-12-13",
+  "revision": 2,
+  "checkedAt": "2026-12-18",
   "scope": "古典・思想史と2026年の関連する反対証拠。全件が講義執筆前の出典候補であり全文検算済みではない。",
   "statusDefinitions": {
     "bibliography_or_abstract_checked": "書誌・公開概要または書誌検索結果まで確認",
@@ -10,7 +10,8 @@
   },
   "searchLog": [
     "2026-12-13: Solow, Ramsey, Romer, Jones, Aghion–Howitt, Bloom, Acemoglu–Restrepo の原典・出版社を検索",
-    "2026-12-13: semi-endogenous growth research productivity scale effects 2025 2026 で更新検索。反対証拠2件追加"
+    "2026-12-13: semi-endogenous growth research productivity scale effects 2025 2026 で更新検索。反対証拠2件追加",
+    "2026-12-18 LEC-15: Hsieh–Klenow (2009)、De Loecker–Eeckhout–Unger (2020) の掲載書誌・公開概要を確認。著者PDFの直接取得は失敗、全文・原推計未確認。"
   ],
   "records": [
     {
@@ -427,6 +428,63 @@
       "checkedAt": "2026-12-13",
       "reviewStatus": "selected_sections_checked",
       "fullTextAudit": false
+    },
+    {
+      "checkedAt": "2026-12-18",
+      "fullTextAudit": false,
+      "license": "書誌リンク・独自要約のみ。原図表・原データの再利用条件は未確認。",
+      "id": "HSIEH-KLENOW-2009",
+      "authors": [
+        "Chang-Tai Hsieh",
+        "Peter J. Klenow"
+      ],
+      "title": "Misallocation and Manufacturing TFP in China and India",
+      "published": "2009-11",
+      "type": "journal_article",
+      "peerReview": "published_journal_article",
+      "doi": "10.1162/qjec.2009.124.4.1403",
+      "url": "https://doi.org/10.1162/qjec.2009.124.4.1403",
+      "version": "QJE 124(4), 1403–1448",
+      "locator": "刊行書誌・公開概要",
+      "method": "製造業事業所のミクロデータによる資源配分の構造分析",
+      "estimand": "資源配分による集計製造業TFPの反実仮想",
+      "observationPeriod": "原データ期間の詳細未精査",
+      "limitations": "CES集計・歪み・物量と売上の計測条件に依存。2社合成例は論文の再現ではない。",
+      "lessonIds": [
+        "LEC-15"
+      ],
+      "related": [],
+      "reviewStatus": "bibliography_or_abstract_checked"
+    },
+    {
+      "checkedAt": "2026-12-18",
+      "fullTextAudit": false,
+      "license": "書誌リンク・独自要約のみ。原図表・原データの再利用条件は未確認。",
+      "id": "DELOECKER-EECKHOUT-UNGER-2020",
+      "authors": [
+        "Jan De Loecker",
+        "Jan Eeckhout",
+        "Gabriel Unger"
+      ],
+      "title": "The Rise of Market Power and the Macroeconomic Implications",
+      "published": "2020-05",
+      "type": "journal_article",
+      "peerReview": "published_journal_article",
+      "doi": "10.1093/qje/qjz041",
+      "url": "https://doi.org/10.1093/qje/qjz041",
+      "version": "QJE 135(2), 561–644",
+      "locator": "刊行書誌・公開概要",
+      "method": "米国企業データを用いたマークアップの推計と集計",
+      "estimand": "企業別マークアップ・市場支配力の変化",
+      "observationPeriod": "詳細未精査",
+      "limitations": "生産関数・可変投入の識別・価格と数量の測定に依存。本文導出は独立した一般式で原論文の係数を再推計していない。",
+      "lessonIds": [
+        "LEC-15"
+      ],
+      "related": [
+        "HSIEH-KLENOW-2009"
+      ],
+      "reviewStatus": "bibliography_or_abstract_checked"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "collection": "EVID-LABOR",
-  "revision": 4,
+  "revision": 5,
   "checkedAt": "2026-12-18",
   "scope": "労働市場、求人、賃金、計算資本、電力設備、税・移転、国際比較の公的統計と一次研究の候補台帳。固定版の全文・原表・原データ精査は別途必要。",
   "statusDefinitions": {
@@ -14,7 +14,8 @@
     "2026-12-17: Epoch AI 10/29・11/18記事、Korinek–McKelvey WP 26-9（本文一部・表1/2）、IEA 2026-04概要、Rice 2026刊行版概要、BEA固定資産統計の区分を照合。",
     "2026-12-18: IEA Powering Artificial Intelligence (2026-10-14) executive summary の接続待ち、設備制約、非確約接続の条件を再確認。",
     "2026-12-18: World Bank WDR 2026 main messages・8/4公表、WTO 10/8 GTOS executive summary、ILO WP166概要・主要結果、Coe–Helpman 1995公開概要、IEA 2026概要を照合。原データ・全文再現は未実施。",
-    "2026-12-18: LEC-14向け日本2026年10月雇用・求人・賃金、10月1日内定状況、Stanford 8月改訂の公開概要、OECD 12月1日雇用報告の企業割合・図2・方法を照合。NBER w33777改訂全文は取得未確認。"
+    "2026-12-18: LEC-14向け日本2026年10月雇用・求人・賃金、10月1日内定状況、Stanford 8月改訂の公開概要、OECD 12月1日雇用報告の企業割合・図2・方法を照合。NBER w33777改訂全文は取得未確認。",
+    "2026-12-18 LEC-15: OECD 2026-07-10表1・本文と2026-07-30公開概要、BEA 2026年更新、Rice 2026-03-26公開概要を照合。原データ・全文再現なし。"
   ],
   "modelingCautions": [
     "就業者・失業者・非労働力人口は別。失業率=失業者/労働力人口。求人倍率のストックと求人・採用フローを区別。求人数減少は解雇数増加と等しくない。",
@@ -969,6 +970,62 @@
       "checkedAt": "2026-12-18",
       "reviewStatus": "selected_sections_checked",
       "fullTextAudit": false
+    },
+    {
+      "checkedAt": "2026-12-18",
+      "fullTextAudit": false,
+      "license": "書誌リンク・独自要約のみ。原図表・原データの再利用条件は未確認。",
+      "id": "LABOR-OECD-AI-MARKETS-2026",
+      "authors": [
+        "OECD"
+      ],
+      "title": "Artificial Intelligence markets: Recent developments and competition issues",
+      "published": "2026-07-10",
+      "type": "official_report",
+      "peerReview": "institutional_publication",
+      "doi": "10.1787/d531d73f-en",
+      "url": "https://www.oecd.org/en/publications/artificial-intelligence-markets_d531d73f-en/full-report.html",
+      "version": "2026-07-10 Policy brief",
+      "locator": "Table 1、competition risks、What can policymakers do?",
+      "method": "既存研究・AI市場の指標と供給連鎖別の競争上の論点整理",
+      "estimand": "基盤モデルの競争動態と層別の構造的リスク",
+      "observationPeriod": "2023–2026の動向を含む。各系列で異なる。",
+      "limitations": "市場構造・競争リスクの記述。特定企業の違法性や因果効果を識別しない。",
+      "lessonIds": [
+        "LEC-15"
+      ],
+      "related": [
+        "FR-OECD-2026"
+      ],
+      "reviewStatus": "selected_sections_checked"
+    },
+    {
+      "checkedAt": "2026-12-18",
+      "fullTextAudit": false,
+      "license": "書誌リンク・独自要約のみ。原図表・原データの再利用条件は未確認。",
+      "id": "LABOR-OECD-AI-COMPETITION-2026",
+      "authors": [
+        "OECD"
+      ],
+      "title": "Competition in the age of AI: Initial evidence from microdata",
+      "published": "2026-07-30",
+      "type": "working_paper",
+      "peerReview": "not_established",
+      "doi": "10.1787/6f88a1ea-en",
+      "url": "https://www.oecd.org/en/publications/competition-in-the-age-of-ai_6f88a1ea-en.html",
+      "version": "OECD Artificial Intelligence Papers No.64",
+      "locator": "公式公開概要",
+      "method": "複数ミクロデータを用いたAI利用・開発・市場構造の関連分析",
+      "estimand": "非生成AI導入と市場支配力、AI特許とマークアップ成長の関連",
+      "observationPeriod": "詳細未精査",
+      "limitations": "関連性の分析。因果識別、標本期間・仕様・頑健性の全文精査は未実施。",
+      "lessonIds": [
+        "LEC-15"
+      ],
+      "related": [
+        "LABOR-OECD-AI-MARKETS-2026"
+      ],
+      "reviewStatus": "bibliography_or_abstract_checked"
     }
   ]
 }
