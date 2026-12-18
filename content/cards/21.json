@@ -1,0 +1,366 @@
+{
+  "lessonId": "LEC-21",
+  "status": "complete",
+  "revision": 1,
+  "sourceIds": [
+    "JONES-1995",
+    "BLOOM-2020",
+    "FR-NAUDE-2026"
+  ],
+  "items": [
+    {
+      "id": "CARD-21-01",
+      "question": "知識成長率の定義は何ですか。",
+      "answer": "$g_A=\\dot A/A$ です。時間単位が年なら単位は年の逆数です。",
+      "basisSection": "structural"
+    },
+    {
+      "id": "CARD-21-02",
+      "question": "知識指数 $A$ とTFPを同一視できないのはなぜですか。",
+      "answer": "TFPは投入で説明できない産出の変動を含む代理指標であり、知識の累積量を直接測った値ではないからです。",
+      "basisSection": "structural"
+    },
+    {
+      "id": "CARD-21-03",
+      "question": "$\\dot A=\\delta A^\\phi(H+L_I)^\\lambda$ の $\\phi$ は何を表しますか。",
+      "answer": "研究投入を固定したときの知識生産量に対する知識ストックの弾力性です。",
+      "basisSection": "structural"
+    },
+    {
+      "id": "CARD-21-04",
+      "question": "研究投入の弾力性 $\\lambda$ は何を表しますか。",
+      "answer": "他の条件を固定して研究投入が1%増えたときの知識生産量の変化率を局所的に表します。",
+      "basisSection": "structural"
+    },
+    {
+      "id": "CARD-21-05",
+      "question": "$L_I=\\theta A^\\psi$ の $\\psi$ は何ですか。",
+      "answer": "有効AI研究投入の知識ストックに対する弾力性です。能力だけでなく利用量も含みます。",
+      "basisSection": "structural"
+    },
+    {
+      "id": "CARD-21-06",
+      "question": "構造回帰の $\\log A$ の係数 $b_1$ と $\\phi$ の関係は何ですか。",
+      "answer": "$g_A=\\dot A/A$ なので、正しいモデルの下で $b_1=\\phi-1$ です。",
+      "basisSection": "structural"
+    },
+    {
+      "id": "CARD-21-07",
+      "question": "区間平均の対数成長率はどう求めますか。",
+      "answer": "$(\\log A_{t+h}-\\log A_t)/h$ です。瞬間成長率の区間平均に一致します。",
+      "basisSection": "structural"
+    },
+    {
+      "id": "CARD-21-08",
+      "question": "ゼロ・負の観測知識成長率に対して注意すべき点は何ですか。",
+      "answer": "対数が定義できません。選択の理由を記録し、水準差など別の観測モデルを検討します。",
+      "basisSection": "structural"
+    },
+    {
+      "id": "CARD-21-09",
+      "question": "AI支配の漸近指数 $m$ は何ですか。",
+      "answer": "$m=\\phi+\\lambda\\psi$ です。人間投入の相対的寄与が消え、パラメータが一定である条件に依存します。",
+      "basisSection": "reduced-form"
+    },
+    {
+      "id": "CARD-21-10",
+      "question": "構造回帰係数から発散指数をどう求めますか。",
+      "answer": "$m=1+b_1+b_2\\psi$ です。AI投入を経由する効果を含めます。",
+      "basisSection": "reduced-form"
+    },
+    {
+      "id": "CARD-21-11",
+      "question": "$1+c_1$ を発散指数と読めるのはどのような場合ですか。",
+      "answer": "AI支配の縮約形で他の条件が一定であり、$c_1$ が $\\log g_A$ の $\\log A$ に対する傾きである場合です。",
+      "basisSection": "reduced-form"
+    },
+    {
+      "id": "CARD-21-12",
+      "question": "構造形と縮約形を混同すると何を落としますか。",
+      "answer": "知識がAI研究投入を増やし、その投入が知識生産を増やす経路 $\\lambda\\psi$ を落とします。",
+      "basisSection": "reduced-form"
+    },
+    {
+      "id": "CARD-21-13",
+      "question": "AI投入比率 $s$ の定義は何ですか。",
+      "answer": "$s=L_I/(H+L_I)$ です。加法型の共通単位で測った投入比率です。",
+      "basisSection": "local-exponent"
+    },
+    {
+      "id": "CARD-21-14",
+      "question": "人間投入一定の局所指数は何ですか。",
+      "answer": "$m_{\\rm loc}=\\phi+\\lambda\\psi s$ です。$\\log\\dot A$ の $\\log A$ による微分です。",
+      "basisSection": "local-exponent"
+    },
+    {
+      "id": "CARD-21-15",
+      "question": "固定 $H$ で局所指数の変化率は何ですか。",
+      "answer": "$dm_{\\rm loc}/d\\log A=\\lambda\\psi^2s(1-s)$ です。",
+      "basisSection": "local-exponent"
+    },
+    {
+      "id": "CARD-21-16",
+      "question": "局所指数が1を超えることは有限時間発散の十分条件ですか。",
+      "answer": "いいえ。有限の範囲での傾きだけでは、無限大までの到達時間積分を判定できません。",
+      "basisSection": "local-exponent"
+    },
+    {
+      "id": "CARD-21-17",
+      "question": "制約なし・固定人間投入・$\\psi>0$ のモデルの発散条件は何ですか。",
+      "answer": "漸近的に $\\dot A\\sim KA^m$、$K>0$ となるため、比較判定から $m>1$ のときに限り有限時間発散します。",
+      "basisSection": "local-exponent"
+    },
+    {
+      "id": "CARD-21-18",
+      "question": "AI投入が有限の上限に達すると発散判定はどう変わりますか。",
+      "answer": "固定 $H$ の下で尾部は $\\dot A\\propto A^\\phi$ になります。$\\phi\\leq1$ なら有限時間発散しません。",
+      "basisSection": "local-exponent"
+    },
+    {
+      "id": "CARD-21-19",
+      "question": "完全共線性とは何ですか。",
+      "answer": "説明変数の列の間に厳密な線形関係があり、設計行列が列フルランクでない状態です。",
+      "basisSection": "identification"
+    },
+    {
+      "id": "CARD-21-20",
+      "question": "AIのみで $L_I=\\theta A^\\psi$ のとき、なぜ構造係数を分離できませんか。",
+      "answer": "$\\log L_I=\\log\\theta+\\psi\\log A$ となり、切片を含む3列の階数が最大2だからです。",
+      "basisSection": "identification"
+    },
+    {
+      "id": "CARD-21-21",
+      "question": "完全共線性でも識別できる場合があるのはどのような係数ですか。",
+      "answer": "例えばAI支配下の合成傾き $b_1+b_2\\psi$ です。個々の係数は識別できない場合があります。",
+      "basisSection": "identification"
+    },
+    {
+      "id": "CARD-21-22",
+      "question": "分散拡大係数（VIF）の式は何ですか。",
+      "answer": "$1/(1-R_j^2)$ です。$R_j^2$ は説明変数 $j$ を他の説明変数と切片で回帰した決定係数です。",
+      "basisSection": "identification"
+    },
+    {
+      "id": "CARD-21-23",
+      "question": "$R_j^2=0.99$ のときVIFはいくらですか。",
+      "answer": "100です。同じ誤差分散・説明変数の変動を基準とした係数分散の倍率です。",
+      "basisSection": "identification"
+    },
+    {
+      "id": "CARD-21-24",
+      "question": "完全共線性は標本数を増やせば解消しますか。",
+      "answer": "いいえ。同じ厳密な線形関係を持つ観測を増やしても階数は上がりません。",
+      "basisSection": "identification"
+    },
+    {
+      "id": "CARD-21-25",
+      "question": "設計行列がフルランクなら因果係数を識別できますか。",
+      "answer": "フルランクだけでは不十分です。説明変数と誤差の関係、測定、関数形などの条件も必要です。",
+      "basisSection": "identification"
+    },
+    {
+      "id": "CARD-21-26",
+      "question": "誤差なしの合成OLSで真値を回収できることは何を検証しますか。",
+      "answer": "指定したモデルと計算手順の整合性です。現実データでの外生性や推定精度を保証しません。",
+      "basisSection": "synthetic-data"
+    },
+    {
+      "id": "CARD-21-27",
+      "question": "生成回帰変数とは何ですか。",
+      "answer": "先行する推定によって得た予測値などを、後段の回帰で説明変数として使うものです。",
+      "basisSection": "generated-regressor"
+    },
+    {
+      "id": "CARD-21-28",
+      "question": "生成回帰変数を固定して標準誤差を求めると何が問題ですか。",
+      "answer": "先行する推定の不確実性を後段に伝えられません。誤差の方向は共分散にも依存します。",
+      "basisSection": "generated-regressor"
+    },
+    {
+      "id": "CARD-21-29",
+      "question": "$\\log L_I=\\mu+v$、$v\\sim N(0,\\sigma^2)$ の水準平均は何ですか。",
+      "answer": "$E[L_I]=e^{\\mu+\\sigma^2/2}$ です。単に $e^\\mu$ に戻す場合と異なります。",
+      "basisSection": "generated-regressor"
+    },
+    {
+      "id": "CARD-21-30",
+      "question": "なぜ $E[\\log(H+L_I)]$ と $\\log(H+E[L_I])$ は一般に一致しませんか。",
+      "answer": "対数は凹関数なので、Jensenの不等式により前者は後者以下です。非退化なら厳密に小さくなります。",
+      "basisSection": "generated-regressor"
+    },
+    {
+      "id": "CARD-21-31",
+      "question": "2段階推定と2段階最小二乗法（2SLS）の違いは何ですか。",
+      "answer": "生成値を代入するだけの2段階推定には操作変数による外生性の識別設計がありません。",
+      "basisSection": "generated-regressor"
+    },
+    {
+      "id": "CARD-21-32",
+      "question": "2段階のブートストラップで再推定すべき対象は何ですか。",
+      "answer": "元の観測単位を再標本化し、第1段階・指数構築・再変換・第2段階・最終指数を再計算します。",
+      "basisSection": "generated-regressor"
+    },
+    {
+      "id": "CARD-21-33",
+      "question": "時系列のブートストラップで注意する点は何ですか。",
+      "answer": "独立な点として再標本化せず、依存性を保つブロックなどを設計します。",
+      "basisSection": "generated-regressor"
+    },
+    {
+      "id": "CARD-21-34",
+      "question": "幾何合成指数の定義は何ですか。",
+      "answer": "$I=\\prod_j(z_j/z_{j,0})^{w_j}$ です。正の基準比、非負の重み、重みの合計1を仮定します。",
+      "basisSection": "composite-index"
+    },
+    {
+      "id": "CARD-21-35",
+      "question": "幾何指数の対数が便利なのはなぜですか。",
+      "answer": "$\\log I=\\sum_jw_j\\log(z_j/z_{j,0})$ と加法的に分解できるからです。",
+      "basisSection": "composite-index"
+    },
+    {
+      "id": "CARD-21-36",
+      "question": "基準比が2と4、等重みの幾何指数はいくらですか。",
+      "answer": "$\\sqrt8\\simeq2.828$ です。算術平均3とは異なります。",
+      "basisSection": "composite-index"
+    },
+    {
+      "id": "CARD-21-37",
+      "question": "能力の知識弾力性0.8、実利用量の弾力性0.3で、投入が積なら弾力性はいくらですか。",
+      "answer": "$0.8+0.3=1.1$ です。積の対数微分は弾力性の和になります。",
+      "basisSection": "composite-index"
+    },
+    {
+      "id": "CARD-21-38",
+      "question": "合成指数の重みを変える感度分析が必要な理由は何ですか。",
+      "answer": "観測指標の組合せで推定した傾きが変わり、物理的な有効投入の弾力性とは限らないからです。",
+      "basisSection": "composite-index"
+    },
+    {
+      "id": "CARD-21-39",
+      "question": "デルタ法とは何ですか。",
+      "answer": "滑らかな関数を推定量の近傍で一次展開し、推定量の分散を近似する方法です。",
+      "basisSection": "covariance"
+    },
+    {
+      "id": "CARD-21-40",
+      "question": "$m=\\phi+\\lambda\\psi$ の勾配は何ですか。",
+      "answer": "$(1,\\psi,\\lambda)^\\top$ です。パラメータの順は $(\\phi,\\lambda,\\psi)$ です。",
+      "basisSection": "covariance"
+    },
+    {
+      "id": "CARD-21-41",
+      "question": "デルタ法による $\\hat m$ の分散は何ですか。",
+      "answer": "$\\hat d^\\top\\widehat\\Sigma\\hat d$ です。共分散行列の非対角成分を含みます。",
+      "basisSection": "covariance"
+    },
+    {
+      "id": "CARD-21-42",
+      "question": "共分散を無視すると分散は常に過小評価になりますか。",
+      "answer": "いいえ。勾配と共分散の符号に応じて過小評価にも過大評価にもなります。",
+      "basisSection": "covariance"
+    },
+    {
+      "id": "CARD-21-43",
+      "question": "$\\hat m>1$ なら統計的に $m>1$ と判断できますか。",
+      "answer": "点推定だけでは判断できません。標準誤差と片側検定、識別条件などを確認します。",
+      "basisSection": "covariance"
+    },
+    {
+      "id": "CARD-21-44",
+      "question": "95%信頼区間とベイズ事後確率の違いは何ですか。",
+      "answer": "信頼区間の95%は反復標本抽出での被覆率です。事後確率は尤度・事前分布・データに条件付けた確率です。",
+      "basisSection": "covariance"
+    },
+    {
+      "id": "CARD-21-45",
+      "question": "非線形平均関数で $s=e^{a_0+a_1x}/(H+e^{a_0+a_1x})$ のとき $a_0$ の偏微分は何ですか。",
+      "answer": "平均関数 $f=b_0+b_1x+b_2\\log(H+e^{a_0+a_1x})$ に対して $b_2s$ です。",
+      "basisSection": "nonlinear"
+    },
+    {
+      "id": "CARD-21-46",
+      "question": "平均関数 $f=b_0+b_1x+b_2\\log(H+e^{a_0+a_1x})$ の $a_1$ の偏微分は何ですか。",
+      "answer": "$b_2sx$ です。$s=e^{a_0+a_1x}/(H+e^{a_0+a_1x})$ とおきます。",
+      "basisSection": "nonlinear"
+    },
+    {
+      "id": "CARD-21-47",
+      "question": "非線形最小二乗でヤコビ行列の階数を調べる理由は何ですか。",
+      "answer": "パラメータの変化を観測から局所的に区別できるかを調べるためです。",
+      "basisSection": "nonlinear"
+    },
+    {
+      "id": "CARD-21-48",
+      "question": "研究投入 $L$ 一定・$\\phi\\ne1$ の知識の積分解は何ですか。",
+      "answer": "$A_{t+h}^{1-\\phi}=A_t^{1-\\phi}+(1-\\phi)\\delta L^\\lambda h$ です。右辺が正の解の存在区間に限ります。",
+      "basisSection": "nonlinear"
+    },
+    {
+      "id": "CARD-21-49",
+      "question": "研究投入 $L$ 一定・$\\phi=1$ の知識の積分解は何ですか。",
+      "answer": "$A_{t+h}=A_t\\exp(\\delta L^\\lambda h)$ です。",
+      "basisSection": "nonlinear"
+    },
+    {
+      "id": "CARD-21-50",
+      "question": "AI投入が知識とともに変化する場合に一定投入の解を使えますか。",
+      "answer": "一般には使えません。投入を内生化した元の方程式を積分する必要があります。",
+      "basisSection": "nonlinear"
+    },
+    {
+      "id": "CARD-21-51",
+      "question": "IZA DP19110の自動化フロンティア $\\alpha$ は何を表しますか。",
+      "answer": "技術的に自動化できる研究タスクの範囲です。AI資本の実効的弾力性とは異なります。",
+      "basisSection": "evidence"
+    },
+    {
+      "id": "CARD-21-52",
+      "question": "CESの代替弾力性と $\\rho$ の関係は何ですか。",
+      "answer": "$\\sigma=1/(1-\\rho)$ です。$\\rho<0$ なら $\\sigma<1$ で強い補完性を表します。",
+      "basisSection": "evidence"
+    },
+    {
+      "id": "CARD-21-53",
+      "question": "IZA DP19110の $\\dot g_A/g_A$ の式は何ですか。",
+      "answer": "$\\lambda g_X-\\beta g_A$ です。正なら知識成長率が局所的に上昇します。",
+      "basisSection": "evidence"
+    },
+    {
+      "id": "CARD-21-54",
+      "question": "自動化フロンティアの較正値 $\\chi$ は知識尺度に依存しますか。",
+      "answer": "はい。$A'=cA$、$A'_0=cA_0$ とすれば同じ曲線を表す $\\chi'=\\chi/c$ となります。",
+      "basisSection": "evidence"
+    },
+    {
+      "id": "CARD-21-55",
+      "question": "IZA DP19110の4時点の較正の外的妥当性に関する限界は何ですか。",
+      "answer": "米国民間企業全体の自動化比率を研究部門に転用し、仮定したTFP経路を使っています。",
+      "basisSection": "evidence"
+    },
+    {
+      "id": "CARD-21-56",
+      "question": "較正された将来シナリオは実測の予測値ですか。",
+      "answer": "いいえ。入力パラメータ・関数形・物理制約などに条件付けたモデル計算です。",
+      "basisSection": "evidence"
+    },
+    {
+      "id": "CARD-21-57",
+      "question": "旧版Model 3の別々の対数と現行加法型の対数は同じですか。",
+      "answer": "いいえ。$\\log H$ と $\\log L_I$ を別に入れる式は $\\log(H+L_I)$ を入れる式と異なる関数形です。",
+      "basisSection": "legacy"
+    },
+    {
+      "id": "CARD-21-58",
+      "question": "ルーカス批判がAI研究自動化の推定に関係する理由は何ですか。",
+      "answer": "制度や行動が変わると過去の縮約形係数も変わり得るため、過去の回帰結果の外挿には仮定が必要です。",
+      "basisSection": "history"
+    },
+    {
+      "id": "CARD-21-59",
+      "question": "点推定された指数からAGI到来年を決められますか。",
+      "answer": "いいえ。有限時間発散は特定モデルの数学的性質であり、AGIの定義や現実の制約とは別です。",
+      "basisSection": "takeaways"
+    }
+  ]
+}
