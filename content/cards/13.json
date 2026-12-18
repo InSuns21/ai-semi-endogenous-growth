@@ -1,0 +1,386 @@
+{
+  "lessonId": "LEC-13",
+  "status": "complete",
+  "revision": 1,
+  "sourceIds": [
+    "ACEMOGLU-RESTREPO-2019",
+    "FR-RESTREPO-2024",
+    "FR-DATA-2026",
+    "FR-NKM-2026",
+    "FR-AUG-2026"
+  ],
+  "items": [
+    {
+      "id": "CARD-13-01",
+      "question": "タスクと職業は何が違いますか。",
+      "answer": "タスクは個別の作業で、職業は複数のタスクを束ねたものです。一部タスクの自動化だけでは職業の消滅を意味しません。",
+      "basisSection": "question"
+    },
+    {
+      "id": "CARD-13-02",
+      "question": "自動化可能性と実現した自動化は何が違いますか。",
+      "answer": "前者は技術的に遂行できること、後者は相対費用などを考慮して実際に機械へ割り当てたことです。",
+      "basisSection": "question"
+    },
+    {
+      "id": "CARD-13-03",
+      "question": "労働増強とは何ですか。",
+      "answer": "人間が担当するタスクの生産性が上がることです。人間から機械への担当変更とは区別します。",
+      "basisSection": "question"
+    },
+    {
+      "id": "CARD-13-04",
+      "question": "新規タスクとは何ですか。",
+      "answer": "技術変化によって従来存在しなかった作業が生まれることです。",
+      "basisSection": "question"
+    },
+    {
+      "id": "CARD-13-05",
+      "question": "線形タスク生産関数 $x_i=a_i\\ell_i+b_i k_i$ の記号は何を表しますか。",
+      "answer": "$\\ell_i,k_i$ は人間労働と機械サービスの投入量、$a_i>0,b_i\\ge0$ は対応する生産性です。",
+      "basisSection": "cost"
+    },
+    {
+      "id": "CARD-13-06",
+      "question": "賃金 $w>0$、機械価格 $r>0$ のとき、線形タスクの単位費用は何ですか。",
+      "answer": "$p_i=\\min\\{w/a_i,r/b_i\\}$ です。投入単位の価格ではなく産出単位の費用を比較します。",
+      "basisSection": "cost"
+    },
+    {
+      "id": "CARD-13-07",
+      "question": "機械の生産性 $b_i=0$ の場合、機械の単位費用をどう扱いますか。",
+      "answer": "機械単独では正の産出を達成できないため、$r/b_i$ を無限大とみなします。",
+      "basisSection": "cost"
+    },
+    {
+      "id": "CARD-13-08",
+      "question": "タスク内単位費用の最小値をどう証明しますか。",
+      "answer": "$w\\ell_i+rk_i\\ge p_i(a_i\\ell_i+b_i k_i)=p_ix_i$ です。安い投入だけを使えば等号が成立します。",
+      "basisSection": "cost"
+    },
+    {
+      "id": "CARD-13-09",
+      "question": "労働と機械の単位費用が等しいとき、担当は一意に決まりますか。",
+      "answer": "決まりません。線形技術では必要産出を満たすどの混合も同じ最小費用です。",
+      "basisSection": "cost"
+    },
+    {
+      "id": "CARD-13-10",
+      "question": "人間生産性1、機械費用 $c(i)=c_0+\\kappa i$、$\\kappa>0$ の自動化境界は何ですか。",
+      "answer": "$I=\\min\\{1,\\max\\{0,(w-c_0)/\\kappa\\}\\}$ です。単調な費用とタスク区間 $[0,1]$ を仮定します。",
+      "basisSection": "cost"
+    },
+    {
+      "id": "CARD-13-11",
+      "question": "自動化境界 $I=0$ となる条件は何ですか。",
+      "answer": "$w\\le c_0$ です。費用が等しい端点は測度ゼロです。",
+      "basisSection": "cost"
+    },
+    {
+      "id": "CARD-13-12",
+      "question": "自動化境界 $I=1$ となる固定賃金の条件は何ですか。",
+      "answer": "$w\\ge c_0+\\kappa$ です。端点で同費用になる場合を除き、全タスクで機械が安くなります。",
+      "basisSection": "cost"
+    },
+    {
+      "id": "CARD-13-13",
+      "question": "自動化境界が内点になる条件は何ですか。",
+      "answer": "$c_0<w<c_0+\\kappa$ です。このとき $I=(w-c_0)/\\kappa$ です。",
+      "basisSection": "cost"
+    },
+    {
+      "id": "CARD-13-14",
+      "question": "内点で機械費用水準 $c_0$ が変わると境界はどう動きますか。",
+      "answer": "固定賃金では $\\partial I/\\partial c_0=-1/\\kappa$ です。機械費用低下で自動化領域が広がります。",
+      "basisSection": "cost"
+    },
+    {
+      "id": "CARD-13-15",
+      "question": "内点で機械費用の傾き $\\kappa$ が変わると境界はどう動きますか。",
+      "answer": "固定賃金では $\\partial I/\\partial\\kappa=-(w-c_0)/\\kappa^2<0$ です。",
+      "basisSection": "cost"
+    },
+    {
+      "id": "CARD-13-16",
+      "question": "内点で固定賃金 $w$ が変わると境界はどう動きますか。",
+      "answer": "$\\partial I/\\partial w=1/\\kappa$ です。賃金が高いほど機械が相対的に安い範囲が広がります。",
+      "basisSection": "cost"
+    },
+    {
+      "id": "CARD-13-17",
+      "question": "端点領域でも内点の比較静学を使えますか。",
+      "answer": "使えません。厳密な端点領域では局所微分はゼロで、切替点では片側微分を区別します。",
+      "basisSection": "cost"
+    },
+    {
+      "id": "CARD-13-18",
+      "question": "費用がタスク指標について単調でないときも単一境界が存在しますか。",
+      "answer": "一般には存在しません。集合 $\\{i:c(i)<w\\}$ を求めます。複数の離れた区間になることがあります。",
+      "basisSection": "cost"
+    },
+    {
+      "id": "CARD-13-19",
+      "question": "正のタスク産出を幾何平均で集計した最終財はどの式ですか。",
+      "answer": "$Y=\\exp(\\int_0^1\\log x_i\\,di)$ です。均等な重みで、タスク間の代替弾力性は1です。",
+      "basisSection": "aggregation"
+    },
+    {
+      "id": "CARD-13-20",
+      "question": "幾何平均集計での単位費用指数は何ですか。",
+      "answer": "$P=\\exp(\\int_0^1\\log p_i\\,di)$ です。正で上下に有界な単位費用を仮定します。",
+      "basisSection": "aggregation"
+    },
+    {
+      "id": "CARD-13-21",
+      "question": "幾何平均集計の最小費用 $PY$ の下界はどの不等式で導けますか。",
+      "answer": "Jensenの不等式です。$\\int p_ix_i\\,di\\ge\\exp(\\int\\log(p_ix_i)\\,di)=PY$ です。",
+      "basisSection": "aggregation"
+    },
+    {
+      "id": "CARD-13-22",
+      "question": "幾何平均集計で費用最小化するタスク需要は何ですか。",
+      "answer": "$x_i=PY/p_i$ です。すべてのタスクの支出密度 $p_ix_i$ が等しくなります。",
+      "basisSection": "aggregation"
+    },
+    {
+      "id": "CARD-13-23",
+      "question": "自動化境界 $I$ と労働分配率が $s_L=1-I$ で結ばれる条件は何ですか。",
+      "answer": "均等重みの幾何平均集計、区間 $(I,1]$ を人間が担当、一次投入が労働と機械サービスのみ、競争的価格で要素所得へ分解できる場合です。",
+      "basisSection": "aggregation"
+    },
+    {
+      "id": "CARD-13-24",
+      "question": "売上に対する人件費率と労働分配率が異なる理由は何ですか。",
+      "answer": "売上には中間投入の費用が含まれます。付加価値から中間投入を除いて労働所得の割合を測る必要があります。",
+      "basisSection": "aggregation"
+    },
+    {
+      "id": "CARD-13-25",
+      "question": "CESの $\\sigma$ は何を表しますか。",
+      "answer": "タスク間の代替弾力性です。$\\sigma>0$ とし、1では幾何平均型への極限をとります。",
+      "basisSection": "aggregation"
+    },
+    {
+      "id": "CARD-13-26",
+      "question": "CES集計での単位費用指数は何ですか。",
+      "answer": "$\\sigma\\ne1$ なら $P=(\\int_0^1p_i^{1-\\sigma}di)^{1/(1-\\sigma)}$ です。",
+      "basisSection": "aggregation"
+    },
+    {
+      "id": "CARD-13-27",
+      "question": "CES集計の費用最小需要は何ですか。",
+      "answer": "$x_i=Y(P/p_i)^\\sigma$ です。正の価格と内点需要、凹な生産関数を前提とします。",
+      "basisSection": "aggregation"
+    },
+    {
+      "id": "CARD-13-28",
+      "question": "CES集計の人的タスクへの費用分配率は何ですか。",
+      "answer": "$\\int_I^1p_i^{1-\\sigma}di/\\int_0^1p_i^{1-\\sigma}di$ です。競争価格と一次投入への分解の仮定で労働分配率になります。",
+      "basisSection": "aggregation"
+    },
+    {
+      "id": "CARD-13-29",
+      "question": "半分ずつ機械費用1、人間費用2のとき $\\sigma=0.5$ の労働分配率は何ですか。",
+      "answer": "$\\sqrt2/(1+\\sqrt2)\\simeq0.586$ です。自動化率0.5とは一致しません。",
+      "basisSection": "aggregation"
+    },
+    {
+      "id": "CARD-13-30",
+      "question": "半分ずつ機械費用1、人間費用2のとき $\\sigma=2$ の労働分配率は何ですか。",
+      "answer": "$2^{-1}/(1+2^{-1})=1/3$ です。自動化率は同じ0.5でも、分配率は集計弾力性に依存します。",
+      "basisSection": "aggregation"
+    },
+    {
+      "id": "CARD-13-31",
+      "question": "旧版の生産性重み付き残存タスク比率を労働分配率と呼べる条件は何ですか。",
+      "answer": "生産性の重みが実際の支出・要素所得の重みと一致するという追加仮定が必要です。一般にはタスク構成指標です。",
+      "basisSection": "aggregation"
+    },
+    {
+      "id": "CARD-13-32",
+      "question": "幾何平均の部分均衡モデルで名目賃金の市場清算式は何ですか。",
+      "answer": "$wL=E(1-I)$ です。名目支出 $E$、非弾力的労働供給 $L$、機械サービス価格を所与とします。",
+      "basisSection": "wage"
+    },
+    {
+      "id": "CARD-13-33",
+      "question": "一人当たり名目支出 $e$ を用いた賃金式は何ですか。",
+      "answer": "$e=E/L$ と置くと $w=e(1-I)$ です。",
+      "basisSection": "wage"
+    },
+    {
+      "id": "CARD-13-34",
+      "question": "市場清算を含むモデルで $e\\le c_0$ なら均衡は何ですか。",
+      "answer": "$I=0,w=e$ です。",
+      "basisSection": "wage"
+    },
+    {
+      "id": "CARD-13-35",
+      "question": "市場清算を含むモデルで $e>c_0$ の内点境界は何ですか。",
+      "answer": "$I=(e-c_0)/(\\kappa+e)$ です。$c_0,\\kappa,e>0$ なら $0<I<1$ です。",
+      "basisSection": "wage"
+    },
+    {
+      "id": "CARD-13-36",
+      "question": "市場清算を含む内点で均衡賃金は何ですか。",
+      "answer": "$w=e(\\kappa+c_0)/(\\kappa+e)$ です。",
+      "basisSection": "wage"
+    },
+    {
+      "id": "CARD-13-37",
+      "question": "市場清算均衡の一意性はどう示せますか。",
+      "answer": "$w-e[1-I(w)]$ は連続かつ厳密に増加し、$w=0$ で負、$w=e$ で非負なので零点が一つあります。",
+      "basisSection": "wage"
+    },
+    {
+      "id": "CARD-13-38",
+      "question": "正の労働供給を清算する単純モデルで全自動化 $I=1$ は可能ですか。",
+      "answer": "$I=1$ なら $w=0$ ですが、機械費用の下限 $c_0>0$ では整合しません。この結論は当該モデルに限られます。",
+      "basisSection": "wage"
+    },
+    {
+      "id": "CARD-13-39",
+      "question": "市場清算下の内点で $c_0$ に対する境界の感応度は何ですか。",
+      "answer": "$\\partial I/\\partial c_0=-1/(\\kappa+e)$ です。固定賃金の $-1/\\kappa$ より絶対値が小さくなります。",
+      "basisSection": "wage"
+    },
+    {
+      "id": "CARD-13-40",
+      "question": "市場清算下の内点で $c_0$ に対する賃金の感応度は何ですか。",
+      "answer": "$\\partial w/\\partial c_0=e/(\\kappa+e)>0$ です。機械費用が下がると名目賃金も下がります。",
+      "basisSection": "wage"
+    },
+    {
+      "id": "CARD-13-41",
+      "question": "部分均衡モデルの実質賃金は何ですか。",
+      "answer": "$w/P$ です。幾何平均の物価指数 $P$ で名目賃金を割ります。",
+      "basisSection": "wage"
+    },
+    {
+      "id": "CARD-13-42",
+      "question": "機械費用の低下で名目賃金と実質賃金は同時に低下しますか。",
+      "answer": "必ずしもそうなりません。講義の合成例では名目賃金が下がっても物価がより下がるため実質賃金は上昇します。",
+      "basisSection": "wage"
+    },
+    {
+      "id": "CARD-13-43",
+      "question": "労働分配率の低下は失業率の上昇を意味しますか。",
+      "answer": "意味しません。所得の割合と就業状態は異なり、本モデルは所与の労働供給を清算しているので失業を直接推定しません。",
+      "basisSection": "wage"
+    },
+    {
+      "id": "CARD-13-44",
+      "question": "新規タスクを加えたモデルの労働分配率は何ですか。",
+      "answer": "均等重みのタスク集合 $[0,N]$、機械担当 $[0,I]$、追加部分が人間専用なら $s_L=1-I/N$ です。",
+      "basisSection": "new-tasks"
+    },
+    {
+      "id": "CARD-13-45",
+      "question": "自動化と新規タスク創出が同時に進むとき労働分配率の変化率は何ですか。",
+      "answer": "$\\dot s_L=-\\dot I/N+I\\dot N/N^2$ です。",
+      "basisSection": "new-tasks"
+    },
+    {
+      "id": "CARD-13-46",
+      "question": "自動化と新規タスク創出が同時に進むとき労働分配率が増加する条件は何ですか。",
+      "answer": "$I\\dot N>N\\dot I$ です。タスクの均等重みと追加部分が人間専用という仮定の下で成り立ちます。",
+      "basisSection": "new-tasks"
+    },
+    {
+      "id": "CARD-13-47",
+      "question": "新規タスクを加えた部分均衡での境界候補は何ですか。",
+      "answer": "$I=(e-c_0)/(\\kappa+e/N)$ を0と1で切った値です。$w=e(1-I/N)$ を境界式へ代入します。",
+      "basisSection": "new-tasks"
+    },
+    {
+      "id": "CARD-13-48",
+      "question": "新規タスクがあるとき従来タスク全体が自動化される条件は何ですか。",
+      "answer": "$N>1$ かつ $e(1-1/N)\\ge c_0+\\kappa$ です。追加の人間専用タスクが残るので全労働消滅とは異なります。",
+      "basisSection": "new-tasks"
+    },
+    {
+      "id": "CARD-13-49",
+      "question": "新規タスクが発生すれば必ず総雇用が増えますか。",
+      "answer": "増えるとは限りません。産出需要、投入代替、再配置の摩擦、労働供給に依存します。",
+      "basisSection": "new-tasks"
+    },
+    {
+      "id": "CARD-13-50",
+      "question": "displacementとreinstatementは何を区別しますか。",
+      "answer": "前者は機械が人間の担当タスクを代替する経路、後者は人間が担当する新規タスクが生まれる経路です。",
+      "basisSection": "evidence"
+    },
+    {
+      "id": "CARD-13-51",
+      "question": "AI導入企業の雇用増加と労働分配率低下は両立しますか。",
+      "answer": "両立します。産出が拡大すれば投入需要が増え得ますが、費用に占める労働の割合は下がることがあります。企業内の効果は経済全体の効果と異なります。",
+      "basisSection": "restrepo"
+    },
+    {
+      "id": "CARD-13-52",
+      "question": "Farboodi・Koh・Xiaの2026年6月版で $\\eta$ は何を表しますか。",
+      "answer": "データ集約量に対する機械生産性の弾力性で、Assumption 1では $0<\\eta<1$ です。",
+      "basisSection": "data-automation"
+    },
+    {
+      "id": "CARD-13-53",
+      "question": "同研究のProp. 3における有限賃金への収束条件は何ですか。",
+      "answer": "$\\sigma\\le1/\\eta$ です。基本ケースの固定要素供給・データ非減耗・初期条件等を前提とした漸近結果です。",
+      "basisSection": "data-automation"
+    },
+    {
+      "id": "CARD-13-54",
+      "question": "同研究のProp. 4で $\\sigma<1/\\eta$ のとき人的タスク比率の漸近次数は何ですか。",
+      "answer": "$t^{-\\eta/(1-\\eta)}$ です。原文の条件に依存する漸近結果で、現実の失業率の予測ではありません。",
+      "basisSection": "data-automation"
+    },
+    {
+      "id": "CARD-13-55",
+      "question": "同研究のProp. 7の発散経路はすべての経路の発散を意味しますか。",
+      "answer": "意味しません。資本蓄積を加えた場合の発散経路の存在と、全経路が発散する必然性は別です。",
+      "basisSection": "data-automation"
+    },
+    {
+      "id": "CARD-13-56",
+      "question": "Nakamura・Nakamura・Moriwakiの2026年論文のCES表記で $\\rho$ と代替弾力性はどう関係しますか。",
+      "answer": "$\\sigma=1/(1+\\rho)$ です。指数が $-\\rho$ なので別のCES表記の符号と混同しないようにします。",
+      "basisSection": "nkm"
+    },
+    {
+      "id": "CARD-13-57",
+      "question": "同研究の自動化度の推定対象は何ですか。",
+      "answer": "日本の製造業52業種、1994–2020年のデータに基づく構造モデルの自動化度です。生成AI普及前の観測期間です。",
+      "basisSection": "nkm"
+    },
+    {
+      "id": "CARD-13-58",
+      "question": "同研究の基本仕様で平均自動化度はどう変化しましたか。",
+      "answer": "0.407から0.426です。ロボットを組み込んだ仕様では0.398から0.430で、仕様に依存します。",
+      "basisSection": "nkm"
+    },
+    {
+      "id": "CARD-13-59",
+      "question": "Agrawal・McHale・Oettlの増強モデルで $s_{AI}$ と $\\bar\\tau$ は何を表しますか。",
+      "answer": "前者はAI技能保有者の比率、後者はその技能が比較優位を持つタスクの比率です。実現した自動化率とは異なります。",
+      "basisSection": "augmentation"
+    },
+    {
+      "id": "CARD-13-60",
+      "question": "増強モデルで $0<s_{AI}\\le\\bar\\tau<1$ のときAI技能保有率に対する知識生産の対数微分は何ですか。",
+      "answer": "$\\bar\\tau/s_{AI}-(1-\\bar\\tau)/(1-s_{AI})\\ge0$ です。技能の不足が緩和される方向の効果です。",
+      "basisSection": "augmentation"
+    },
+    {
+      "id": "CARD-13-61",
+      "question": "同モデルの対数知識生産の $s_{AI}$ と $\\bar\\tau$ に関する交差偏微分は何ですか。",
+      "answer": "$1/[s_{AI}(1-s_{AI})]>0$ です。比較優位タスクの比率が大きいほど技能保有率の限界効果が強まります。",
+      "basisSection": "augmentation"
+    },
+    {
+      "id": "CARD-13-62",
+      "question": "増強モデルでAIツールを公共財的に扱うことは現実のAI利用料がゼロだと示しますか。",
+      "answer": "示しません。第1モデルでは資本費用を明示しないという仮定であり、観測結果ではありません。",
+      "basisSection": "augmentation"
+    }
+  ]
+}
