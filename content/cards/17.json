@@ -1,0 +1,471 @@
+{
+  "lessonId": "LEC-17",
+  "status": "complete",
+  "revision": 1,
+  "sourceIds": [
+    "RAMSEY-1928",
+    "ROMER-1990",
+    "AGHION-HOWITT-1992",
+    "JONES-1995",
+    "FR-TK-2026",
+    "FR-BIS-2026"
+  ],
+  "items": [
+    {
+      "id": "CARD-17-01",
+      "question": "一般均衡とは何ですか。",
+      "answer": "複数の市場における主体の最適選択と市場清算が同時に成立する状態です。",
+      "basisSection": "question"
+    },
+    {
+      "id": "CARD-17-02",
+      "question": "一企業のAI導入による費用低下から経済全体の利潤増加を結論できますか。",
+      "answer": "できません。全企業が導入すれば賃金、需要、価格、所得なども変化するためです。",
+      "basisSection": "question"
+    },
+    {
+      "id": "CARD-17-03",
+      "question": "価値尺度（numeraire）とは何ですか。",
+      "answer": "他の価格を表す基準となる財です。本講では最終財価格を1に固定します。",
+      "basisSection": "agents"
+    },
+    {
+      "id": "CARD-17-04",
+      "question": "価格の正規化で実質賃金を任意に決められますか。",
+      "answer": "決められません。価格の水準を正規化するだけで、相対価格は市場清算に従います。",
+      "basisSection": "agents"
+    },
+    {
+      "id": "CARD-17-05",
+      "question": "一期間モデルの外生変数は何ですか。",
+      "answer": "所与の資本サービス量 $K$、労働時間 $L$、技術指数 $A$、政府買取価格 $q$ などです。",
+      "basisSection": "agents"
+    },
+    {
+      "id": "CARD-17-06",
+      "question": "研究労働量と賃金は外生変数ですか。",
+      "answer": "本講の静学モデルでは内生変数です。企業の最適化と市場清算から決まります。",
+      "basisSection": "agents"
+    },
+    {
+      "id": "CARD-17-07",
+      "question": "市場清算とは何ですか。",
+      "answer": "各財や生産要素の需要と供給が一致することです。",
+      "basisSection": "agents"
+    },
+    {
+      "id": "CARD-17-08",
+      "question": "二部門静学モデルの技術式は何ですか。",
+      "answer": "$Y=AK^\\alpha L_Y^{1-\\alpha}$、$B=\\eta A^\\phi L_R^\\lambda$ です。$0<\\alpha,\\lambda<1$、$A,K,\\eta>0$ を仮定します。",
+      "basisSection": "static-model"
+    },
+    {
+      "id": "CARD-17-09",
+      "question": "最終財企業の労働に関する一階条件は何ですか。",
+      "answer": "競争的な内点で $w=(1-\\alpha)AK^\\alpha L_Y^{-\\alpha}$ です。",
+      "basisSection": "static-model"
+    },
+    {
+      "id": "CARD-17-10",
+      "question": "最終財企業の資本に関する一階条件は何ですか。",
+      "answer": "競争的な内点で $r_K=\\alpha AK^{\\alpha-1}L_Y^{1-\\alpha}$ です。",
+      "basisSection": "static-model"
+    },
+    {
+      "id": "CARD-17-11",
+      "question": "最終財企業の利潤がゼロとなる理由は何ですか。",
+      "answer": "一次同次の技術、競争的な要素価格、最終財価格1の下で $wL_Y+r_KK=Y$ が成り立つためです。",
+      "basisSection": "static-model"
+    },
+    {
+      "id": "CARD-17-12",
+      "question": "研究企業の労働に関する一階条件は何ですか。",
+      "answer": "$q,w>0$ の内点で $w=q\\eta\\lambda A^\\phi L_R^{\\lambda-1}$ です。",
+      "basisSection": "static-model"
+    },
+    {
+      "id": "CARD-17-13",
+      "question": "研究労働の最適な内点解が一意となる理由は何ですか。",
+      "answer": "$0<\\lambda<1$ で研究企業の利潤は労働投入について厳密に凹となるためです。",
+      "basisSection": "static-model"
+    },
+    {
+      "id": "CARD-17-14",
+      "question": "研究利潤を研究成果の価値から求める式は何ですか。",
+      "answer": "競争的な労働需要の内点で $\\Pi_R=(1-\\lambda)qB$ です。",
+      "basisSection": "static-model"
+    },
+    {
+      "id": "CARD-17-15",
+      "question": "研究企業の正の利潤と自由参入は両立するという仮定ですか。",
+      "answer": "いいえ。固定研究設備等への帰属を想定し、設備への自由参入は仮定していません。",
+      "basisSection": "static-model"
+    },
+    {
+      "id": "CARD-17-16",
+      "question": "一括税とは何ですか。",
+      "answer": "主体の選択に対する限界税率がゼロの税です。",
+      "basisSection": "static-model"
+    },
+    {
+      "id": "CARD-17-17",
+      "question": "政府がすべての研究成果を買い取る静学モデルの予算式は何ですか。",
+      "answer": "他の支出・資金調達を仮定しないとき $T=qB$ です。",
+      "basisSection": "static-model"
+    },
+    {
+      "id": "CARD-17-18",
+      "question": "家計が全資本・企業を所有する静学モデルの消費予算式は何ですか。",
+      "answer": "$C=wL+r_KK+\\Pi_R-T$ です。消費効用は厳密に増加し、貯蓄はありません。",
+      "basisSection": "static-model"
+    },
+    {
+      "id": "CARD-17-19",
+      "question": "この静学モデルで $Y$ は国民経済計算上のGDPを表しますか。",
+      "answer": "いいえ。研究成果は別の産出物なので、$Y$ は最終財の物量です。",
+      "basisSection": "static-model"
+    },
+    {
+      "id": "CARD-17-20",
+      "question": "研究労働 $x$ と最終財労働の清算関係は何ですか。",
+      "answer": "$x=L_R$ とすれば $L_Y=L-x$ です。",
+      "basisSection": "existence"
+    },
+    {
+      "id": "CARD-17-21",
+      "question": "内点の静学均衡を定める残差関数は何ですか。",
+      "answer": "$f(x)=(1-\\alpha)AK^\\alpha(L-x)^{-\\alpha}-q\\eta\\lambda A^\\phi x^{\\lambda-1}$ です。$0<x<L$ でゼロとなる点を求めます。",
+      "basisSection": "existence"
+    },
+    {
+      "id": "CARD-17-22",
+      "question": "内点均衡の存在を保証する端点条件は何ですか。",
+      "answer": "正値条件と $0<\\alpha,\\lambda<1$ の下で $f(0+)=-\\infty$、$f(L-)=+\\infty$ となります。連続性から中間値の定理を適用できます。",
+      "basisSection": "existence"
+    },
+    {
+      "id": "CARD-17-23",
+      "question": "均衡残差の微分の符号はどうなりますか。",
+      "answer": "$f'(x)=\\alpha(1-\\alpha)AK^\\alpha(L-x)^{-\\alpha-1}+q\\eta\\lambda(1-\\lambda)A^\\phi x^{\\lambda-2}>0$ です。",
+      "basisSection": "existence"
+    },
+    {
+      "id": "CARD-17-24",
+      "question": "残差関数が厳密に増加すると何が保証されますか。",
+      "answer": "ゼロ点が高々1つとなります。端点の符号と連続性による存在と合わせて一意性を示せます。",
+      "basisSection": "existence"
+    },
+    {
+      "id": "CARD-17-25",
+      "question": "静学モデルで消費と最終財産出が一致する理由は何ですか。",
+      "answer": "家計予算に政府予算と研究利潤を代入すると $C=w(L-L_R)+r_KK=Y$ となるためです。",
+      "basisSection": "existence"
+    },
+    {
+      "id": "CARD-17-26",
+      "question": "ワルラス法則とは何ですか。",
+      "answer": "各主体の予算から、価格で評価した超過需要の総和がゼロになる性質です。",
+      "basisSection": "existence"
+    },
+    {
+      "id": "CARD-17-27",
+      "question": "ワルラス法則だけで均衡の存在を証明できますか。",
+      "answer": "できません。市場清算を同時に満たす価格・配分の存在は別に証明します。",
+      "basisSection": "existence"
+    },
+    {
+      "id": "CARD-17-28",
+      "question": "$q=0$ の場合に研究労働はどうなりますか。",
+      "answer": "正の賃金の下では研究企業の収入がゼロなので $L_R=0$ です。内点の存在証明は適用できません。",
+      "basisSection": "existence"
+    },
+    {
+      "id": "CARD-17-29",
+      "question": "固定費・収穫逓増を導入しても本講の一意性証明を使えますか。",
+      "answer": "そのまま使えません。凹性、残差の連続性・単調性、端点条件等を再検証します。",
+      "basisSection": "existence"
+    },
+    {
+      "id": "CARD-17-30",
+      "question": "単位投入かつ $\\alpha=\\lambda=1/2$ の合成例で研究労働はどう求まりますか。",
+      "answer": "$x=q^2/(1+q^2)$ です。正の買取価格に対し両部門の一階条件を連立して得ます。",
+      "basisSection": "comparative"
+    },
+    {
+      "id": "CARD-17-31",
+      "question": "同じ合成例で最終財と研究成果はどう求まりますか。",
+      "answer": "$Y=1/\\sqrt{1+q^2}$、$B=q/\\sqrt{1+q^2}$ です。",
+      "basisSection": "comparative"
+    },
+    {
+      "id": "CARD-17-32",
+      "question": "合成例で $q=.75$ のとき研究労働はどれくらいですか。",
+      "answer": "$x=.36$ です。",
+      "basisSection": "comparative"
+    },
+    {
+      "id": "CARD-17-33",
+      "question": "合成例で $q=.75$ のとき消費はどれくらいですか。",
+      "answer": "$C=Y=\\sqrt{.64}=.8$ です。",
+      "basisSection": "comparative"
+    },
+    {
+      "id": "CARD-17-34",
+      "question": "合成例で $q=.75$ のとき政府買取の財源はどれくらいですか。",
+      "answer": "$B=.6$ なので $T=qB=.45$ です。",
+      "basisSection": "comparative"
+    },
+    {
+      "id": "CARD-17-35",
+      "question": "研究労働の買取価格に対する比較静学は何ですか。",
+      "answer": "内点で $dx/dq=\\eta\\lambda A^\\phi x^{\\lambda-1}/f'(x)>0$ です。",
+      "basisSection": "comparative"
+    },
+    {
+      "id": "CARD-17-36",
+      "question": "買取価格上昇は本講の静学モデルの現在消費を増やしますか。",
+      "answer": "いいえ。研究に労働が移るので最終財産出と現在消費は減少します。",
+      "basisSection": "comparative"
+    },
+    {
+      "id": "CARD-17-37",
+      "question": "研究成果の社会価値が最終財単位で一定の $v>0$ のとき、$Y+vB$ を最大化する買取価格は何ですか。",
+      "answer": "凹性・内点、一括税、分配の捨象など本講の仮定の下では $q=v$ です。",
+      "basisSection": "comparative"
+    },
+    {
+      "id": "CARD-17-38",
+      "question": "研究に最終財を直接使用する場合の資本蓄積式は何ですか。",
+      "answer": "$\\dot K=Y-C-I_R-G-\\delta_KK$ です。",
+      "basisSection": "dynamics"
+    },
+    {
+      "id": "CARD-17-39",
+      "question": "知識の蓄積式は何ですか。",
+      "answer": "$\\dot A=\\eta A^\\phi F_R(L_R,K_R,I_R)$ です。研究成果が知識に加わる設定です。",
+      "basisSection": "dynamics"
+    },
+    {
+      "id": "CARD-17-40",
+      "question": "生産・研究部門の要素制約は何ですか。",
+      "answer": "$K_Y+K_R\\le K$、$L_Y+L_R\\le L$ です。余剰の無償廃棄を許し、正価格で清算すると等号になります。",
+      "basisSection": "dynamics"
+    },
+    {
+      "id": "CARD-17-41",
+      "question": "資本200、減耗率.05、産出120、消費70、研究用最終財15、政府購入10の純投資は何ですか。",
+      "answer": "$120-70-15-10-.05\\times200=15$ です。フローは年当たりの最終財単位です。",
+      "basisSection": "dynamics"
+    },
+    {
+      "id": "CARD-17-42",
+      "question": "家計の総金融資産の蓄積式は何ですか。",
+      "answer": "各資産の純収益率が同じ $r$、利子を含まない所得が $z$ のとき $\\dot a=ra+z-C$ です。",
+      "basisSection": "dynamics"
+    },
+    {
+      "id": "CARD-17-43",
+      "question": "無税の競争的資本市場で純実質利子率は何ですか。",
+      "answer": "資本利用料から減耗率を引いた $r=r_K-\\delta_K$ です。",
+      "basisSection": "dynamics"
+    },
+    {
+      "id": "CARD-17-44",
+      "question": "CRRA効用での消費のオイラー方程式は何ですか。",
+      "answer": "人口一定、正消費の内点で $\\dot C/C=(r-\\rho)/\\sigma$ です。",
+      "basisSection": "dynamics"
+    },
+    {
+      "id": "CARD-17-45",
+      "question": "純利子率.08、時間選好率.03、効用の曲率2の場合の消費成長率は何ですか。",
+      "answer": "$(.08-.03)/2=.025$、すなわち年2.5%です。",
+      "basisSection": "dynamics"
+    },
+    {
+      "id": "CARD-17-46",
+      "question": "無限期間の標準的な内点解の横断性条件は何ですか。",
+      "answer": "現在価値の共役変数 $m=e^{-\\rho t}C^{-\\sigma}$ を用いて $\\lim_{t\\to\\infty}m(t)a(t)=0$ です。適用条件を確認します。",
+      "basisSection": "dynamics"
+    },
+    {
+      "id": "CARD-17-47",
+      "question": "政府債務の動学的予算式は何ですか。",
+      "answer": "$\\dot D=rD+G+H+S-T$ です。$H$ は移転、$S$ は研究補助等の純支払いです。",
+      "basisSection": "dynamics"
+    },
+    {
+      "id": "CARD-17-48",
+      "question": "家計・企業・政府を連結しても残る研究費用は何ですか。",
+      "answer": "研究で直接使われた最終財などの実物資源費用です。内部移転や債券利子は相殺されます。",
+      "basisSection": "dynamics"
+    },
+    {
+      "id": "CARD-17-49",
+      "question": "局所リプシッツ連続な閉じたODEの局所解は無限期間の最適均衡を保証しますか。",
+      "answer": "保証しません。資源制約、初期・終端条件、最適化、効用の収束と市場清算等を別に確認します。",
+      "basisSection": "dynamics"
+    },
+    {
+      "id": "CARD-17-50",
+      "question": "生産に労働が残り、研究を資本で代替する簡約モデルの知識成長率は何ですか。",
+      "answer": "$Y\\propto AL$、$K\\propto Y$ を仮定すると $g_A\\propto A^{\\lambda-\\beta}L^\\lambda$ です。",
+      "basisSection": "tk"
+    },
+    {
+      "id": "CARD-17-51",
+      "question": "固定労働の簡約モデルで指数差 $d$ は何ですか。",
+      "answer": "$d=\\lambda-\\beta$ です。研究投入弾力性から知識生産の難化を表す指数を引きます。",
+      "basisSection": "tk"
+    },
+    {
+      "id": "CARD-17-52",
+      "question": "$\\dot A=kA^{1+d}$ で $d\\ne0$ の解は何ですか。",
+      "answer": "$A(t)=(A_0^{-d}-dkt)^{-1/d}$ です。$A_0,k>0$、括弧内が正の区間に限ります。",
+      "basisSection": "tk"
+    },
+    {
+      "id": "CARD-17-53",
+      "question": "同じ簡約ODEで $d=0$ の解は何ですか。",
+      "answer": "$A(t)=A_0e^{kt}$ です。",
+      "basisSection": "tk"
+    },
+    {
+      "id": "CARD-17-54",
+      "question": "$d<0$ なら知識成長率は長期にどうなりますか。",
+      "answer": "$g_A=kA^d$ はゼロへ近づきます。知識量自体はべき関数的に増加します。",
+      "basisSection": "tk"
+    },
+    {
+      "id": "CARD-17-55",
+      "question": "$d>0$ の簡約ODEの有限時間発散時刻は何ですか。",
+      "answer": "$T=A_0^{-d}/(dk)$ です。解は $0\\le t<T$ で有限です。",
+      "basisSection": "tk"
+    },
+    {
+      "id": "CARD-17-56",
+      "question": "$A_0=16,k=.1,d=.25$ の簡約ODEの発散時刻は何ですか。",
+      "answer": "$16^{-.25}/(.25\\times.1)=20$ 年です。AGIの到来予測ではありません。",
+      "basisSection": "tk"
+    },
+    {
+      "id": "CARD-17-57",
+      "question": "$Y\\propto AK^\\alpha$ かつ $K\\propto Y$ の近似で、$g_A\\propto A^{-\\beta}K^\\xi$ の指数差は何ですか。",
+      "answer": "$0<\\alpha<1$ の下で $\\xi/(1-\\alpha)-\\beta$ です。",
+      "basisSection": "tk"
+    },
+    {
+      "id": "CARD-17-58",
+      "question": "$K\\propto Y$ の近似で求めた発散は資本蓄積の厳密な定理ですか。",
+      "answer": "いいえ。資本蓄積・家計・資源制約を同時に解いた結果ではありません。",
+      "basisSection": "tk"
+    },
+    {
+      "id": "CARD-17-59",
+      "question": "BIS WP1381の需要制約は直接的な失業の予測ですか。",
+      "answer": "いいえ。完全雇用・伸縮価格を仮定し、消費製品のレントから研究収益を回収する仕組みを分析します。",
+      "basisSection": "bis"
+    },
+    {
+      "id": "CARD-17-60",
+      "question": "研究価値の無裁定条件は何ですか。",
+      "answer": "$rV_x=\\alpha_x\\pi+\\dot V_x-(d_x+\\iota_x)V_x$ です。",
+      "basisSection": "bis"
+    },
+    {
+      "id": "CARD-17-61",
+      "question": "BIS型の研究参入の相補性条件は何ですか。",
+      "answer": "$\\iota_x\\ge0$、$V_x\\le\\alpha_x\\eta_xY$、$\\iota_x(\\alpha_x\\eta_xY-V_x)=0$ です。",
+      "basisSection": "bis"
+    },
+    {
+      "id": "CARD-17-62",
+      "question": "対数効用のBGPで研究価値はどう表せますか。",
+      "answer": "$r=\\rho+g$、$\\dot V_x=gV_x$、$\\pi=\\mu Y/\\varepsilon$ を仮定して $V_x=\\alpha_x\\mu Y/[\\varepsilon(\\rho+d_x+\\iota_x)]$ です。",
+      "basisSection": "bis"
+    },
+    {
+      "id": "CARD-17-63",
+      "question": "正の研究参入と参入ゼロをまとめる到着率の式は何ですか。",
+      "answer": "$\\iota_x(\\mu)=\\max\\{0,\\mu/(\\varepsilon\\eta_x)-(\\rho+d_x)\\}$ です。",
+      "basisSection": "bis"
+    },
+    {
+      "id": "CARD-17-64",
+      "question": "研究参入が正となる消費率の条件は何ですか。",
+      "answer": "$\\mu>\\widehat\\mu_x=\\varepsilon\\eta_x(\\rho+d_x)$ です。等号では参入率はゼロです。",
+      "basisSection": "bis"
+    },
+    {
+      "id": "CARD-17-65",
+      "question": "$\\varepsilon=5,\\eta_A=.4,\\rho=.04,d_A=.16$ の参入閾値は何ですか。",
+      "answer": "$5(.4)(.04+.16)=.4$ です。",
+      "basisSection": "bis"
+    },
+    {
+      "id": "CARD-17-66",
+      "question": "研究参入費用係数を半減すると参入閾値はどうなりますか。",
+      "answer": "他のパラメータ一定なら半減します。消費率低下の効果とは区別します。",
+      "basisSection": "bis"
+    },
+    {
+      "id": "CARD-17-67",
+      "question": "BIS型の研究支出比はどう表せますか。",
+      "answer": "$s_R=R/Y=\\sum_x\\alpha_x\\eta_x\\iota_x$ です。",
+      "basisSection": "bis"
+    },
+    {
+      "id": "CARD-17-68",
+      "question": "固定自動化比率のBGPで資源関係をどう書けますか。",
+      "answer": "$a=\\rho/(\\rho+g+\\delta)$ として $\\mu=[1-(1-a)\\varphi-s_R]/[1-(1-a)\\varphi/\\varepsilon]$ です。",
+      "basisSection": "bis"
+    },
+    {
+      "id": "CARD-17-69",
+      "question": "BIS型の成長率を参入率から求める式は何ですか。",
+      "answer": "$0<\\varphi<1$ で $g=\\varphi\\theta_A\\iota_A/(1-\\varphi)+\\theta_H\\iota_H$ です。",
+      "basisSection": "bis"
+    },
+    {
+      "id": "CARD-17-70",
+      "question": "BIS型モデルで資源関係と参入関係を同時に解く理由は何ですか。",
+      "answer": "消費率、投資率、研究支出比、成長率が相互に決まるためです。消費率を所与とした参入率だけではBGPを決定できません。",
+      "basisSection": "bis"
+    },
+    {
+      "id": "CARD-17-71",
+      "question": "BIS型の固定自動化比率の式に $\\varphi=1$ を代入できますか。",
+      "answer": "できません。成長率の式が特異になるため別の境界分析が必要です。",
+      "basisSection": "bis"
+    },
+    {
+      "id": "CARD-17-72",
+      "question": "AI研究参入が停止すれば知識成長は必ず停止しますか。",
+      "answer": "いいえ。従来型研究の到着率が正なら、その成長項は残り得ます。",
+      "basisSection": "bis"
+    },
+    {
+      "id": "CARD-17-73",
+      "question": "消費率低下と研究鈍化の相関は需要制約の因果的証拠ですか。",
+      "answer": "相関だけでは識別できません。研究難度、設備・電力、金利、データ、期待などの対立説明を検討します。",
+      "basisSection": "evidence"
+    },
+    {
+      "id": "CARD-17-74",
+      "question": "消費市場に依存する研究収益の仮説を検証するには何を測りますか。",
+      "answer": "消費財・企業間取引・資本財の利益やレント、消費・投資・研究の支出比、参入費用・陳腐化などです。",
+      "basisSection": "evidence"
+    },
+    {
+      "id": "CARD-17-75",
+      "question": "供給側の研究自動化と需要側の研究参入制約は論理的に両立しませんか。",
+      "answer": "両立し得ます。技術的な成長可能性と研究の私的収益・均衡配分は別の条件です。",
+      "basisSection": "evidence"
+    },
+    {
+      "id": "CARD-17-76",
+      "question": "AIの能力向上から一般均衡の成長率を推定する際の注意は何ですか。",
+      "answer": "能力の変化を実際の研究投入・成果・資源・価格・需要に対応付け、モデルの仮定と実証を区別します。",
+      "basisSection": "takeaways"
+    }
+  ]
+}
