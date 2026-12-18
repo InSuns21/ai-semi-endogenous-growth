@@ -1,7 +1,7 @@
 {
   "collection": "EVID-FRONTIER",
-  "revision": 1,
-  "checkedAt": "2026-12-14",
+  "revision": 2,
+  "checkedAt": "2026-12-18",
   "scope": "2025年以降のAI成長理論・対立する実証と較正。初期候補12件を含む。原文の指定節を確認した記録と未精査候補を分離。学部上級〜修士水準。 台帳初版の完了は候補の登録・確認範囲の明示・主要モデルの比較を指す。講義採用前の全文・再現監査は別工程。",
   "statusDefinitions": {
     "selected_sections_checked": "原文の指定節・式・定理・表または版を確認。全証明・全データ・版間差分の監査済みを意味しない。",
@@ -11,7 +11,8 @@
     "2026-12-14: RESEARCH-2026.md 全12候補の発行元・著者サイト検索",
     "2026-12-14: semi-endogenous growth AI research automation December 2026; Jones author page; Gans December revision; NBER, IZA, BIS, OECD, IMF, METR, Annual Reviews, Springer",
     "NBERの直接取得が失敗する場合は著者PDF・公開概要で代替し、未取得を記録。網羅的システマティックレビューではない。",
-    "2026-12-14 追加検索: NBER w36050, Tonetti著者PDF（テキスト・画像の版不一致）, Atlanta Fed WP2026-4原文, IMF公式書誌, METR Q4本文, arXiv:2609.15802v1, Gans w33907 revision date。"
+    "2026-12-14 追加検索: NBER w36050, Tonetti著者PDF（テキスト・画像の版不一致）, Atlanta Fed WP2026-4原文, IMF公式書誌, METR Q4本文, arXiv:2609.15802v1, Gans w33907 revision date。",
+    "2026-12-18 LEC-13: Restrepo 2024 official/author PDF, DDA 2026-06-02 author PDF, JEG 2026 published HTML/PDF, Agrawal et al. January author PDF and author page; selected equations and page images checked; full proofs, all revision diffs and raw-data replication not completed."
   ],
   "modelingCautions": [
     "能力Q、知識A、TFP、GDP、賃金を分離する。超指数成長と有限時間発散を区別する。",
@@ -170,7 +171,7 @@
       "doi": "10.3386/w35320",
       "url": "https://www.nber.org/papers/w35320",
       "version": "June 2 2026 author PDF",
-      "locator": "Props. 3,4,7; §6, Definition 5, Appendix proof of Prop. 7 (not fully audited)",
+      "locator": "Props. 3,4,7; §6, Definition 5, Appendix proof of Prop. 7 (not fully audited); Assumption 1, Eq. (2), Lemma 1",
       "method": "タスク別データ内生蓄積・一般均衡・資本蓄積",
       "estimand": "自動化境界、長期賃金、発散経路の存在",
       "observationPeriod": "理論（実測推定ではない）",
@@ -188,18 +189,19 @@
         "FR-JT-2026"
       ],
       "license": "書誌リンクと独自の要約・数式の検算のみ。原文・図表・データの再配布条件は個別確認。",
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-18",
       "reviewStatus": "selected_sections_checked",
       "fullTextAudit": false,
       "fullTextUrl": "https://static1.squarespace.com/static/5efca972e541380b32c1ca30/t/6a20374d02f50639ed704dce/1780496209650/DDA_June26.pdf",
       "equations": [
         "Prop.3: σ≤1/η ⇒ lim w_t=C<∞; σ>1/η and f σ-regular ⇒ lim w_t=∞ (Lemma 1 conditions)",
-        "Prop.7 intuition: Y=AK, dY/dt≥(s−δ/A)AY when dA/dt≥0; if A=Y^ω, ω>0, sufficiently large Y gives superlinear lower bound"
+        "Prop.7 intuition: Y=AK, dY/dt≥(s−δ/A)AY when dA/dt≥0; if A=Y^ω, ω>0, sufficiently large Y gives superlinear lower bound",
+        "Prop.4: strict σ<1/η ⇒ labor-task share Θ(t^(−η/(1−η)))"
       ],
       "assumptions": "σはタスク間代替弾力性、ηはデータによる生産性改善のパラメータ。命題3にはLemma 1の初期データ条件。命題7は内生的資本蓄積を加え、実行可能かつ最適な経路の存在を示す。",
       "conclusion": "データ蓄積単独と資本蓄積の相互強化を区別。長期賃金停滞と産出増加は両立しうる。",
       "falsifiability": "タスク出力→データ量・品質→資本生産性→自動化のラグを観測し、データ陳腐化・飽和・権利制約を加えたモデルと比較。",
-      "revisionNotes": "6月版確認。後続版と付録全証明未照合。"
+      "revisionNotes": "2025年初期版と2026年6月2日版を区別。6月版の該当命題確認、版間全差分・付録全証明未監査。"
     },
     {
       "id": "FR-BIS-2026",
@@ -256,7 +258,7 @@
       "doi": "10.1007/s10887-026-09265-x",
       "url": "https://link.springer.com/article/10.1007/s10887-026-09265-x",
       "version": "Journal of Economic Growth 31, 349–395",
-      "locator": "§3, §5.1 Theorem 2 eqs. (17)–(20), §6–7",
+      "locator": "§3, §5.1 Theorem 2 eqs. (17)–(20), §6–7; eqs. (25)–(26)",
       "method": "費用最小化による内生的自動化、タスク集計、産業パネルCES推定",
       "estimand": "資本が担うタスク比率の構造的推計",
       "observationPeriod": "日本製造業52業種、1994–2020",
@@ -272,16 +274,17 @@
         "FR-JT-2026"
       ],
       "license": "書誌リンクと独自の要約・数式の検算のみ。原文・図表・データの再配布条件は個別確認。",
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-18",
       "reviewStatus": "selected_sections_checked",
       "fullTextAudit": false,
       "equations": [
         "a_t=a(w_t/R_t), a′>0",
         "Y=C[sK^(−ρ)+(1−s)L^(−ρ)]^(−1/ρ), σ=1/(1+ρ)",
-        "sΘ(a)^ρ+(1−s)Λ(a)^ρ=C^ρ (Theorem 2)"
+        "sΘ(a)^ρ+(1−s)Λ(a)^ρ=C^ρ (Theorem 2)",
+        "Eq.26: under specified technology, labor share=a for σ<1, 1−a for σ>1"
       ],
       "assumptions": "0<s<1、C>0、ρ≥−1。ρ=0はCobb–Douglas極限、ρ=−1は完全代替の極限。Θ・Λは論文の資本・労働投入効率。IZAのρとは符号規約が異なる。",
-      "conclusion": "平均自動化度は0.407から0.426へ上昇。推定代替弾力性は1に近いが1超。成長率と自動化は同一指標ではない。",
+      "conclusion": "平均自動化度は0.407から0.426へ上昇。推定代替弾力性は1に近いが1超。成長率と自動化は同一指標ではない。 ロボット組込み仕様0.398→0.430。原データからの再推計なし。",
       "falsifiability": "他の産業・期間・タスク実測で推計自動化度と比較。CESの識別と測定誤差を検査。",
       "revisionNotes": "2026年3月刊行、公開HTMLを確認。"
     },
@@ -582,12 +585,12 @@
       "peerReview": "not_established_working_paper",
       "doi": "10.3386/w34781",
       "url": "https://www.nber.org/papers/w34781",
-      "version": "NBER WP 34781",
-      "locator": "公開概要",
+      "version": "January 2026 author PDF / NBER WP 34781",
+      "locator": "第1モデル Eq.18, 28; 第2モデル Eqs.33–37",
       "method": "タスクベースの補完モデル2種",
       "estimand": "自動化なしでの労働生産性改善",
       "observationPeriod": "理論",
-      "limitations": "補完と代替のモデル条件・数式は未精査。",
+      "limitations": "自動化を伴わない理論モデル。資本費用なしの仮定。因果効果・全証明・版間差分未監査。",
       "lessonIds": [
         "LEC-13",
         "LEC-14",
@@ -598,10 +601,19 @@
         "FR-NKM-2026"
       ],
       "license": "書誌リンクと独自の要約・数式の検算のみ。原文・図表・データの再配布条件は個別確認。",
-      "checkedAt": "2026-12-14",
-      "reviewStatus": "bibliography_or_abstract_checked",
+      "checkedAt": "2026-12-18",
+      "reviewStatus": "selected_sections_checked",
       "fullTextAudit": false,
-      "revisionNotes": "著者Oettlの研究一覧では2026年1月WP、revise & resubmit（採択ではない）。"
+      "revisionNotes": "2026年1月著者版の式・仮定を確認。著者ページのR&Rは採択ではない。",
+      "fullTextUrl": "https://oettl.org/pdf/augmenting-workers.pdf",
+      "assumptions": "第1モデルは資本なし、AIツールを公共財的に扱う。0<s_AI≤τ̄<1。第2モデルは正の連続技能分布。",
+      "equations": [
+        "dot A=AΘ(s_AI/τ̄)^τ̄((1−s_AI)/(1−τ̄))^(1−τ̄)",
+        "∂ln(dot A)/∂s_AI=τ̄/s_AI−(1−τ̄)/(1−s_AI)≥0",
+        "Eq.18 mixed derivative=1/[s_AI(1−s_AI)]"
+      ],
+      "conclusion": "技能不足緩和と補完性、分配への効果を区別。",
+      "falsifiability": "技能構成、AIツール採用、タスク別成果、賃金分布を観測。"
     },
     {
       "id": "FR-IMF-2026",
@@ -777,6 +789,44 @@
       "conclusion": "フィードバック経路に沿う弾力性の積が自己持続的加速を左右する。概算では当時のループは閾値未満だが強化傾向。狭い能力と広い経済的能力を区別。",
       "assumptions": "アルゴリズム効率・訓練計算・人間研究労働・AI能力の経路を区別。各ループの条件はモデルごとに異なる。",
       "falsifiability": "研究投入に対する能力とアルゴリズム効率の弾力性を独立に計測し、狭い能力から広い能力への波及を検証。"
+    },
+    {
+      "id": "FR-RESTREPO-2024",
+      "authors": [
+        "Pascual Restrepo"
+      ],
+      "title": "Automation: Theory, Evidence, and Outlook",
+      "published": "2024",
+      "type": "journal_article",
+      "peerReview": "published_journal_article",
+      "doi": "10.1146/annurev-economics-090523-113355",
+      "url": "https://www.annualreviews.org/content/journals/10.1146/annurev-economics-090523-113355",
+      "version": "Annual Review of Economics 16, 1–25",
+      "locator": "§2.1, §2.3–2.4, §3.4, §4",
+      "method": "理論・実証文献レビュー",
+      "estimand": "タスク割当て、費用削減、労働需要と分配",
+      "observationPeriod": "レビュー、複数研究",
+      "limitations": "導入企業と集計経済の効果は異なる。単一の因果推定ではない。",
+      "lessonIds": [
+        "LEC-13",
+        "LEC-14"
+      ],
+      "related": [
+        "FR-NKM-2026",
+        "FR-AUG-2026"
+      ],
+      "license": "CC BY 4.0; 独自要約のみ",
+      "checkedAt": "2026-12-18",
+      "reviewStatus": "selected_sections_checked",
+      "fullTextAudit": false,
+      "fullTextUrl": "https://bpb-us-w2.wpmucdn.com/campuspress.yale.edu/dist/c/4765/files/2025/05/ato_pub.pdf",
+      "equations": [
+        "タスク内の線形投入、相対単位費用、タスク間CES集計"
+      ],
+      "assumptions": "タスク内の完全代替とタスク間の代替弾力性を区別。",
+      "conclusion": "費用削減・代替・新規タスクの経路を区別。企業の雇用増と分配率低下は両立。",
+      "falsifiability": "タスク別価格・生産性、企業と産業の雇用、分配率を別々に観測。",
+      "revisionNotes": "2024年刊行版の該当節を照合。全引用文献の再監査なし。"
     }
   ]
 }
