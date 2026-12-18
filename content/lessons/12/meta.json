@@ -1,0 +1,65 @@
+{
+  "id": "LEC-12",
+  "title": "技術拡散と国際経済",
+  "summary": "フロンティアへの技術追随、国外知識を含む半内生的成長、比較優位、国際収支、炭素価格とAIの国際格差を学びます。",
+  "prerequisites": [
+    "LEC-04",
+    "LEC-05",
+    "LEC-10",
+    "LEC-11"
+  ],
+  "objectives": [
+    "知識移転の経路と吸収能力を区別する",
+    "相対技術水準の動学と定常値を導出する",
+    "国外知識を含む成長率と長期収束を証明する",
+    "比較優位と交換利益を機会費用から計算する",
+    "経常収支と国民貯蓄の恒等式を導く",
+    "炭素価格の単位と立地費用・排出の変化を比較する",
+    "国際機関の2026年資料の観測範囲と限界を説明する"
+  ],
+  "legacyRefs": [
+    "第8回_講義資料_演習解答付.md"
+  ],
+  "sourceIds": [
+    "JONES-1995",
+    "LABOR-COE-HELPMAN-1995",
+    "LABOR-WDR-2026",
+    "LABOR-WTO-GTOS-2026",
+    "LABOR-ILO-DIVIDE-2026",
+    "LABOR-IEA-2026"
+  ],
+  "status": "complete",
+  "revision": 1,
+  "terms": [
+    {
+      "term": "技術拡散",
+      "definition": "開発された技術が別の場所で利用可能になり、生産や研究に取り込まれる過程。",
+      "sectionId": "channels"
+    },
+    {
+      "term": "吸収能力",
+      "definition": "外部知識を認識・学習し、自国の活動へ活用する能力。",
+      "sectionId": "channels"
+    },
+    {
+      "term": "技術フロンティア",
+      "definition": "到達可能な最先端の知識・技術の水準。",
+      "sectionId": "catchup"
+    },
+    {
+      "term": "比較優位",
+      "definition": "他国よりも機会費用が低い財の生産上の優位。",
+      "sectionId": "trade"
+    },
+    {
+      "term": "交易条件",
+      "definition": "輸出価格を輸入価格で割った比。",
+      "sectionId": "open-economy"
+    },
+    {
+      "term": "炭素リーケージ",
+      "definition": "一地域の排出規制強化に伴い、他地域で排出が増加すること。",
+      "sectionId": "carbon"
+    }
+  ]
+}

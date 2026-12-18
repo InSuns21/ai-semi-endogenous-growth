@@ -12,7 +12,8 @@
     "2026-12-14: OECD 2026 unemployment, Taxing Wages, SOCX, BLS JOLTS, BEA fixed assets, 内閣府固定資本",
     "2026-12-14: Stanford Canaries 2026 revision, Humlum Vestergaard NBER 33777, ILO 2025/2026 exposure, Epoch AI compute, IEA 2025/2026, OCCTO 2026供給計画",
     "2026-12-17: Epoch AI 10/29・11/18記事、Korinek–McKelvey WP 26-9（本文一部・表1/2）、IEA 2026-04概要、Rice 2026刊行版概要、BEA固定資産統計の区分を照合。",
-    "2026-12-18: IEA Powering Artificial Intelligence (2026-10-14) executive summary の接続待ち、設備制約、非確約接続の条件を再確認。"
+    "2026-12-18: IEA Powering Artificial Intelligence (2026-10-14) executive summary の接続待ち、設備制約、非確約接続の条件を再確認。",
+    "2026-12-18: World Bank WDR 2026 main messages・8/4公表、WTO 10/8 GTOS executive summary、ILO WP166概要・主要結果、Coe–Helpman 1995公開概要、IEA 2026概要を照合。原データ・全文再現は未実施。"
   ],
   "modelingCautions": [
     "就業者・失業者・非労働力人口は別。失業率=失業者/労働力人口。求人倍率のストックと求人・採用フローを区別。求人数減少は解雇数増加と等しくない。",
@@ -831,6 +832,111 @@
         "LABOR-BEA-K-2026"
       ],
       "license": "書誌と自作要約のみ。全文再利用条件未精査。"
+    },
+    {
+      "id": "LABOR-COE-HELPMAN-1995",
+      "authors": [
+        "David T. Coe",
+        "Elhanan Helpman"
+      ],
+      "title": "International R&D spillovers",
+      "published": "1995-05",
+      "type": "journal_article",
+      "peerReview": "published_journal",
+      "doi": "10.1016/0014-2921(94)00100-E",
+      "url": "https://www.sciencedirect.com/science/article/pii/001429219400100E",
+      "version": "European Economic Review 1995",
+      "locator": "公開書誌・Abstract",
+      "method": "国外研究開発と貿易開放度・国内生産性の関係を推定",
+      "estimand": "外国研究開発の国内生産性への波及",
+      "observationPeriod": "原表・期間未精査",
+      "limitations": "貿易と生産性の相互因果、国外知識の測定。推定値の再現なし。",
+      "lessonIds": [
+        "LEC-12"
+      ],
+      "related": [],
+      "license": "書誌リンク・独自要約のみ。原表・個票の再利用条件は未確認。",
+      "checkedAt": "2026-12-18",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false
+    },
+    {
+      "id": "LABOR-WDR-2026",
+      "authors": [
+        "World Bank"
+      ],
+      "title": "World Development Report 2026: The Promise of Artificial Intelligence",
+      "published": "2026-08-04",
+      "type": "official_report",
+      "peerReview": "institutional_publication",
+      "doi": null,
+      "url": "https://www.worldbank.org/en/publication/wdr2026",
+      "version": "2026年版",
+      "locator": "Main Messages、2026-08-04公表資料",
+      "method": "開発途上国におけるAI利用・補完条件・開発の整理",
+      "estimand": "採用・適応・開発の段階、電力・通信・技能・制度の補完条件",
+      "observationPeriod": "2026年公表時点、各原表の期間未精査",
+      "limitations": "政策提案と実証を区別。各国の生産性因果効果・原表未確認。",
+      "lessonIds": [
+        "LEC-12"
+      ],
+      "related": [],
+      "license": "書誌リンク・独自要約のみ。原表・個票の再利用条件は未確認。",
+      "checkedAt": "2026-12-18",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false
+    },
+    {
+      "id": "LABOR-WTO-GTOS-2026",
+      "authors": [
+        "WTO"
+      ],
+      "title": "Global Trade Outlook and Statistics: October 2026 update",
+      "published": "2026-10-08",
+      "type": "official_report",
+      "peerReview": "institutional_publication",
+      "doi": null,
+      "url": "https://www.wto.org/english/res_e/publications_e/global-trade-outlook-and-statistics_execsum_e.htm",
+      "version": "October 2026 update",
+      "locator": "Executive summary、2026-10-08公表資料",
+      "method": "財貿易の金額・数量統計集計と世界貿易見通し",
+      "estimand": "2026年上半期AI関連財の名目財貿易増加寄与47%、金額シェア14.8%、2026年通年財貿易量成長率予測3.9%",
+      "observationPeriod": "2026年上半期観測、2026年通年予測",
+      "limitations": "寄与は因果効果ではない。名目金額と実質量、通年予測と実績、AI関連財と専用品を区別。",
+      "lessonIds": [
+        "LEC-12"
+      ],
+      "related": [],
+      "license": "書誌リンク・独自要約のみ。原表・個票の再利用条件は未確認。",
+      "checkedAt": "2026-12-18",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false
+    },
+    {
+      "id": "LABOR-ILO-DIVIDE-2026",
+      "authors": [
+        "ILO"
+      ],
+      "title": "Disruption without dividend? - How the digital divide and task differences split GenAI’s global impact",
+      "published": "2026-03-17",
+      "type": "working_paper",
+      "peerReview": "not_established",
+      "doi": null,
+      "url": "https://www.ilo.org/publications/disruption-without-dividend-how-digital-divide-and-task-differences-split",
+      "version": "Working Paper 166",
+      "locator": "Abstract・Key findings",
+      "method": "135か国、職業別曝露と通信接続、職業内タスク差の分析",
+      "estimand": "自動化・補完の潜在的曝露とデジタル接続による差",
+      "observationPeriod": "調査別期間未精査、2026年公表",
+      "limitations": "実際の導入・失業・賃金の因果効果ではない。職業内タスク異質性。原データ未再現。",
+      "lessonIds": [
+        "LEC-12"
+      ],
+      "related": [],
+      "license": "書誌リンク・独自要約のみ。原表・個票の再利用条件は未確認。",
+      "checkedAt": "2026-12-18",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false
     }
   ]
 }
