@@ -1,0 +1,523 @@
+{
+  "lessonId": "LEC-20",
+  "status": "complete",
+  "revision": 1,
+  "sourceIds": [
+    "PROD-AIR-1996",
+    "PROD-CS-2021",
+    "PROD-SA-2021",
+    "PROD-CM-2015",
+    "PROD-RBB-2026",
+    "FR-NKM-2026",
+    "FR-SWE-2026",
+    "FR-EXEC-2026",
+    "PROD-EXEC-JFI-2026",
+    "FR-IMF-2026"
+  ],
+  "items": [
+    {
+      "id": "CARD-20-01",
+      "question": "潜在結果とは何ですか。",
+      "answer": "同じ分析単位が異なる処置を受けたときに得られる結果です。例えばAI導入時の $Y(1)$ と非導入時の $Y(0)$ です。",
+      "basisSection": "potential-outcomes"
+    },
+    {
+      "id": "CARD-20-02",
+      "question": "因果推論の根本問題は何ですか。",
+      "answer": "同一単位・同一時点について、導入時と非導入時の潜在結果を同時には観測できないことです。",
+      "basisSection": "potential-outcomes"
+    },
+    {
+      "id": "CARD-20-03",
+      "question": "母集団の平均処置効果（ATE）の定義は何ですか。",
+      "answer": "$E[Y(1)-Y(0)]$ です。母集団全体で平均します。",
+      "basisSection": "potential-outcomes"
+    },
+    {
+      "id": "CARD-20-04",
+      "question": "処置群の平均処置効果（ATT）の定義は何ですか。",
+      "answer": "$E[Y(1)-Y(0)\\mid D=1]$ です。実際に処置を受けた単位で平均します。",
+      "basisSection": "potential-outcomes"
+    },
+    {
+      "id": "CARD-20-05",
+      "question": "選択バイアスを含む単純な群間平均差の分解式は何ですか。",
+      "answer": "$E[Y\\mid D=1]-E[Y\\mid D=0]=\\mathrm{ATT}+B$ です。$B$ は非導入状態での群間差です。",
+      "basisSection": "potential-outcomes"
+    },
+    {
+      "id": "CARD-20-06",
+      "question": "平均差の選択バイアス $B$ は何ですか。",
+      "answer": "$E[Y(0)\\mid D=1]-E[Y(0)\\mid D=0]$ です。",
+      "basisSection": "potential-outcomes"
+    },
+    {
+      "id": "CARD-20-07",
+      "question": "導入群の観測平均15、非導入群8、導入群の非導入時潜在平均12ならATTはいくつですか。",
+      "answer": "$15-12=3$ です。観測差7とは異なります。",
+      "basisSection": "potential-outcomes"
+    },
+    {
+      "id": "CARD-20-08",
+      "question": "識別と推定精度はどのように違いますか。",
+      "answer": "識別はデータ分布と仮定から推定対象を一意に定められることです。精度は有限標本で推定値がどれほど変動するかに関係します。",
+      "basisSection": "potential-outcomes"
+    },
+    {
+      "id": "CARD-20-09",
+      "question": "処置間の干渉がないとはどのような仮定ですか。",
+      "answer": "他の単位の処置が自単位の潜在結果に影響しないという仮定です。チーム内のAI成果共有などで破れ得ます。",
+      "basisSection": "potential-outcomes"
+    },
+    {
+      "id": "CARD-20-10",
+      "question": "ランダム化比較試験（RCT）で無作為にするのは何ですか。",
+      "answer": "事前に定義した処置または利用権の割付です。利用権を割り付けても実際の利用が一致するとは限りません。",
+      "basisSection": "rct"
+    },
+    {
+      "id": "CARD-20-11",
+      "question": "ITT（intention-to-treat）の比較方法は何ですか。",
+      "answer": "割付後の実利用にかかわらず、元の割付群ごとに平均結果を比較します。",
+      "basisSection": "rct"
+    },
+    {
+      "id": "CARD-20-12",
+      "question": "無作為割付後にAIを使った人だけを比較すると何が問題ですか。",
+      "answer": "利用するかどうかに自己選択が入り、無作為割付による比較可能性が失われ得ます。",
+      "basisSection": "rct"
+    },
+    {
+      "id": "CARD-20-13",
+      "question": "AIの成果を完了件数だけで測定する限界は何ですか。",
+      "answer": "品質低下や追加の検証時間、AI利用費用を見落とす可能性があります。評価前に成果の定義を決めます。",
+      "basisSection": "rct"
+    },
+    {
+      "id": "CARD-20-14",
+      "question": "チーム内でAIの利用方法が共有されるとき、割付単位をどう検討しますか。",
+      "answer": "チーム単位での無作為割付を検討します。チーム間の干渉が残る場合は別途評価します。",
+      "basisSection": "rct"
+    },
+    {
+      "id": "CARD-20-15",
+      "question": "パネルデータとは何ですか。",
+      "answer": "同じ企業・労働者などの分析単位を複数時点で観測したデータです。",
+      "basisSection": "fixed-effects"
+    },
+    {
+      "id": "CARD-20-16",
+      "question": "二方向固定効果（TWFE）の基本回帰式は何ですか。",
+      "answer": "$y_{it}=\\alpha_i+\\tau_t+\\beta x_{it}+u_{it}$ です。個体効果と時点効果を同時に入れます。",
+      "basisSection": "fixed-effects"
+    },
+    {
+      "id": "CARD-20-17",
+      "question": "個体固定効果 $\\alpha_i$ は何を除去しますか。",
+      "answer": "各個体に固有で時間を通じて一定の加法的な差を除去します。",
+      "basisSection": "fixed-effects"
+    },
+    {
+      "id": "CARD-20-18",
+      "question": "時点固定効果 $\\tau_t$ は何を除去しますか。",
+      "answer": "ある時点に全個体へ共通に働く加法的な変動を除去します。",
+      "basisSection": "fixed-effects"
+    },
+    {
+      "id": "CARD-20-19",
+      "question": "均衡・等重みパネルの二重中心化とは何ですか。",
+      "answer": "$\\widetilde v_{it}=v_{it}-\\bar v_{i\\cdot}-\\bar v_{\\cdot t}+\\bar v_{\\cdot\\cdot}$ です。",
+      "basisSection": "fixed-effects"
+    },
+    {
+      "id": "CARD-20-20",
+      "question": "二重中心化した変数を使う固定効果の傾きはどう表されますか。",
+      "answer": "$\\widehat\\beta=\\sum\\widetilde x\\widetilde y/\\sum\\widetilde x^2$ です。分母は正である必要があります。",
+      "basisSection": "fixed-effects"
+    },
+    {
+      "id": "CARD-20-21",
+      "question": "二重中心化した変数が個体・時点ダミーに直交するのはなぜですか。",
+      "answer": "各個体内・各時点内の和がゼロになるためです。",
+      "basisSection": "fixed-effects"
+    },
+    {
+      "id": "CARD-20-22",
+      "question": "単純な二重中心化を不均衡パネルにそのまま使えますか。",
+      "answer": "一般には使えません。実際のダミー行列と重みに応じた射影を用います。",
+      "basisSection": "fixed-effects"
+    },
+    {
+      "id": "CARD-20-23",
+      "question": "固定効果回帰の厳密外生性の条件は何ですか。",
+      "answer": "個体効果と全期間の説明変数を条件とした各期の誤差の平均がゼロという条件です。",
+      "basisSection": "fixed-effects"
+    },
+    {
+      "id": "CARD-20-24",
+      "question": "AI導入強度を1期遅らせれば内生性は必ずなくなりますか。",
+      "answer": "なくなりません。持続する需要ショックや将来予想が過去の導入と現在の成果を同時に左右し得ます。",
+      "basisSection": "fixed-effects"
+    },
+    {
+      "id": "CARD-20-25",
+      "question": "AI導入後の業務再編を回帰で統制するときの注意は何ですか。",
+      "answer": "再編がAI効果の伝達経路なら、統制により総効果の一部を除いてしまう可能性があります。",
+      "basisSection": "fixed-effects"
+    },
+    {
+      "id": "CARD-20-26",
+      "question": "二群二時点の差の差法（DiD）の計算方法は何ですか。",
+      "answer": "導入群の導入前後差から、非導入群の同期間の前後差を引きます。",
+      "basisSection": "did"
+    },
+    {
+      "id": "CARD-20-27",
+      "question": "平行トレンド仮定とは何ですか。",
+      "answer": "処置がなかった場合の平均成果の変化が、導入群と非導入群で同じという仮定です。観測された水準の一致は不要です。",
+      "basisSection": "did"
+    },
+    {
+      "id": "CARD-20-28",
+      "question": "導入群10から15、非導入群8から10ならDiDはいくつですか。",
+      "answer": "$(15-10)-(10-8)=3$ です。",
+      "basisSection": "did"
+    },
+    {
+      "id": "CARD-20-29",
+      "question": "DiDが3で導入後の反実仮想12に対する増加率は何％ですか。",
+      "answer": "$3/12=25\\%$ です。導入前の10を分母にした30%とは異なります。",
+      "basisSection": "did"
+    },
+    {
+      "id": "CARD-20-30",
+      "question": "先取り効果とは何ですか。",
+      "answer": "正式な処置開始前に、予定された処置への期待などにより成果が変化することです。",
+      "basisSection": "did"
+    },
+    {
+      "id": "CARD-20-31",
+      "question": "平行トレンドの事前検定が非有意なら識別仮定は証明されますか。",
+      "answer": "証明されません。検定の検出力や導入時点で生じる群固有のショックを確認する必要があります。",
+      "basisSection": "did"
+    },
+    {
+      "id": "CARD-20-32",
+      "question": "段階導入とは何ですか。",
+      "answer": "分析単位によって処置開始時期が異なる設定です。",
+      "basisSection": "staggered-did"
+    },
+    {
+      "id": "CARD-20-33",
+      "question": "すでに導入済みの群を後発導入群の対照にすると何が起き得ますか。",
+      "answer": "先発群で時間とともに変化する処置効果まで差し引くため、後発群の効果を正しく識別できない場合があります。",
+      "basisSection": "staggered-did"
+    },
+    {
+      "id": "CARD-20-34",
+      "question": "段階導入のTWFE係数は全群の効果が正なら必ず正ですか。",
+      "answer": "必ずしも正ではありません。異質な処置効果に負の重みが付き、係数が負になる反例があります。",
+      "basisSection": "staggered-did"
+    },
+    {
+      "id": "CARD-20-35",
+      "question": "群・時点別ATTは何を表しますか。",
+      "answer": "時点 $g$ に導入した群について、時点 $t\\geq g$ の導入経路と非導入経路の平均潜在結果の差を表します。",
+      "basisSection": "staggered-did"
+    },
+    {
+      "id": "CARD-20-36",
+      "question": "群・時点別ATTを推定するための対照群の候補は何ですか。",
+      "answer": "一度も処置を受けない群、または当該時点でまだ処置を受けず先取り効果もない群です。平行トレンド等も必要です。",
+      "basisSection": "staggered-did"
+    },
+    {
+      "id": "CARD-20-37",
+      "question": "全群が導入済みの時点で未導入群との比較からATTを求められますか。",
+      "answer": "その比較設計だけでは識別できません。追加の仮定や別の対照群が必要です。",
+      "basisSection": "staggered-did"
+    },
+    {
+      "id": "CARD-20-38",
+      "question": "イベントスタディの相対時点とは何ですか。",
+      "answer": "導入時期を $g$、観測時点を $t$ としたときの $t-g$ です。",
+      "basisSection": "staggered-did"
+    },
+    {
+      "id": "CARD-20-39",
+      "question": "操作変数法（IV）は何をする方法ですか。",
+      "answer": "内生的な説明変数のうち、仮定を満たす外生的な操作変数による変動を利用して構造係数を識別する方法です。",
+      "basisSection": "iv"
+    },
+    {
+      "id": "CARD-20-40",
+      "question": "操作変数の関連性の条件は何ですか。",
+      "answer": "単純な線形モデルでは $\\operatorname{Cov}(Z,D)\\ne0$ です。操作変数が処置の変動を説明する必要があります。",
+      "basisSection": "iv"
+    },
+    {
+      "id": "CARD-20-41",
+      "question": "操作変数の外生性の条件は何ですか。",
+      "answer": "単純な線形構造式では $\\operatorname{Cov}(Z,u)=0$ です。誤差項と無相関である必要があります。",
+      "basisSection": "iv"
+    },
+    {
+      "id": "CARD-20-42",
+      "question": "単純な線形IV推定の母集団係数は何ですか。",
+      "answer": "$\\beta=\\operatorname{Cov}(Z,Y)/\\operatorname{Cov}(Z,D)$ です。関連性と外生性を仮定します。",
+      "basisSection": "iv"
+    },
+    {
+      "id": "CARD-20-43",
+      "question": "排除制約とは何ですか。",
+      "answer": "操作変数が対象の処置を通じる以外の経路で成果に影響しないという制約です。",
+      "basisSection": "iv"
+    },
+    {
+      "id": "CARD-20-44",
+      "question": "二段階最小二乗法（2SLS）の第一段階では何を推定しますか。",
+      "answer": "操作変数と必要な外生共変量で内生的な説明変数を予測します。",
+      "basisSection": "iv"
+    },
+    {
+      "id": "CARD-20-45",
+      "question": "2SLSの第二段階を通常のOLSとして計算した標準誤差をそのまま使えますか。",
+      "answer": "一般には使えません。操作変数推定の誤差構造に対応した分散推定が必要です。",
+      "basisSection": "iv"
+    },
+    {
+      "id": "CARD-20-46",
+      "question": "二値の操作変数における単調性とは何ですか。",
+      "answer": "すべての単位で $D_i(1)\\geq D_i(0)$ という仮定です。割付により逆方向へ利用を変える人がいないことを意味します。",
+      "basisSection": "iv"
+    },
+    {
+      "id": "CARD-20-47",
+      "question": "LATE（局所平均処置効果）は誰の平均効果ですか。",
+      "answer": "操作変数の割付によって処置状態が変わる遵守者の平均効果です。全母集団のATEとは限りません。",
+      "basisSection": "iv"
+    },
+    {
+      "id": "CARD-20-48",
+      "question": "二値の操作変数に対するWald比は何ですか。",
+      "answer": "$\\{E[Y\\mid Z=1]-E[Y\\mid Z=0]\\}/\\{E[D\\mid Z=1]-E[D\\mid Z=0]\\}$ です。LATEの解釈には追加の仮定が必要です。",
+      "basisSection": "iv"
+    },
+    {
+      "id": "CARD-20-49",
+      "question": "利用権割付で成果差2、利用率差0.4なら仮定成立時のLATEは何ですか。",
+      "answer": "$2/0.4=5$ です。成果の単位を引き継ぎます。",
+      "basisSection": "iv"
+    },
+    {
+      "id": "CARD-20-50",
+      "question": "弱操作変数で何が問題になりますか。",
+      "answer": "第一段階が弱く比の分母が不安定になるため、推定値のばらつきや通常の正規近似の問題が生じます。",
+      "basisSection": "iv"
+    },
+    {
+      "id": "CARD-20-51",
+      "question": "電力割当制度をAI利用の操作変数にするときに疑うべき経路は何ですか。",
+      "answer": "制度がAI以外の生産設備にも直接影響する経路です。この場合、排除制約が破れ得ます。",
+      "basisSection": "iv"
+    },
+    {
+      "id": "CARD-20-52",
+      "question": "クラスタとは何ですか。",
+      "answer": "誤差などの相関を内部で許す観測のまとまりです。例えば企業内の複数月の観測です。",
+      "basisSection": "cluster"
+    },
+    {
+      "id": "CARD-20-53",
+      "question": "クラスタスコア $S_g$ はどのように計算しますか。",
+      "answer": "$S_g=X_g'\\widehat u_g$ です。クラスタに属する説明変数とOLS残差から計算します。",
+      "basisSection": "cluster"
+    },
+    {
+      "id": "CARD-20-54",
+      "question": "補正なしのクラスタ頑健分散推定量（CR0）は何ですか。",
+      "answer": "$B(\\sum_g S_gS_g')B$ です。$B=(X'X)^{-1}$ で、クラスタ間の独立性等を仮定します。",
+      "basisSection": "cluster"
+    },
+    {
+      "id": "CARD-20-55",
+      "question": "CR0と観測単位のHC0の違いは何ですか。",
+      "answer": "CR0はクラスタ内のスコアを合計してから外積を取ります。HC0は各観測のスコアの外積を合計します。",
+      "basisSection": "cluster"
+    },
+    {
+      "id": "CARD-20-56",
+      "question": "クラスタ化した標準誤差は必ず大きくなりますか。",
+      "answer": "必ずではありません。クラスタ内のスコアの相関や符号に依存します。",
+      "basisSection": "cluster"
+    },
+    {
+      "id": "CARD-20-57",
+      "question": "クラスタ数が非常に少ない場合、通常の大標本近似をそのまま使えますか。",
+      "answer": "一般に信頼できません。設計に応じたランダム化推論や少数クラスタ向けの方法などを検討します。",
+      "basisSection": "cluster"
+    },
+    {
+      "id": "CARD-20-58",
+      "question": "政策を州単位で割り付けた場合、個々の企業を独立な観測とみなしてよいですか。",
+      "answer": "よいとは限りません。共通の割付やショックがある州をクラスタとするなど、設計に合う推論が必要です。",
+      "basisSection": "cluster"
+    },
+    {
+      "id": "CARD-20-59",
+      "question": "係数0.04、標準誤差0.015なら標準正規近似の片側5%検定で正の効果を支持しますか。",
+      "answer": "境界値0で統計量は約2.667です。臨界値1.645を上回ります。ただし識別の成立を証明するものではありません。",
+      "basisSection": "cluster"
+    },
+    {
+      "id": "CARD-20-60",
+      "question": "成果依存の初回検出がイベントスタディで問題になるのはなぜですか。",
+      "answer": "成果件数が多い時期ほど検出が起きやすく、導入日と成果が機械的に関連するためです。真の効果が0でもイベント月に山が生じ得ます。",
+      "basisSection": "detection"
+    },
+    {
+      "id": "CARD-20-61",
+      "question": "平均 $\\mu$ のPoisson論文数を確率 $p$ で独立に検出するとき、検出数と非検出数の分布は何ですか。",
+      "answer": "それぞれ平均 $\\mu p$、$\\mu(1-p)$ の独立なPoisson分布です。",
+      "basisSection": "detection"
+    },
+    {
+      "id": "CARD-20-62",
+      "question": "未検出月の条件付き期待論文数は何ですか。",
+      "answer": "$\\mu(1-p)$ です。検出数0に条件付けても独立な非検出数の期待値は変わりません。",
+      "basisSection": "detection"
+    },
+    {
+      "id": "CARD-20-63",
+      "question": "初回検出月の条件付き期待論文数は何ですか。",
+      "answer": "月間独立性とPoisson分割のモデルで $\\mu(1-p)+\\mu p/(1-e^{-\\mu p})$ です。$p>0$ を仮定します。",
+      "basisSection": "detection"
+    },
+    {
+      "id": "CARD-20-64",
+      "question": "成果に依存しない導入日を観測する方法の例は何ですか。",
+      "answer": "利用権の無作為割付日や、成果の発生とは独立に記録した利用ログを使います。",
+      "basisSection": "detection"
+    },
+    {
+      "id": "CARD-20-65",
+      "question": "全要素生産性（TFP）の成長会計では何を残差として計算しますか。",
+      "answer": "実質産出の対数成長率から、仮定した生産関数に基づく資本・品質調整済み労働の寄与を引きます。",
+      "basisSection": "growth-accounting"
+    },
+    {
+      "id": "CARD-20-66",
+      "question": "Cobb–Douglas型生産関数のTFP対数成長率の式は何ですか。",
+      "answer": "$\\Delta\\log Q-\\alpha\\Delta\\log K-(1-\\alpha)(\\Delta\\log H+\\Delta\\log L)$ です。",
+      "basisSection": "growth-accounting"
+    },
+    {
+      "id": "CARD-20-67",
+      "question": "成長会計のTFP残差をAIの因果効果とみなせますか。",
+      "answer": "みなせません。投入の測定誤差、稼働率や他の技術・組織変化なども残差に含まれ得ます。",
+      "basisSection": "growth-accounting"
+    },
+    {
+      "id": "CARD-20-68",
+      "question": "対数水準差 $d$ から厳密な水準増加率を求める式は何ですか。",
+      "answer": "$e^d-1$ です。$d$ が小さい場合に $d$ が近似になります。",
+      "basisSection": "growth-accounting"
+    },
+    {
+      "id": "CARD-20-69",
+      "question": "AI強度の水準を成長率の説明変数とするモデルで累積対数水準差をどう計算しますか。",
+      "answer": "各期の実際と反実仮想の強度差に係数 $\\beta$ を掛け、その総和を取ります。他の成長要因と初期TFPは共通と仮定します。",
+      "basisSection": "growth-accounting"
+    },
+    {
+      "id": "CARD-20-70",
+      "question": "AI強度の水準と差分を説明変数とするモデルは同じ累積寄与になりますか。",
+      "answer": "一般にはなりません。水準モデルでは各期の強度差、差分モデルでは各期の強度変化の差を足すためです。",
+      "basisSection": "growth-accounting"
+    },
+    {
+      "id": "CARD-20-71",
+      "question": "旧第12回の差分仕様の累積式を水準仕様へ適用すると何が起きますか。",
+      "answer": "異なる成長率モデルの効果を計算することになります。元の回帰仕様と反実仮想経路に整合させる必要があります。",
+      "basisSection": "growth-accounting"
+    },
+    {
+      "id": "CARD-20-72",
+      "question": "知識成長率 $g_A$ はどのように定義しますか。",
+      "answer": "$g_A=\\dot A/A$ です。知識ストックの時間当たりの比例変化率です。",
+      "basisSection": "growth-link"
+    },
+    {
+      "id": "CARD-20-73",
+      "question": "知識生産の構造回帰における $b_1$ と $b_2$ は何ですか。",
+      "answer": "指定モデルが正しく識別できる場合、$b_1=\\phi-1$、$b_2=\\lambda$ です。",
+      "basisSection": "growth-link"
+    },
+    {
+      "id": "CARD-20-74",
+      "question": "AI支配下で $L_{AI}\\propto A^\\psi$ のとき、構造係数から成長指数をどう求めますか。",
+      "answer": "$m=1+b_1+b_2\\psi=\\phi+\\lambda\\psi$ です。",
+      "basisSection": "growth-link"
+    },
+    {
+      "id": "CARD-20-75",
+      "question": "構造式で知識係数だけを使って $m=1+b_1$ としてよいですか。",
+      "answer": "一般にはよくありません。研究投入を別に含む構造式ではAI研究投入の経路 $b_2\\psi$ が抜けます。",
+      "basisSection": "growth-link"
+    },
+    {
+      "id": "CARD-20-76",
+      "question": "AI利用権のRCTだけで研究労働弾力性 $\\lambda$ は識別できますか。",
+      "answer": "一般にはできません。RCTの割付効果と知識生産関数の研究労働弾力性は異なる推定対象です。",
+      "basisSection": "growth-link"
+    },
+    {
+      "id": "CARD-20-77",
+      "question": "Nakamuraら（2026）の製造業の推計は何を測っていますか。",
+      "answer": "指定したタスク技術分布・要素価格等の仮定に依存する構造的自動化度です。生成AI導入の因果効果ではありません。",
+      "basisSection": "evidence"
+    },
+    {
+      "id": "CARD-20-78",
+      "question": "BlumenfeldらのNBER w35793は実現したGDP成長率を推定していますか。",
+      "answer": "いいえ。市場評価を用いてソフトウェア生産性向上への期待を構造的に推定しています。",
+      "basisSection": "evidence"
+    },
+    {
+      "id": "CARD-20-79",
+      "question": "Baslandzeらの幹部調査の期待値は実測された因果効果ですか。",
+      "answer": "いいえ。自己申告による評価・期待であり、無処置の反実仮想との差を直接識別していません。",
+      "basisSection": "evidence"
+    },
+    {
+      "id": "CARD-20-80",
+      "question": "Baslandzeらの2026年10月刊行版で売上・雇用から算出した生産性はTFPですか。",
+      "answer": "いいえ。回答された売上と雇用へのAI寄与から算出した労働生産性であり、実質付加価値や資本投入を別途考える必要があります。",
+      "basisSection": "evidence"
+    },
+    {
+      "id": "CARD-20-81",
+      "question": "IMF WP 2026/204のAI特許に関する推計は現在の生成AI利用効果ですか。",
+      "answer": "いいえ。2000–2017年のOECD諸国のAI特許と労働生産性水準の関係を扱っています。",
+      "basisSection": "evidence"
+    },
+    {
+      "id": "CARD-20-82",
+      "question": "ラグ付き成果を含む固定効果モデルで短いパネルに何が問題になりますか。",
+      "answer": "ラグ付き従属変数と変換後の誤差が相関し、推定量にバイアスが生じ得ます。",
+      "basisSection": "evidence"
+    },
+    {
+      "id": "CARD-20-83",
+      "question": "system GMMがラグを操作変数として使うときの条件は何ですか。",
+      "answer": "差分式・水準式の誤差に対して用いる操作変数が所定のモーメント条件を満たす必要があります。",
+      "basisSection": "evidence"
+    },
+    {
+      "id": "CARD-20-84",
+      "question": "ルーカス批判はAIの企業実証をマクロへ外挿する際に何を示唆しますか。",
+      "answer": "制度や政策、価格が変わると企業・家計の行動関係も変わり得るため、推定係数が不変とは限らないことを示唆します。",
+      "basisSection": "summary"
+    }
+  ]
+}
