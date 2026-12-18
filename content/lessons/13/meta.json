@@ -1,0 +1,57 @@
+{
+  "id": "LEC-13",
+  "title": "タスクベース生産理論",
+  "summary": "タスク内の費用最小化、自動化境界、CES集計、労働市場清算、新規タスクとAIによる増強を導出し、近年の理論・構造推計と比較します。",
+  "prerequisites": [
+    "LEC-03",
+    "LEC-04",
+    "LEC-05"
+  ],
+  "objectives": [
+    "タスクの費用最小化と端点を導出する",
+    "CES集計と労働分配率の関係を示す",
+    "賃金を市場清算から内生化する",
+    "名目賃金と実質賃金の違いを反例で確認する",
+    "新規タスクと労働増強を区別する",
+    "重点研究の条件と推計の限界を説明する"
+  ],
+  "legacyRefs": [
+    "第7回_講義資料_演習解答付.md"
+  ],
+  "sourceIds": [
+    "ACEMOGLU-RESTREPO-2019",
+    "FR-RESTREPO-2024",
+    "FR-DATA-2026",
+    "FR-NKM-2026",
+    "FR-AUG-2026"
+  ],
+  "status": "complete",
+  "revision": 1,
+  "terms": [
+    {
+      "term": "自動化境界",
+      "definition": "相対費用によって人間と機械の担当タスクを区切る境界。",
+      "sectionId": "cost"
+    },
+    {
+      "term": "タスク集計",
+      "definition": "個別タスク産出を最終財産出へ変換する生産関数。",
+      "sectionId": "aggregation"
+    },
+    {
+      "term": "労働分配率",
+      "definition": "付加価値または定義された要素所得合計に占める労働所得の比率。",
+      "sectionId": "aggregation"
+    },
+    {
+      "term": "新規タスク",
+      "definition": "技術変化によって新たに生まれる作業。",
+      "sectionId": "new-tasks"
+    },
+    {
+      "term": "労働増強",
+      "definition": "人間が担当するタスクの生産性を高める技術変化。",
+      "sectionId": "augmentation"
+    }
+  ]
+}

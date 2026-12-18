@@ -23,7 +23,7 @@
     "content/exercises/04.md": "66d1b05d65ded6c7610b8374915009342203da9a5cb75391e2a097fb2b88b035",
     "content/exercises/04.json": "b6d34d2cd41fddd7f7e9005792ef96346b574c4b40ffbc261ca31f879732af9e",
     "content/cards/04.json": "dfc0b5ee7c9a33cb2c19f6bf48b480a8cf8b14cb0f71c975afbc8bc544a7d579",
-    "evidence/EVID-FRONTIER.json": "39a80a2a3504ddf748dec639eeb4cfb48840fecafeab90f9f86bbe23d84a9ff3",
+    "evidence/EVID-FRONTIER.json": "00bd25a5ad4585ed027a26d62ec27dd74b9c419b31e77b4ae77ff2d872a76207",
     "content/lessons/05/index.md": "bdb3636dae638f67ed03bd0497307a5eedbd6d310a9e4f7c19e88e108c8298df",
     "content/lessons/05/meta.json": "39ed57424f116efa128ecb5cb11a7b85919c23ae16b053859c9948d14626f5e9",
     "content/exercises/05.md": "f3b51799b9e6b4b3e9d20d92f6f65d4cf68ef56bc820ce1bda0382a5ac53c586",
@@ -65,7 +65,9 @@
     "content/lessons/12/meta.json": "3cf70c29f24dad9a0f6062dcabcad6fe94d6a7b5f8a5ca1ae90879fd42bb43cf",
     "content/exercises/12.md": "03bbb0575e903628cf81aa12da84afc6dc4a7524b25c2f118372f3a01abf6e57",
     "content/exercises/12.json": "1bfb9f6022849131e6bfe9f7bf404cb628387f6d8e9907fbd2ef814b845f8260",
-    "content/cards/12.json": "3f2001bf1ae7f5abd0a07c3541ca2cc10df37b87f7484c664c978a21f7977ad1"
+    "content/cards/12.json": "3f2001bf1ae7f5abd0a07c3541ca2cc10df37b87f7484c664c978a21f7977ad1",
+    "content/lessons/13/index.md": "759033d9d854aa2041ecaf2df27e0eb7c202200c304f4c6e695c4e9094ce3f6a",
+    "content/lessons/13/meta.json": "1a4903b69f587285eab40a8099b45fa9d7a19d25b0783fa107934c4b891a7b1b"
   },
   "sourceIds": [
     "SMITH-1776",
@@ -104,6 +106,11 @@
     "LABOR-COE-HELPMAN-1995",
     "LABOR-WDR-2026",
     "LABOR-WTO-GTOS-2026",
-    "LABOR-ILO-DIVIDE-2026"
+    "LABOR-ILO-DIVIDE-2026",
+    "ACEMOGLU-RESTREPO-2019",
+    "FR-RESTREPO-2024",
+    "FR-DATA-2026",
+    "FR-NKM-2026",
+    "FR-AUG-2026"
   ]
 }
