@@ -1,0 +1,440 @@
+{
+  "lessonId": "LEC-16",
+  "status": "complete",
+  "revision": 1,
+  "sourceIds": [
+    "FR-DATA-2026",
+    "FR-AUG-2026",
+    "LABOR-JP-REDIST-2025",
+    "LABOR-US-SCF-BARR-2026",
+    "LABOR-IMF-AI-INEQUALITY-2025"
+  ],
+  "items": [
+    {
+      "id": "CARD-16-01",
+      "question": "機能的所得分配とは何ですか。",
+      "answer": "生産要素ごとの所得の取り分です。労働所得と資本所得などを区別します。",
+      "basisSection": "question"
+    },
+    {
+      "id": "CARD-16-02",
+      "question": "人的所得分配とは何ですか。",
+      "answer": "個人・家計間の所得額や所得シェアの分布です。",
+      "basisSection": "question"
+    },
+    {
+      "id": "CARD-16-03",
+      "question": "所得と純資産の時間単位はどう違いますか。",
+      "answer": "所得は一定期間のフロー、純資産はある時点のストックです。",
+      "basisSection": "question"
+    },
+    {
+      "id": "CARD-16-04",
+      "question": "総産出が増えれば全家計の厚生も増えますか。",
+      "answer": "必ずしも増えません。所得の帰属、消費、余暇、リスクなどを別に評価します。",
+      "basisSection": "question"
+    },
+    {
+      "id": "CARD-16-05",
+      "question": "二要素の所得が産出を使い切る条件は何ですか。",
+      "answer": "微分可能な一次同次生産関数、完全競争、価格1、税・純移転・減耗なしの設定で $Y=F_KK+F_LL=r_KK+wL$ です。",
+      "basisSection": "factor-income"
+    },
+    {
+      "id": "CARD-16-06",
+      "question": "労働分配率の定義は何ですか。",
+      "answer": "$s_L=wL/Y$ です。分母の付加価値と分子の報酬は同一期間・価格基準で測ります。",
+      "basisSection": "factor-income"
+    },
+    {
+      "id": "CARD-16-07",
+      "question": "二要素モデルの資本分配率は何ですか。",
+      "answer": "$s_K=r_KK/Y=1-s_L$ です。独占利潤・地代・減耗等を別勘定にする場合は二分法をそのまま適用できません。",
+      "basisSection": "factor-income"
+    },
+    {
+      "id": "CARD-16-08",
+      "question": "労働分配率と単位労働報酬を結ぶ恒等式は何ですか。",
+      "answer": "$w=s_LY/L$ です。$Y,L>0$ を仮定します。",
+      "basisSection": "factor-income"
+    },
+    {
+      "id": "CARD-16-09",
+      "question": "単位労働報酬の成長率はどう分解できますか。",
+      "answer": "正で微分可能な量について $\\dot w/w=\\dot s_L/s_L+\\dot Y/Y-\\dot L/L$ です。",
+      "basisSection": "factor-income"
+    },
+    {
+      "id": "CARD-16-10",
+      "question": "労働投入10、産出100から200、分配率.6から.4なら賃金はどう変わりますか。",
+      "answer": "6から8へ増えます。分配率の低下だけでは賃金の低下を意味しません。",
+      "basisSection": "factor-income"
+    },
+    {
+      "id": "CARD-16-11",
+      "question": "単位労働報酬と個人所得を区別する理由は何ですか。",
+      "answer": "単位労働が時間を表す場合、個人の労働所得は労働時間によっても変わるためです。",
+      "basisSection": "factor-income"
+    },
+    {
+      "id": "CARD-16-12",
+      "question": "異質的家計とは何ですか。",
+      "answer": "初期資産、技能、所得、貯蓄行動などが異なる家計です。",
+      "basisSection": "ownership"
+    },
+    {
+      "id": "CARD-16-13",
+      "question": "資本所得帰属比率は資産保有比率に等しいですか。",
+      "answer": "すべての資本に同じ正の収益率を仮定すれば一致しますが、収益率が異なる場合は一般に一致しません。",
+      "basisSection": "ownership"
+    },
+    {
+      "id": "CARD-16-14",
+      "question": "家計群の所得シェアを労働・資本所得の帰属から求める式は何ですか。",
+      "answer": "二分法で $S_i=\\ell_i s_L+q_i(1-s_L)$ です。$\\ell_i,q_i$ は各要素所得の群への帰属割合です。",
+      "basisSection": "ownership"
+    },
+    {
+      "id": "CARD-16-15",
+      "question": "人口を1とした群の一人当たり所得は何ですか。",
+      "answer": "群の人口比率 $n_i>0$、群所得総額 $Y_i$ に対して $x_i=Y_i/n_i$ です。",
+      "basisSection": "ownership"
+    },
+    {
+      "id": "CARD-16-16",
+      "question": "帰属比率を固定した所得シェアの比較静学は何ですか。",
+      "answer": "$\\partial S_i/\\partial s_L=\\ell_i-q_i$ です。",
+      "basisSection": "ownership"
+    },
+    {
+      "id": "CARD-16-17",
+      "question": "労働分配率の低下で所得シェアを失う群の条件は何ですか。",
+      "answer": "労働所得の帰属割合が資本所得の帰属割合より大きいこと、すなわち $\\ell_i>q_i$ です。帰属比率は固定します。",
+      "basisSection": "ownership"
+    },
+    {
+      "id": "CARD-16-18",
+      "question": "分配率によらず全群の一人当たり所得が等しくなる十分条件は何ですか。",
+      "answer": "各群で $\\ell_i=q_i=n_i$ となることです。",
+      "basisSection": "ownership"
+    },
+    {
+      "id": "CARD-16-19",
+      "question": "A群の労働所得比率.9、資本所得比率.1、労働分配率.35なら所得シェアは何ですか。",
+      "answer": "$.9(.35)+.1(.65)=.38$ です。",
+      "basisSection": "ownership"
+    },
+    {
+      "id": "CARD-16-20",
+      "question": "A群の所得シェアが.58から.38に低下するとき、所得額を維持する産出倍率は何ですか。",
+      "answer": "帰属比率を固定した比較で $Y'/Y\\ge .58/.38=29/19\\simeq1.5263$ です。",
+      "basisSection": "ownership"
+    },
+    {
+      "id": "CARD-16-21",
+      "question": "ローレンツ曲線の横軸と縦軸は何ですか。",
+      "answer": "所得の低い順に累積した人口比率と所得比率です。",
+      "basisSection": "lorenz"
+    },
+    {
+      "id": "CARD-16-22",
+      "question": "ジニ係数は独立に選ぶ2人の所得差からどう定義できますか。",
+      "answer": "非負所得・正の平均 $\\mu$ に対し $G=E[|X-X'|]/(2\\mu)$ です。$X,X'$ は独立に選びます。",
+      "basisSection": "lorenz"
+    },
+    {
+      "id": "CARD-16-23",
+      "question": "群内所得が等しい2群のジニ係数は何ですか。",
+      "answer": "A群の人口比率 $n$、所得シェア $S$ に対して $G=|n-S|$ です。非負所得・正の平均を仮定します。",
+      "basisSection": "lorenz"
+    },
+    {
+      "id": "CARD-16-24",
+      "question": "人口比率.8の群の所得シェアが.58から.38になればジニ係数はどう変わりますか。",
+      "answer": "群内所得が等しい2群モデルで .22 から .42 へ上昇します。",
+      "basisSection": "lorenz"
+    },
+    {
+      "id": "CARD-16-25",
+      "question": "全員の所得を同じ正の倍率で増やすとジニ係数は変わりますか。",
+      "answer": "変わりません。所得差と平均が同じ倍率で増えるためです。",
+      "basisSection": "lorenz"
+    },
+    {
+      "id": "CARD-16-26",
+      "question": "群別平均だけで計算したジニ係数の限界は何ですか。",
+      "answer": "群内の所得差が捨象されるため、個人単位の格差を完全には表しません。",
+      "basisSection": "lorenz"
+    },
+    {
+      "id": "CARD-16-27",
+      "question": "負の純資産を含むとき通常のジニ係数の範囲は保証されますか。",
+      "answer": "保証されません。中央値、負債、上位層シェアなどを併用します。",
+      "basisSection": "lorenz"
+    },
+    {
+      "id": "CARD-16-28",
+      "question": "家計の離散時間の純資産蓄積式は何ですか。",
+      "answer": "$a_{i,t+1}=(1+r_{i,t})a_{i,t}+y^L_{i,t}+T_{i,t}-B_{i,t}-c_{i,t}$ です。各金額は同じ実質通貨単位です。",
+      "basisSection": "wealth-dynamics"
+    },
+    {
+      "id": "CARD-16-29",
+      "question": "収益率に配当と値上がり益を含めるときの注意は何ですか。",
+      "answer": "同じ配当・値上がり益を別項で加算して二重計上しないことです。",
+      "basisSection": "wealth-dynamics"
+    },
+    {
+      "id": "CARD-16-30",
+      "question": "一定の資産純増加率 $g_i$ の連続時間解は何ですか。",
+      "answer": "$\\dot a_i=g_i a_i$ に対し $a_i(t)=a_i(0)e^{g_it}$ です。",
+      "basisSection": "wealth-dynamics"
+    },
+    {
+      "id": "CARD-16-31",
+      "question": "正の資産を持つ2家計の資産比の対数変化率は何ですか。",
+      "answer": "$R=a_H/a_L$ に対し $d\\log R/dt=g_H-g_L$ です。",
+      "basisSection": "wealth-dynamics"
+    },
+    {
+      "id": "CARD-16-32",
+      "question": "初期資産100対20、純増加率6%対2%なら10年後の資産比は何ですか。",
+      "answer": "連続時間で $5e^{.4}\\simeq7.46$ です。",
+      "basisSection": "wealth-dynamics"
+    },
+    {
+      "id": "CARD-16-33",
+      "question": "両家計の資産純増加率が等しいと資産比はどうなりますか。",
+      "answer": "初期資産比のまま一定です。",
+      "basisSection": "wealth-dynamics"
+    },
+    {
+      "id": "CARD-16-34",
+      "question": "資本収益率がGDP成長率を上回るだけで家計間の資産格差拡大を結論できますか。",
+      "answer": "できません。消費、貯蓄、課税、労働所得、資産収益率の異質性などが資産の純増加率を決めます。",
+      "basisSection": "wealth-dynamics"
+    },
+    {
+      "id": "CARD-16-35",
+      "question": "企業の市場集中度と家計の資産集中度は同じですか。",
+      "answer": "異なります。株式や年金基金等を通じた最終所有者を別に特定する必要があります。",
+      "basisSection": "wealth-dynamics"
+    },
+    {
+      "id": "CARD-16-36",
+      "question": "資本所得に比例課税して全額を一律給付する静学モデルの総移転額は何ですか。",
+      "answer": "$T=\\tau(1-s_L)Y$ です。税収漏れ・行政費用・行動反応・他の支出がないことを仮定します。",
+      "basisSection": "transfers"
+    },
+    {
+      "id": "CARD-16-37",
+      "question": "上のモデルにおける家計群iの税負担と給付は何ですか。",
+      "answer": "税負担は $q_iT$、給付は $n_iT$ です。",
+      "basisSection": "transfers"
+    },
+    {
+      "id": "CARD-16-38",
+      "question": "上のモデルの移転後所得シェアは何ですか。",
+      "answer": "$S_i'=S_i+\\tau(1-s_L)(n_i-q_i)$ です。",
+      "basisSection": "transfers"
+    },
+    {
+      "id": "CARD-16-39",
+      "question": "資本所得117、税率20%なら総移転額は何ですか。",
+      "answer": "税収を全額移転する仮定で23.4です。",
+      "basisSection": "transfers"
+    },
+    {
+      "id": "CARD-16-40",
+      "question": "資本所得課税と純資産課税の課税対象はどう違いますか。",
+      "answer": "前者は期間中の資本所得、後者はある時点の純資産残高です。",
+      "basisSection": "transfers"
+    },
+    {
+      "id": "CARD-16-41",
+      "question": "GDP比の給付 $b$ を課税基盤のGDP比 $\\omega_X>0$ で賄う税率は何ですか。",
+      "answer": "同一期の均衡予算で $\\tau_X=b/\\omega_X$ です。税率上限1なら $b\\le\\omega_X$ が必要です。",
+      "basisSection": "transfers"
+    },
+    {
+      "id": "CARD-16-42",
+      "question": "固定課税基盤の予算式をそのまま現実の高税率の税収予測に使えますか。",
+      "answer": "使えません。投資・労働・租税回避等の反応で課税基盤が変化し得ます。",
+      "basisSection": "transfers"
+    },
+    {
+      "id": "CARD-16-43",
+      "question": "相対的危険回避度一定（CRRA）効用の関数形は何ですか。",
+      "answer": "$c>0,\\gamma>0$ で $\\gamma\\ne1$ なら $(c^{1-\\gamma}-1)/(1-\\gamma)$、$\\gamma=1$ なら $\\log c$ です。",
+      "basisSection": "welfare"
+    },
+    {
+      "id": "CARD-16-44",
+      "question": "CRRA効用の限界効用は何ですか。",
+      "answer": "$u'(c)=c^{-\\gamma}>0$ です。",
+      "basisSection": "welfare"
+    },
+    {
+      "id": "CARD-16-45",
+      "question": "CRRA効用の限界効用は消費が増えるとどうなりますか。",
+      "answer": "$u''(c)=-\\gamma c^{-\\gamma-1}<0$ なので低下します。",
+      "basisSection": "welfare"
+    },
+    {
+      "id": "CARD-16-46",
+      "question": "人口加重の功利主義的社会厚生はどのように定義しますか。",
+      "answer": "$W=\\sum_i n_i u(c_i)$ です。同じ効用を仮定した規範的な評価基準です。",
+      "basisSection": "welfare"
+    },
+    {
+      "id": "CARD-16-47",
+      "question": "移転費用なしで低消費群Aへ高消費群Bから微小移転する場合の厚生変化率は何ですか。",
+      "answer": "同じ凹効用、人口加重、資源一定で $dW/dT=u'(c_A)-u'(c_B)>0$ です。",
+      "basisSection": "welfare"
+    },
+    {
+      "id": "CARD-16-48",
+      "question": "固定された総消費で全員の消費を等しくすると厚生が最大になる理由は何ですか。",
+      "answer": "共通の厳密に凹な効用と人口加重の下でイェンセンの不等式 $\\sum_i n_i u(c_i)\\le u(\\sum_i n_i c_i)$ が成立するためです。",
+      "basisSection": "welfare"
+    },
+    {
+      "id": "CARD-16-49",
+      "question": "固定消費の等分配が動学的な政策の最適性を保証しない理由は何ですか。",
+      "answer": "税による労働・投資反応、将来消費、リスク、家計の必要量等を捨象しているためです。",
+      "basisSection": "welfare"
+    },
+    {
+      "id": "CARD-16-50",
+      "question": "w35320のデータ蓄積と資本生産性を結ぶ機構は何ですか。",
+      "answer": "$\\dot D_i=Y_i$、$\\psi_i^K=f_i[\\mathcal A_i(D)]^\\eta$ です。データ非減耗、$0<\\eta<1$ を仮定します。",
+      "basisSection": "data-automation"
+    },
+    {
+      "id": "CARD-16-51",
+      "question": "w35320で残存労働タスクの縮小と産出増加を分ける賃金成長式は何ですか。",
+      "answer": "基準モデルで $L,\\psi^L$ 一定かつ $0<\\gamma_t<1$ なら $\\dot w/w=(\\dot Y/Y-\\dot\\gamma_t/(1-\\gamma_t))/\\sigma$ です。",
+      "basisSection": "data-automation"
+    },
+    {
+      "id": "CARD-16-52",
+      "question": "w35320命題3で代替弾力性が $1/\\eta$ 以下なら長期賃金はどうなりますか。",
+      "answer": "命題3の基準モデルの条件を満たせば有限の値に収束します。",
+      "basisSection": "data-automation"
+    },
+    {
+      "id": "CARD-16-53",
+      "question": "w35320で代替弾力性が $1/\\eta$ を超えれば長期賃金は必ず非有界ですか。",
+      "answer": "その不等式だけでは不十分です。命題3ではデータ利用効率の $\\sigma$-regularity 等の追加条件が必要です。",
+      "basisSection": "data-automation"
+    },
+    {
+      "id": "CARD-16-54",
+      "question": "w35320命題7はすべての経路が同じ時点に発散することを示していますか。",
+      "answer": "いいえ。内生的資本蓄積を追加したモデルで有限時間に産出・消費が非有界となる実行可能かつ最適な経路の存在を示しています。",
+      "basisSection": "data-automation"
+    },
+    {
+      "id": "CARD-16-55",
+      "question": "代表的家計のデータ自動化モデルから資産格差を直接求められますか。",
+      "answer": "求められません。資本の最終所有者や家計間の所得帰属を別に特定します。",
+      "basisSection": "data-automation"
+    },
+    {
+      "id": "CARD-16-56",
+      "question": "w34781の第1モデルにおけるAI技能群とその他の群の均衡賃金比は何ですか。",
+      "answer": "$0<s\\le\\bar\\tau<1$ の完全専門化の設定で $w_{\\rm AI}/w_{\\rm O}=\\bar\\tau(1-s)/[s(1-\\bar\\tau)]$ です。",
+      "basisSection": "augmentation"
+    },
+    {
+      "id": "CARD-16-57",
+      "question": "w34781でAI技能者比率が.2、AI適用可能タスク比率が.5なら賃金比は何ですか。",
+      "answer": "4です。技能者の比率が少ないことで相対的に高い賃金が生じます。",
+      "basisSection": "augmentation"
+    },
+    {
+      "id": "CARD-16-58",
+      "question": "w34781第1モデルで技能者比率を増やすと知識産出はどう変わりますか。",
+      "answer": "$A,\\Theta,\\bar\\tau$ 固定の下で $\\partial\\log\\dot A/\\partial s=(\\bar\\tau-s)/[s(1-s)]\\ge0$ です。",
+      "basisSection": "augmentation"
+    },
+    {
+      "id": "CARD-16-59",
+      "question": "w34781第1モデルの対数賃金格差指標は何ですか。",
+      "answer": "$I=s\\log(s/\\bar\\tau)+(1-s)\\log((1-s)/(1-\\bar\\tau))$ です。正の賃金の算術平均と幾何平均の比の対数です。",
+      "basisSection": "augmentation"
+    },
+    {
+      "id": "CARD-16-60",
+      "question": "w34781第1モデルで技能者比率が適用可能タスク比率に等しいと格差指標は何になりますか。",
+      "answer": "$s=\\bar\\tau$ なら賃金が等しく $I=0$ です。",
+      "basisSection": "augmentation"
+    },
+    {
+      "id": "CARD-16-61",
+      "question": "w34781の対数格差の技能者比率に関する偏微分の符号は何ですか。",
+      "answer": "$0<s\\le\\bar\\tau<1$ で $I_s=\\log[s(1-\\bar\\tau)/(\\bar\\tau(1-s))]\\le0$ です。",
+      "basisSection": "augmentation"
+    },
+    {
+      "id": "CARD-16-62",
+      "question": "w34781の対数格差の適用可能タスク比率に関する偏微分の符号は何ですか。",
+      "answer": "$0<s\\le\\bar\\tau<1$ で $I_{\\bar\\tau}=(\\bar\\tau-s)/[\\bar\\tau(1-\\bar\\tau)]\\ge0$ です。",
+      "basisSection": "augmentation"
+    },
+    {
+      "id": "CARD-16-63",
+      "question": "w34781の対数格差の技能比率と適用可能タスク比率の交差偏微分は何ですか。",
+      "answer": "$-1/[\\bar\\tau(1-\\bar\\tau)]<0$ です。技能供給増は適用範囲拡大の格差への作用を緩和します。",
+      "basisSection": "augmentation"
+    },
+    {
+      "id": "CARD-16-64",
+      "question": "AIによる技能構成変化で知識産出と賃金格差は必ず逆方向に動きますか。",
+      "answer": "いいえ。手薄なタスクの技能供給改善と別のタスクへの技能集中が併存すれば、産出も格差も増え得ます。",
+      "basisSection": "augmentation"
+    },
+    {
+      "id": "CARD-16-65",
+      "question": "令和5年所得再分配調査の所得参照期間はいつですか。",
+      "answer": "2022年です。調査自体は2023年7〜8月、公表は2025年12月23日です。",
+      "basisSection": "evidence"
+    },
+    {
+      "id": "CARD-16-66",
+      "question": "世帯単位の当初所得ジニ.5855、再分配所得ジニ.3825の改善度は何ですか。",
+      "answer": "$(.5855-.3825)/.5855\\simeq34.7\\%$ です。",
+      "basisSection": "evidence"
+    },
+    {
+      "id": "CARD-16-67",
+      "question": "日本の所得再分配調査の等価所得はどう計算しますか。",
+      "answer": "世帯所得を世帯人数の平方根で除します。",
+      "basisSection": "evidence"
+    },
+    {
+      "id": "CARD-16-68",
+      "question": "当初所得と再分配所得のジニ係数の差は制度廃止の因果効果ですか。",
+      "answer": "いいえ。会計上の前後差であり、行動や均衡価格が変わる制度廃止の反実仮想とは異なります。",
+      "basisSection": "evidence"
+    },
+    {
+      "id": "CARD-16-69",
+      "question": "IMF WP/25/68の賃金・資産格差の比較は実測されたAI導入の因果効果ですか。",
+      "answer": "いいえ。家計ミクロデータとタスクモデルを用いた較正モデルの比較です。",
+      "basisSection": "evidence"
+    },
+    {
+      "id": "CARD-16-70",
+      "question": "AI導入前後の単純比較で因果効果が分からない理由は何ですか。",
+      "answer": "高生産性企業が先に導入するなど、企業の選択や共通ショックがAIの効果と混在し得るためです。",
+      "basisSection": "evidence"
+    },
+    {
+      "id": "CARD-16-71",
+      "question": "AI資本の最終的な所得帰属を測るために必要なデータは何ですか。",
+      "answer": "株式、非公開企業、年金基金、負債、国外保有などを通じた最終所有者の情報です。",
+      "basisSection": "evidence"
+    }
+  ]
+}
