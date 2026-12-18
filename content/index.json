@@ -40,6 +40,8 @@
     "content/exercises/12.md": "03bbb0575e903628cf81aa12da84afc6dc4a7524b25c2f118372f3a01abf6e57",
     "content/exercises/13.json": "c627592e77d2ea84117587af5bc0578f598e6a6c40baf70bc412489f2b885998",
     "content/exercises/13.md": "774cb579427245d351e9c1caefb8307caa4c595a421339421176b9252ab7d692",
+    "content/exercises/14.json": "05346d4b31b30bc1f8aa2ce507288a95a9590b4c7d6d1585e2279519304d9bdb",
+    "content/exercises/14.md": "fa1a7b0ca677fd04a5b204d7ac9211c172c22f1cfbe046da8b7c0f484a2a115c",
     "content/lessons/01/index.md": "672f0aedec0439ee12e899b8f3d27fbfc1825c513c5e2b1463580d95331e694b",
     "content/lessons/01/meta.json": "f5cd9965eed2e3c107242220452c2eb9a13d30ecd584c7bf3ba951602704b0ce",
     "content/lessons/02/index.md": "7cc1c5b08f4ef5b09355f167b7024c0722b317a636a3e73e5512d8fbb8137e1c",
@@ -66,13 +68,13 @@
     "content/lessons/12/meta.json": "3cf70c29f24dad9a0f6062dcabcad6fe94d6a7b5f8a5ca1ae90879fd42bb43cf",
     "content/lessons/13/index.md": "759033d9d854aa2041ecaf2df27e0eb7c202200c304f4c6e695c4e9094ce3f6a",
     "content/lessons/13/meta.json": "1a4903b69f587285eab40a8099b45fa9d7a19d25b0783fa107934c4b891a7b1b",
+    "content/lessons/14/index.md": "33fb97cfaa6a4415ad04a3ea1d09281aa04265ecb2525e53e0f64d39f71034c3",
+    "content/lessons/14/meta.json": "0b0b53ef63716cb843f3fe07488850ec5a5b287b6a5874982c7b368072c949c4",
     "evidence/EVID-AI.json": "0e4b4e1b2781493f39d589ab017160f77b925ecb9abfe1ff022760e4c8ef5059",
     "evidence/EVID-CLASSICS.json": "a48693d8f5b6f6a43662c559b4de60e365fa74e8d54feeda92839ef928184be4",
     "evidence/EVID-FRONTIER.json": "4f8ddceb8004d7264b6015554089c0d4776279192bb1127417293b852a54e464",
     "evidence/EVID-LABOR.json": "dc5727331ab3371cc1e0458b47a8241b99a830f49afc52a1e30cd3c1dd4217c7",
-    "evidence/EVID-PROD.json": "29337f5d6545c68d894d71089afeb4fbc60a10dd3d28ff47d7d77aa9fbd716d4",
-    "content/lessons/14/index.md": "33fb97cfaa6a4415ad04a3ea1d09281aa04265ecb2525e53e0f64d39f71034c3",
-    "content/lessons/14/meta.json": "0b0b53ef63716cb843f3fe07488850ec5a5b287b6a5874982c7b368072c949c4"
+    "evidence/EVID-PROD.json": "29337f5d6545c68d894d71089afeb4fbc60a10dd3d28ff47d7d77aa9fbd716d4"
   },
   "sourceIds": [
     "SMITH-1776",

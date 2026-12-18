@@ -1,0 +1,100 @@
+{
+  "lessonId": "LEC-14",
+  "status": "complete",
+  "revision": 1,
+  "sourceIds": [
+    "LABOR-JP-LFS-2026",
+    "LABOR-JP-VAC-2026",
+    "LABOR-JP-GRAD-2026",
+    "LABOR-OECD-AI-EMP-2026",
+    "LABOR-CANARIES-2026"
+  ],
+  "items": [
+    {
+      "id": "EX-14-01",
+      "questionSection": "q1",
+      "answerSection": "a1",
+      "basisSection": "measurement",
+      "legacyRefs": [],
+      "kind": "concept"
+    },
+    {
+      "id": "EX-14-02",
+      "questionSection": "q2",
+      "answerSection": "a2",
+      "basisSection": "matching",
+      "legacyRefs": [],
+      "kind": "proof"
+    },
+    {
+      "id": "EX-14-03",
+      "questionSection": "q3",
+      "answerSection": "a3",
+      "basisSection": "unemployment",
+      "legacyRefs": [],
+      "kind": "proof"
+    },
+    {
+      "id": "EX-14-04",
+      "questionSection": "q4",
+      "answerSection": "a4",
+      "basisSection": "vacancies",
+      "legacyRefs": [],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-14-05",
+      "questionSection": "q5",
+      "answerSection": "a5",
+      "basisSection": "labor-demand",
+      "legacyRefs": [
+        "第7回 機械化・雇用と分配の議論"
+      ],
+      "kind": "counterexample"
+    },
+    {
+      "id": "EX-14-06",
+      "questionSection": "q6",
+      "answerSection": "a6",
+      "basisSection": "wages",
+      "legacyRefs": [
+        "第7回 機械化・所得分配"
+      ],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-14-07",
+      "questionSection": "q7",
+      "answerSection": "a7",
+      "basisSection": "skills",
+      "legacyRefs": [
+        "第7回 新しい人的タスクの形成"
+      ],
+      "kind": "proof"
+    },
+    {
+      "id": "EX-14-08",
+      "questionSection": "q8",
+      "answerSection": "a8",
+      "basisSection": "japan",
+      "legacyRefs": [],
+      "kind": "empirical-policy"
+    },
+    {
+      "id": "EX-14-09",
+      "questionSection": "q9",
+      "answerSection": "a9",
+      "basisSection": "empirical",
+      "legacyRefs": [],
+      "kind": "empirical-policy"
+    },
+    {
+      "id": "EX-14-10",
+      "questionSection": "q10",
+      "answerSection": "a10",
+      "basisSection": "empirical",
+      "legacyRefs": [],
+      "kind": "empirical-policy"
+    }
+  ]
+}
