@@ -1,0 +1,307 @@
+{
+  "lessonId": "LEC-23",
+  "status": "complete",
+  "revision": 1,
+  "sourceIds": [
+    "JONES-1995",
+    "FR-DHHK-2026",
+    "FR-METR-2026",
+    "FR-RSI-2026"
+  ],
+  "items": [
+    {
+      "id": "CARD-23-01",
+      "question": "無次元の知識指数の定義は何ですか。",
+      "answer": "$x(t)=A(t)/A_0$、$A_0>0$ です。初期値は $x(0)=1$ です。",
+      "basisSection": "target"
+    },
+    {
+      "id": "CARD-23-02",
+      "question": "瞬間成長率はどのように定義されますか。",
+      "answer": "$g(t)=\\dot x(t)/x(t)$ です。時刻を年で測れば単位は年の逆数です。",
+      "basisSection": "target"
+    },
+    {
+      "id": "CARD-23-03",
+      "question": "有限時間発散の定義は何ですか。",
+      "answer": "有限の最大存在時刻 $T_\\infty$ に近づくと $x(t)\\to\\infty$ となることです。",
+      "basisSection": "target"
+    },
+    {
+      "id": "CARD-23-04",
+      "question": "有限閾値 $q>1$ への到達時刻の定義は何ですか。",
+      "answer": "$T_q=\\inf\\{t\\ge0:x(t)\\ge q\\}$ です。未到達の場合は $T_q=\\infty$ とします。",
+      "basisSection": "target"
+    },
+    {
+      "id": "CARD-23-05",
+      "question": "知識指数の有限時間発散はAGIの到来を意味しますか。",
+      "answer": "いいえ。AGIの能力・運用条件と知識指数の関係を別途定義し検証する必要があります。",
+      "basisSection": "target"
+    },
+    {
+      "id": "CARD-23-06",
+      "question": "$\\dot x=kx^m$、$x(0)=1$ の $k$ は何を表しますか。",
+      "answer": "初期の瞬間成長率 $g(0)$ です。",
+      "basisSection": "fixed-model"
+    },
+    {
+      "id": "CARD-23-07",
+      "question": "固定係数のべき乗モデルで $m\\ne1$ の解は何ですか。",
+      "answer": "$x(t)=[1-(m-1)kt]^{-1/(m-1)}$ です。角括弧内が正の範囲で成立します。",
+      "basisSection": "fixed-model"
+    },
+    {
+      "id": "CARD-23-08",
+      "question": "固定係数モデルで $m=1$ の解は何ですか。",
+      "answer": "$x(t)=e^{kt}$ です。",
+      "basisSection": "fixed-model"
+    },
+    {
+      "id": "CARD-23-09",
+      "question": "固定係数モデルで $k>0$ のとき有限時間発散の条件は何ですか。",
+      "answer": "$m>1$ です。",
+      "basisSection": "fixed-model"
+    },
+    {
+      "id": "CARD-23-10",
+      "question": "固定係数モデルの発散時刻は何ですか。",
+      "answer": "$m>1$ なら $T_\\infty=1/[(m-1)k]$ です。",
+      "basisSection": "fixed-model"
+    },
+    {
+      "id": "CARD-23-11",
+      "question": "固定係数モデルの閾値到達時刻は何ですか（$m\\ne1$）。",
+      "answer": "$T_q=(1-q^{1-m})/[(m-1)k]$ です。",
+      "basisSection": "fixed-model"
+    },
+    {
+      "id": "CARD-23-12",
+      "question": "指数モデルの閾値到達時刻は何ですか。",
+      "answer": "$T_q=\\ln q/k$ です。",
+      "basisSection": "fixed-model"
+    },
+    {
+      "id": "CARD-23-13",
+      "question": "有限の閾値に到達すれば有限時間発散が証明されますか。",
+      "answer": "いいえ。$m\\le1$ の固定係数モデルも任意の有限閾値 $q>1$ に有限時間で到達します。",
+      "basisSection": "fixed-model"
+    },
+    {
+      "id": "CARD-23-14",
+      "question": "$k=0.2,m=1.1$ の発散時刻は何年ですか。",
+      "answer": "$1/(0.2\\times0.1)=50$ 年です。固定係数のモデル上の値です。",
+      "basisSection": "fixed-model"
+    },
+    {
+      "id": "CARD-23-15",
+      "question": "$m>1$ のとき発散時刻の $m$ に関する偏微分は何ですか。",
+      "answer": "$\\partial T_\\infty/\\partial m=-1/[k(m-1)^2]$ です。$k$ を固定します。",
+      "basisSection": "fixed-model"
+    },
+    {
+      "id": "CARD-23-16",
+      "question": "$m>1$ のとき発散時刻の $k$ に関する偏微分は何ですか。",
+      "answer": "$\\partial T_\\infty/\\partial k=-1/[k^2(m-1)]$ です。$m$ を固定します。",
+      "basisSection": "fixed-model"
+    },
+    {
+      "id": "CARD-23-17",
+      "question": "$\\dot A=KA^m$、$m>1$ で $K,m$ を固定した場合の発散時刻の初期値偏微分は何ですか。",
+      "answer": "$\\partial T_\\infty/\\partial A_0=-A_0^{-m}/K<0$ です。",
+      "basisSection": "fixed-model"
+    },
+    {
+      "id": "CARD-23-18",
+      "question": "$m$ が1に近いときに発散時刻の予測が不安定になる理由は何ですか。",
+      "answer": "$T_\\infty$ が $m-1$ の逆数に比例するため、わずかな推定誤差でも時刻が大きく変わるからです。",
+      "basisSection": "fixed-model"
+    },
+    {
+      "id": "CARD-23-19",
+      "question": "指数 $m>1$ が固定で $k(t)\\ge0$ が時変のモデルの積分解は何ですか。",
+      "answer": "$x^{1-m}(t)=1-(m-1)\\int_0^t k(s)\\,ds$ です。",
+      "basisSection": "time-varying"
+    },
+    {
+      "id": "CARD-23-20",
+      "question": "時変の非負係数と固定指数のモデルで有限時間発散の条件は何ですか。",
+      "answer": "累積投入 $\\int_0^t k(s)\\,ds$ が有限の時刻に $1/(m-1)$ に到達することです。",
+      "basisSection": "time-varying"
+    },
+    {
+      "id": "CARD-23-21",
+      "question": "累積投入が発散閾値に無限時間で近づく場合、有限時間発散しますか。",
+      "answer": "いいえ。有限時刻では閾値に達しないためです。",
+      "basisSection": "time-varying"
+    },
+    {
+      "id": "CARD-23-22",
+      "question": "$m=1.2$ で最初の3年の $k=0.2$、以後 $k(t)=0.2e^{-0.1(t-3)}$ の累積投入の上限はいくらですか。",
+      "answer": "$0.2\\times3+0.2/0.1=2.6$ です。発散閾値5より小さい値です。",
+      "basisSection": "time-varying"
+    },
+    {
+      "id": "CARD-23-23",
+      "question": "$m(t)$ が時変の場合、$y=x^{1-m(t)}$ の微分式は何ですか。",
+      "answer": "$\\dot y=(1-m(t))k(t)-\\dot m(t)y\\ln x$ です。",
+      "basisSection": "time-varying"
+    },
+    {
+      "id": "CARD-23-24",
+      "question": "$m(t)$ が観測期間中ずっと1より大きければ将来の有限時間発散が確定しますか。",
+      "answer": "いいえ。累積投入が不足する場合や、将来の指数が変化する場合があるためです。",
+      "basisSection": "time-varying"
+    },
+    {
+      "id": "CARD-23-25",
+      "question": "上限 $B>1$ のロジスティック方程式は何ですか。",
+      "answer": "$\\dot x=rx(1-x/B)$ です。$r>0$、$x(0)=1$ なら $B$ へ収束します。",
+      "basisSection": "model-comparison"
+    },
+    {
+      "id": "CARD-23-26",
+      "question": "$B=4$ のロジスティックモデルで初期成長率を0.2に合わせる $r$ は何ですか。",
+      "answer": "$r=0.2/(1-1/4)=4/15$ です。",
+      "basisSection": "model-comparison"
+    },
+    {
+      "id": "CARD-23-27",
+      "question": "初期水準と初期成長率を一致させても長期挙動が一致しない例は何ですか。",
+      "answer": "指数、べき乗、飽和モデルです。同じ初期条件からでも、無限時間成長、有限時間発散、有限上限への収束を生じ得ます。",
+      "basisSection": "model-comparison"
+    },
+    {
+      "id": "CARD-23-28",
+      "question": "短期の残差が小さいだけでは長期外挿が正当化できない理由は何ですか。",
+      "answer": "異なる構造・パラメータが短期には同様の予測を与え、長期の制約や挙動が異なるからです。",
+      "basisSection": "model-comparison"
+    },
+    {
+      "id": "CARD-23-29",
+      "question": "$\\hat m=1.12$、標準誤差0.09の大標本正規近似による95%信頼区間は何ですか。",
+      "answer": "$1.12\\pm1.96\\times0.09=[0.9436,1.2964]$ です。",
+      "basisSection": "uncertainty"
+    },
+    {
+      "id": "CARD-23-30",
+      "question": "信頼区間が $m=1$ を含む場合、通常の両側5%検定で何が言えますか。",
+      "answer": "$m=1$ を棄却できません。発散しないことが証明されたという意味ではありません。",
+      "basisSection": "uncertainty"
+    },
+    {
+      "id": "CARD-23-31",
+      "question": "信頼区間から $P(m>1)$ を直接読めますか。",
+      "answer": "いいえ。頻度論の信頼区間は反復標本抽出における被覆率を持つ手続きです。",
+      "basisSection": "uncertainty"
+    },
+    {
+      "id": "CARD-23-32",
+      "question": "ベイズ事後確率を報告するには何を明示しますか。",
+      "answer": "事前分布、尤度、観測データ、およびモデル条件です。",
+      "basisSection": "uncertainty"
+    },
+    {
+      "id": "CARD-23-33",
+      "question": "予測分布が扱う不確実性は何ですか。",
+      "answer": "パラメータ推定誤差に加えて将来のショックや観測誤差などです。",
+      "basisSection": "uncertainty"
+    },
+    {
+      "id": "CARD-23-34",
+      "question": "4つの仮想シナリオのうち1つが20年以内に発散する場合、現実の発生確率は25%ですか。",
+      "answer": "選んだケースの比率は25%ですが、重みが校正されていなければ現実の発生確率とは言えません。",
+      "basisSection": "uncertainty"
+    },
+    {
+      "id": "CARD-23-35",
+      "question": "発散時刻の確率分布では非発散ケースをどう扱いますか。",
+      "answer": "$T_\\infty=\\infty$ の確率質量として保持します。",
+      "basisSection": "uncertainty"
+    },
+    {
+      "id": "CARD-23-36",
+      "question": "ローリング・オリジン法とは何ですか。",
+      "answer": "予測起点を順に移動し、その時点までに利用可能な情報だけで推定・予測する検証方法です。",
+      "basisSection": "evaluation"
+    },
+    {
+      "id": "CARD-23-37",
+      "question": "過去時点の予測を再現する際、後から改訂されたデータを使うと何が問題になりますか。",
+      "answer": "当時利用できなかった情報が混入し、実際の予測性能を過大評価する可能性があります。",
+      "basisSection": "evaluation"
+    },
+    {
+      "id": "CARD-23-38",
+      "question": "予測区間はどのように評価しますか。",
+      "answer": "実現値の被覆率と区間の幅を両方評価します。",
+      "basisSection": "evaluation"
+    },
+    {
+      "id": "CARD-23-39",
+      "question": "二値事象に対するブライアスコアは何ですか。",
+      "answer": "$BS=N^{-1}\\sum_{i=1}^N(p_i-z_i)^2$ です。小さいほど良いスコアです。",
+      "basisSection": "evaluation"
+    },
+    {
+      "id": "CARD-23-40",
+      "question": "真の事象確率を $q$ とするとブライアス損失の期待値は何ですか。",
+      "answer": "$q(1-q)+(p-q)^2$ です。$p=q$ で最小になります。",
+      "basisSection": "evaluation"
+    },
+    {
+      "id": "CARD-23-41",
+      "question": "観測期限が事象の判定期限より早く、まだ閾値に達していない場合はどう扱いますか。",
+      "answer": "右打切りであり、事象が起きなかったと確定してはいけません。",
+      "basisSection": "evaluation"
+    },
+    {
+      "id": "CARD-23-42",
+      "question": "Davidsonほかの2026年10月著者版の閾値式は何を表しますか。",
+      "answer": "単純化した特定のモデルにおける研究・産出のフィードバックの強さが有限時間発散の条件を満たすかを表します。暦年は決めません。",
+      "basisSection": "evidence"
+    },
+    {
+      "id": "CARD-23-43",
+      "question": "同論文の単純化した閾値式でソフトウェア研究だけ完全自動化、$\\beta_S=1$、他部門は0なら厳密な発散条件を満たしますか。",
+      "answer": "いいえ。左辺は1で、必要な $>1$ を満たしません。",
+      "basisSection": "evidence"
+    },
+    {
+      "id": "CARD-23-44",
+      "question": "同論文の約6年で発散する基準シミュレーションはAGI到来年を示していますか。",
+      "answer": "いいえ。指定の自動化ショックやモデル条件から得た経過時間です。",
+      "basisSection": "evidence"
+    },
+    {
+      "id": "CARD-23-45",
+      "question": "METRの時間地平線をGDP成長率へ直接換算できない理由は何ですか。",
+      "answer": "測定対象が課題成功能力であり、研究投入、知識生産、経済産出への対応関係が別途必要だからです。",
+      "basisSection": "evidence"
+    },
+    {
+      "id": "CARD-23-46",
+      "question": "2026年12月10日のRSI研究の69%は何を表しますか。",
+      "answer": "検討されたケースのうち2028年末までにAECIが300を超える比率です。校正された現実の発生確率とは限りません。",
+      "basisSection": "evidence"
+    },
+    {
+      "id": "CARD-23-47",
+      "question": "METRのMCIとAECIの加速分析を比較する際、何を揃える必要がありますか。",
+      "answer": "指標の定義、モデル集合、期間を揃え、外部の研究成果データでも検証します。",
+      "basisSection": "evidence"
+    },
+    {
+      "id": "CARD-23-48",
+      "question": "ルーカス批判がAI成長予測に関係する理由は何ですか。",
+      "answer": "政策や経済構造の変化により行動規則や推定係数が変わり得るため、過去の係数の固定外挿が保証されないからです。",
+      "basisSection": "decision"
+    },
+    {
+      "id": "CARD-23-49",
+      "question": "閾値到達の予測を検証可能にするため、何を事前に記録しますか。",
+      "answer": "閾値の定義、評価期限、予測分布の更新規則です。",
+      "basisSection": "decision"
+    }
+  ]
+}
