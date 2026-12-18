@@ -576,9 +576,9 @@ try {
     await openToc(page);await page.getByRole('link',{name:'節'}).click();assert.ok(page.url().endsWith('#model'));
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
     await page.goto(base+'/fixture/exercises/LEC-01/');
-    const detail=page.locator('details');assert.equal(await detail.count(),1);
+    const detail=page.locator('main details');assert.equal(await detail.count(),1);
     assert.equal(await detail.evaluate(e=>e.open),false);
-    await page.locator('summary').focus();await page.keyboard.press('Enter');
+    await detail.locator('summary').focus();await page.keyboard.press('Enter');
     assert.equal(await detail.evaluate(e=>e.open),true);
     await page.keyboard.press('Space');assert.equal(await detail.evaluate(e=>e.open),false);
     if(rendered){
