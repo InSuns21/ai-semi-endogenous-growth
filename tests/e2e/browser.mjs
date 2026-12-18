@@ -48,6 +48,35 @@ try {
   await new Promise(r=>server.listen(0,'127.0.0.1',r));
   const base='http://127.0.0.1:'+server.address().port;
   browser=await chromium.launch({headless:true});
+  async function verifyMathFits(page,scope='main'){
+    const inspect=scope=>{
+      const root=document.querySelector(scope);if(!root)return [{missing:scope}];
+      return [...root.querySelectorAll('.katex')].filter(n=>!n.closest('[hidden],details:not([open])')&&n.getClientRects().length).flatMap(n=>{
+        const block=n.closest('.math-scroll');
+        const host=block||n.closest('p,li,td,th,dd,dt,h1,h2,h3,h4,h5,h6,summary')||n.parentElement;
+        const style=getComputedStyle(host),rect=host.getBoundingClientRect();
+        const left=rect.left+host.clientLeft+parseFloat(style.paddingLeft);
+        const right=rect.left+host.clientLeft+host.clientWidth-parseFloat(style.paddingRight);
+        const groups=[...n.querySelectorAll('.katex-base,.base,.katex-tag,.tag')].filter(g=>!g.parentElement.closest('.katex-base,.base,.katex-tag,.tag'));
+        const bad=groups.map(g=>{const r=g.getBoundingClientRect();return {left:r.left,right:r.right};}).filter(r=>r.left<left-2||r.right>right+2);
+        const fitted=n.classList.contains('math-fitted'),overflow=getComputedStyle(block||n).overflowX;
+        return fitted&&groups.length>0&&overflow==='visible'&&!bad.length?[]:[{tex:n.querySelector('annotation')?.textContent??n.textContent.slice(0,100),fitted,overflow,groups:groups.length,left,right,bad,scale:n.style.getPropertyValue('--math-scale')}];
+      });
+    };
+    try{
+      const deadline=Date.now()+10000;
+      while(true){
+        const failures=await page.evaluate(inspect,scope);
+        if(!failures.length)break;
+        if(Date.now()>deadline)throw new Error('Math layout did not settle');
+        await new Promise(resolve=>setTimeout(resolve,100));
+      }
+    }catch(error){
+      console.error('Math layout failures:',JSON.stringify(await page.evaluate(inspect,scope)));
+      throw error;
+    }
+  }
+  async function openToc(page){const toc=page.locator('.toc-panel');if(await toc.count()&&!(await toc.evaluate(n=>n.open)))await toc.locator('summary').click();}
   for(const viewport of [{width:1280,height:800},{width:360,height:844}]){
     const page=await browser.newPage({viewport});
     const errors=[];page.on('pageerror',()=>errors.push('page error'));
@@ -62,7 +91,28 @@ try {
       await page.evaluate(()=>document.fonts.ready);
       assert.equal(await page.locator('main h1').count(),1);
       for(const section of lesson.sections)assert.equal(await page.locator('#'+section).count(),1);
-      assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),lesson.id+' page overflow');
+      const overflow=await page.evaluate(()=>{
+        const width=document.documentElement.scrollWidth;
+        if(width<=innerWidth+1)return null;
+        const elements=[...document.querySelectorAll('main *')].filter(n=>{
+          if(n.closest('.table-scroll,pre,.katex-mathml,svg'))return false;
+          const r=n.getBoundingClientRect();return r.width>0&&(r.right>innerWidth+1||r.left<-1);
+        }).slice(0,12).map(n=>({tag:n.tagName,cls:String(n.className),text:n.textContent.slice(0,80),left:n.getBoundingClientRect().left,right:n.getBoundingClientRect().right}));
+        return {width,viewport:innerWidth,elements};
+      });
+      assert.equal(overflow,null,lesson.id+' page overflow '+JSON.stringify(overflow));
+      const toc=page.locator('.toc-panel');
+      assert.equal(await toc.count(),1);
+      if(viewport.width===1280){
+        assert.equal(await toc.evaluate(n=>n.open),true);
+        const sidebar=await page.locator('.reader-sidebar').boundingBox(),main=await page.locator('main').boundingBox();
+        assert.ok(sidebar.x+sidebar.width<=main.x&&Math.abs(sidebar.y-main.y)<40,'desktop outline must be left of content');
+      }else{
+        assert.equal(await toc.evaluate(n=>n.open),false,'mobile outline starts closed');
+      }
+      await verifyMathFits(page);
+      await openToc(page);
+      // The mobile outline closes after navigating, so reopen it before other anchor clicks.
       if(lesson.id==='LEC-01'){
         assert.ok(await page.locator('math').count()>20,'LEC-01 math missing');
         assert.ok(await page.locator('table').count()>=5,'LEC-01 tables missing');
@@ -87,7 +137,7 @@ try {
         for(const id of ['conditional-convergence','ai-convergence-regression','ai-two-capital']){
           const link=page.locator('a[href="#'+id+'"]').first();
           assert.equal(await link.count(),1);
-          await link.click();assert.ok(page.url().endsWith('#'+id));
+          await openToc(page);await link.click();assert.ok(page.url().endsWith('#'+id));
         }
         if(viewport.width===360){
           const result=await page.locator('.table-scroll').evaluateAll(nodes=>{const wide=nodes.filter(n=>n.scrollWidth>n.clientWidth);return wide.length>0&&wide.every(n=>{n.focus();n.scrollLeft=n.scrollWidth;return n.scrollLeft>0&&document.activeElement===n;});});
@@ -105,7 +155,7 @@ try {
         for(const id of ['welfare-weights','euler','transversality','saddle','numerical-example']){
           const link=page.locator('a[href="#'+id+'"]').first();
           assert.equal(await link.count(),1);
-          await link.click();assert.ok(page.url().endsWith('#'+id));
+          await openToc(page);await link.click();assert.ok(page.url().endsWith('#'+id));
         }
         if(viewport.width===360){
           const result=await page.locator('.table-scroll').evaluateAll(nodes=>{const wide=nodes.filter(n=>n.scrollWidth>n.clientWidth);return wide.length>0&&wide.every(n=>{n.focus();n.scrollLeft=n.scrollWidth;return n.scrollLeft>0&&document.activeElement===n;});});
@@ -123,14 +173,13 @@ try {
         for(const id of ['markup','patent-value','balanced-growth','numerical-example','planner','scale-effects']){
           const link=page.locator('a[href="#'+id+'"]').first();
           assert.equal(await link.count(),1);
-          await link.click();assert.ok(page.url().endsWith('#'+id));
+          await openToc(page);await link.click();assert.ok(page.url().endsWith('#'+id));
         }
         if(viewport.width===360){
           const result=await page.locator('.table-scroll').evaluateAll(nodes=>{const wide=nodes.filter(n=>n.scrollWidth>n.clientWidth);return {count:nodes.length,wide:wide.length,ok:wide.every(n=>{n.focus();n.scrollLeft=n.scrollWidth;return n.scrollLeft>0&&document.activeElement===n;})};});
           assert.equal(result.count,await page.locator('main table').count());
           assert.ok(result.ok,'LEC-04 wide tables must be locally scrollable and focusable when present');
-          const math=await page.locator('.math-scroll').evaluateAll(nodes=>{const wide=nodes.filter(n=>n.scrollWidth>n.clientWidth);return {wide:wide.length,ok:wide.every(n=>{n.scrollLeft=n.scrollWidth;return n.scrollLeft>0;})};});
-          assert.ok(math.ok,'LEC-04 wide display math must be locally scrollable');
+          await verifyMathFits(page);
         }
       }
       if(lesson.id==='LEC-05'){
@@ -144,11 +193,11 @@ try {
         for(const id of ['growth-dynamics','exact-solution','population-cases','comparative-statics','output-growth','ai-research']){
           const link=page.locator('a[href="#'+id+'"]').first();
           assert.equal(await link.count(),1);
-          await link.click();assert.ok(page.url().endsWith('#'+id));
+          await openToc(page);await link.click();assert.ok(page.url().endsWith('#'+id));
         }
         if(viewport.width===360){
           assert.ok(await page.locator('.table-scroll').evaluateAll(nodes=>nodes.filter(n=>n.scrollWidth>n.clientWidth+1).every(n=>{n.focus();n.scrollLeft=n.scrollWidth;return n.scrollLeft>0&&document.activeElement===n;})));
-          assert.ok(await page.locator('.math-scroll').evaluateAll(nodes=>nodes.filter(n=>n.scrollWidth>n.clientWidth+1).every(n=>{n.scrollLeft=n.scrollWidth;return n.scrollLeft>0;})));
+          await verifyMathFits(page);
         }
       }
       if(lesson.id==='LEC-06'){
@@ -163,11 +212,11 @@ try {
         for(const id of ['quality-ladder','poisson','growth-moments','patent-value','research-entry','welfare','semi-endogenous','evidence']){
           const link=page.locator('a[href="#'+id+'"]').first();
           assert.equal(await link.count(),1);
-          await link.click();assert.ok(page.url().endsWith('#'+id));
+          await openToc(page);await link.click();assert.ok(page.url().endsWith('#'+id));
         }
         if(viewport.width===360){
           assert.ok(await page.locator('.table-scroll').evaluateAll(nodes=>nodes.filter(n=>n.scrollWidth>n.clientWidth+1).every(n=>{n.focus();n.scrollLeft=n.scrollWidth;return n.scrollLeft>0&&document.activeElement===n;})));
-          assert.ok(await page.locator('.math-scroll').evaluateAll(nodes=>nodes.filter(n=>n.scrollWidth>n.clientWidth+1).every(n=>{n.scrollLeft=n.scrollWidth;return n.scrollLeft>0;})));
+          await verifyMathFits(page);
         }
       }
       if(lesson.id==='LEC-08'){
@@ -180,11 +229,11 @@ try {
         for(const id of ['effective-labor','additive-feedback','time-integral','ces','ces-limits','frontier','evidence-network','evidence-metr']){
           const link=page.locator('a[href="#'+id+'"]').first();
           assert.equal(await link.count(),1);
-          await link.click();assert.ok(page.url().endsWith('#'+id));
+          await openToc(page);await link.click();assert.ok(page.url().endsWith('#'+id));
         }
         if(viewport.width===360){
           assert.ok(await page.locator('.table-scroll').evaluateAll(nodes=>nodes.filter(n=>n.scrollWidth>n.clientWidth+1).every(n=>{n.focus();n.scrollLeft=n.scrollWidth;return n.scrollLeft>0&&document.activeElement===n;})));
-          assert.ok(await page.locator('.math-scroll').evaluateAll(nodes=>nodes.filter(n=>n.scrollWidth>n.clientWidth+1).every(n=>{n.scrollLeft=n.scrollWidth;return n.scrollLeft>0;})));
+          await verifyMathFits(page);
         }
       }
       if(lesson.id==='LEC-09'){
@@ -197,11 +246,11 @@ try {
         for(const id of ['power-law','integral-test','comparative-statics','time-varying','constraints','rsi-growth-rate','evidence-network','welfare-bridge']){
           const link=page.locator('a[href="#'+id+'"]').first();
           assert.equal(await link.count(),1);
-          await link.click();assert.ok(page.url().endsWith('#'+id));
+          await openToc(page);await link.click();assert.ok(page.url().endsWith('#'+id));
         }
         if(viewport.width===360){
           assert.ok(await page.locator('.table-scroll').evaluateAll(nodes=>nodes.filter(n=>n.scrollWidth>n.clientWidth+1).every(n=>{n.focus();n.scrollLeft=n.scrollWidth;return n.scrollLeft>0&&document.activeElement===n;})));
-          assert.ok(await page.locator('.math-scroll').evaluateAll(nodes=>nodes.filter(n=>n.scrollWidth>n.clientWidth+1).every(n=>{n.scrollLeft=n.scrollWidth;return n.scrollLeft>0;})));
+          await verifyMathFits(page);
         }
       }
       if(lesson.id==='LEC-10'){
@@ -214,11 +263,11 @@ try {
         for(const id of ['allocation','accumulation','growth-model','growth-proof','efficiency','power','extensions','evidence']){
           const link=page.locator('a[href="#'+id+'"]').first();
           assert.equal(await link.count(),1);
-          await link.click();assert.ok(page.url().endsWith('#'+id));
+          await openToc(page);await link.click();assert.ok(page.url().endsWith('#'+id));
         }
         if(viewport.width===360){
           assert.ok(await page.locator('.table-scroll').evaluateAll(nodes=>nodes.filter(n=>n.scrollWidth>n.clientWidth+1).every(n=>{n.focus();n.scrollLeft=n.scrollWidth;return n.scrollLeft>0&&document.activeElement===n;})));
-          assert.ok(await page.locator('.math-scroll').evaluateAll(nodes=>nodes.filter(n=>n.scrollWidth>n.clientWidth+1).every(n=>{n.scrollLeft=n.scrollWidth;return n.scrollLeft>0;})));
+          await verifyMathFits(page);
         }
       }
       if(lesson.id==='LEC-11'){
@@ -231,11 +280,11 @@ try {
         for(const id of ['power','pipeline','queues','supply-lag','ces','ces-limit','growth-bound','growth-rate','evidence']){
           const link=page.locator('a[href="#'+id+'"]').first();
           assert.equal(await link.count(),1);
-          await link.click();assert.ok(page.url().endsWith('#'+id));
+          await openToc(page);await link.click();assert.ok(page.url().endsWith('#'+id));
         }
         if(viewport.width===360){
           assert.ok(await page.locator('.table-scroll').evaluateAll(nodes=>nodes.filter(n=>n.scrollWidth>n.clientWidth+1).every(n=>{n.focus();n.scrollLeft=n.scrollWidth;return n.scrollLeft>0&&document.activeElement===n;})));
-          assert.ok(await page.locator('.math-scroll').evaluateAll(nodes=>nodes.filter(n=>n.scrollWidth>n.clientWidth+1).every(n=>{n.scrollLeft=n.scrollWidth;return n.scrollLeft>0;})));
+          await verifyMathFits(page);
         }
       }
       if(lesson.id==='LEC-12'){
@@ -248,11 +297,11 @@ try {
         for(const id of ['channels','catchup','growth-model','access','trade','open-economy','carbon','evidence','evidence-data','evidence-policy']){
           const link=page.locator('a[href="#'+id+'"]').first();
           assert.equal(await link.count(),1);
-          await link.click();assert.ok(page.url().endsWith('#'+id));
+          await openToc(page);await link.click();assert.ok(page.url().endsWith('#'+id));
         }
         if(viewport.width===360){
           assert.ok(await page.locator('.table-scroll').evaluateAll(nodes=>nodes.filter(n=>n.scrollWidth>n.clientWidth+1).every(n=>{n.focus();n.scrollLeft=n.scrollWidth;return n.scrollLeft>0&&document.activeElement===n;})));
-          assert.ok(await page.locator('.math-scroll').evaluateAll(nodes=>nodes.filter(n=>n.scrollWidth>n.clientWidth+1).every(n=>{n.scrollLeft=n.scrollWidth;return n.scrollLeft>0;})));
+          await verifyMathFits(page);
         }
       }
       if(lesson.id==='LEC-13'){
@@ -265,11 +314,11 @@ try {
         for(const id of ["question","cost","aggregation","wage","new-tasks","evidence","restrepo","data-automation","nkm","augmentation","legacy","takeaways"]){
           const link=page.locator('a[href="#'+id+'"]').first();
           assert.equal(await link.count(),1);
-          await link.click();assert.ok(page.url().endsWith('#'+id));
+          await openToc(page);await link.click();assert.ok(page.url().endsWith('#'+id));
         }
         if(viewport.width===360){
           assert.ok(await page.locator('.table-scroll').evaluateAll(nodes=>nodes.filter(n=>n.scrollWidth>n.clientWidth+1).every(n=>{n.focus();n.scrollLeft=n.scrollWidth;return n.scrollLeft>0&&document.activeElement===n;})));
-          assert.ok(await page.locator('.math-scroll').evaluateAll(nodes=>nodes.filter(n=>n.scrollWidth>n.clientWidth+1).every(n=>{n.scrollLeft=n.scrollWidth;return n.scrollLeft>0;})));
+          await verifyMathFits(page);
         }
       }
       if(lesson.id==='LEC-16'){
@@ -282,11 +331,11 @@ try {
         for(const id of ["question","factor-income","ownership","lorenz","wealth-dynamics","transfers","welfare","data-automation","augmentation","evidence","legacy","takeaways"]){
           const link=page.locator('a[href="#'+id+'"]').first();
           assert.equal(await link.count(),1);
-          await link.click();assert.ok(page.url().endsWith('#'+id));
+          await openToc(page);await link.click();assert.ok(page.url().endsWith('#'+id));
         }
         if(viewport.width===360){
           assert.ok(await page.locator('.table-scroll').evaluateAll(nodes=>nodes.filter(n=>n.scrollWidth>n.clientWidth+1).every(n=>{n.focus();n.scrollLeft=n.scrollWidth;return n.scrollLeft>0&&document.activeElement===n;})));
-          assert.ok(await page.locator('.math-scroll').evaluateAll(nodes=>nodes.filter(n=>n.scrollWidth>n.clientWidth+1).every(n=>{n.scrollLeft=n.scrollWidth;return n.scrollLeft>0;})));
+          await verifyMathFits(page);
         }
       }
       if(lesson.id==='LEC-15'){
@@ -299,11 +348,11 @@ try {
         for(const id of ["question","capital-cost","markup","monopoly","rents","concentration","misallocation","evidence","ai-markets","legacy","takeaways"]){
           const link=page.locator('a[href="#'+id+'"]').first();
           assert.equal(await link.count(),1);
-          await link.click();assert.ok(page.url().endsWith('#'+id));
+          await openToc(page);await link.click();assert.ok(page.url().endsWith('#'+id));
         }
         if(viewport.width===360){
           assert.ok(await page.locator('.table-scroll').evaluateAll(nodes=>nodes.filter(n=>n.scrollWidth>n.clientWidth+1).every(n=>{n.focus();n.scrollLeft=n.scrollWidth;return n.scrollLeft>0&&document.activeElement===n;})));
-          assert.ok(await page.locator('.math-scroll').evaluateAll(nodes=>nodes.filter(n=>n.scrollWidth>n.clientWidth+1).every(n=>{n.scrollLeft=n.scrollWidth;return n.scrollLeft>0;})));
+          await verifyMathFits(page);
         }
       }
       if(lesson.id==='LEC-14'){
@@ -316,11 +365,11 @@ try {
         for(const id of ["question","measurement","matching","unemployment","vacancies","labor-demand","wages","skills","japan","empirical","frontier","automation-research","software-channel","executives","augmentation","legacy","takeaways"]){
           const link=page.locator('a[href="#'+id+'"]').first();
           assert.equal(await link.count(),1);
-          await link.click();assert.ok(page.url().endsWith('#'+id));
+          await openToc(page);await link.click();assert.ok(page.url().endsWith('#'+id));
         }
         if(viewport.width===360){
           assert.ok(await page.locator('.table-scroll').evaluateAll(nodes=>nodes.filter(n=>n.scrollWidth>n.clientWidth+1).every(n=>{n.focus();n.scrollLeft=n.scrollWidth;return n.scrollLeft>0&&document.activeElement===n;})));
-          assert.ok(await page.locator('.math-scroll').evaluateAll(nodes=>nodes.filter(n=>n.scrollWidth>n.clientWidth+1).every(n=>{n.scrollLeft=n.scrollWidth;return n.scrollLeft>0;})));
+          await verifyMathFits(page);
         }
       }
       if(lesson.id==='LEC-07'){
@@ -333,11 +382,11 @@ try {
         for(const id of ['search-probability','comparative-statics','idea-production','continuous-time','elasticity','search-space','duplication','measurement','ai-research']){
           const link=page.locator('a[href="#'+id+'"]').first();
           assert.equal(await link.count(),1);
-          await link.click();assert.ok(page.url().endsWith('#'+id));
+          await openToc(page);await link.click();assert.ok(page.url().endsWith('#'+id));
         }
         if(viewport.width===360){
           assert.ok(await page.locator('.table-scroll').evaluateAll(nodes=>nodes.filter(n=>n.scrollWidth>n.clientWidth+1).every(n=>{n.focus();n.scrollLeft=n.scrollWidth;return n.scrollLeft>0&&document.activeElement===n;})));
-          assert.ok(await page.locator('.math-scroll').evaluateAll(nodes=>nodes.filter(n=>n.scrollWidth>n.clientWidth+1).every(n=>{n.scrollLeft=n.scrollWidth;return n.scrollLeft>0;})));
+          await verifyMathFits(page);
         }
       }
       console.log('Actual lesson '+lesson.id+' at '+viewport.width+'px checked');
@@ -483,11 +532,7 @@ try {
           }
         }
         if(['LEC-03','LEC-04','LEC-05','LEC-06','LEC-07','LEC-08','LEC-09','LEC-10','LEC-11','LEC-12','LEC-13'].includes(exercise.lessonId)&&viewport.width===360){
-          const result=await details.nth(i).locator('.math-scroll').evaluateAll(nodes=>nodes.filter(n=>n.scrollWidth>n.clientWidth+1).every(n=>{
-            n.scrollLeft=n.scrollWidth;
-            return n.scrollLeft>0;
-          }));
-          assert.ok(result,item.id+' wide display math must be locally scrollable');
+          await verifyMathFits(page,'main details[open]');
         }
         await summary.focus();await page.keyboard.press('Space');
         assert.equal(await answer.isVisible(),false);
@@ -556,12 +601,12 @@ try {
     }
     await page.goto(base+'/fixture/lessons/LEC-01/');
     assert.equal(await page.locator('math').count(),1);
-    await page.getByRole('link',{name:'節'}).click();assert.ok(page.url().endsWith('#model'));
+    await openToc(page);await page.getByRole('link',{name:'節'}).click();assert.ok(page.url().endsWith('#model'));
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
     await page.goto(base+'/fixture/exercises/LEC-01/');
-    const detail=page.locator('details');assert.equal(await detail.count(),1);
+    const detail=page.locator('main details');assert.equal(await detail.count(),1);
     assert.equal(await detail.evaluate(e=>e.open),false);
-    await page.locator('summary').focus();await page.keyboard.press('Enter');
+    await detail.locator('summary').focus();await page.keyboard.press('Enter');
     assert.equal(await detail.evaluate(e=>e.open),true);
     await page.keyboard.press('Space');assert.equal(await detail.evaluate(e=>e.open),false);
     if(rendered){

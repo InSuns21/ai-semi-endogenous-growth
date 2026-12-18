@@ -2803,11 +2803,7 @@
     "id": "REV-DESIGN-01",
     "kind": "rev",
     "title": "DESIGN.mdに基づく共通UI整備と実表示監査",
-    "assets": [
-      "public/assets/reader.css",
-      "src/render/",
-      "tests/e2e/"
-    ],
+    "assets": ["public/assets/reader.css","src/render/","tests/e2e/","public/assets/reader.js","scripts/build.mjs","DESIGN.md","AGENTS.md","plan/AUDIT-READABILITY.md","content/lessons/02/index.md","content/lessons/02/meta.json","content/index.json"],
     "depends": [
       "INFRA-RENDER",
       "INFRA-CI"

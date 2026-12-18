@@ -1,5 +1,67 @@
 (() => {
   'use strict';
+  // Open on desktop; a native disclosure keeps the mobile outline compact.
+  const toc=document.querySelector('.toc-panel');
+  if(toc){
+    const desktop=matchMedia('(min-width:900px)');
+    const syncToc=()=>{toc.open=desktop.matches;};
+    syncToc();desktop.addEventListener('change',syncToc);
+    toc.querySelector('nav').addEventListener('click',event=>{
+      if(!desktop.matches&&event.target.closest('a'))toc.open=false;
+    });
+  }
+  // Preserve KaTeX's MathML and line-break groups. Only scale an unbreakable
+  // group when it cannot fit the actual content column. Never clip the formula.
+  const mathMain=document.querySelector('main');
+  function fitMath(root=mathMain){
+    if(!root)return;
+    const items=[];
+    for(const formula of root.querySelectorAll('.katex')){
+      if(formula.closest('[hidden],details:not([open])')||!formula.getClientRects().length)continue;
+      const block=formula.closest('.math-scroll');
+      const host=block||formula.closest('p,li,td,th,dd,dt,h1,h2,h3,h4,h5,h6,summary')||formula.parentElement;
+      if(!host)continue;
+      formula.style.removeProperty('--math-scale');
+      formula.classList.add('math-fitted');
+      if(block)block.classList.add('math-fitted');
+      items.push({formula,block,host});
+    }
+    const widths=new Map();
+    const fits=[];
+    for(const {formula,block,host} of items){
+      if(!widths.has(host)){
+        const style=getComputedStyle(host);
+        widths.set(host,host.clientWidth-parseFloat(style.paddingLeft)-parseFloat(style.paddingRight));
+      }
+      const available=widths.get(host);
+      const groups=[...formula.querySelectorAll('.katex-base,.base,.katex-tag,.tag')].filter(g=>!g.parentElement.closest('.katex-base,.base,.katex-tag,.tag'));
+      const longest=Math.max(0,...groups.map(g=>Math.max(g.getBoundingClientRect().width,g.scrollWidth)));
+      const scale=available>8&&longest>available-2?Math.min(1,(available-8)/longest):1;
+      fits.push({formula,block,host,groups,available,scale});
+    }
+    // Measure all natural widths before writing the scales to avoid reflow per formula.
+    for(const {formula,scale} of fits){
+      if(scale<1)formula.style.setProperty('--math-scale',String(scale));
+    }
+    // Some grouped inline expressions remain wider than their inline box after
+    // wrapping (e.g. punctuation or nested aligned groups). Fit actual extents too.
+    const adjustments=[];
+    for(const {formula,block,groups,available,scale} of fits){
+      const style=getComputedStyle(block||formula);
+      const innerWidth=(block||formula).clientWidth-parseFloat(style.paddingLeft)-parseFloat(style.paddingRight);
+      const capacity=Math.min(available,innerWidth||available);
+      if(groups.length&&capacity>3){
+        const boxes=groups.map(g=>g.getBoundingClientRect());
+        const extent=Math.max(...boxes.map(g=>g.right))-Math.min(...boxes.map(g=>g.left));
+        const span=Math.max(extent,(block||formula).scrollWidth-(block?parseFloat(style.paddingLeft)+parseFloat(style.paddingRight):0));
+        if(span>capacity-1&&capacity>8)adjustments.push({formula,scale:scale*(capacity-8)/span});
+      }
+      if(block){
+        block.removeAttribute('tabindex');block.removeAttribute('role');block.removeAttribute('aria-label');
+      }
+    }
+    for(const {formula,scale} of adjustments)formula.style.setProperty('--math-scale',String(scale));
+  }
   const prefix='semi-endogenous-growth:progress:v1:';
   const get=id=>{try{return localStorage.getItem(prefix+id)==='1';}catch{return false;}};
   const set=(id,value)=>{try{if(value)localStorage.setItem(prefix+id,'1');else localStorage.removeItem(prefix+id);}catch{return false;}return true;};
@@ -41,6 +103,7 @@
       cards.forEach((c,i)=>{c.hidden=i!==current;if(c.hidden)c.querySelector('details').open=false;});
       select.value=String(current);prev.disabled=current===0;next.disabled=current===cards.length-1;
       controls.querySelector('[data-card-status]').textContent=(current+1)+' / '+cards.length+' 枚：'+cards[current].id;
+      fitMath(cards[current]);
       if(updateHash)history.replaceState(null,'','#'+cards[current].id);
       if(document.activeElement===prev&&prev.disabled)next.disabled?select.focus():next.focus();
       if(document.activeElement===next&&next.disabled)prev.disabled?select.focus():prev.focus();
@@ -53,4 +116,12 @@
   // A direct link to an answer must be reachable even though answers start closed.
   function revealTarget(){const target=document.getElementById(location.hash.slice(1));if(!target)return;const details=target.closest('details');if(details){details.open=true;target.scrollIntoView({block:'start'});}}
   window.addEventListener('hashchange',revealTarget);revealTarget();
+  fitMath();
+  document.fonts.ready.then(()=>fitMath());
+  document.addEventListener('toggle',event=>{if(event.target.matches('main details[open]'))fitMath(event.target);},true);
+  if(mathMain){
+    let width=mathMain.clientWidth;
+    new ResizeObserver(()=>{const next=mathMain.clientWidth;if(next!==width){width=next;fitMath();}}).observe(mathMain);
+  }
+  window.addEventListener('resize',()=>fitMath());
 })();

@@ -129,7 +129,7 @@ for (const id of lessonIds) {
       terms.push({...t,lessonId:id,url:path+'#'+t.sectionId});
     }
     lessons.push({...m,url:path,sections:[...rendered.ids]});
-    pages.set(path+'index.html',index=>doc(m.title,'<p>'+statusLabel(m.status)+'</p>'+toc(rendered.headings)+rendered.html+sourceHtml(m.sourceIds),'../../',{progressId:id,navigation:lessonNav(id,index)}));
+    pages.set(path+'index.html',index=>doc(m.title,'<p>'+statusLabel(m.status)+'</p>' +rendered.html+sourceHtml(m.sourceIds),'../../',{progressId:id,navigation:lessonNav(id,index),tableOfContents:toc(rendered.headings)}));
   } else lessons.push({id,status:'planned',url:null});
   const e='content/exercises/'+n;
   if(data.has(e+'.json')||data.has(e+'.md')){
@@ -148,7 +148,7 @@ for (const id of lessonIds) {
       invariant(out.hiddenIds.has(x.answerSection),'Answer section must be a top-level level-2 heading');
     }
     exercises.push({...m,url:path});
-    pages.set(path+'index.html',index=>doc(id+' 演習','<p>'+statusLabel(m.status)+'</p>'+toc(out.headings)+out.html+sourceHtml(m.sourceIds),'../../',{progressId:'EX-'+n,navigation:lessonNav(id,index)}));
+    pages.set(path+'index.html',index=>doc(id+' 演習','<p>'+statusLabel(m.status)+'</p>' +out.html+sourceHtml(m.sourceIds),'../../',{progressId:'EX-'+n,navigation:lessonNav(id,index),tableOfContents:toc(out.headings)}));
   }
   const c='content/cards/'+n+'.json';
   if(data.has(c)){
@@ -175,8 +175,8 @@ if([...data.keys()].some(p=>p.startsWith('content/report/'))){
   invariant(report.criteria.reduce((a,x)=>a+x.points,0)===100,'Rubric must total 100');
   const a=renderMarkdown(take('content/report/index.md').toString('utf8'),'report/','../');
   const b=renderMarkdown(take('content/report/model-answer.md').toString('utf8'),'report/answer/','../../');
-  pages.set('report/index.html',doc(report.title,toc(a.headings)+a.html+'<p><a href="answer/">模範解答</a></p>'+sourceHtml(report.sourceIds),'../'));
-  pages.set('report/answer/index.html',doc('模範解答',toc(b.headings)+b.html,'../../'));
+  pages.set('report/index.html',doc(report.title,a.html+'<p><a href="answer/">模範解答</a></p>'+sourceHtml(report.sourceIds),'../',{tableOfContents:toc(a.headings)}));
+  pages.set('report/answer/index.html',doc('模範解答',b.html,'../../',{tableOfContents:toc(b.headings)}));
 }
 for(const p of figures) {
   const b=take(p);
