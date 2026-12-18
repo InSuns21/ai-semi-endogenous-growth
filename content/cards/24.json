@@ -1,0 +1,379 @@
+{
+  "lessonId": "LEC-24",
+  "status": "complete",
+  "revision": 1,
+  "sourceIds": [
+    "RAMSEY-1928",
+    "FR-TK-2026",
+    "FR-BIS-2026",
+    "LABOR-JP-REDIST-2025"
+  ],
+  "items": [
+    {
+      "id": "CARD-24-01",
+      "question": "知識指数の発散から人間の厚生の発散を直接結論できますか。",
+      "answer": "いいえ。知識、産出、人間の消費、分配、効用の集計を区別する必要があります。",
+      "basisSection": "question"
+    },
+    {
+      "id": "CARD-24-02",
+      "question": "第24講のAGI分析は到来時期の予測ですか。",
+      "answer": "いいえ。AGIによる研究や生産の自動化を仮定した条件付き分析です。",
+      "basisSection": "question"
+    },
+    {
+      "id": "CARD-24-03",
+      "question": "正規化CRRA効用の式は何ですか。",
+      "answer": "$u_\\sigma(c)=(c^{1-\\sigma}-1)/(1-\\sigma)$ です（$c>0,\\sigma>0,\\sigma\\ne1$）。",
+      "basisSection": "utility"
+    },
+    {
+      "id": "CARD-24-04",
+      "question": "CRRA効用の曲率が1に近づくとどうなりますか。",
+      "answer": "$\\lim_{\\sigma\\to1}u_\\sigma(c)=\\ln c$ です。",
+      "basisSection": "utility"
+    },
+    {
+      "id": "CARD-24-05",
+      "question": "CRRA効用の限界効用は何ですか。",
+      "answer": "$u_\\sigma'(c)=c^{-\\sigma}>0$ です。",
+      "basisSection": "utility"
+    },
+    {
+      "id": "CARD-24-06",
+      "question": "CRRA効用の二階微分は何ですか。",
+      "answer": "$u_\\sigma''(c)=-\\sigma c^{-\\sigma-1}<0$ です。厳密に凹です。",
+      "basisSection": "utility"
+    },
+    {
+      "id": "CARD-24-07",
+      "question": "CRRA効用の相対的危険回避度は何ですか。",
+      "answer": "$-cu_\\sigma''(c)/u_\\sigma'(c)=\\sigma$ です。",
+      "basisSection": "utility"
+    },
+    {
+      "id": "CARD-24-08",
+      "question": "確実性下の時間加法的CRRA選択で異時点間代替の弾力性はいくつですか。",
+      "answer": "$1/\\sigma$ です。",
+      "basisSection": "utility"
+    },
+    {
+      "id": "CARD-24-09",
+      "question": "$\\sigma>1$ のとき消費が無限大へ向かうと効用は何に近づきますか。",
+      "answer": "有限の上限 $1/(\\sigma-1)$ に近づきます。",
+      "basisSection": "utility"
+    },
+    {
+      "id": "CARD-24-10",
+      "question": "消費がゼロに近づくとCRRA効用はどうなりますか。",
+      "answer": "$0<\\sigma<1$ では $-1/(1-\\sigma)$、$\\sigma\\ge1$ では負の無限大に近づきます。",
+      "basisSection": "utility"
+    },
+    {
+      "id": "CARD-24-11",
+      "question": "代表的家計の期間 $H$ までの割引厚生をどう定義しますか。",
+      "answer": "$W_H=\\int_0^H e^{-\\rho t}u_\\sigma(c(t))\\,dt$ です。",
+      "basisSection": "discount"
+    },
+    {
+      "id": "CARD-24-12",
+      "question": "人口成長率 $n$ を含む総効用基準の有効割引率はいくつですか。",
+      "answer": "同質人口に等しい重みを置き初期人口で除すと $a=\\rho-n$ です。",
+      "basisSection": "discount"
+    },
+    {
+      "id": "CARD-24-13",
+      "question": "時点ごとの平均効用基準の有効割引率はいくつですか。",
+      "answer": "$a=\\rho$ です。人口増加を目的関数の重みに加えません。",
+      "basisSection": "discount"
+    },
+    {
+      "id": "CARD-24-14",
+      "question": "有限時刻 $T$ で指数割引は発散次数を変えますか。",
+      "answer": "いいえ。有限の $a$ では $e^{-at}$ が正で有限の $e^{-aT}$ に近づきます。",
+      "basisSection": "discount"
+    },
+    {
+      "id": "CARD-24-15",
+      "question": "$\\dot x=kx^m,\\ x(0)=1$、$k>0,m>1$ の発散時刻は何ですか。",
+      "answer": "$T=1/[k(m-1)]$ です。",
+      "basisSection": "finite-welfare"
+    },
+    {
+      "id": "CARD-24-16",
+      "question": "同じモデルの特異点表示は何ですか。",
+      "answer": "$x(t)=[k(m-1)(T-t)]^{-1/(m-1)}$ です（$0\\le t<T$）。",
+      "basisSection": "finite-welfare"
+    },
+    {
+      "id": "CARD-24-17",
+      "question": "$c=c_0x^\\beta$ の消費の発散指数 $p$ は何ですか。",
+      "answer": "$p=\\beta/(m-1)$ です。",
+      "basisSection": "finite-welfare"
+    },
+    {
+      "id": "CARD-24-18",
+      "question": "$c(t)\\sim B(T-t)^{-p}$、$B,p>0$、有限 $T$、$0<\\sigma<1$ で厚生が収束する条件は何ですか。",
+      "answer": "$q=p(1-\\sigma)<1$ です。消費は $[0,T)$ 上で正・連続、割引率は有限とします。",
+      "basisSection": "finite-welfare"
+    },
+    {
+      "id": "CARD-24-19",
+      "question": "有限時間の厚生積分で $q=1$ は収束しますか。",
+      "answer": "いいえ。端点近傍の $\\int_\\delta^\\varepsilon ds/s=\\ln(\\varepsilon/\\delta)$ が発散します。",
+      "basisSection": "finite-welfare"
+    },
+    {
+      "id": "CARD-24-20",
+      "question": "対数効用の端点積分が収束する理由は何ですか。",
+      "answer": "$\\int_0^\\varepsilon-\\ln s\\,ds=\\varepsilon(1-\\ln\\varepsilon)$ が有限だからです。",
+      "basisSection": "finite-welfare"
+    },
+    {
+      "id": "CARD-24-21",
+      "question": "消費が有限時刻でべき乗発散する場合、$\\sigma>1$ の厚生が収束する理由は何ですか。",
+      "answer": "効用が有限の上限に近づき、端点近傍で有界になるためです。",
+      "basisSection": "finite-welfare"
+    },
+    {
+      "id": "CARD-24-22",
+      "question": "$c=(1-t)^{-2}$、$0\\le t<1$、割引なし、$\\sigma=0.75$ の厚生はいくつですか。",
+      "answer": "$W_1=4$ です。$q=0.5<1$ なので収束します。",
+      "basisSection": "finite-examples"
+    },
+    {
+      "id": "CARD-24-23",
+      "question": "同じ消費経路で対数効用の厚生はいくつですか。",
+      "answer": "$W_1=\\int_0^1-2\\ln(1-t)\\,dt=2$ です。",
+      "basisSection": "finite-examples"
+    },
+    {
+      "id": "CARD-24-24",
+      "question": "同じ消費経路で $\\sigma=1.5$ の厚生はいくつですか。",
+      "answer": "$W_1=1$ です。",
+      "basisSection": "finite-examples"
+    },
+    {
+      "id": "CARD-24-25",
+      "question": "$Q=\\beta(1-\\sigma)/(m-1)$ の $\\beta$ による偏微分は何ですか。",
+      "answer": "$\\partial Q/\\partial\\beta=(1-\\sigma)/(m-1)$ です。符号は $\\sigma$ に依存します。",
+      "basisSection": "finite-examples"
+    },
+    {
+      "id": "CARD-24-26",
+      "question": "$Q$ の $\\sigma$ による偏微分は何ですか。",
+      "answer": "$\\partial Q/\\partial\\sigma=-\\beta/(m-1)<0$ です。",
+      "basisSection": "finite-examples"
+    },
+    {
+      "id": "CARD-24-27",
+      "question": "$Q$ の $m$ による偏微分は何ですか。",
+      "answer": "$\\partial Q/\\partial m=-\\beta(1-\\sigma)/(m-1)^2$ です。$\\sigma>1$ では正になります。",
+      "basisSection": "finite-examples"
+    },
+    {
+      "id": "CARD-24-28",
+      "question": "$\\dot A=KA^m$ で $K,m$ を固定したとき、初期知識に対する発散時刻の偏微分は何ですか。",
+      "answer": "$\\partial T/\\partial A_0=-A_0^{-m}/K<0$ です。初期知識が大きいほど早く発散します。",
+      "basisSection": "finite-examples"
+    },
+    {
+      "id": "CARD-24-29",
+      "question": "固定 $k$ で $m$ が大きくなると発散時刻はどうなりますか。",
+      "answer": "$T=1/[k(m-1)]$ が短くなります。ただし厚生の大小は別の判定です。",
+      "basisSection": "finite-examples"
+    },
+    {
+      "id": "CARD-24-30",
+      "question": "知識が発散しても有限時間の厚生が必ず有限となる消費制約の例は何ですか。",
+      "answer": "$c=\\min(c_0x^\\beta,M)$、$M\\ge c_0>0$ です。効用が閉区間上で有界になります。",
+      "basisSection": "finite-examples"
+    },
+    {
+      "id": "CARD-24-31",
+      "question": "指数消費 $c=c_0e^{gt}$ の収束判定に用いる $d$ の定義は何ですか。",
+      "answer": "$d=a-(1-\\sigma)g$ です。",
+      "basisSection": "infinite-welfare"
+    },
+    {
+      "id": "CARD-24-32",
+      "question": "$a>0$、$\\sigma\\ne1$ の指数消費経路で無限期間厚生が収束する必要十分条件は何ですか。",
+      "answer": "$d=a-(1-\\sigma)g>0$ です。",
+      "basisSection": "infinite-welfare"
+    },
+    {
+      "id": "CARD-24-33",
+      "question": "同じ条件で収束時の無限期間厚生の値は何ですか。",
+      "answer": "$W_\\infty=(c_0^{1-\\sigma}/d-1/a)/(1-\\sigma)$ です。",
+      "basisSection": "infinite-welfare"
+    },
+    {
+      "id": "CARD-24-34",
+      "question": "$a>0$ の指数消費経路で対数効用の無限期間厚生は何ですか。",
+      "answer": "$W_\\infty=\\ln c_0/a+g/a^2$ です。",
+      "basisSection": "infinite-welfare"
+    },
+    {
+      "id": "CARD-24-35",
+      "question": "無限期間厚生は負の無限大にも発散しますか。",
+      "answer": "はい。例えば $a=0.04,g=-0.10,\\sigma=2$ では $d=-0.06$ で負に発散します。",
+      "basisSection": "infinite-welfare"
+    },
+    {
+      "id": "CARD-24-36",
+      "question": "$a\\le0$ の場合に効用の正規化定数を無視してよいですか。",
+      "answer": "いいえ。定数項の積分も発散し得るので、全体を別途判定します。",
+      "basisSection": "infinite-welfare"
+    },
+    {
+      "id": "CARD-24-37",
+      "question": "厚生積分の収束は横断性条件や最適性を保証しますか。",
+      "answer": "いいえ。資源制約、最適化の条件、端点条件を別途確認します。",
+      "basisSection": "infinite-welfare"
+    },
+    {
+      "id": "CARD-24-38",
+      "question": "発散時刻 $T$ までの厚生が有限なら、その後の厚生も計算できていますか。",
+      "answer": "いいえ。元の微分方程式は $T$ 以降の経路を定義していません。",
+      "basisSection": "infinite-welfare"
+    },
+    {
+      "id": "CARD-24-39",
+      "question": "二世代モデルの現在価値の資源制約は何ですか。",
+      "answer": "$c_0+c_1/(1+r)=B_0$ です（$r>-1,B_0>0$）。",
+      "basisSection": "generations"
+    },
+    {
+      "id": "CARD-24-40",
+      "question": "二世代の厚生最大化における内部解の一階条件は何ですか。",
+      "answer": "$u'(c_0)=D(1+r)u'(c_1)$ です。",
+      "basisSection": "generations"
+    },
+    {
+      "id": "CARD-24-41",
+      "question": "二世代のCRRA最適消費比は何ですか。",
+      "answer": "$c_1/c_0=[D(1+r)]^{1/\\sigma}$ です。",
+      "basisSection": "generations"
+    },
+    {
+      "id": "CARD-24-42",
+      "question": "最適消費比を $R$ としたとき現在世代の消費は何ですか。",
+      "answer": "$c_0=B_0/[1+R/(1+r)]$ です。",
+      "basisSection": "generations"
+    },
+    {
+      "id": "CARD-24-43",
+      "question": "二世代モデルで内部解が唯一の最大点となる理由は何ですか。",
+      "answer": "資源制約が線形で目的関数が厳密に凹であり、得られた消費が両方とも正だからです。",
+      "basisSection": "generations"
+    },
+    {
+      "id": "CARD-24-44",
+      "question": "二世代の消費が等しくなる条件は何ですか。",
+      "answer": "$D(1+r)=1$ です。",
+      "basisSection": "generations"
+    },
+    {
+      "id": "CARD-24-45",
+      "question": "同じ対数効用・等しい重みの二家計の消費等価水準は何ですか。",
+      "answer": "$c_{\\rm eq}=\\sqrt{c_Lc_H}$ です。",
+      "basisSection": "distribution"
+    },
+    {
+      "id": "CARD-24-46",
+      "question": "平均効用 $\\bar u$ に対応する一般のCRRA消費等価水準は何ですか。",
+      "answer": "$c_{\\rm eq}=[1+(1-\\sigma)\\bar u]^{1/(1-\\sigma)}$ です（$\\sigma\\ne1$、括弧内が正）。",
+      "basisSection": "distribution"
+    },
+    {
+      "id": "CARD-24-47",
+      "question": "消費総額が固定されているとき均等分配はなぜ平均CRRA効用を最大化しますか。",
+      "answer": "効用の凹性によるJensenの不等式が成立するためです。同じ効用関数・等しい重みを仮定します。",
+      "basisSection": "distribution"
+    },
+    {
+      "id": "CARD-24-48",
+      "question": "対数効用で消費配分が $(4,4)$ から $(1,9)$ へ変化すると消費等価水準はどうなりますか。",
+      "answer": "総消費は8から10へ増えますが、消費等価水準は4から3へ減ります。",
+      "basisSection": "distribution"
+    },
+    {
+      "id": "CARD-24-49",
+      "question": "資源損失率 $\\ell$ を伴う微小移転の総効用の初期変化は何ですか。",
+      "answer": "$(1-\\ell)c_L^{-\\sigma}-c_H^{-\\sigma}$ です。",
+      "basisSection": "distribution"
+    },
+    {
+      "id": "CARD-24-50",
+      "question": "高消費家計から低消費家計への微小移転が厚生を改善する条件は何ですか。",
+      "answer": "$0<c_L<c_H$ の下で $\\ell<1-(c_L/c_H)^\\sigma$ です。",
+      "basisSection": "distribution"
+    },
+    {
+      "id": "CARD-24-51",
+      "question": "人間の消費を区別する簡約的な資源制約は何ですか。",
+      "answer": "$Y=C_H+I+R+G$ です。閉鎖経済・在庫変化なしで各用途を重複させません。",
+      "basisSection": "institutions"
+    },
+    {
+      "id": "CARD-24-52",
+      "question": "単純な均衡財政UBIモデルの財源条件は何ですか。",
+      "answer": "$Nb+F=\\tau X$ です。人口、1人当たり給付、行政費用、税率、課税対象を区別します。",
+      "basisSection": "institutions"
+    },
+    {
+      "id": "CARD-24-53",
+      "question": "課税対象が税率で変わる場合、何を検証しますか。",
+      "answer": "$X=X(\\tau)$ として、歳入 $\\tau X(\\tau)$ が必要な財源を満たせるかを検証します。",
+      "basisSection": "institutions"
+    },
+    {
+      "id": "CARD-24-54",
+      "question": "所得移転のUBI給付は資源制約の政府購入にも加えるべきですか。",
+      "answer": "いいえ。所得移転を政府購入として二重計上しません。",
+      "basisSection": "institutions"
+    },
+    {
+      "id": "CARD-24-55",
+      "question": "有限の成功・失敗時厚生に対する期待厚生の式は何ですか。",
+      "answer": "$PW_s+(1-P)W_f$ です。同一基準の厚生値を使います。",
+      "basisSection": "institutions"
+    },
+    {
+      "id": "CARD-24-56",
+      "question": "正負の無限大が期待厚生に混在すると必ず相殺できますか。",
+      "answer": "いいえ。期待値が定義できない場合があります。",
+      "basisSection": "institutions"
+    },
+    {
+      "id": "CARD-24-57",
+      "question": "総厚生が上がる変化は必ずパレート改善ですか。",
+      "answer": "いいえ。パレート改善では誰も悪化せず、少なくとも誰かが改善する必要があります。",
+      "basisSection": "evidence"
+    },
+    {
+      "id": "CARD-24-58",
+      "question": "BIS WP 1381の研究は失業率の直接推計ですか。",
+      "answer": "いいえ。消費需要に依存する研究収益の縮小が研究参入や成長を抑え得ることを示す条件付き理論・較正です。",
+      "basisSection": "evidence"
+    },
+    {
+      "id": "CARD-24-59",
+      "question": "Trammell・Korinekの成長理論レビューで区別される自動化は何ですか。",
+      "answer": "生産自動化と研究自動化です。",
+      "basisSection": "evidence"
+    },
+    {
+      "id": "CARD-24-60",
+      "question": "令和5年所得再分配調査からAIの因果効果を直接推定できますか。",
+      "answer": "いいえ。2023年調査（主な所得は2022年）による税・社会保障前後の所得分布の集計です。",
+      "basisSection": "evidence"
+    },
+    {
+      "id": "CARD-24-61",
+      "question": "単一のGDP系列から社会厚生関数の重みを識別できますか。",
+      "answer": "いいえ。消費の分配、個人の選好、社会的重み、将来世代の評価を別途考慮します。",
+      "basisSection": "evidence"
+    }
+  ]
+}
