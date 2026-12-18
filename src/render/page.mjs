@@ -6,8 +6,11 @@ export const statusLabel = status => ({planned:'未着手・未掲載',draft:'�
 export function toc(headings) {
   return headings.length ? '<nav class="toc" aria-label="ページ内目次"><h2>目次</h2><ul>'+headings.map(h=>'<li class="depth-'+h.depth+'"><a href="#'+esc(h.id)+'">'+esc(h.title)+'</a></li>').join('')+'</ul></nav>' : '';
 }
-export function page(title,body,prefix='',{progressId='',navigation=''}={}) {
-  return '<!doctype html>\n<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+esc(title)+' | 半内生的成長理論とAI</title><link rel="stylesheet" href="'+prefix+'assets/katex/katex.min.css"><link rel="stylesheet" href="'+prefix+'assets/reader.css"><script defer src="'+prefix+'assets/reader.js"></script></head><body><a class="skip" href="#__reader-main">本文へ移動</a><header class="site-header"><nav aria-label="サイト"><a href="'+prefix+'index.html">講義一覧</a> <a href="'+prefix+'index.html#glossary">用語索引</a></nav></header><main id="__reader-main" tabindex="-1"><h1>'+esc(title)+'</h1>'+body+(progressId?'<p class="progress-control" hidden><label><input type="checkbox" data-progress="'+esc(progressId)+'"> 学習済み</label></p>':'')+navigation+'</main><footer>開発版・全講義の正式監査前</footer></body></html>\n';
+export function page(title,body,prefix='',{progressId='',navigation='',tableOfContents=''}={}) {
+  const sidebar=tableOfContents?'<aside class="reader-sidebar"><details class="toc-panel" open><summary>目次</summary>'+tableOfContents+'</details></aside>':'';
+  const layoutStart=sidebar?'<div class="reader-layout">'+sidebar:'';
+  const layoutEnd=sidebar?'</div>':'';
+  return '<!doctype html>\n<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+esc(title)+' | 半内生的成長理論とAI</title><link rel="stylesheet" href="'+prefix+'assets/katex/katex.min.css"><link rel="stylesheet" href="'+prefix+'assets/reader.css"><script defer src="'+prefix+'assets/reader.js"></script></head><body><a class="skip" href="#__reader-main">本文へ移動</a><header class="site-header"><nav aria-label="サイト"><a href="'+prefix+'index.html">講義一覧</a> <a href="'+prefix+'index.html#glossary">用語索引</a></nav></header>'+layoutStart+'<main id="__reader-main" tabindex="-1"><h1>'+esc(title)+'</h1>'+body+(progressId?'<p class="progress-control" hidden><label><input type="checkbox" data-progress="'+esc(progressId)+'"> 学習済み</label></p>':'')+navigation+'</main>'+layoutEnd+'<footer>開発版・全講義の正式監査前</footer></body></html>\n';
 }
 export function lessonNav(id,index,prefix='../../') {
   const order=studyOrder.filter(x=>index.lessons.some(l=>l.id===x&&l.url));

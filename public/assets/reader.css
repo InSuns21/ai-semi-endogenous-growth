@@ -30,12 +30,32 @@ th,td{border:1px solid #a7b0b8;text-align:start;vertical-align:top;padding:.55re
 th{background:#edf1f4}
 .katex-display{margin:.75rem 0}
 .math-scroll{padding:.2rem}
-.math-scroll>.katex-display{width:max-content;min-width:100%}
+.math-scroll>.katex-display{width:auto;min-width:0}
+/* KaTeX emits safe line-break groups at top-level operators. Do not split fractions or matrices. */
+.katex-display>.katex{white-space:normal}
+.katex-display>.katex>.katex-html>.tag{position:static;display:inline-block;margin-inline-start:.5em}
+.math-scroll.math-fitted{overflow:visible;overscroll-behavior-inline:auto}
+.katex.math-fitted{font-size:calc(1.21em * var(--math-scale,1))}
 .katex:not(.katex-display .katex){display:inline-block;max-width:100%;overflow-x:auto;vertical-align:middle}
+.katex.math-fitted:not(.katex-display .katex){display:inline;max-width:none;overflow:visible;vertical-align:baseline;white-space:normal}
 details{border-inline-start:3px solid #8a9ca8;padding-inline-start:1rem;margin-block:1rem}
 summary{cursor:pointer;font-weight:bold;min-height:44px;padding-block:.4rem}
 summary:hover{text-decoration:underline}
-.toc{border-block:1px solid #b7c0c7;padding-block:.7rem}
+.reader-layout{display:grid;grid-template-columns:minmax(0,1fr);gap:0 2rem;width:min(100% - 3rem,86.25rem);margin-inline:auto}
+.reader-layout main{width:100%;max-width:none;margin:0;min-width:0}
+.reader-sidebar{min-width:0;align-self:start;padding-block:1rem 0}
+.toc-panel{border:0;padding:0;margin:0}
+.toc-panel>summary{border-bottom:1px solid #b7c0c7}
+.toc{padding-block:.5rem}
+.toc ul{padding-inline-start:1.1rem;margin-block:.4rem}
+.toc a{display:inline-block;line-height:1.55}
+@media(min-width:900px){
+  .reader-layout{grid-template-columns:minmax(12rem,16rem) minmax(0,1fr)}
+  .reader-sidebar{position:sticky;top:1rem;max-height:calc(100vh - 2rem);overflow:auto;padding:1.5rem .65rem 1rem 0;scrollbar-gutter:stable;border-inline-end:1px solid #d0d6db}
+  .toc-panel>summary{display:none}
+}
+@media(max-width:899px){.toc h2{display:none}.reader-layout{gap:0}}
+@media(max-width:600px){.reader-layout{width:calc(100% - 2rem)}}
 .toc h2{margin:0;font-size:1.1rem}
 .toc li{margin-block:.2rem}
 .toc .depth-3{margin-inline-start:1rem}
@@ -52,4 +72,4 @@ input[type=checkbox]{width:1.2rem;height:1.2rem;vertical-align:middle;accent-col
 .progress-control label{display:inline-flex;align-items:center;gap:.45rem;min-height:44px;cursor:pointer}
 [data-card-status]{flex-basis:100%;margin:0}
 @media(max-width:480px){main,footer,.site-header nav{width:calc(100% - 1.25rem)}main{padding-block:1rem 2rem}th,td{padding:.4rem .5rem}.toc .depth-3,.toc .depth-4,.toc .depth-5,.toc .depth-6{margin-inline-start:.6rem}}
-@media print{.site-header,.skip,.lesson-nav,[data-card-controls],[data-search-controls],.progress-control,footer{display:none!important}main{width:100%;max-width:none;padding:0}a{color:inherit}pre,.table-scroll,.math-scroll{overflow:visible}table{width:100%}}
+@media print{.reader-layout{display:block;width:100%}.reader-sidebar{display:none!important}.site-header,.skip,.lesson-nav,[data-card-controls],[data-search-controls],.progress-control,footer{display:none!important}main{width:100%;max-width:none;padding:0}a{color:inherit}pre,.table-scroll,.math-scroll{overflow:visible}table{width:100%}}

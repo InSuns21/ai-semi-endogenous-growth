@@ -1,5 +1,48 @@
 (() => {
   'use strict';
+  // Open on desktop; a native disclosure keeps the mobile outline compact.
+  const toc=document.querySelector('.toc-panel');
+  if(toc){
+    const desktop=matchMedia('(min-width:900px)');
+    const syncToc=()=>{toc.open=desktop.matches;};
+    syncToc();desktop.addEventListener('change',syncToc);
+    toc.querySelector('nav').addEventListener('click',event=>{
+      if(!desktop.matches&&event.target.closest('a'))toc.open=false;
+    });
+  }
+  // Preserve KaTeX's MathML and line-break groups. Only scale an unbreakable
+  // group when it cannot fit the actual content column. Never clip the formula.
+  const mathMain=document.querySelector('main');
+  function fitMath(root=mathMain){
+    if(!root)return;
+    const items=[];
+    for(const formula of root.querySelectorAll('.katex')){
+      if(!formula.getClientRects().length)continue;
+      const block=formula.closest('.math-scroll');
+      const host=block||formula.closest('p,li,td,th,dd,dt,h1,h2,h3,h4,h5,h6,summary')||formula.parentElement;
+      if(!host)continue;
+      formula.style.removeProperty('--math-scale');
+      formula.classList.add('math-fitted');
+      if(block)block.classList.add('math-fitted');
+      items.push({formula,block,host});
+    }
+    const widths=new Map();
+    for(const {formula,block,host} of items){
+      if(!widths.has(host)){
+        const style=getComputedStyle(host);
+        widths.set(host,host.clientWidth-parseFloat(style.paddingLeft)-parseFloat(style.paddingRight));
+      }
+      const available=widths.get(host);
+      const groups=[...formula.querySelectorAll('.katex-html > .base,.katex-html > .tag')];
+      const longest=Math.max(0,...groups.map(g=>Math.max(g.getBoundingClientRect().width,g.scrollWidth)));
+      if(available>0&&longest>available-3){
+        formula.style.setProperty('--math-scale',String((available-3)/longest));
+      }
+      if(block){
+        block.removeAttribute('tabindex');block.removeAttribute('role');block.removeAttribute('aria-label');
+      }
+    }
+  }
   const prefix='semi-endogenous-growth:progress:v1:';
   const get=id=>{try{return localStorage.getItem(prefix+id)==='1';}catch{return false;}};
   const set=(id,value)=>{try{if(value)localStorage.setItem(prefix+id,'1');else localStorage.removeItem(prefix+id);}catch{return false;}return true;};
@@ -41,6 +84,7 @@
       cards.forEach((c,i)=>{c.hidden=i!==current;if(c.hidden)c.querySelector('details').open=false;});
       select.value=String(current);prev.disabled=current===0;next.disabled=current===cards.length-1;
       controls.querySelector('[data-card-status]').textContent=(current+1)+' / '+cards.length+' 枚：'+cards[current].id;
+      fitMath(cards[current]);
       if(updateHash)history.replaceState(null,'','#'+cards[current].id);
       if(document.activeElement===prev&&prev.disabled)next.disabled?select.focus():next.focus();
       if(document.activeElement===next&&next.disabled)prev.disabled?select.focus():prev.focus();
@@ -53,4 +97,12 @@
   // A direct link to an answer must be reachable even though answers start closed.
   function revealTarget(){const target=document.getElementById(location.hash.slice(1));if(!target)return;const details=target.closest('details');if(details){details.open=true;target.scrollIntoView({block:'start'});}}
   window.addEventListener('hashchange',revealTarget);revealTarget();
+  fitMath();
+  document.fonts.ready.then(()=>fitMath());
+  document.addEventListener('toggle',event=>{if(event.target.matches('main details[open]'))fitMath(event.target);},true);
+  if(mathMain){
+    let width=mathMain.clientWidth;
+    new ResizeObserver(()=>{const next=mathMain.clientWidth;if(next!==width){width=next;fitMath();}}).observe(mathMain);
+  }
+  window.addEventListener('resize',()=>fitMath());
 })();
