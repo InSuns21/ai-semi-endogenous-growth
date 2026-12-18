@@ -1,0 +1,88 @@
+{
+  "lessonId": "LEC-16",
+  "status": "complete",
+  "revision": 1,
+  "sourceIds": [
+    "FR-DATA-2026",
+    "FR-AUG-2026",
+    "LABOR-JP-REDIST-2025",
+    "LABOR-US-SCF-BARR-2026",
+    "LABOR-IMF-AI-INEQUALITY-2025"
+  ],
+  "items": [
+    {
+      "id": "EX-16-01",
+      "questionSection": "q1",
+      "answerSection": "a1",
+      "basisSection": "factor-income",
+      "legacyRefs": [
+        "第7回 演習3（分配含意）"
+      ],
+      "kind": "concept"
+    },
+    {
+      "id": "EX-16-02",
+      "questionSection": "q2",
+      "answerSection": "a2",
+      "basisSection": "ownership",
+      "legacyRefs": [
+        "第7回 演習4（政策）への前提"
+      ],
+      "kind": "proof"
+    },
+    {
+      "id": "EX-16-03",
+      "questionSection": "q3",
+      "answerSection": "a3",
+      "basisSection": "wealth-dynamics",
+      "legacyRefs": [],
+      "kind": "counterexample"
+    },
+    {
+      "id": "EX-16-04",
+      "questionSection": "q4",
+      "answerSection": "a4",
+      "basisSection": "transfers",
+      "legacyRefs": [
+        "第7回 演習4（政策）",
+        "第9回 演習3（税基盤変化）"
+      ],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-16-05",
+      "questionSection": "q5",
+      "answerSection": "a5",
+      "basisSection": "welfare",
+      "legacyRefs": [],
+      "kind": "proof"
+    },
+    {
+      "id": "EX-16-06",
+      "questionSection": "q6",
+      "answerSection": "a6",
+      "basisSection": "data-automation",
+      "legacyRefs": [],
+      "kind": "proof"
+    },
+    {
+      "id": "EX-16-07",
+      "questionSection": "q7",
+      "answerSection": "a7",
+      "basisSection": "augmentation",
+      "legacyRefs": [],
+      "kind": "proof"
+    },
+    {
+      "id": "EX-16-08",
+      "questionSection": "q8",
+      "answerSection": "a8",
+      "basisSection": "evidence",
+      "legacyRefs": [
+        "第7回 演習4（政策）",
+        "第9回 演習3（税基盤変化）"
+      ],
+      "kind": "empirical-policy"
+    }
+  ]
+}
