@@ -1,0 +1,68 @@
+{
+  "id": "LEC-22",
+  "title": "AIによるTFP上昇の実証",
+  "summary": "成長会計、無形資本、労働品質、産業集計と累積反実仮想から、AIの生産性効果を実証的に評価します。",
+  "prerequisites": [
+    "LEC-02",
+    "LEC-19",
+    "LEC-20",
+    "LEC-21"
+  ],
+  "objectives": [
+    "労働生産性とTFPを成長会計で区別する",
+    "労働品質と無形資本の計測誤差を説明する",
+    "タスク効果をマクロへ集計する条件を導出する",
+    "AI導入の累積反実仮想を計算する",
+    "観測、自己申告、市場期待、シナリオを区別する"
+  ],
+  "legacyRefs": [
+    "第2回_講義資料_演習解答付.md",
+    "第12回_講義資料_演習解答付.md"
+  ],
+  "sourceIds": [
+    "SOLOW-1957",
+    "PROD-OECD-MANUAL-2001",
+    "PROD-NOY-2023",
+    "PROD-BLR-2025",
+    "PROD-METR-2025",
+    "FR-SWE-2026",
+    "FR-OECD-2026",
+    "FR-EXEC-2026",
+    "PROD-EXEC-JFI-2026",
+    "FR-IMF-2026"
+  ],
+  "status": "complete",
+  "revision": 1,
+  "terms": [
+    {
+      "term": "全要素生産性",
+      "definition": "資本と労働などの投入で説明できない産出の効率を表す指標です。",
+      "sectionId": "measurement"
+    },
+    {
+      "term": "成長会計",
+      "definition": "産出成長を投入成長の寄与と生産性残差に分解する方法です。",
+      "sectionId": "growth-accounting"
+    },
+    {
+      "term": "労働品質",
+      "definition": "技能や労働者構成の違いを考慮した労働投入の質の指数です。",
+      "sectionId": "labor-quality"
+    },
+    {
+      "term": "生産性Jカーブ",
+      "definition": "補完投資の費用が先に現れ、便益が遅れて計測生産性が回復するパターンです。",
+      "sectionId": "intangibles"
+    },
+    {
+      "term": "ドーマーウェイト",
+      "definition": "各産業の名目総産出を名目GDPで割った集計重みです。",
+      "sectionId": "domar"
+    },
+    {
+      "term": "累積反実仮想",
+      "definition": "異なる介入経路の成長率差を積み上げて水準効果を比較する方法です。",
+      "sectionId": "counterfactual"
+    }
+  ]
+}
