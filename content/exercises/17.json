@@ -1,0 +1,102 @@
+{
+  "lessonId": "LEC-17",
+  "status": "complete",
+  "revision": 1,
+  "sourceIds": [
+    "RAMSEY-1928",
+    "ROMER-1990",
+    "AGHION-HOWITT-1992",
+    "JONES-1995",
+    "FR-TK-2026",
+    "FR-BIS-2026"
+  ],
+  "items": [
+    {
+      "id": "EX-17-01",
+      "questionSection": "q1",
+      "answerSection": "a1",
+      "basisSection": "question",
+      "legacyRefs": [
+        "第7回 演習3（分配含意）"
+      ],
+      "kind": "concept"
+    },
+    {
+      "id": "EX-17-02",
+      "questionSection": "q2",
+      "answerSection": "a2",
+      "basisSection": "comparative",
+      "legacyRefs": [
+        "第9回 演習1（補助率導出）への前提"
+      ],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-17-03",
+      "questionSection": "q3",
+      "answerSection": "a3",
+      "basisSection": "existence",
+      "legacyRefs": [
+        "第9回 演習2（成長効果）への前提"
+      ],
+      "kind": "proof"
+    },
+    {
+      "id": "EX-17-04",
+      "questionSection": "q4",
+      "answerSection": "a4",
+      "basisSection": "dynamics",
+      "legacyRefs": [
+        "第8回 演習1（導出）への前提",
+        "第8回 演習3（物理上限）"
+      ],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-17-05",
+      "questionSection": "q5",
+      "answerSection": "a5",
+      "basisSection": "tk",
+      "legacyRefs": [
+        "第6回 演習1（近似）",
+        "第6回 演習2（分岐条件）",
+        "第6回 演習3（特異時刻）",
+        "第6回 演習4（比較静学）"
+      ],
+      "kind": "counterexample"
+    },
+    {
+      "id": "EX-17-06",
+      "questionSection": "q6",
+      "answerSection": "a6",
+      "basisSection": "bis",
+      "legacyRefs": [],
+      "kind": "proof"
+    },
+    {
+      "id": "EX-17-07",
+      "questionSection": "q7",
+      "answerSection": "a7",
+      "basisSection": "bis",
+      "legacyRefs": [
+        "第8回 演習1（導出）",
+        "第8回 演習2（比較静学）"
+      ],
+      "kind": "proof"
+    },
+    {
+      "id": "EX-17-08",
+      "questionSection": "q8",
+      "answerSection": "a8",
+      "basisSection": "evidence",
+      "legacyRefs": [
+        "第7回 演習4（政策）",
+        "第8回 演習4（政策）",
+        "第9回 演習3（税基盤変化）",
+        "第9回 演習4（UBI）",
+        "第9回 演習6（UBI直接モデル: 数値判定）"
+      ],
+      "kind": "empirical-policy"
+    }
+  ]
+}
