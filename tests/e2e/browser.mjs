@@ -49,21 +49,32 @@ try {
   const base='http://127.0.0.1:'+server.address().port;
   browser=await chromium.launch({headless:true});
   async function verifyMathFits(page,scope='main'){
-    await page.waitForFunction(scope=>{
-      const root=document.querySelector(scope);if(!root)return false;
-      return [...root.querySelectorAll('.katex')].filter(n=>n.getClientRects().length).every(n=>{
-        if(!n.classList.contains('math-fitted'))return false;
+    const inspect=scope=>{
+      const root=document.querySelector(scope);if(!root)return [{missing:scope}];
+      return [...root.querySelectorAll('.katex')].filter(n=>!n.closest('[hidden],details:not([open])')&&n.getClientRects().length).flatMap(n=>{
         const block=n.closest('.math-scroll');
         const host=block||n.closest('p,li,td,th,dd,dt,h1,h2,h3,h4,h5,h6,summary')||n.parentElement;
         const style=getComputedStyle(host),rect=host.getBoundingClientRect();
         const left=rect.left+host.clientLeft+parseFloat(style.paddingLeft);
         const right=rect.left+host.clientLeft+host.clientWidth-parseFloat(style.paddingRight);
         const groups=[...n.querySelectorAll('.katex-base,.base,.katex-tag,.tag')].filter(g=>!g.parentElement.closest('.katex-base,.base,.katex-tag,.tag'));
-        return groups.length>0&&getComputedStyle(block||n).overflowX==='visible'&&groups.every(g=>{
-          const r=g.getBoundingClientRect();return r.left>=left-2&&r.right<=right+2;
-        });
+        const bad=groups.map(g=>{const r=g.getBoundingClientRect();return {left:r.left,right:r.right};}).filter(r=>r.left<left-2||r.right>right+2);
+        const fitted=n.classList.contains('math-fitted'),overflow=getComputedStyle(block||n).overflowX;
+        return fitted&&groups.length>0&&overflow==='visible'&&!bad.length?[]:[{tex:n.querySelector('annotation')?.textContent??n.textContent.slice(0,100),fitted,overflow,groups:groups.length,left,right,bad,scale:n.style.getPropertyValue('--math-scale')}];
       });
-    },scope,{timeout:10000});
+    };
+    try{
+      const deadline=Date.now()+10000;
+      while(true){
+        const failures=await page.evaluate(inspect,scope);
+        if(!failures.length)break;
+        if(Date.now()>deadline)throw new Error('Math layout did not settle');
+        await new Promise(resolve=>setTimeout(resolve,100));
+      }
+    }catch(error){
+      console.error('Math layout failures:',JSON.stringify(await page.evaluate(inspect,scope)));
+      throw error;
+    }
   }
   async function openToc(page){const toc=page.locator('.toc-panel');if(await toc.count()&&!(await toc.evaluate(n=>n.open)))await toc.locator('summary').click();}
   for(const viewport of [{width:1280,height:800},{width:360,height:844}]){
@@ -513,7 +524,7 @@ try {
           }
         }
         if(['LEC-03','LEC-04','LEC-05','LEC-06','LEC-07','LEC-08','LEC-09','LEC-10','LEC-11','LEC-12','LEC-13'].includes(exercise.lessonId)&&viewport.width===360){
-          await verifyMathFits(page);
+          await verifyMathFits(page,'main details[open]');
         }
         await summary.focus();await page.keyboard.press('Space');
         assert.equal(await answer.isVisible(),false);

@@ -17,7 +17,7 @@
     if(!root)return;
     const items=[];
     for(const formula of root.querySelectorAll('.katex')){
-      if(!formula.getClientRects().length)continue;
+      if(formula.closest('[hidden],details:not([open])')||!formula.getClientRects().length)continue;
       const block=formula.closest('.math-scroll');
       const host=block||formula.closest('p,li,td,th,dd,dt,h1,h2,h3,h4,h5,h6,summary')||formula.parentElement;
       if(!host)continue;
