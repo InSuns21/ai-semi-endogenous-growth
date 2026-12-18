@@ -1,6 +1,6 @@
 {
   "collection": "EVID-LABOR",
-  "revision": 3,
+  "revision": 4,
   "checkedAt": "2026-12-18",
   "scope": "労働市場、求人、賃金、計算資本、電力設備、税・移転、国際比較の公的統計と一次研究の候補台帳。固定版の全文・原表・原データ精査は別途必要。",
   "statusDefinitions": {
@@ -13,7 +13,8 @@
     "2026-12-14: Stanford Canaries 2026 revision, Humlum Vestergaard NBER 33777, ILO 2025/2026 exposure, Epoch AI compute, IEA 2025/2026, OCCTO 2026供給計画",
     "2026-12-17: Epoch AI 10/29・11/18記事、Korinek–McKelvey WP 26-9（本文一部・表1/2）、IEA 2026-04概要、Rice 2026刊行版概要、BEA固定資産統計の区分を照合。",
     "2026-12-18: IEA Powering Artificial Intelligence (2026-10-14) executive summary の接続待ち、設備制約、非確約接続の条件を再確認。",
-    "2026-12-18: World Bank WDR 2026 main messages・8/4公表、WTO 10/8 GTOS executive summary、ILO WP166概要・主要結果、Coe–Helpman 1995公開概要、IEA 2026概要を照合。原データ・全文再現は未実施。"
+    "2026-12-18: World Bank WDR 2026 main messages・8/4公表、WTO 10/8 GTOS executive summary、ILO WP166概要・主要結果、Coe–Helpman 1995公開概要、IEA 2026概要を照合。原データ・全文再現は未実施。",
+    "2026-12-18: LEC-14向け日本2026年10月雇用・求人・賃金、10月1日内定状況、Stanford 8月改訂の公開概要、OECD 12月1日雇用報告の企業割合・図2・方法を照合。NBER w33777改訂全文は取得未確認。"
   ],
   "modelingCautions": [
     "就業者・失業者・非労働力人口は別。失業率=失業者/労働力人口。求人倍率のストックと求人・採用フローを区別。求人数減少は解雇数増加と等しくない。",
@@ -50,7 +51,7 @@
         "LABOR-OECD-UNE-2026"
       ],
       "license": "書誌リンクと自作要約のみ。原表・個票・図表・データの再利用条件は個別確認待ち。",
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-18",
       "reviewStatus": "bibliography_or_abstract_checked",
       "fullTextAudit": false
     },
@@ -80,7 +81,7 @@
         "LABOR-JP-GRAD-2026"
       ],
       "license": "書誌リンクと自作要約のみ。原表・個票・図表・データの再利用条件は個別確認待ち。",
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-18",
       "reviewStatus": "bibliography_or_abstract_checked",
       "fullTextAudit": false
     },
@@ -108,7 +109,7 @@
         "LABOR-CANARIES-2026"
       ],
       "license": "書誌リンクと自作要約のみ。原表・個票・図表・データの再利用条件は個別確認待ち。",
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-18",
       "reviewStatus": "bibliography_or_abstract_checked",
       "fullTextAudit": false
     },
@@ -137,7 +138,7 @@
         "LABOR-JP-LFS-2026"
       ],
       "license": "書誌リンクと自作要約のみ。原表・個票・図表・データの再利用条件は個別確認待ち。",
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-18",
       "reviewStatus": "bibliography_or_abstract_checked",
       "fullTextAudit": false
     },
@@ -228,7 +229,7 @@
         "LABOR-ILO-2025"
       ],
       "license": "書誌リンクと自作要約のみ。原表・個票・図表・データの再利用条件は個別確認待ち。",
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-18",
       "reviewStatus": "bibliography_or_abstract_checked",
       "fullTextAudit": false
     },
@@ -936,6 +937,37 @@
       "license": "書誌リンク・独自要約のみ。原表・個票の再利用条件は未確認。",
       "checkedAt": "2026-12-18",
       "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false
+    },
+    {
+      "id": "LABOR-OECD-AI-EMP-2026",
+      "authors": [
+        "OECD"
+      ],
+      "title": "The Employment Impact of AI",
+      "published": "2026-12-01",
+      "type": "official_report",
+      "peerReview": "institutional_publication",
+      "doi": "10.1787/2d7de510-en",
+      "url": "https://www.oecd.org/en/publications/the-employment-impact-of-ai_2d7de510-en/full-report.html",
+      "version": "2026-12-01公開版",
+      "locator": "企業の人員変化・若手への影響、図2と注記、調査方法",
+      "method": "13か国の企業・労働者調査。企業8千超、労働者2万2千超。",
+      "estimand": "導入企業39%人員増、11%減。減員企業の9%がAIを主要因、24%が一因と回答。",
+      "observationPeriod": "公表時点の調査、過去1年間の変化への回答",
+      "limitations": "企業割合であり労働者割合ではない。自己申告、導入選択、生存企業、質問文と調査方式の国間差。日本は図2の比較から除外。",
+      "lessonIds": [
+        "LEC-14",
+        "LEC-20",
+        "LEC-28"
+      ],
+      "related": [
+        "LABOR-CANARIES-2026",
+        "FR-EXEC-2026"
+      ],
+      "license": "書誌リンクと独自要約のみ。原図表・個票の再利用条件は未確認。",
+      "checkedAt": "2026-12-18",
+      "reviewStatus": "selected_sections_checked",
       "fullTextAudit": false
     }
   ]

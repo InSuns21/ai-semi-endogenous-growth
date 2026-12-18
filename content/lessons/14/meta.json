@@ -1,0 +1,78 @@
+{
+  "id": "LEC-14",
+  "title": "AIと労働市場",
+  "summary": "失業・求人・賃金の測定、探索摩擦と失業の移行動学、需要弾力性、技能形成を導出し、日本統計と2026年のAI労働研究を比較します。",
+  "prerequisites": [
+    "LEC-03",
+    "LEC-05",
+    "LEC-13"
+  ],
+  "objectives": [
+    "労働市場のストック・フロー・分母を区別する",
+    "マッチング関数と定常失業率・移行経路を導出する",
+    "求人参入条件と生産性の雇用弾力性を説明する",
+    "賃金・分配率・技能ストックを計算する",
+    "日本統計と重点研究の推定対象・識別条件を比較する"
+  ],
+  "legacyRefs": [
+    "第7回_講義資料_演習解答付.md"
+  ],
+  "sourceIds": [
+    "ACEMOGLU-RESTREPO-2019",
+    "FR-RESTREPO-2024",
+    "FR-DATA-2026",
+    "FR-NKM-2026",
+    "FR-SWE-2026",
+    "FR-OECD-2026",
+    "FR-EXEC-2026",
+    "FR-AUG-2026",
+    "LABOR-JP-LFS-2026",
+    "LABOR-JP-VAC-2026",
+    "LABOR-JP-GRAD-2026",
+    "LABOR-JP-WAGE-2026",
+    "LABOR-OECD-UNE-2026",
+    "LABOR-CANARIES-2026",
+    "LABOR-HV-2026",
+    "LABOR-ILO-2026",
+    "LABOR-OECD-AI-EMP-2026"
+  ],
+  "status": "complete",
+  "revision": 1,
+  "terms": [
+    {
+      "term": "労働参加率",
+      "definition": "対象人口に占める労働力人口の比率。",
+      "sectionId": "measurement"
+    },
+    {
+      "term": "探索摩擦",
+      "definition": "求人と求職者が出会い採用が成立するまでにかかる時間・費用。",
+      "sectionId": "matching"
+    },
+    {
+      "term": "マッチング関数",
+      "definition": "失業者数と未充足求人数から採用成立数を表す関数。",
+      "sectionId": "matching"
+    },
+    {
+      "term": "ベヴァリッジ曲線",
+      "definition": "求人率と失業率の関係を表す曲線。",
+      "sectionId": "vacancies"
+    },
+    {
+      "term": "実質賃金",
+      "definition": "名目賃金を物価指数で割った購買力。",
+      "sectionId": "wages"
+    },
+    {
+      "term": "人的資本",
+      "definition": "教育や経験によって蓄積される技能・知識等。",
+      "sectionId": "skills"
+    },
+    {
+      "term": "職業曝露",
+      "definition": "職業の作業にAIが技術的に関与できる度合い。",
+      "sectionId": "empirical"
+    }
+  ]
+}
