@@ -11,4 +11,4 @@
 - [ ] 自由移動・自己評価・表示確認
 
 ## 作業記録
-claim PR / 実装PR / head / CI / 検証 / 未済 / 障害 / 次候補: 未着手
+claim PR / 実装PR / head / CI / 検証 / 未済 / 障害 / 次候補: 2026-12-18 18:22 JST claim: ChatGPT / CARD-16 専有。LEC-16・EX-16完了、依存完了、open PRなし。REV-DESIGN-01の共有UI監査とは分離する。
