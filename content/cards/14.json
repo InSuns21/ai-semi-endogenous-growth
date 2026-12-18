@@ -1,0 +1,440 @@
+{
+  "lessonId": "LEC-14",
+  "status": "complete",
+  "revision": 1,
+  "sourceIds": [
+    "ACEMOGLU-RESTREPO-2019",
+    "FR-RESTREPO-2024",
+    "FR-DATA-2026",
+    "FR-NKM-2026",
+    "FR-SWE-2026",
+    "FR-OECD-2026",
+    "FR-EXEC-2026",
+    "FR-AUG-2026",
+    "LABOR-JP-LFS-2026",
+    "LABOR-JP-VAC-2026",
+    "LABOR-JP-GRAD-2026",
+    "LABOR-JP-WAGE-2026",
+    "LABOR-OECD-UNE-2026",
+    "LABOR-CANARIES-2026",
+    "LABOR-HV-2026",
+    "LABOR-ILO-2026",
+    "LABOR-OECD-AI-EMP-2026"
+  ],
+  "items": [
+    {
+      "id": "CARD-14-01",
+      "question": "労働力人口の定義は？",
+      "answer": "$L=E+U$。就業者と失業者の和であり、非労働力人口は含みません。",
+      "basisSection": "measurement"
+    },
+    {
+      "id": "CARD-14-02",
+      "question": "失業率の分母は？",
+      "answer": "労働力人口です。$L>0$ で $u=U/L$ と定義します。",
+      "basisSection": "measurement"
+    },
+    {
+      "id": "CARD-14-03",
+      "question": "労働参加率と就業率の関係は？",
+      "answer": "$\\ell=L/P,\\ e=E/P$ なら $e=(1-u)\\ell$ です。",
+      "basisSection": "measurement"
+    },
+    {
+      "id": "CARD-14-04",
+      "question": "人口100、就業60、失業5なら失業率は？",
+      "answer": "5/65、約7.69%です。",
+      "basisSection": "measurement"
+    },
+    {
+      "id": "CARD-14-05",
+      "question": "失業者が求職をやめると就業率は上がりますか。",
+      "answer": "就業者数も人口も変わらなければ上がりません。失業率だけ下がり得ます。",
+      "basisSection": "measurement"
+    },
+    {
+      "id": "CARD-14-06",
+      "question": "採用・離職フローから就業ストックの変化を表す式は？",
+      "answer": "対象範囲を整合させたとき $E_{t+1}-E_t=H_t-S_t$ です。",
+      "basisSection": "measurement"
+    },
+    {
+      "id": "CARD-14-07",
+      "question": "採用と離職がともに20から8へ減ると就業者純増は？",
+      "answer": "どちらも0です。雇用ストックが同じでも入口の採用機会は縮小します。",
+      "basisSection": "measurement"
+    },
+    {
+      "id": "CARD-14-08",
+      "question": "企業間転職を経済全体の就業純増と数えてよいですか。",
+      "answer": "いいえ。すでに就業している人の企業間移動です。",
+      "basisSection": "measurement"
+    },
+    {
+      "id": "CARD-14-09",
+      "question": "探索摩擦とは？",
+      "answer": "求職者と企業が適合する相手を見つけ採用するまでの時間・費用です。",
+      "basisSection": "matching"
+    },
+    {
+      "id": "CARD-14-10",
+      "question": "コブ・ダグラス型マッチング関数は？",
+      "answer": "$M=mU^\\alpha V^{1-\\alpha}$。$m>0,\\ 0<\\alpha<1$、正の求人・失業者数を仮定します。",
+      "basisSection": "matching"
+    },
+    {
+      "id": "CARD-14-11",
+      "question": "労働市場の逼迫度の定義は？",
+      "answer": "$\\theta=V/U$。$U>0$ が必要です。",
+      "basisSection": "matching"
+    },
+    {
+      "id": "CARD-14-12",
+      "question": "失業者1人当たり就職率は？",
+      "answer": "$f=M/U=m\\theta^{1-\\alpha}$ です。",
+      "basisSection": "matching"
+    },
+    {
+      "id": "CARD-14-13",
+      "question": "求人1件当たり充足率は？",
+      "answer": "$q=M/V=m\\theta^{-\\alpha}$。$V>0$ が必要です。",
+      "basisSection": "matching"
+    },
+    {
+      "id": "CARD-14-14",
+      "question": "逼迫度が上がると就職率はどうなりますか。",
+      "answer": "$f'(\\theta)>0$ なので上がります。",
+      "basisSection": "matching"
+    },
+    {
+      "id": "CARD-14-15",
+      "question": "逼迫度が上がると求人充足率はどうなりますか。",
+      "answer": "$q'(\\theta)<0$ なので下がります。",
+      "basisSection": "matching"
+    },
+    {
+      "id": "CARD-14-16",
+      "question": "一定就職ハザードから期間内就職確率を求める式は？",
+      "answer": "他の退出がなければ $1-e^{-f\\Delta t}$ です。$f\\Delta t$ は一般には確率ではありません。",
+      "basisSection": "matching"
+    },
+    {
+      "id": "CARD-14-17",
+      "question": "求人0、失業者正の場合に求人充足率は定義できますか。",
+      "answer": "できません。マッチ数と就職率は0ですが、充足率の分母が0です。",
+      "basisSection": "matching"
+    },
+    {
+      "id": "CARD-14-18",
+      "question": "マッチング効率.4、弾力性.5、逼迫度4なら就職率は？",
+      "answer": "時間単位当たり.8です。",
+      "basisSection": "matching"
+    },
+    {
+      "id": "CARD-14-19",
+      "question": "労働力人口一定の2状態モデルの失業率方程式は？",
+      "answer": "$\\dot u=s(1-u)-fu$。離職が流入、就職が流出です。",
+      "basisSection": "unemployment"
+    },
+    {
+      "id": "CARD-14-20",
+      "question": "正の離職率と就職率が一定なら定常失業率は？",
+      "answer": "$u^*=s/(s+f)$ です。",
+      "basisSection": "unemployment"
+    },
+    {
+      "id": "CARD-14-21",
+      "question": "初期失業率からの移行解は？",
+      "answer": "$u(t)=u^*+(u_0-u^*)e^{-(s+f)t}$ です。",
+      "basisSection": "unemployment"
+    },
+    {
+      "id": "CARD-14-22",
+      "question": "移行解が区間 $[0,1]$ を出ない理由は？",
+      "answer": "初期値と定常値の凸結合だからです。",
+      "basisSection": "unemployment"
+    },
+    {
+      "id": "CARD-14-23",
+      "question": "定常失業率が大域的に漸近安定な理由は？",
+      "answer": "誤差 $z=u-u^*$ は $\\dot z=-(s+f)z$ を満たし指数的に0へ収束します。",
+      "basisSection": "unemployment"
+    },
+    {
+      "id": "CARD-14-24",
+      "question": "就職率0、離職率正なら長期失業率は？",
+      "answer": "1です。逆に離職率0、就職率正なら0へ収束します。",
+      "basisSection": "unemployment"
+    },
+    {
+      "id": "CARD-14-25",
+      "question": "離職率と就職率がともに0なら定常状態は一意ですか。",
+      "answer": "いいえ。すべての初期失業率がそのまま定常状態です。",
+      "basisSection": "unemployment"
+    },
+    {
+      "id": "CARD-14-26",
+      "question": "就職率に関する定常失業率の偏微分は？",
+      "answer": "$\\partial u^*/\\partial f=-s/(s+f)^2<0$ です。",
+      "basisSection": "unemployment"
+    },
+    {
+      "id": "CARD-14-27",
+      "question": "離職率に関する定常失業率の偏微分は？",
+      "answer": "$\\partial u^*/\\partial s=f/(s+f)^2>0$ です。",
+      "basisSection": "unemployment"
+    },
+    {
+      "id": "CARD-14-28",
+      "question": "離職率.02、就職率.2なら定常失業率は？",
+      "answer": "0.02/0.22、約9.09%です。合成例であり実際の日本の予測ではありません。",
+      "basisSection": "unemployment"
+    },
+    {
+      "id": "CARD-14-29",
+      "question": "ベヴァリッジ曲線は何の関係ですか。",
+      "answer": "定常状態での失業率と求人率の関係です。固定されたマッチング効率・離職率の下では右下がりです。",
+      "basisSection": "vacancies"
+    },
+    {
+      "id": "CARD-14-30",
+      "question": "求人率 $v=V/L$ で表す定常条件は？",
+      "answer": "$s(1-u)=mu^\\alpha v^{1-\\alpha}$ です。",
+      "basisSection": "vacancies"
+    },
+    {
+      "id": "CARD-14-31",
+      "question": "マッチング効率低下時に同じ失業率を保つ求人率は？",
+      "answer": "他条件一定なら上がります。",
+      "basisSection": "vacancies"
+    },
+    {
+      "id": "CARD-14-32",
+      "question": "充足済み雇用の価値は？",
+      "answer": "$J=(p-w)/(r+s)$。収入・賃金・割引率・離職率一定、離職後価値0を仮定します。",
+      "basisSection": "vacancies"
+    },
+    {
+      "id": "CARD-14-33",
+      "question": "求人の自由参入条件は？",
+      "answer": "$c=q(\\theta)J$。未充足求人の価値0の下で維持費と期待利得が釣り合います。",
+      "basisSection": "vacancies"
+    },
+    {
+      "id": "CARD-14-34",
+      "question": "自由参入の内点の逼迫度は？",
+      "answer": "$\\theta=(mJ/c)^{1/\\alpha}$。$J>0,\\ c>0$ が必要です。",
+      "basisSection": "vacancies"
+    },
+    {
+      "id": "CARD-14-35",
+      "question": "限界収入が賃金以下なら内点式を適用できますか。",
+      "answer": "できません。正の求人維持費を賄う充足後の純便益がありません。",
+      "basisSection": "vacancies"
+    },
+    {
+      "id": "CARD-14-36",
+      "question": "労働増強とタスク自動化の違いは？",
+      "answer": "増強は人が担当する作業の生産性上昇、自動化は人から機械への担当移転です。",
+      "basisSection": "labor-demand"
+    },
+    {
+      "id": "CARD-14-37",
+      "question": "完全競争で $Q=aE$、賃金 $w$、他費用なしなら価格は？",
+      "answer": "$p=w/a$ です。",
+      "basisSection": "labor-demand"
+    },
+    {
+      "id": "CARD-14-38",
+      "question": "需要 $Q=Dp^{-\\varepsilon}$ の下での雇用量は？",
+      "answer": "$E=Dw^{-\\varepsilon}a^{\\varepsilon-1}$。完全競争、固定賃金、他費用なしを仮定します。",
+      "basisSection": "labor-demand"
+    },
+    {
+      "id": "CARD-14-39",
+      "question": "生産性に関する雇用の弾力性は？",
+      "answer": "$\\partial\\log E/\\partial\\log a=\\varepsilon-1$ です。",
+      "basisSection": "labor-demand"
+    },
+    {
+      "id": "CARD-14-40",
+      "question": "労働増強で雇用が増える条件は？",
+      "answer": "簡約モデルで需要の価格弾力性 $\\varepsilon>1$。需要拡大が省力化を上回ります。",
+      "basisSection": "labor-demand"
+    },
+    {
+      "id": "CARD-14-41",
+      "question": "生産性2倍、需要弾力性.5なら雇用は何倍？",
+      "answer": "$2^{-0.5}\\simeq0.707$ 倍です。賃金・需要係数一定の合成例です。",
+      "basisSection": "labor-demand"
+    },
+    {
+      "id": "CARD-14-42",
+      "question": "実質賃金の式は？",
+      "answer": "基準期1の消費者物価指数 $P_C>0$ で名目賃金を割った $w/P_C$ です。",
+      "basisSection": "wages"
+    },
+    {
+      "id": "CARD-14-43",
+      "question": "名目賃金と物価から実質賃金の成長率を正確に求める式は？",
+      "answer": "$g_{\\mathrm{real}}=(1+g_w)/(1+g_P)-1$ です。",
+      "basisSection": "wages"
+    },
+    {
+      "id": "CARD-14-44",
+      "question": "労働分配率の分母は？",
+      "answer": "対応する期間の名目付加価値です。売上ではありません。",
+      "basisSection": "wages"
+    },
+    {
+      "id": "CARD-14-45",
+      "question": "雇用90、一人当たり報酬1.1、付加価値300なら労働分配率は？",
+      "answer": "99/300＝33%です。",
+      "basisSection": "wages"
+    },
+    {
+      "id": "CARD-14-46",
+      "question": "平均賃金の上昇は同一労働者の賃金上昇を意味しますか。",
+      "answer": "必ずしも意味しません。低賃金者の退出など構成変化でも平均は上がります。",
+      "basisSection": "wages"
+    },
+    {
+      "id": "CARD-14-47",
+      "question": "熟練ストックの更新式は？",
+      "answer": "$B_{t+1}=(1-\\delta)B_t+\\lambda n_t$。$\\delta$ は退出割合、$\\lambda$ は熟練移行割合です。",
+      "basisSection": "skills"
+    },
+    {
+      "id": "CARD-14-48",
+      "question": "採用一定で退出割合正なら定常熟練ストックは？",
+      "answer": "$B^*=\\lambda n/\\delta$ です。",
+      "basisSection": "skills"
+    },
+    {
+      "id": "CARD-14-49",
+      "question": "採用一定の場合の熟練ストックの移行解は？",
+      "answer": "$B_t=B^*+(1-\\delta)^t(B_0-B^*)$ です。",
+      "basisSection": "skills"
+    },
+    {
+      "id": "CARD-14-50",
+      "question": "熟練移行割合.5、退出割合.1、年60人採用なら定常熟練者数は？",
+      "answer": "300人です。",
+      "basisSection": "skills"
+    },
+    {
+      "id": "CARD-14-51",
+      "question": "退出割合.1、年60人採用で熟練者500人を維持する移行割合は？",
+      "answer": "50/60＝5/6です。",
+      "basisSection": "skills"
+    },
+    {
+      "id": "CARD-14-52",
+      "question": "年40人採用で熟練者500人を維持できますか。",
+      "answer": "退出割合.1のままでは移行割合1.25が必要で不可能です。",
+      "basisSection": "skills"
+    },
+    {
+      "id": "CARD-14-53",
+      "question": "日本の2026年10月の季節調整失業率は？",
+      "answer": "2.4%です。12月1日公表の15歳以上労働力人口が対象です。",
+      "basisSection": "japan"
+    },
+    {
+      "id": "CARD-14-54",
+      "question": "2026年10月の有効求人倍率1.19はモデルの瞬時ストック比と同じですか。",
+      "answer": "必ずしも同じではありません。ハローワークの期間中の有効求人・求職の行政記録です。",
+      "basisSection": "japan"
+    },
+    {
+      "id": "CARD-14-55",
+      "question": "情報通信業の新規求人増から新卒プログラマーの採用増を推論できますか。",
+      "answer": "できません。産業全体と年齢・職種別の採用を区別します。",
+      "basisSection": "japan"
+    },
+    {
+      "id": "CARD-14-56",
+      "question": "大学卒業予定者の内定率の分母は？",
+      "answer": "就職希望者です。卒業予定者全員ではありません。",
+      "basisSection": "japan"
+    },
+    {
+      "id": "CARD-14-57",
+      "question": "職業曝露とは？",
+      "answer": "職業の作業にAIが技術的に関与できる度合いです。実際の導入・失職とは別です。",
+      "basisSection": "empirical"
+    },
+    {
+      "id": "CARD-14-58",
+      "question": "Stanfordの2026年8月改訂版の若手雇用19%の値は？",
+      "answer": "米国給与記録の22–25歳の高曝露職種の2026年6月雇用が、低曝露職種と同様に伸びた場合の比較水準より19%低いという結果です。若者全員の失職率ではありません。",
+      "basisSection": "empirical"
+    },
+    {
+      "id": "CARD-14-59",
+      "question": "OECD調査で人員減企業11%、うちAI主要因9%なら全導入企業で何%？",
+      "answer": "約0.99%です。企業割合であり労働者の失職率ではありません。",
+      "basisSection": "empirical"
+    },
+    {
+      "id": "CARD-14-60",
+      "question": "差の差で職種固定効果・時点固定効果を入れれば因果識別は十分ですか。",
+      "answer": "いいえ。平行トレンド、異質ショック、波及、標本構成などを検討します。",
+      "basisSection": "empirical"
+    },
+    {
+      "id": "CARD-14-61",
+      "question": "二値曝露の対数雇用係数を比率効果に戻す式は？",
+      "answer": "条件を満たすモデルの下で $e^\\beta-1$ です。",
+      "basisSection": "empirical"
+    },
+    {
+      "id": "CARD-14-62",
+      "question": "人的タスク比率の低下は同率の失業を意味しますか。",
+      "answer": "いいえ。構造モデルの長期結果と労働市場の移行・求職摩擦は別です。",
+      "basisSection": "automation-research"
+    },
+    {
+      "id": "CARD-14-63",
+      "question": "Nakamuraらの1994–2020年日本製造業推計は現在の生成AI導入率ですか。",
+      "answer": "いいえ。52業種の歴史的データを使った構造自動化度の推定です。",
+      "basisSection": "automation-research"
+    },
+    {
+      "id": "CARD-14-64",
+      "question": "w35793の恒久的32.6%は実現した生産性成長率ですか。",
+      "answer": "いいえ。AI関連株式収益率をモデルで換算したソフトウェア生産性の市場期待です。",
+      "basisSection": "software-channel"
+    },
+    {
+      "id": "CARD-14-65",
+      "question": "恒久的GDP水準効果3.61%は年成長率3.61%ですか。",
+      "answer": "いいえ。水準変化と毎年の成長率は別です。",
+      "basisSection": "software-channel"
+    },
+    {
+      "id": "CARD-14-66",
+      "question": "企業幹部のAI生産性期待は実測の因果効果ですか。",
+      "answer": "いいえ。自己申告・期待であり、価格や投入構成の影響も考慮します。",
+      "basisSection": "executives"
+    },
+    {
+      "id": "CARD-14-67",
+      "question": "OECDの2026年12月試算の潜在MFP寄与は実測TFP成長率ですか。",
+      "answer": "いいえ。曝露・利用頻度・タスク生産性等の仮定に依存します。",
+      "basisSection": "executives"
+    },
+    {
+      "id": "CARD-14-68",
+      "question": "AI技能不足時の知識生産への限界対数効果は？",
+      "answer": "$(\\tau-s_A)/(s_A(1-s_A))$。$0<s_A\\le\\tau<1$ で非負です。",
+      "basisSection": "augmentation"
+    },
+    {
+      "id": "CARD-14-69",
+      "question": "AI技能比率が比較優位タスク比率に等しいと限界効果は？",
+      "answer": "$s_A=\\tau$ なら0です。雇用の実証結果ではありません。",
+      "basisSection": "augmentation"
+    }
+  ]
+}
