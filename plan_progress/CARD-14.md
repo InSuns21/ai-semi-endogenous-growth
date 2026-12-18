@@ -11,4 +11,4 @@
 - [ ] 自由移動・自己評価・表示確認
 
 ## 作業記録
-claim PR / 実装PR / head / CI / 検証 / 未済 / 障害 / 次候補: 未着手
+claim PR / 実装PR / head / CI / 検証 / 未済 / 障害 / 次候補: 2026-12-18 14:43 JST claim: ChatGPT / CARD-14 専有。EX-14・LEC-14完了、open PRなし。
