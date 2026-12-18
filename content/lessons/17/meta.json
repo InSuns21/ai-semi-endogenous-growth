@@ -1,0 +1,89 @@
+{
+  "id": "LEC-17",
+  "title": "AGI社会の一般均衡",
+  "summary": "家計・企業・研究・政府の予算と市場清算から静学均衡の存在・一意性を証明し、動学的資源制約と研究自動化・需要制約のモデルを比較します。",
+  "prerequisites": [
+    "LEC-03",
+    "LEC-05",
+    "LEC-09",
+    "LEC-13",
+    "LEC-15",
+    "LEC-16"
+  ],
+  "objectives": [
+    "主体の選択・価格・資源制約を区別する",
+    "二部門の一般均衡の存在・一意性を証明する",
+    "研究買取価格の比較静学と家計予算を計算する",
+    "動学的な家計・政府・研究の条件を組み立てる",
+    "研究自動化の発散近似とBISの参入条件を比較する",
+    "理論と実証、均衡条件と予測を区別する"
+  ],
+  "legacyRefs": [
+    "第6回_講義資料_演習解答付.md",
+    "第7回_講義資料_演習解答付.md",
+    "第8回_講義資料_演習解答付.md",
+    "第9回_講義資料_演習解答付.md"
+  ],
+  "sourceIds": [
+    "RAMSEY-1928",
+    "ROMER-1990",
+    "AGHION-HOWITT-1992",
+    "JONES-1995",
+    "FR-TK-2026",
+    "FR-BIS-2026"
+  ],
+  "status": "complete",
+  "revision": 1,
+  "terms": [
+    {
+      "term": "一般均衡",
+      "definition": "主体の選択と複数市場の清算が同時に成立する状態。",
+      "sectionId": "question"
+    },
+    {
+      "term": "価値尺度",
+      "definition": "他の価格を表す基準となる財。",
+      "sectionId": "agents"
+    },
+    {
+      "term": "市場清算",
+      "definition": "財・生産要素・資産の需要と供給が一致すること。",
+      "sectionId": "agents"
+    },
+    {
+      "term": "一括税",
+      "definition": "主体の選択に対する限界税率がゼロの税。",
+      "sectionId": "static-model"
+    },
+    {
+      "term": "ワルラス法則",
+      "definition": "各主体の予算から導かれる、価格で評価した超過需要の総和がゼロになる性質。",
+      "sectionId": "existence"
+    },
+    {
+      "term": "陰関数定理",
+      "definition": "方程式が定める解を条件付きでパラメータの関数として微分する定理。",
+      "sectionId": "comparative"
+    },
+    {
+      "term": "横断性条件",
+      "definition": "無限期間の最適化で端点の資産価値を制約する条件。",
+      "sectionId": "dynamics"
+    },
+    {
+      "term": "無裁定条件",
+      "definition": "資産の期待収益率と他の利用可能な投資の収益率の整合条件。",
+      "sectionId": "bis"
+    },
+    {
+      "term": "自由参入条件",
+      "definition": "参入利益が正にならず、正の参入時は価値と費用が一致する条件。",
+      "sectionId": "bis"
+    },
+    {
+      "term": "消費率",
+      "definition": "GDPに対する消費支出の比率。",
+      "sectionId": "bis"
+    }
+  ]
+}
