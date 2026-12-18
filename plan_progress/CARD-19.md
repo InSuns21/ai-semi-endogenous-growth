@@ -11,4 +11,4 @@
 - [ ] 自由移動・自己評価・表示確認
 
 ## 作業記録
-claim PR / 実装PR / head / CI / 検証 / 未済 / 障害 / 次候補: 未着手
+claim PR / 実装PR / head / CI / 検証 / 未済 / 障害 / 次候補: 2026-12-18 21:12 JST claim / 担当 ChatGPT / LEC-19、EX-19 完了・依存完了・open PRなし。既存REV-DESIGN-01とは資産競合なし。共有ファイル変更は実装PRで差分検査。
