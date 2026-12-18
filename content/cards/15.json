@@ -1,0 +1,414 @@
+{
+  "lessonId": "LEC-15",
+  "status": "complete",
+  "revision": 1,
+  "sourceIds": [
+    "ROMER-1990",
+    "AGHION-HOWITT-1992",
+    "LABOR-BEA-K-2026",
+    "LABOR-RICE-CAPITAL-2026",
+    "FR-OECD-2026",
+    "HSIEH-KLENOW-2009",
+    "DELOECKER-EECKHOUT-UNGER-2020",
+    "LABOR-OECD-AI-MARKETS-2026",
+    "LABOR-OECD-AI-COMPETITION-2026"
+  ],
+  "items": [
+    {
+      "id": "CARD-15-01",
+      "question": "AIサービスの価格が下がればマークアップも下がりますか。",
+      "answer": "必ずしも下がりません。限界費用が価格より大きな割合で低下すれば、価格と限界費用の比は上がります。",
+      "basisSection": "question"
+    },
+    {
+      "id": "CARD-15-02",
+      "question": "資本ストックと資本サービス価格の違いは？",
+      "answer": "ストックは設備等の保有量、サービス価格は設備を一定期間利用するための費用です。",
+      "basisSection": "capital-cost"
+    },
+    {
+      "id": "CARD-15-03",
+      "question": "連続時間の資本の利用者費用は？",
+      "answer": "$R_K=P_K(r+\\delta-g_P)$。同一リスク、税・調整費用なしの無裁定条件です。",
+      "basisSection": "capital-cost"
+    },
+    {
+      "id": "CARD-15-04",
+      "question": "設備価格が下落すると利用者費用はどう変化しますか。",
+      "answer": "他条件一定で価格成長率 $g_P$ が下がると、利用者費用は増加します。",
+      "basisSection": "capital-cost"
+    },
+    {
+      "id": "CARD-15-05",
+      "question": "利用者費用の単位は？",
+      "answer": "通貨/設備単位/年です。購入価格は通貨/設備単位、各率は年の逆数です。",
+      "basisSection": "capital-cost"
+    },
+    {
+      "id": "CARD-15-06",
+      "question": "離散時間の1期期末払いの利用者費用は？",
+      "answer": "$R_{K,t+1}=(1+r)P_{K,t}-(1-\\delta)P_{K,t+1}$ です。",
+      "basisSection": "capital-cost"
+    },
+    {
+      "id": "CARD-15-07",
+      "question": "価格2000、金利.04、減耗.15、価格成長率-.08なら連続時間の利用者費用は？",
+      "answer": "$2000(.04+.15+.08)=540$（年換算）です。",
+      "basisSection": "capital-cost"
+    },
+    {
+      "id": "CARD-15-08",
+      "question": "価格2000、1期金利4%、減耗15%、翌期価格8%下落なら期末払いは？",
+      "answer": "$2000(1.04)-.85(1840)=516$ です。連続時間の年換算とは異なります。",
+      "basisSection": "capital-cost"
+    },
+    {
+      "id": "CARD-15-09",
+      "question": "資本費用540、変動費.08、年間4000時間の平均単価は？",
+      "answer": "$540/4000+.08=.215$（通貨/時間）です。",
+      "basisSection": "capital-cost"
+    },
+    {
+      "id": "CARD-15-10",
+      "question": "資本費用を稼働時間で割った平均単価は短期限界費用と同じですか。",
+      "answer": "一般には異なります。余剰容量があれば短期限界費用は変動費に近く、容量制約下では機会費用も生じます。",
+      "basisSection": "capital-cost"
+    },
+    {
+      "id": "CARD-15-11",
+      "question": "陳腐化を減耗率と資本価格の下落の両方に含める際の注意は？",
+      "answer": "同じ損失を二重計上しないことです。",
+      "basisSection": "capital-cost"
+    },
+    {
+      "id": "CARD-15-12",
+      "question": "資本蓄積式と定常維持投資は？",
+      "answer": "$\\dot K=I-\\delta K$。定常維持には $I=\\delta K$ が必要です。",
+      "basisSection": "capital-cost"
+    },
+    {
+      "id": "CARD-15-13",
+      "question": "マークアップとラーナー指数の定義は？",
+      "answer": "マークアップは $\\mu=p/MC$、ラーナー指数は $(p-MC)/p=1-1/\\mu$ です。",
+      "basisSection": "markup"
+    },
+    {
+      "id": "CARD-15-14",
+      "question": "単一製品独占企業の内点の利潤最大化条件は？",
+      "answer": "$p(Q)+Qp'(Q)=MC$。限界収入と限界費用が等しくなります。",
+      "basisSection": "markup"
+    },
+    {
+      "id": "CARD-15-15",
+      "question": "需要の価格弾力性の絶対値とマークアップの関係は？",
+      "answer": "$\\mu=\\varepsilon/(\\varepsilon-1)$。微分可能な右下がり需要、内点、一製品、正の限界費用を仮定し $\\varepsilon>1$ が必要です。",
+      "basisSection": "markup"
+    },
+    {
+      "id": "CARD-15-16",
+      "question": "弾力性3、限界費用4なら最適価格は？",
+      "answer": "定弾力性需要・一定限界費用のモデルで $p^*=6$ です。",
+      "basisSection": "markup"
+    },
+    {
+      "id": "CARD-15-17",
+      "question": "定弾力性需要で最適価格が一意である理由は？",
+      "answer": "利潤の価格微分の符号が $p^*=\\varepsilon c/(\\varepsilon-1)$ の前後で正から負に変わるためです。",
+      "basisSection": "markup"
+    },
+    {
+      "id": "CARD-15-18",
+      "question": "一階条件だけで任意の需要の大域的最適価格を確定できますか。",
+      "answer": "できません。二階条件、他の停留点、境界、操業停止も確認します。",
+      "basisSection": "markup"
+    },
+    {
+      "id": "CARD-15-19",
+      "question": "固定費のある一定限界費用モデルの利潤は？",
+      "answer": "$\\pi=(p-c)Q-F$ です。",
+      "basisSection": "markup"
+    },
+    {
+      "id": "CARD-15-20",
+      "question": "マークアップが高ければ利益も必ず大きいですか。",
+      "answer": "いいえ。販売量と固定費も利益を左右します。",
+      "basisSection": "markup"
+    },
+    {
+      "id": "CARD-15-21",
+      "question": "回避可能な固定費と埋没費用の違いは？",
+      "answer": "回避可能な固定費は参入等の判断に含め、既に支払い回収できない費用はその後の追加的な操業判断から除きます。",
+      "basisSection": "markup"
+    },
+    {
+      "id": "CARD-15-22",
+      "question": "価格10から6、限界費用8から3ならマークアップは？",
+      "answer": "1.25から2へ上がります。価格低下だけでは利潤の変化は分かりません。",
+      "basisSection": "markup"
+    },
+    {
+      "id": "CARD-15-23",
+      "question": "線形逆需要 $p=a-bQ$、一定限界費用 $c$ の独占数量は？",
+      "answer": "$Q^m=(a-c)/(2b)$。$a>c>0,b>0$、固定費は埋没済みとします。",
+      "basisSection": "monopoly"
+    },
+    {
+      "id": "CARD-15-24",
+      "question": "同じ線形需要モデルの独占価格は？",
+      "answer": "$p^m=(a+c)/2$ です。",
+      "basisSection": "monopoly"
+    },
+    {
+      "id": "CARD-15-25",
+      "question": "限界費用価格での効率的数量は？",
+      "answer": "線形需要 $p=a-bQ$、$a>c>0,b>0$ なら $Q^c=(a-c)/b$ です。",
+      "basisSection": "monopoly"
+    },
+    {
+      "id": "CARD-15-26",
+      "question": "線形需要・一定限界費用の独占による死荷重は？",
+      "answer": "$(a-c)^2/(8b)$。固定費は埋没済みとし、競争的数量との総余剰差です。",
+      "basisSection": "monopoly"
+    },
+    {
+      "id": "CARD-15-27",
+      "question": "逆需要 $p=140-2Q$、限界費用20の独占死荷重は？",
+      "answer": "$120^2/(8\\times2)=900$ です。",
+      "basisSection": "monopoly"
+    },
+    {
+      "id": "CARD-15-28",
+      "question": "独占利潤はすべて社会的な死荷重ですか。",
+      "answer": "いいえ。消費者から生産者への所得移転と、総余剰の減少を区別します。",
+      "basisSection": "monopoly"
+    },
+    {
+      "id": "CARD-15-29",
+      "question": "限界費用価格の強制が動学的にも最適とは限らない理由は？",
+      "answer": "研究開発の固定費回収と革新誘因への影響があるためです。",
+      "basisSection": "monopoly"
+    },
+    {
+      "id": "CARD-15-30",
+      "question": "経済的レントの定義は？",
+      "answer": "投入を現在の用途に留めるために必要な機会費用を超える所得です。",
+      "basisSection": "rents"
+    },
+    {
+      "id": "CARD-15-31",
+      "question": "同一リスクの代替用途の純収益80、現用途120ならレントは？",
+      "answer": "同じ期間で比較すれば40です。",
+      "basisSection": "rents"
+    },
+    {
+      "id": "CARD-15-32",
+      "question": "Romer型の中間財需要 $p(x)=\\alpha A x^{\\alpha-1}$ で最適価格は？",
+      "answer": "$p^*=c/\\alpha$。$0<\\alpha<1,A,c>0$、一定限界費用・独占企業を仮定します。",
+      "basisSection": "rents"
+    },
+    {
+      "id": "CARD-15-33",
+      "question": "同じRomer型モデルの最適数量は？",
+      "answer": "$x^*=(\\alpha^2 A/c)^{1/(1-\\alpha)}$ です。",
+      "basisSection": "rents"
+    },
+    {
+      "id": "CARD-15-34",
+      "question": "知識の非競合性とは？",
+      "answer": "複数主体が同時に利用できる性質です。排除可能性や推論時の計算費用とは別です。",
+      "basisSection": "rents"
+    },
+    {
+      "id": "CARD-15-35",
+      "question": "革新後の年間純収益 $\\Pi$、消滅率 $\\lambda$、割引率 $r$ の期待現在価値は？",
+      "answer": "$V=\\Pi/(r+\\lambda)$。一定収益、一定消滅ハザード、$r>0,\\lambda\\ge0$ を仮定します。",
+      "basisSection": "rents"
+    },
+    {
+      "id": "CARD-15-36",
+      "question": "年間純収益30、割引率.05、消滅率.10なら期待現在価値は？",
+      "answer": "$30/.15=200$ です。",
+      "basisSection": "rents"
+    },
+    {
+      "id": "CARD-15-37",
+      "question": "研究の私的価値と社会的価値が異なる理由は？",
+      "answer": "社会的価値には知識波及や消費者余剰も含まれ、企業が回収する純収益とは一致しないためです。",
+      "basisSection": "rents"
+    },
+    {
+      "id": "CARD-15-38",
+      "question": "HHIの定義は？",
+      "answer": "合計1の市場シェア $s_i$ に対して $HHI=\\sum_i s_i^2$ です。",
+      "basisSection": "concentration"
+    },
+    {
+      "id": "CARD-15-39",
+      "question": "n社の市場でHHIの上下限は？",
+      "answer": "$1/n\\le HHI\\le1$。下限は等シェア、上限は全シェアが1社の場合です。",
+      "basisSection": "concentration"
+    },
+    {
+      "id": "CARD-15-40",
+      "question": "シェア40%、30%、20%、10%のHHIは？",
+      "answer": ".30（百分率表記の二乗和では3000）です。",
+      "basisSection": "concentration"
+    },
+    {
+      "id": "CARD-15-41",
+      "question": "20%と10%の企業が合併し他シェア不変ならHHIの増分は？",
+      "answer": "$2(.2)(.1)=.04$ です。",
+      "basisSection": "concentration"
+    },
+    {
+      "id": "CARD-15-42",
+      "question": "HHIが高くてもマークアップが1になり得る反例は？",
+      "answer": "同一製品・同一一定限界費用・容量制約なしの2社ベルトラン競争です。等分販売ならHHI=.5でも価格は限界費用と一致します。",
+      "basisSection": "concentration"
+    },
+    {
+      "id": "CARD-15-43",
+      "question": "垂直統合とは？",
+      "answer": "異なる供給連鎖の層の企業活動を単一企業が担うことです。",
+      "basisSection": "concentration"
+    },
+    {
+      "id": "CARD-15-44",
+      "question": "線形需要・上流独占・下流独占で上流の最適卸価格は？",
+      "answer": "$w^*=(a+c)/2$。逆需要 $p=a-bQ$、$a>c>0,b>0$、下流の追加費用なしを仮定します。",
+      "basisSection": "concentration"
+    },
+    {
+      "id": "CARD-15-45",
+      "question": "同じ二段階独占での最終数量は？",
+      "answer": "$Q=(a-c)/(4b)$。統合独占の数量の半分です。",
+      "basisSection": "concentration"
+    },
+    {
+      "id": "CARD-15-46",
+      "question": "垂直統合が必ず社会的余剰を増やすとは限らない理由は？",
+      "answer": "二重マークアップを解消できる一方、競合への供給拒否や参入阻害が起こり得るためです。",
+      "basisSection": "concentration"
+    },
+    {
+      "id": "CARD-15-47",
+      "question": "資本の誤配分とは？",
+      "answer": "総資本量を変えず、配分変更で総産出を増やせる状態です。",
+      "basisSection": "misallocation"
+    },
+    {
+      "id": "CARD-15-48",
+      "question": "産出 $Y_i=A_i k_i^\\rho$ の効率的な資本配分条件は？",
+      "answer": "同一産出価格、総資本固定、$A_i>0,0<\\rho<1$ の下で各社の限界生産力が等しくなります。",
+      "basisSection": "misallocation"
+    },
+    {
+      "id": "CARD-15-49",
+      "question": "上の2社モデルで最適配分が一意な内点となる理由は？",
+      "answer": "総産出が厳密に凹であり、左端では導関数が正の無限大、右端では負の無限大に向かうためです。",
+      "basisSection": "misallocation"
+    },
+    {
+      "id": "CARD-15-50",
+      "question": "上のモデルで最適資本配分の比は？",
+      "answer": "$k_1/k_2=(A_1/A_2)^{1/(1-\\rho)}$ です。",
+      "basisSection": "misallocation"
+    },
+    {
+      "id": "CARD-15-51",
+      "question": "資本費用のくさびがある場合の配分比は？",
+      "answer": "費用倍率 $1+\\tau_i>0$ の下で $k_1/k_2=[(A_1/(1+\\tau_1))/(A_2/(1+\\tau_2))]^{1/(1-\\rho)}$ です。",
+      "basisSection": "misallocation"
+    },
+    {
+      "id": "CARD-15-52",
+      "question": "両社の資本費用倍率が同じなら相対配分は変わりますか。",
+      "answer": "総資本固定の簡約モデルでは変わりません。総投資が内生的な経済で税が無害という意味ではありません。",
+      "basisSection": "misallocation"
+    },
+    {
+      "id": "CARD-15-53",
+      "question": "生産性2対1、資本弾力性.5、総資本100の最適配分は？",
+      "answer": "80対20です。生産性の比でなく、その二乗の比で配分します。",
+      "basisSection": "misallocation"
+    },
+    {
+      "id": "CARD-15-54",
+      "question": "上の例で50対50に配分したときの産出損失率は？",
+      "answer": "$1-3\\sqrt{50}/(2\\sqrt{80}+\\sqrt{20})\\simeq.05132$、約5.13%です。",
+      "basisSection": "misallocation"
+    },
+    {
+      "id": "CARD-15-55",
+      "question": "観測された限界生産力差はすべて政策で除去可能な歪みですか。",
+      "answer": "いいえ。測定誤差、リスク、品質差、調整費用、設備能力差等でも生じ得ます。",
+      "basisSection": "misallocation"
+    },
+    {
+      "id": "CARD-15-56",
+      "question": "可変投入を使うマークアップ推定式は？",
+      "answer": "$\\mu=\\theta_X/s_X$。物量の産出弾力性と売上に対する可変投入費用比率を使い、内点費用最小化と競争的投入市場を仮定します。",
+      "basisSection": "evidence"
+    },
+    {
+      "id": "CARD-15-57",
+      "question": "産出弾力性.4、可変投入費用の売上比率.25なら推定マークアップは？",
+      "answer": "$.4/.25=1.6$ です。",
+      "basisSection": "evidence"
+    },
+    {
+      "id": "CARD-15-58",
+      "question": "売上を物量生産関数の産出として扱う際の問題は？",
+      "answer": "売上には価格と品質の差が混在するため、物量の産出弾力性をそのまま識別できません。",
+      "basisSection": "evidence"
+    },
+    {
+      "id": "CARD-15-59",
+      "question": "設備投資額から計算資本の純増を測るには何が必要ですか。",
+      "answer": "品質調整済み実物数量への換算、減耗、設置時差が必要です。実際のサービス量には稼働率や負荷別性能も必要です。",
+      "basisSection": "evidence"
+    },
+    {
+      "id": "CARD-15-60",
+      "question": "BEAの固定資産勘定はGPUの物理数量を直接示しますか。",
+      "answer": "いいえ。純資産残高、投資、減価償却等の勘定であり、GPU台数や推論量の直接測定ではありません。",
+      "basisSection": "evidence"
+    },
+    {
+      "id": "CARD-15-61",
+      "question": "Riceの二資産モデルのAI容量調整半減期は物理寿命ですか。",
+      "answer": "いいえ。較正モデルでの調整半減期であり、機器の物理的寿命や実測の減耗率ではありません。",
+      "basisSection": "evidence"
+    },
+    {
+      "id": "CARD-15-62",
+      "question": "OECDの2026年7月のAI特許とマークアップの関係を因果効果と解釈できますか。",
+      "answer": "できません。講義で確認した公開概要の報告は関連性であり、生成AIの全面自動化の効果を識別したものではありません。",
+      "basisSection": "ai-markets"
+    },
+    {
+      "id": "CARD-15-63",
+      "question": "トークン単価が半減し、使用数が3倍になれば1試行費用は何倍？",
+      "answer": "入出力とも同じ変化で他費用なしなら1.5倍です。",
+      "basisSection": "ai-markets"
+    },
+    {
+      "id": "CARD-15-64",
+      "question": "一定費用Cの試行を成功まで繰り返す場合の期待総費用は？",
+      "answer": "独立で成功確率 $s\\in(0,1]$ が一定なら $C/s$ です。",
+      "basisSection": "ai-markets"
+    },
+    {
+      "id": "CARD-15-65",
+      "question": "OECDの2026年12月報告の品質調整済みタスク費用は供給側限界費用ですか。",
+      "answer": "いいえ。ベンチマーク評価、トークン価格・使用量、品質調整に基づく指標です。",
+      "basisSection": "ai-markets"
+    },
+    {
+      "id": "CARD-15-66",
+      "question": "モデル階層全体の費用低下と最上位階層の費用増加は矛盾しますか。",
+      "answer": "いいえ。集計対象と期間が異なり、長い推論で使用トークンが増える場合もあります。",
+      "basisSection": "ai-markets"
+    }
+  ]
+}
