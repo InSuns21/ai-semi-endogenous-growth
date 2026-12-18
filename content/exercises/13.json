@@ -1,0 +1,94 @@
+{
+  "lessonId": "LEC-13",
+  "status": "complete",
+  "revision": 1,
+  "sourceIds": [
+    "ACEMOGLU-RESTREPO-2019",
+    "FR-RESTREPO-2024",
+    "FR-DATA-2026",
+    "FR-NKM-2026",
+    "FR-AUG-2026"
+  ],
+  "items": [
+    {
+      "id": "EX-13-01",
+      "questionSection": "q1",
+      "answerSection": "a1",
+      "basisSection": "cost",
+      "legacyRefs": [],
+      "kind": "proof"
+    },
+    {
+      "id": "EX-13-02",
+      "questionSection": "q2",
+      "answerSection": "a2",
+      "basisSection": "cost",
+      "legacyRefs": [
+        "第7回 演習2"
+      ],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-13-03",
+      "questionSection": "q3",
+      "answerSection": "a3",
+      "basisSection": "cost",
+      "legacyRefs": [],
+      "kind": "counterexample"
+    },
+    {
+      "id": "EX-13-04",
+      "questionSection": "q4",
+      "answerSection": "a4",
+      "basisSection": "aggregation",
+      "legacyRefs": [
+        "第7回 演習1",
+        "第7回 演習3"
+      ],
+      "kind": "proof"
+    },
+    {
+      "id": "EX-13-05",
+      "questionSection": "q5",
+      "answerSection": "a5",
+      "basisSection": "aggregation",
+      "legacyRefs": [],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-13-06",
+      "questionSection": "q6",
+      "answerSection": "a6",
+      "basisSection": "wage",
+      "legacyRefs": [],
+      "kind": "counterexample"
+    },
+    {
+      "id": "EX-13-07",
+      "questionSection": "q7",
+      "answerSection": "a7",
+      "basisSection": "new-tasks",
+      "legacyRefs": [],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-13-08",
+      "questionSection": "q8",
+      "answerSection": "a8",
+      "basisSection": "augmentation",
+      "legacyRefs": [],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-13-09",
+      "questionSection": "q9",
+      "answerSection": "a9",
+      "basisSection": "nkm",
+      "legacyRefs": [
+        "第7回 演習4",
+        "第7回 補講（思想史・AI接続）"
+      ],
+      "kind": "empirical-policy"
+    }
+  ]
+}
