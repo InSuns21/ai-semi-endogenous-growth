@@ -76,10 +76,12 @@
     "content/lessons/14/meta.json": "0b0b53ef63716cb843f3fe07488850ec5a5b287b6a5874982c7b368072c949c4",
     "content/lessons/15/index.md": "984e0b2e233358f25422a57e0f73601734991365d852ae842e9d7104e518f9e9",
     "content/lessons/15/meta.json": "b479f14bcb5056348f329a4c982b088237887e10d751cb17d33afcada0db8544",
+    "content/lessons/16/index.md": "9fd4d7e8baf881be3fbe0aa0032ce2abeb54ace26a81e247dd88f3b3775d47e2",
+    "content/lessons/16/meta.json": "0a97a25be75cd781b26a28715a186427fe28434391f5547d644797a807080c42",
     "evidence/EVID-AI.json": "0e4b4e1b2781493f39d589ab017160f77b925ecb9abfe1ff022760e4c8ef5059",
     "evidence/EVID-CLASSICS.json": "2e355e2ccfa4acba3f7fdb9109371849d5488e83c77ed9d4121e9d5dbbd44697",
     "evidence/EVID-FRONTIER.json": "fd7443cba7da64166279b8fcf9172f8c608b61049f46cbc2057e0d10162141d8",
-    "evidence/EVID-LABOR.json": "640a723da8fcd908566a3dd5f94afc3ae66ebe278a1f3a048f5e700912ebeb75",
+    "evidence/EVID-LABOR.json": "48256054b3d27fdd0f7ac6e86227749fdbc9cc33fc7cbbabe199e57a3282b80e",
     "evidence/EVID-PROD.json": "29337f5d6545c68d894d71089afeb4fbc60a10dd3d28ff47d7d77aa9fbd716d4"
   },
   "sourceIds": [
@@ -140,6 +142,9 @@
     "HSIEH-KLENOW-2009",
     "DELOECKER-EECKHOUT-UNGER-2020",
     "LABOR-OECD-AI-MARKETS-2026",
-    "LABOR-OECD-AI-COMPETITION-2026"
+    "LABOR-OECD-AI-COMPETITION-2026",
+    "LABOR-JP-REDIST-2025",
+    "LABOR-US-SCF-BARR-2026",
+    "LABOR-IMF-AI-INEQUALITY-2025"
   ]
 }
