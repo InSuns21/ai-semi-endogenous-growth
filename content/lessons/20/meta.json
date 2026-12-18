@@ -1,0 +1,90 @@
+{
+  "id": "LEC-20",
+  "title": "因果推論とAIの経済効果",
+  "summary": "反実仮想・固定効果・差の差法・操作変数・クラスタ推論を導出し、AI導入効果と累積TFP寄与の識別条件を検証します。",
+  "prerequisites": [
+    "LEC-02",
+    "LEC-05",
+    "LEC-14",
+    "LEC-19"
+  ],
+  "objectives": [
+    "反実仮想と選択バイアスを分解する",
+    "パネル固定効果の推定式を導出する",
+    "DiDの識別条件と段階導入の反例を説明する",
+    "IVの排除制約とLATEを説明する",
+    "クラスタ頑健分散を計算する",
+    "成長率と累積水準効果を区別し実証研究を比較する"
+  ],
+  "legacyRefs": [
+    "第11回_講義資料_演習解答付.md",
+    "第12回_講義資料_演習解答付.md"
+  ],
+  "sourceIds": [
+    "FR-NKM-2026",
+    "FR-SWE-2026",
+    "FR-EXEC-2026",
+    "FR-IMF-2026",
+    "PROD-NOY-2023",
+    "PROD-BLR-2025",
+    "PROD-AIR-1996",
+    "PROD-CS-2021",
+    "PROD-SA-2021",
+    "PROD-CM-2015",
+    "PROD-RBB-2026"
+  ],
+  "status": "complete",
+  "revision": 1,
+  "terms": [
+    {
+      "term": "反実仮想",
+      "definition": "実際には選択しなかった処置経路の潜在結果。",
+      "sectionId": "potential-outcomes"
+    },
+    {
+      "term": "識別",
+      "definition": "データ分布と仮定から推定対象を一意に定めること。",
+      "sectionId": "potential-outcomes"
+    },
+    {
+      "term": "ITT",
+      "definition": "実際の利用状況を問わず元の割付群を比較する効果。",
+      "sectionId": "rct"
+    },
+    {
+      "term": "二方向固定効果",
+      "definition": "個体効果と時点効果を同時に含む回帰。",
+      "sectionId": "fixed-effects"
+    },
+    {
+      "term": "差の差法",
+      "definition": "処置群の前後差から対照群の前後差を引く方法。",
+      "sectionId": "did"
+    },
+    {
+      "term": "平行トレンド",
+      "definition": "処置がなければ両群の平均結果の変化が同じという仮定。",
+      "sectionId": "did"
+    },
+    {
+      "term": "イベントスタディ",
+      "definition": "処置からの相対時点ごとの効果の推移を分析する方法。",
+      "sectionId": "staggered-did"
+    },
+    {
+      "term": "操作変数",
+      "definition": "内生変数の外生的な変動を取り出すための変数。",
+      "sectionId": "iv"
+    },
+    {
+      "term": "局所平均処置効果",
+      "definition": "操作変数によって処置を変える遵守者の平均処置効果。",
+      "sectionId": "iv"
+    },
+    {
+      "term": "クラスタ頑健分散",
+      "definition": "クラスタ内の誤差相関を許した分散推定量。",
+      "sectionId": "cluster"
+    }
+  ]
+}

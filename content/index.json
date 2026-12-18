@@ -96,11 +96,13 @@
     "content/lessons/18/meta.json": "b5d2676de8e0ecc256ddf6a9880064e19a0545f415f018e192fe086fbd1dc3cd",
     "content/lessons/19/index.md": "6f24e3e11efea2c082cb2ecdaffaa9e4d5a75b49e5dbc4eebcca7931fb3df57d",
     "content/lessons/19/meta.json": "ed8c859be0f990fc742969be905121a61f123e01ba96d2ee85074101fd0c8b6e",
+    "content/lessons/20/index.md": "09e4718d878a843fe2050b4542566c1e9f7df7682a48f5816eb92b6c6574083a",
+    "content/lessons/20/meta.json": "6b4496980b02d75f86b81a7fbe3008c34d6e413c42edb6baca0f90dc24e918aa",
     "evidence/EVID-AI.json": "0e4b4e1b2781493f39d589ab017160f77b925ecb9abfe1ff022760e4c8ef5059",
     "evidence/EVID-CLASSICS.json": "2e355e2ccfa4acba3f7fdb9109371849d5488e83c77ed9d4121e9d5dbbd44697",
     "evidence/EVID-FRONTIER.json": "8a13408c4caeae9709b0c51d75fcb596766af080c953925aae1562fdf3e3fc16",
     "evidence/EVID-LABOR.json": "48256054b3d27fdd0f7ac6e86227749fdbc9cc33fc7cbbabe199e57a3282b80e",
-    "evidence/EVID-PROD.json": "29337f5d6545c68d894d71089afeb4fbc60a10dd3d28ff47d7d77aa9fbd716d4"
+    "evidence/EVID-PROD.json": "b2fd08671b12ed8db417af6346c52548ad7a2a2d80af59248a52a7e3a17ed6b6"
   },
   "sourceIds": [
     "SMITH-1776",
@@ -165,6 +167,12 @@
     "LABOR-US-SCF-BARR-2026",
     "LABOR-IMF-AI-INEQUALITY-2025",
     "FR-BIS-2026",
-    "FR-IMF-2026"
+    "FR-IMF-2026",
+    "PROD-NOY-2023",
+    "PROD-AIR-1996",
+    "PROD-CS-2021",
+    "PROD-SA-2021",
+    "PROD-CM-2015",
+    "PROD-RBB-2026"
   ]
 }
