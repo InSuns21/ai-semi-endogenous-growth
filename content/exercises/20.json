@@ -1,0 +1,122 @@
+{
+  "lessonId": "LEC-20",
+  "status": "complete",
+  "revision": 1,
+  "sourceIds": [
+    "PROD-AIR-1996",
+    "PROD-CS-2021",
+    "PROD-SA-2021",
+    "PROD-CM-2015",
+    "PROD-RBB-2026",
+    "FR-NKM-2026",
+    "FR-SWE-2026",
+    "FR-EXEC-2026",
+    "PROD-EXEC-JFI-2026",
+    "FR-IMF-2026"
+  ],
+  "items": [
+    {
+      "id": "EX-20-01",
+      "questionSection": "q1",
+      "answerSection": "a1",
+      "basisSection": "potential-outcomes",
+      "legacyRefs": [],
+      "kind": "concept"
+    },
+    {
+      "id": "EX-20-02",
+      "questionSection": "q2",
+      "answerSection": "a2",
+      "basisSection": "fixed-effects",
+      "legacyRefs": [
+        "第12回 講義本文（固定効果）"
+      ],
+      "kind": "proof"
+    },
+    {
+      "id": "EX-20-03",
+      "questionSection": "q3",
+      "answerSection": "a3",
+      "basisSection": "did",
+      "legacyRefs": [
+        "第11回 補講（DiD）"
+      ],
+      "kind": "proof"
+    },
+    {
+      "id": "EX-20-04",
+      "questionSection": "q4",
+      "answerSection": "a4",
+      "basisSection": "staggered-did",
+      "legacyRefs": [],
+      "kind": "counterexample"
+    },
+    {
+      "id": "EX-20-05",
+      "questionSection": "q5",
+      "answerSection": "a5",
+      "basisSection": "iv",
+      "legacyRefs": [
+        "第11回 補講（IV）"
+      ],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-20-06",
+      "questionSection": "q6",
+      "answerSection": "a6",
+      "basisSection": "cluster",
+      "legacyRefs": [],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-20-07",
+      "questionSection": "q7",
+      "answerSection": "a7",
+      "basisSection": "detection",
+      "legacyRefs": [],
+      "kind": "counterexample"
+    },
+    {
+      "id": "EX-20-08",
+      "questionSection": "q8",
+      "answerSection": "a8",
+      "basisSection": "growth-accounting",
+      "legacyRefs": [
+        "第12回 演習1・3・4"
+      ],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-20-09",
+      "questionSection": "q9",
+      "answerSection": "a9",
+      "basisSection": "cluster",
+      "legacyRefs": [
+        "第12回 演習2"
+      ],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-20-10",
+      "questionSection": "q10",
+      "answerSection": "a10",
+      "basisSection": "growth-link",
+      "legacyRefs": [
+        "第11回 演習1・2・3・4"
+      ],
+      "kind": "proof"
+    },
+    {
+      "id": "EX-20-11",
+      "questionSection": "q11",
+      "answerSection": "a11",
+      "basisSection": "evidence",
+      "legacyRefs": [
+        "第11回 演習5",
+        "第12回 演習5"
+      ],
+      "kind": "empirical-policy"
+    }
+  ]
+}
