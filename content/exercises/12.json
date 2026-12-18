@@ -1,0 +1,92 @@
+{
+  "lessonId": "LEC-12",
+  "status": "complete",
+  "revision": 1,
+  "sourceIds": [
+    "JONES-1995",
+    "LABOR-WDR-2026",
+    "LABOR-WTO-GTOS-2026",
+    "LABOR-ILO-DIVIDE-2026",
+    "LABOR-IEA-2026"
+  ],
+  "items": [
+    {
+      "id": "EX-12-01",
+      "questionSection": "q1",
+      "answerSection": "a1",
+      "basisSection": "channels",
+      "legacyRefs": [],
+      "kind": "concept"
+    },
+    {
+      "id": "EX-12-02",
+      "questionSection": "q2",
+      "answerSection": "a2",
+      "basisSection": "catchup",
+      "legacyRefs": [],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-12-03",
+      "questionSection": "q3",
+      "answerSection": "a3",
+      "basisSection": "growth-model",
+      "legacyRefs": [
+        "第8回 演習1・補講（国外知識項への拡張）"
+      ],
+      "kind": "proof"
+    },
+    {
+      "id": "EX-12-04",
+      "questionSection": "q4",
+      "answerSection": "a4",
+      "basisSection": "access",
+      "legacyRefs": [
+        "第8回 補講 チェックポイント6（技術拡散）"
+      ],
+      "kind": "counterexample"
+    },
+    {
+      "id": "EX-12-05",
+      "questionSection": "q5",
+      "answerSection": "a5",
+      "basisSection": "trade",
+      "legacyRefs": [],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-12-06",
+      "questionSection": "q6",
+      "answerSection": "a6",
+      "basisSection": "open-economy",
+      "legacyRefs": [],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-12-07",
+      "questionSection": "q7",
+      "answerSection": "a7",
+      "basisSection": "carbon",
+      "legacyRefs": [
+        "第8回 補講 チェックポイント6（炭素価格）"
+      ],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-12-08",
+      "questionSection": "q8",
+      "answerSection": "a8",
+      "basisSection": "evidence-data",
+      "legacyRefs": [],
+      "kind": "empirical-policy"
+    },
+    {
+      "id": "EX-12-09",
+      "questionSection": "q9",
+      "answerSection": "a9",
+      "basisSection": "evidence-policy",
+      "legacyRefs": [],
+      "kind": "empirical-policy"
+    }
+  ]
+}
