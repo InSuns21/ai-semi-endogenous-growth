@@ -238,6 +238,23 @@ try {
           assert.ok(await page.locator('.math-scroll').evaluateAll(nodes=>nodes.filter(n=>n.scrollWidth>n.clientWidth+1).every(n=>{n.scrollLeft=n.scrollWidth;return n.scrollLeft>0;})));
         }
       }
+      if(lesson.id==='LEC-12'){
+        const source=await readFile(join(root,'content/lessons/12/index.md'),'utf8');
+        const delimiters=source.split('\n').filter(line=>line.trim()==='$$').length;
+        assert.equal(delimiters%2,0);
+        assert.equal(await page.locator('main .katex-display').count(),delimiters/2);
+        assert.equal(await page.locator('main .katex-error').count(),0);
+        assert.ok(await page.locator('main table').count()>=12);
+        for(const id of ['channels','catchup','growth-model','access','trade','open-economy','carbon','evidence','evidence-data','evidence-policy']){
+          const link=page.locator('a[href="#'+id+'"]').first();
+          assert.equal(await link.count(),1);
+          await link.click();assert.ok(page.url().endsWith('#'+id));
+        }
+        if(viewport.width===360){
+          assert.ok(await page.locator('.table-scroll').evaluateAll(nodes=>nodes.filter(n=>n.scrollWidth>n.clientWidth+1).every(n=>{n.focus();n.scrollLeft=n.scrollWidth;return n.scrollLeft>0&&document.activeElement===n;})));
+          assert.ok(await page.locator('.math-scroll').evaluateAll(nodes=>nodes.filter(n=>n.scrollWidth>n.clientWidth+1).every(n=>{n.scrollLeft=n.scrollWidth;return n.scrollLeft>0;})));
+        }
+      }
       if(lesson.id==='LEC-07'){
         const source=await readFile(join(root,'content/lessons/07/index.md'),'utf8');
         const delimiters=source.split('\n').filter(line=>line.trim()==='$$').length;
