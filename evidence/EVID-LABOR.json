@@ -1,6 +1,6 @@
 {
   "collection": "EVID-LABOR",
-  "revision": 5,
+  "revision": 6,
   "checkedAt": "2026-12-18",
   "scope": "労働市場、求人、賃金、計算資本、電力設備、税・移転、国際比較の公的統計と一次研究の候補台帳。固定版の全文・原表・原データ精査は別途必要。",
   "statusDefinitions": {
@@ -15,7 +15,8 @@
     "2026-12-18: IEA Powering Artificial Intelligence (2026-10-14) executive summary の接続待ち、設備制約、非確約接続の条件を再確認。",
     "2026-12-18: World Bank WDR 2026 main messages・8/4公表、WTO 10/8 GTOS executive summary、ILO WP166概要・主要結果、Coe–Helpman 1995公開概要、IEA 2026概要を照合。原データ・全文再現は未実施。",
     "2026-12-18: LEC-14向け日本2026年10月雇用・求人・賃金、10月1日内定状況、Stanford 8月改訂の公開概要、OECD 12月1日雇用報告の企業割合・図2・方法を照合。NBER w33777改訂全文は取得未確認。",
-    "2026-12-18 LEC-15: OECD 2026-07-10表1・本文と2026-07-30公開概要、BEA 2026年更新、Rice 2026-03-26公開概要を照合。原データ・全文再現なし。"
+    "2026-12-18 LEC-15: OECD 2026-07-10表1・本文と2026-07-30公開概要、BEA 2026年更新、Rice 2026-03-26公開概要を照合。原データ・全文再現なし。",
+    "2026-12-18 LEC-16: 厚労省令和5年所得再分配調査報告書序章・公表要約、2025 SCF公表日とBarr 11月12日講演、IMF WP/25/68公開概要を照合。原データ再推計なし。"
   ],
   "modelingCautions": [
     "就業者・失業者・非労働力人口は別。失業率=失業者/労働力人口。求人倍率のストックと求人・採用フローを区別。求人数減少は解雇数増加と等しくない。",
@@ -548,11 +549,11 @@
       "doi": null,
       "url": "https://www.mhlw.go.jp/stf/houdou/96-1_r05kekka.html",
       "version": "令和5年調査",
-      "locator": "公表ページ・調査目的 https://www.mhlw.go.jp/toukei/list/96-1a.html",
+      "locator": "報告書序章p.1・公表要約（表2・表9の要約値） https://www.mhlw.go.jp/content/12605000/R05hou.pdf",
       "method": "世帯属性・所得階層別に税・社会保障給付負担前後の分布を集計",
       "estimand": "当初所得と再分配所得、格差指標、税・社会保険・給付",
-      "observationPeriod": "2023年調査、所得参照年は報告書確認待ち",
-      "limitations": "前後差は制度を除去した一般均衡反実仮想ではない。世帯構成、現物給付、等価所得を区別。",
+      "observationPeriod": "2023年7月13日〜8月12日調査、所得は2022暦年。介護現物給付は調査期間中の利用から推計。",
+      "limitations": "世帯と世帯員単位、等価所得、現物給付を区別。公的年金は当初所得に含まれない。前後差は制度廃止の反実仮想でもAIの因果推定でもない。原データ再推計未実施。",
       "lessonIds": [
         "LEC-16",
         "LEC-18",
@@ -562,8 +563,8 @@
         "LABOR-OECD-SOCX"
       ],
       "license": "書誌リンクと自作要約のみ。原表・個票・図表・データの再利用条件は個別確認待ち。",
-      "checkedAt": "2026-12-14",
-      "reviewStatus": "bibliography_or_abstract_checked",
+      "checkedAt": "2026-12-18",
+      "reviewStatus": "selected_sections_checked",
       "fullTextAudit": false
     },
     {
@@ -1026,6 +1027,65 @@
         "LABOR-OECD-AI-MARKETS-2026"
       ],
       "reviewStatus": "bibliography_or_abstract_checked"
+    },
+    {
+      "id": "LABOR-US-SCF-BARR-2026",
+      "authors": [
+        "Michael S. Barr"
+      ],
+      "title": "American Inequality and the Future of AI",
+      "published": "2026-11-12",
+      "type": "official_report",
+      "peerReview": "institutional_publication",
+      "doi": null,
+      "url": "https://www.federalreserve.gov/newsevents/speech/barr20261112a.htm",
+      "version": "FRB理事講演、2025 SCF（2026年10月9日公表）に基づく集計",
+      "locator": "Wealth and Income Inequality Today、SCF公表 https://www.federalreserve.gov/econres/scfindex.htm",
+      "method": "家計資産調査の分布集計を講演で紹介",
+      "estimand": "純資産の上位10%・下位50%保有割合",
+      "observationPeriod": "2025年SCF",
+      "limitations": "講演の丸め値。SCF個票からの再推計未実施。AI企業の最終所有分布の直接測定や因果推計ではない。",
+      "lessonIds": [
+        "LEC-16"
+      ],
+      "related": [
+        "LABOR-JP-REDIST-2025"
+      ],
+      "license": "書誌リンクと独自要約のみ。原図表の再利用条件未確認。",
+      "checkedAt": "2026-12-18",
+      "reviewStatus": "selected_sections_checked",
+      "fullTextAudit": false
+    },
+    {
+      "id": "LABOR-IMF-AI-INEQUALITY-2025",
+      "authors": [
+        "Emma J. Rockall",
+        "Marina Mendes Tavares",
+        "Carlo Pizzinelli"
+      ],
+      "title": "AI Adoption and Inequality",
+      "published": "2025-04-04",
+      "type": "working_paper",
+      "peerReview": "not_established",
+      "doi": "10.5089/9798229006828.001",
+      "url": "https://www.imf.org/en/Publications/WP/Issues/2025/04/04/AI-Adoption-and-Inequality-565729",
+      "version": "IMF Working Paper 2025/068",
+      "locator": "公式公開概要",
+      "method": "家計ミクロデータと較正されたタスクベースモデル",
+      "estimand": "AI導入の賃金格差・資産格差への異なる経路",
+      "observationPeriod": "原データ期間・較正詳細未精査",
+      "limitations": "モデルの比較結果。因果推定ではない。全文・推計仕様・元データ未再現。",
+      "lessonIds": [
+        "LEC-16"
+      ],
+      "related": [
+        "FR-DATA-2026",
+        "FR-AUG-2026"
+      ],
+      "license": "書誌リンクと独自要約のみ。原図表・元データ再配布条件未確認。",
+      "checkedAt": "2026-12-18",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false
     }
   ]
 }

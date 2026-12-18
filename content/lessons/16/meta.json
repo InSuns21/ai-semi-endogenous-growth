@@ -1,0 +1,80 @@
+{
+  "id": "LEC-16",
+  "title": "所得分配と資産格差",
+  "summary": "労働・資本所得の帰属、異質的家計、格差指標、資産蓄積、税・移転と社会厚生を導出し、データ自動化とAI補完の研究を比較します。",
+  "prerequisites": [
+    "LEC-03",
+    "LEC-10",
+    "LEC-13",
+    "LEC-14",
+    "LEC-15"
+  ],
+  "objectives": [
+    "労働分配率と賃金・個人所得の変化を区別する",
+    "所有が異なる家計の所得シェアとジニ係数を導出する",
+    "資産蓄積率と資産格差の関係を計算する",
+    "税・移転の予算制約と厚生評価の条件を説明する",
+    "w35320とw34781の異なる分配機構を比較する",
+    "再分配統計と資産調査を定義・期間・識別条件から評価する"
+  ],
+  "legacyRefs": [
+    "第7回_講義資料_演習解答付.md",
+    "第9回_講義資料_演習解答付.md"
+  ],
+  "sourceIds": [
+    "FR-DATA-2026",
+    "FR-AUG-2026",
+    "LABOR-JP-REDIST-2025",
+    "LABOR-US-SCF-BARR-2026",
+    "LABOR-IMF-AI-INEQUALITY-2025"
+  ],
+  "status": "complete",
+  "revision": 1,
+  "terms": [
+    {
+      "term": "機能的所得分配",
+      "definition": "生産要素別の所得の取り分。",
+      "sectionId": "factor-income"
+    },
+    {
+      "term": "人的所得分配",
+      "definition": "個人・家計間の所得の分布。",
+      "sectionId": "ownership"
+    },
+    {
+      "term": "異質的家計",
+      "definition": "資産・技能・所得・貯蓄行動等が異なる家計。",
+      "sectionId": "ownership"
+    },
+    {
+      "term": "ローレンツ曲線",
+      "definition": "所得順の累積人口比率と累積所得比率の関係。",
+      "sectionId": "lorenz"
+    },
+    {
+      "term": "ジニ係数",
+      "definition": "均等分配線とローレンツ曲線の面積差の2倍。",
+      "sectionId": "lorenz"
+    },
+    {
+      "term": "純資産",
+      "definition": "資産から負債を差し引いた時点の残高。",
+      "sectionId": "wealth-dynamics"
+    },
+    {
+      "term": "所得移転",
+      "definition": "対価となる生産活動を伴わない所得の移し替え。",
+      "sectionId": "transfers"
+    },
+    {
+      "term": "社会厚生",
+      "definition": "社会が各家計の効用等を集計して評価する量。",
+      "sectionId": "welfare"
+    },
+    {
+      "term": "等価所得",
+      "definition": "世帯規模の違いを調整した所得。本講の日本統計では世帯人数の平方根で除す。",
+      "sectionId": "evidence"
+    }
+  ]
+}
