@@ -62,7 +62,9 @@
     "content/exercises/11.json": "3555e9abf7a5c78827dd2758c5b9e91d55feb7ec569714fea91d35f3a168a041",
     "content/cards/11.json": "d8f6d0b9a268bec427a5090217136fabd8d97188529f26e0fd48d0d4c660e586",
     "content/lessons/12/index.md": "ae3bced14a50f3da0c870a6f9aed8f5900b5f34f805b38d6cb737cba5d82632c",
-    "content/lessons/12/meta.json": "3cf70c29f24dad9a0f6062dcabcad6fe94d6a7b5f8a5ca1ae90879fd42bb43cf"
+    "content/lessons/12/meta.json": "3cf70c29f24dad9a0f6062dcabcad6fe94d6a7b5f8a5ca1ae90879fd42bb43cf",
+    "content/exercises/12.md": "03bbb0575e903628cf81aa12da84afc6dc4a7524b25c2f118372f3a01abf6e57",
+    "content/exercises/12.json": "1bfb9f6022849131e6bfe9f7bf404cb628387f6d8e9907fbd2ef814b845f8260"
   },
   "sourceIds": [
     "SMITH-1776",
