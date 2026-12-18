@@ -1,0 +1,125 @@
+{
+  "lessonId": "LEC-24",
+  "status": "complete",
+  "revision": 1,
+  "sourceIds": [
+    "RAMSEY-1928",
+    "FR-TK-2026",
+    "FR-BIS-2026",
+    "LABOR-JP-REDIST-2025"
+  ],
+  "items": [
+    {
+      "id": "EX-24-01",
+      "questionSection": "q1",
+      "answerSection": "a1",
+      "basisSection": "utility",
+      "legacyRefs": [],
+      "kind": "proof"
+    },
+    {
+      "id": "EX-24-02",
+      "questionSection": "q2",
+      "answerSection": "a2",
+      "basisSection": "finite-examples",
+      "legacyRefs": [
+        "第10回 演習1",
+        "第10回 演習2",
+        "第10回 演習3"
+      ],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-24-03",
+      "questionSection": "q3",
+      "answerSection": "a3",
+      "basisSection": "finite-welfare",
+      "legacyRefs": [
+        "第10回 演習3"
+      ],
+      "kind": "proof"
+    },
+    {
+      "id": "EX-24-04",
+      "questionSection": "q4",
+      "answerSection": "a4",
+      "basisSection": "finite-examples",
+      "legacyRefs": [],
+      "kind": "counterexample"
+    },
+    {
+      "id": "EX-24-05",
+      "questionSection": "q5",
+      "answerSection": "a5",
+      "basisSection": "finite-examples",
+      "legacyRefs": [
+        "第10回 演習4"
+      ],
+      "kind": "proof"
+    },
+    {
+      "id": "EX-24-06",
+      "questionSection": "q6",
+      "answerSection": "a6",
+      "basisSection": "infinite-welfare",
+      "legacyRefs": [],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-24-07",
+      "questionSection": "q7",
+      "answerSection": "a7",
+      "basisSection": "generations",
+      "legacyRefs": [
+        "第1回 演習1",
+        "第1回 演習2"
+      ],
+      "kind": "proof"
+    },
+    {
+      "id": "EX-24-08",
+      "questionSection": "q8",
+      "answerSection": "a8",
+      "basisSection": "distribution",
+      "legacyRefs": [],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-24-09",
+      "questionSection": "q9",
+      "answerSection": "a9",
+      "basisSection": "distribution",
+      "legacyRefs": [],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-24-10",
+      "questionSection": "q10",
+      "answerSection": "a10",
+      "basisSection": "institutions",
+      "legacyRefs": [
+        "第1回 演習4",
+        "第9回 演習3",
+        "第9回 演習4",
+        "第9回 演習6"
+      ],
+      "kind": "empirical-policy"
+    },
+    {
+      "id": "EX-24-11",
+      "questionSection": "q11",
+      "answerSection": "a11",
+      "basisSection": "institutions",
+      "legacyRefs": [],
+      "kind": "concept"
+    },
+    {
+      "id": "EX-24-12",
+      "questionSection": "q12",
+      "answerSection": "a12",
+      "basisSection": "evidence",
+      "legacyRefs": [],
+      "kind": "empirical-policy"
+    }
+  ]
+}
