@@ -15,4 +15,4 @@
 - [ ] 全式・符号・単位・境界・仮定・出典を検算、読者が主張と限界を単独で再現できるかPC/スマホで確認
 
 ## 作業記録
-claim PR / 実装PR / head / CI / 検証 / 未済 / 障害 / 次候補: 未着手
+claim PR / 実装PR / head / CI / 検証 / 未済 / 障害 / 次候補: 2026-12-18 19:19 JST claim: CARD-17完了後のmain 8c9aebdを基点。INFRA-SCHEMA完了・open PRなしを確認。旧第9回・BIS WP1381を再検証。REV-DESIGN-01には変更を加えない。
