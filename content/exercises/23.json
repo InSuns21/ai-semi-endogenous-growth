@@ -1,0 +1,117 @@
+{
+  "lessonId": "LEC-23",
+  "status": "complete",
+  "revision": 1,
+  "sourceIds": [
+    "FR-DHHK-2026",
+    "FR-METR-2026",
+    "FR-RSI-2026"
+  ],
+  "items": [
+    {
+      "id": "EX-23-01",
+      "questionSection": "q1",
+      "answerSection": "a1",
+      "basisSection": "fixed-model",
+      "legacyRefs": [
+        "第6回 演習2",
+        "第6回 演習3",
+        "第10回 演習1"
+      ],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-23-02",
+      "questionSection": "q2",
+      "answerSection": "a2",
+      "basisSection": "fixed-model",
+      "legacyRefs": [
+        "第6回 演習4",
+        "第10回 演習4"
+      ],
+      "kind": "proof"
+    },
+    {
+      "id": "EX-23-03",
+      "questionSection": "q3",
+      "answerSection": "a3",
+      "basisSection": "time-varying",
+      "legacyRefs": [],
+      "kind": "counterexample"
+    },
+    {
+      "id": "EX-23-04",
+      "questionSection": "q4",
+      "answerSection": "a4",
+      "basisSection": "time-varying",
+      "legacyRefs": [],
+      "kind": "proof"
+    },
+    {
+      "id": "EX-23-05",
+      "questionSection": "q5",
+      "answerSection": "a5",
+      "basisSection": "model-comparison",
+      "legacyRefs": [],
+      "kind": "counterexample"
+    },
+    {
+      "id": "EX-23-06",
+      "questionSection": "q6",
+      "answerSection": "a6",
+      "basisSection": "uncertainty",
+      "legacyRefs": [
+        "第11回 演習2"
+      ],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-23-07",
+      "questionSection": "q7",
+      "answerSection": "a7",
+      "basisSection": "uncertainty",
+      "legacyRefs": [
+        "第11回 演習5"
+      ],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-23-08",
+      "questionSection": "q8",
+      "answerSection": "a8",
+      "basisSection": "evaluation",
+      "legacyRefs": [
+        "第11回 演習5"
+      ],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-23-09",
+      "questionSection": "q9",
+      "answerSection": "a9",
+      "basisSection": "evidence",
+      "legacyRefs": [],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-23-10",
+      "questionSection": "q10",
+      "answerSection": "a10",
+      "basisSection": "evidence",
+      "legacyRefs": [
+        "第11回 演習5"
+      ],
+      "kind": "empirical-policy"
+    },
+    {
+      "id": "EX-23-11",
+      "questionSection": "q11",
+      "answerSection": "a11",
+      "basisSection": "target",
+      "legacyRefs": [
+        "第10回 演習2"
+      ],
+      "kind": "concept"
+    }
+  ]
+}
