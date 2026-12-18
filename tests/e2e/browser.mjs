@@ -460,7 +460,8 @@ try {
       if(deck.lessonId==='LEC-11')assert.equal(deck.items.length,58);
       if(deck.lessonId==='LEC-12')assert.equal(deck.items.length,60);
       if(deck.lessonId==='LEC-13')assert.equal(deck.items.length,62);
-      const cardSource=['LEC-03','LEC-04','LEC-05','LEC-06','LEC-07','LEC-08','LEC-09','LEC-10','LEC-11','LEC-12','LEC-13'].includes(deck.lessonId)?JSON.parse(await readFile(join(root,'content/cards',deck.lessonId.slice(-2)+'.json'),'utf8')):null;
+      if(deck.lessonId==='LEC-14')assert.equal(deck.items.length,69);
+      const cardSource=['LEC-03','LEC-04','LEC-05','LEC-06','LEC-07','LEC-08','LEC-09','LEC-10','LEC-11','LEC-12','LEC-13','LEC-14'].includes(deck.lessonId)?JSON.parse(await readFile(join(root,'content/cards',deck.lessonId.slice(-2)+'.json'),'utf8')):null;
       assert.equal(await visible.count(),1);
       const select=page.locator('#card-position');
       assert.ok(await page.locator('[data-card-prev]').isDisabled());
