@@ -1,0 +1,81 @@
+{
+  "id": "LEC-19",
+  "title": "AI能力と研究労働の測定",
+  "summary": "時間地平線、複数工程の信頼性、能力指数と有効研究労働を区別し、半内生的成長モデルの代理変数・測定誤差・構造係数を検証します。",
+  "prerequisites": [
+    "LEC-05",
+    "LEC-08",
+    "LEC-09",
+    "LEC-13"
+  ],
+  "objectives": [
+    "時間地平線をロジスティック曲線から導出する",
+    "独立性と周辺確率だけの成功確率の境界を区別する",
+    "IRTの尺度の不定性と能力・投入の区別を説明する",
+    "有効研究労働の品質調整と局所指数を計算する",
+    "古典的測定誤差の減衰を導出し反例を説明する",
+    "研究結果の単位・観測期間・識別仮定を区別する"
+  ],
+  "legacyRefs": [
+    "第6回_講義資料_演習解答付.md",
+    "第11回_講義資料_演習解答付.md"
+  ],
+  "sourceIds": [
+    "SOLOW-1957",
+    "ROMER-1990",
+    "JONES-1995",
+    "FR-METR-2026",
+    "FR-NKM-2026",
+    "FR-OECD-2026",
+    "FR-IMF-2026"
+  ],
+  "status": "complete",
+  "revision": 1,
+  "terms": [
+    {
+      "term": "ベンチマーク",
+      "definition": "課題集合・採点基準・実行条件を固定した比較評価。",
+      "sectionId": "benchmark"
+    },
+    {
+      "term": "外的妥当性",
+      "definition": "評価結果を異なる対象へ適用できる範囲。",
+      "sectionId": "benchmark"
+    },
+    {
+      "term": "時間地平線",
+      "definition": "指定成功確率に対応する人間専門家の課題所要時間。",
+      "sectionId": "horizon"
+    },
+    {
+      "term": "項目反応理論",
+      "definition": "課題ごとの難度・識別力と潜在能力を得点から推定する枠組み。",
+      "sectionId": "irt"
+    },
+    {
+      "term": "有効研究労働",
+      "definition": "品質・利用量・重複を調整した基準研究者時間換算の投入。",
+      "sectionId": "labor"
+    },
+    {
+      "term": "代理変数",
+      "definition": "直接観測できない変数の代替として用いる観測変数。",
+      "sectionId": "measurement-error"
+    },
+    {
+      "term": "古典的測定誤差",
+      "definition": "真の説明変数・回帰誤差と無相関な加法的測定誤差。",
+      "sectionId": "measurement-error"
+    },
+    {
+      "term": "縮約形",
+      "definition": "内生変数間の関係を集約し、説明変数と結果の関係を表した式。",
+      "sectionId": "identification"
+    },
+    {
+      "term": "自動化度",
+      "definition": "指定したタスク技術モデルで資本が担う課題の比率。",
+      "sectionId": "nkm"
+    }
+  ]
+}
