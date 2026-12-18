@@ -1,0 +1,355 @@
+{
+  "lessonId": "LEC-22",
+  "status": "complete",
+  "revision": 1,
+  "sourceIds": [
+    "SOLOW-1957",
+    "PROD-OECD-MANUAL-2001",
+    "PROD-NOY-2023",
+    "PROD-BLR-2025",
+    "PROD-METR-2025",
+    "FR-SWE-2026",
+    "FR-OECD-2026",
+    "FR-EXEC-2026",
+    "PROD-EXEC-JFI-2026",
+    "FR-IMF-2026"
+  ],
+  "items": [
+    {
+      "id": "CARD-22-01",
+      "question": "労働生産性の定義は何ですか。",
+      "answer": "実質付加価値 $Y$ を総労働時間 $L$ で割った $Y/L$ です。",
+      "basisSection": "measurement"
+    },
+    {
+      "id": "CARD-22-02",
+      "question": "TFPとは何ですか。",
+      "answer": "所与の生産関数 $F$ に対する $A=Y/F(K,HL)$ です。投入や関数形の測定に依存します。",
+      "basisSection": "measurement"
+    },
+    {
+      "id": "CARD-22-03",
+      "question": "資本サービスと資本ストックの違いは何ですか。",
+      "answer": "資本サービスは資本が供給する生産的な投入の流れです。設備台数や取得価格そのものではありません。",
+      "basisSection": "measurement"
+    },
+    {
+      "id": "CARD-22-04",
+      "question": "AI利用強度はモデルの能力と同じですか。",
+      "answer": "いいえ。利用時間、導入率、支出比率などは実際の利用を測る指標であり、潜在的な能力とは異なります。",
+      "basisSection": "measurement"
+    },
+    {
+      "id": "CARD-22-05",
+      "question": "労働増進型技術 $B$ とヒックス中立型TFP $A$ の関係は何ですか。",
+      "answer": "$Y=K^\\alpha(BHL)^{1-\\alpha}=AK^\\alpha(HL)^{1-\\alpha}$ なら $A=B^{1-\\alpha}$ です。",
+      "basisSection": "measurement"
+    },
+    {
+      "id": "CARD-22-06",
+      "question": "一定の資本弾力性を持つコブ＝ダグラス生産関数からTFP成長を求める式は何ですか。",
+      "answer": "$\\Delta\\ln A=\\Delta\\ln Y-\\alpha\\Delta\\ln K-(1-\\alpha)(\\Delta\\ln H+\\Delta\\ln L)$ です。",
+      "basisSection": "growth-accounting"
+    },
+    {
+      "id": "CARD-22-07",
+      "question": "対数差分の成長会計式が厳密な恒等式になる条件は何ですか。",
+      "answer": "正の変数を用いるコブ＝ダグラス生産関数が正しく、指数 $\\alpha$ が期間内で一定であることです。",
+      "basisSection": "growth-accounting"
+    },
+    {
+      "id": "CARD-22-08",
+      "question": "所得シェアを産出弾力性として使うための条件は何ですか。",
+      "answer": "完全競争で投入価格が限界生産物価値と一致することです。一次同次ならシェアの合計は1です。",
+      "basisSection": "growth-accounting"
+    },
+    {
+      "id": "CARD-22-09",
+      "question": "トルンクヴィスト型指数の投入重みは何ですか。",
+      "answer": "二期間の平均所得シェア $\\bar s_j=(s_{j,t}+s_{j,t-1})/2$ です。一般の生産関数では離散時間の近似になります。",
+      "basisSection": "growth-accounting"
+    },
+    {
+      "id": "CARD-22-10",
+      "question": "ソロー残差は純粋な技術進歩を測っていますか。",
+      "answer": "必ずしもそうではありません。未測定投入、稼働率、構成変化、マークアップなどの影響が残り得ます。",
+      "basisSection": "growth-accounting"
+    },
+    {
+      "id": "CARD-22-11",
+      "question": "産出4%、資本5%、労働時間1%、労働品質1%の対数成長、資本弾力性0.35ならTFP対数成長はいくらですか。",
+      "answer": "$4-0.35\\times5-0.65(1+1)=0.95$% です。",
+      "basisSection": "accounting-example"
+    },
+    {
+      "id": "CARD-22-12",
+      "question": "TFPの対数成長が0.0095なら通常の増加率はいくらですか。",
+      "answer": "$e^{0.0095}-1\\simeq0.009545$、約0.955%です。",
+      "basisSection": "accounting-example"
+    },
+    {
+      "id": "CARD-22-13",
+      "question": "資本弾力性0.35、TFP対数成長0.0095の場合、等価な労働増進型技術の対数成長はいくらですか。",
+      "answer": "$0.0095/(1-0.35)\\simeq0.014615$ です。",
+      "basisSection": "accounting-example"
+    },
+    {
+      "id": "CARD-22-14",
+      "question": "労働生産性の成長会計式は何ですか。",
+      "answer": "$\\Delta\\ln(Y/L)=\\Delta\\ln A+\\alpha\\Delta\\ln(K/L)+(1-\\alpha)\\Delta\\ln H$ です。",
+      "basisSection": "labor-quality"
+    },
+    {
+      "id": "CARD-22-15",
+      "question": "資本深化とは何ですか。",
+      "answer": "労働時間当たりの資本サービス $K/L$ が増えることです。",
+      "basisSection": "labor-quality"
+    },
+    {
+      "id": "CARD-22-16",
+      "question": "労働者の構成変化を各人の能力向上と区別する理由は何ですか。",
+      "answer": "平均労働品質は構成だけでも変化するため、同一労働者の生産能力の変化を直接表さないからです。",
+      "basisSection": "labor-quality"
+    },
+    {
+      "id": "CARD-22-17",
+      "question": "無形資本の例は何ですか。",
+      "answer": "将来の便益を生むソフトウェア、データ整備、組織改革などです。資産認識基準を満たすかを確認します。",
+      "basisSection": "intangibles"
+    },
+    {
+      "id": "CARD-22-18",
+      "question": "無形資本の蓄積式は何ですか。",
+      "answer": "$M_{t+1}=(1-\\delta_M)M_t+I_{M,t}$ です。$\\delta_M$ は減耗率、$I_{M,t}$ は期間の投資です。",
+      "basisSection": "intangibles"
+    },
+    {
+      "id": "CARD-22-19",
+      "question": "無形資本を含む一次同次コブ＝ダグラス生産関数の一例は何ですか。",
+      "answer": "$Y=AK^\\alpha M^\\eta(HL)^{1-\\alpha-\\eta}$ です。正の弾力性を想定する場合は $\\alpha,\\eta>0$ かつ $\\alpha+\\eta<1$ です。",
+      "basisSection": "intangibles"
+    },
+    {
+      "id": "CARD-22-20",
+      "question": "講義の仮想例で無形資本を含むTFP対数成長が0.45%、除外すると1.25%です。差はいくらですか。",
+      "answer": "0.80パーセントポイントです。この例では無形資本の未計測で残差が大きくなります。",
+      "basisSection": "intangibles"
+    },
+    {
+      "id": "CARD-22-21",
+      "question": "生産性Jカーブとは何ですか。",
+      "answer": "補完投資の費用が先に現れ、便益が遅れて計測生産性が回復するパターンです。必然的な現象ではありません。",
+      "basisSection": "intangibles"
+    },
+    {
+      "id": "CARD-22-22",
+      "question": "購入したクラウドサービスを資本化する際の注意点は何ですか。",
+      "answer": "中間投入として購入したサービスを購入企業の資本として二重計上しないことです。",
+      "basisSection": "intangibles"
+    },
+    {
+      "id": "CARD-22-23",
+      "question": "同品質の仕事が100分から60分になった場合の時間削減率は何%ですか。",
+      "answer": "40%です。",
+      "basisSection": "aggregation"
+    },
+    {
+      "id": "CARD-22-24",
+      "question": "同品質の仕事が100分から60分になった場合の単位時間当たり成果の増加率は何%ですか。",
+      "answer": "$100/60-1\\simeq66.67$% です。",
+      "basisSection": "aggregation"
+    },
+    {
+      "id": "CARD-22-25",
+      "question": "総所要時間の20%を占めるタスクの時間が40%短縮される場合、逐次処理かつ他の時間が固定なら処理能力は何%増えますか。",
+      "answer": "総時間は $1-0.2\\times0.4=0.92$ 倍、処理能力は $1/0.92-1\\simeq8.70$% 増えます。",
+      "basisSection": "aggregation"
+    },
+    {
+      "id": "CARD-22-26",
+      "question": "実装20件/日、検証10件/日の逐次工程で、両方を通過する必要がある場合の定常的な最大完了件数は何件ですか。",
+      "answer": "10件/日です。検証がボトルネックになります。",
+      "basisSection": "aggregation"
+    },
+    {
+      "id": "CARD-22-27",
+      "question": "ドーマーウェイトの定義は何ですか。",
+      "answer": "産業 $i$ の名目総産出 $p_iY_i$ を名目GDP $V$ で割る $d_i=p_iY_i/V$ です。",
+      "basisSection": "domar"
+    },
+    {
+      "id": "CARD-22-28",
+      "question": "局所的な産業TFPの集計式は何ですか。",
+      "answer": "$d\\ln A_{\\mathrm{agg}}=\\sum_i d_i\\,d\\ln A_i$ です。完全競争、収穫一定、効率的な配分、一次投入固定を仮定します。",
+      "basisSection": "domar"
+    },
+    {
+      "id": "CARD-22-29",
+      "question": "ドーマーウェイトの合計が1を超える理由は何ですか。",
+      "answer": "中間財取引を含む総産出を分子に使うためです。中間投入経由の局所的波及を表します。",
+      "basisSection": "domar"
+    },
+    {
+      "id": "CARD-22-30",
+      "question": "固定ドーマーウェイトによる集計を大きな技術変化に直接適用できない理由は何ですか。",
+      "answer": "価格、需要、投入構成、資源配分が変わり、局所的な感応度が一定とは限らないからです。",
+      "basisSection": "domar"
+    },
+    {
+      "id": "CARD-22-31",
+      "question": "TFP成長率をAI利用強度の遅行水準に回帰した係数の単位は何ですか。",
+      "answer": "AI利用強度1単位当たりの1期間のTFP対数成長率です。",
+      "basisSection": "identification"
+    },
+    {
+      "id": "CARD-22-32",
+      "question": "推定係数0.04、標準誤差0.015ならゼロを帰無値とする検定統計量はいくらですか。",
+      "answer": "$0.04/0.015\\simeq2.67$ です。",
+      "basisSection": "identification"
+    },
+    {
+      "id": "CARD-22-33",
+      "question": "推定係数0.04、標準誤差0.015の大標本95%両側信頼区間は何ですか。",
+      "answer": "$0.04\\pm1.96\\times0.015=[0.0106,0.0694]$ です。",
+      "basisSection": "identification"
+    },
+    {
+      "id": "CARD-22-34",
+      "question": "企業固定効果だけで時間変化する交絡を除去できますか。",
+      "answer": "いいえ。個体内で時間変化する交絡は残り得ます。",
+      "basisSection": "identification"
+    },
+    {
+      "id": "CARD-22-35",
+      "question": "段階的AI導入を差の差で評価する際の識別条件は何ですか。",
+      "answer": "導入コホートごとの比較で平行トレンドと先取りがないことなどを検討します。",
+      "basisSection": "identification"
+    },
+    {
+      "id": "CARD-22-36",
+      "question": "AI導入の操作変数に必要な条件は何ですか。",
+      "answer": "関連性、外生性、排除制約です。AI利用以外の経路で結果を変えないことを検討します。",
+      "basisSection": "identification"
+    },
+    {
+      "id": "CARD-22-37",
+      "question": "AI導入後に変化する資本投入を回帰で統制すると何が問題になり得ますか。",
+      "answer": "媒介経路を遮断し、総効果ではなく条件付きの効果を測る場合があります。",
+      "basisSection": "identification"
+    },
+    {
+      "id": "CARD-22-38",
+      "question": "推定されたTFPを被説明変数に使う場合の推論上の注意は何ですか。",
+      "answer": "投入やシェアの推定誤差も含めて推論し、必要に応じて推定手続全体を再標本化します。",
+      "basisSection": "identification"
+    },
+    {
+      "id": "CARD-22-39",
+      "question": "同じ初期TFPからの二経路の累積対数水準比はどう計算しますか。",
+      "answer": "$\\ln(A_T^1/A_T^0)=\\sum_{t=1}^T(g_t^1-g_t^0)$ です。",
+      "basisSection": "counterfactual"
+    },
+    {
+      "id": "CARD-22-40",
+      "question": "AI強度の遅行水準を説明変数とする場合、他の経路を固定した累積直接効果は何ですか。",
+      "answer": "$\\ln(A_T^1/A_T^0)=\\beta\\sum_{t=1}^T(D_{t-1}^1-D_{t-1}^0)$ です。",
+      "basisSection": "counterfactual"
+    },
+    {
+      "id": "CARD-22-41",
+      "question": "係数0.05、反実仮想の強度0、遅行強度0.10、0.25、0.45の場合の累積水準効果は何%ですか。",
+      "answer": "対数差は $0.05(0.10+0.25+0.45)=0.04$、通常の増加率は $e^{0.04}-1\\simeq4.081$% です。",
+      "basisSection": "counterfactual"
+    },
+    {
+      "id": "CARD-22-42",
+      "question": "同じ強度経路を強度変化の回帰モデルで評価した場合、係数0.05、初期強度0なら累積水準効果は何%ですか。",
+      "answer": "対数差は $0.05(0.10+0.15+0.20)=0.0225$、通常の増加率は約2.276%です。",
+      "basisSection": "counterfactual"
+    },
+    {
+      "id": "CARD-22-43",
+      "question": "導入強度が一定になった後、水準モデルと変化モデルの成長率効果はどう異なりますか。",
+      "answer": "水準モデルでは強度差が残れば成長率差が続きます。変化モデルでは強度変化の差がゼロなら成長率差もゼロになります。",
+      "basisSection": "counterfactual"
+    },
+    {
+      "id": "CARD-22-44",
+      "question": "分布ラグモデルで他の経路を固定した成長率差は何ですか。",
+      "answer": "$\\sum_{k=0}^q\\beta_k(D_{t-k}^1-D_{t-k}^0)$ です。",
+      "basisSection": "counterfactual"
+    },
+    {
+      "id": "CARD-22-45",
+      "question": "タスク実験の結果を企業TFPと同一視できない理由は何ですか。",
+      "answer": "対象タスクの品質や時間だけでは企業全体の付加価値、投入、補完工程、需要を測れないからです。",
+      "basisSection": "evidence"
+    },
+    {
+      "id": "CARD-22-46",
+      "question": "ソフトウェア生産性の市場期待を使う研究の推計値は実現済みGDPですか。",
+      "answer": "いいえ。市場期待と一般均衡モデルの感応度による将来の水準効果の推計です。",
+      "basisSection": "software"
+    },
+    {
+      "id": "CARD-22-47",
+      "question": "GDP感応度0.111、期待ソフトウェア生産性改善0.326の一次近似GDP水準効果は何%ですか。",
+      "answer": "$0.111\\times0.326=0.036186$、約3.6%です。年率ではありません。",
+      "basisSection": "software"
+    },
+    {
+      "id": "CARD-22-48",
+      "question": "10年累積の水準増加率0.66%を一定年成長率に換算すると何%ですか。",
+      "answer": "$1.0066^{1/10}-1\\simeq0.0658$%／年です。",
+      "basisSection": "oecd"
+    },
+    {
+      "id": "CARD-22-49",
+      "question": "幹部調査の売上／雇用はなぜTFPではないのですか。",
+      "answer": "売上には価格や中間投入の影響があり、雇用人数は労働時間・品質を捉えず、資本投入も調整していないためです。",
+      "basisSection": "executives"
+    },
+    {
+      "id": "CARD-22-50",
+      "question": "動学パネルで $|\\rho|<1$ の場合、説明変数を恒久的に1単位増やすと長期の対数水準効果は何ですか。",
+      "answer": "$\\theta/(1-\\rho)$ です。幾何級数の和として求めます。",
+      "basisSection": "patents"
+    },
+    {
+      "id": "CARD-22-51",
+      "question": "動学パネルの係数が $\\rho=0.761,\\theta=0.009$ のとき長期係数は何ですか。",
+      "answer": "$0.009/(1-0.761)\\simeq0.03766$ です。変換済み説明変数1単位当たりの対数水準効果です。",
+      "basisSection": "patents"
+    },
+    {
+      "id": "CARD-22-52",
+      "question": "AI特許を利用した2000–2017年の推計を現在の生成AIのTFP効果とみなせますか。",
+      "answer": "いいえ。対象期間、代理変数、労働生産性という推定対象が異なります。",
+      "basisSection": "patents"
+    },
+    {
+      "id": "CARD-22-53",
+      "question": "実質付加価値を作るために何を確認しますか。",
+      "answer": "適切なデフレーター、産業・時点・データ版、名目値と実質値の区別を確認します。",
+      "basisSection": "data"
+    },
+    {
+      "id": "CARD-22-54",
+      "question": "総産出を使う生産関数で付加価値ベースのモデルと異なる注意点は何ですか。",
+      "answer": "中間投入も生産関数に含める必要があります。",
+      "basisSection": "data"
+    },
+    {
+      "id": "CARD-22-55",
+      "question": "研究生産性の改善を経済全体のTFP成長に直結させられない理由は何ですか。",
+      "answer": "知識の実装速度、補完資本、規制、需要が別の制約になるからです。",
+      "basisSection": "history"
+    },
+    {
+      "id": "CARD-22-56",
+      "question": "AI生産性の異なる実証数値を単純平均してはいけない理由は何ですか。",
+      "answer": "観測対象、単位、期間、識別方法、実現値か期待かモデル計算かが異なるからです。",
+      "basisSection": "summary"
+    }
+  ]
+}
