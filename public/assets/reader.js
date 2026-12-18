@@ -36,7 +36,7 @@
       const available=widths.get(host);
       const groups=[...formula.querySelectorAll('.katex-base,.base,.katex-tag,.tag')].filter(g=>!g.parentElement.closest('.katex-base,.base,.katex-tag,.tag'));
       const longest=Math.max(0,...groups.map(g=>Math.max(g.getBoundingClientRect().width,g.scrollWidth)));
-      const scale=available>3&&longest>available-3?(available-3)/longest:1;
+      const scale=available>8&&longest>available-2?Math.min(1,(available-8)/longest):1;
       fits.push({formula,block,host,groups,available,scale});
     }
     // Measure all natural widths before writing the scales to avoid reflow per formula.
@@ -54,7 +54,7 @@
         const boxes=groups.map(g=>g.getBoundingClientRect());
         const extent=Math.max(...boxes.map(g=>g.right))-Math.min(...boxes.map(g=>g.left));
         const span=Math.max(extent,(block||formula).scrollWidth-(block?parseFloat(style.paddingLeft)+parseFloat(style.paddingRight):0));
-        if(span>capacity+1)adjustments.push({formula,scale:scale*(capacity-3)/span});
+        if(span>capacity-1&&capacity>8)adjustments.push({formula,scale:scale*(capacity-8)/span});
       }
       if(block){
         block.removeAttribute('tabindex');block.removeAttribute('role');block.removeAttribute('aria-label');
