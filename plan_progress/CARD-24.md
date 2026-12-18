@@ -11,4 +11,4 @@
 - [ ] 自由移動・自己評価・表示確認
 
 ## 作業記録
-claim PR / 実装PR / head / CI / 検証 / 未済 / 障害 / 次候補: 未着手
+- 2026-12-19 08:14 JST: claim開始。LEC-24 #136、EX-24 #138、INFRA-SCHEMA/RENDER/CIマージ済み。競合open PRなし。
