@@ -1,0 +1,82 @@
+{
+  "id": "LEC-18",
+  "title": "AI時代の最適政策",
+  "summary": "知識外部性と徴税の歪みから最適な研究補助を導出し、税基盤、UBI財源、需要制約、競争政策を資源配分と厚生の観点から比較します。",
+  "prerequisites": [
+    "LEC-03",
+    "LEC-05",
+    "LEC-06",
+    "LEC-15",
+    "LEC-16",
+    "LEC-17"
+  ],
+  "objectives": [
+    "知識外部性と単位補助・補助率を区別する",
+    "財政費用を含む最適補助を端点も含めて導出する",
+    "社会計画者の動学的な研究条件を理解する",
+    "税基盤の反応とUBIの財源・研究投入を計算する",
+    "BISの研究参入条件に補助と税を導入する",
+    "資源配分と競争政策の効果を実証の限界と区別する"
+  ],
+  "legacyRefs": [
+    "第9回_講義資料_演習解答付.md"
+  ],
+  "sourceIds": [
+    "RAMSEY-1928",
+    "ROMER-1990",
+    "AGHION-HOWITT-1992",
+    "HSIEH-KLENOW-2009",
+    "LABOR-OECD-AI-COMPETITION-2026",
+    "LABOR-JP-REDIST-2025",
+    "FR-BIS-2026"
+  ],
+  "status": "complete",
+  "revision": 1,
+  "terms": [
+    {
+      "term": "知識外部性",
+      "definition": "知識の生産が契約や価格で補償されない形で他者の便益・費用を変えること。",
+      "sectionId": "externality"
+    },
+    {
+      "term": "単位補助",
+      "definition": "研究投入1単位に対して支払う補助額。",
+      "sectionId": "subsidy"
+    },
+    {
+      "term": "限界財政費用",
+      "definition": "追加の税収を調達する際の社会的費用。",
+      "sectionId": "subsidy"
+    },
+    {
+      "term": "ピグー税",
+      "definition": "限界外部費用を私的費用に反映させる税。",
+      "sectionId": "pigou"
+    },
+    {
+      "term": "社会計画者",
+      "definition": "実物資源制約の下で社会厚生を最大化する仮想的な意思決定主体。",
+      "sectionId": "planner"
+    },
+    {
+      "term": "税基盤",
+      "definition": "税率を適用する所得・資産・取引などの課税対象。",
+      "sectionId": "tax"
+    },
+    {
+      "term": "税の帰着",
+      "definition": "価格・賃金等の調整後に最終的に税を負担する主体。",
+      "sectionId": "tax"
+    },
+    {
+      "term": "普遍的基礎所得",
+      "definition": "所得や就労にかかわらず対象者へ定期的に現金を給付する制度。",
+      "sectionId": "ubi"
+    },
+    {
+      "term": "誤配分",
+      "definition": "同じ資源を異なる用途へ配分するとより大きな価値を得られる状態。",
+      "sectionId": "competition"
+    }
+  ]
+}
