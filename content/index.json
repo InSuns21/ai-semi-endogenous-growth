@@ -81,9 +81,11 @@
     "content/lessons/15/meta.json": "b479f14bcb5056348f329a4c982b088237887e10d751cb17d33afcada0db8544",
     "content/lessons/16/index.md": "9fd4d7e8baf881be3fbe0aa0032ce2abeb54ace26a81e247dd88f3b3775d47e2",
     "content/lessons/16/meta.json": "0a97a25be75cd781b26a28715a186427fe28434391f5547d644797a807080c42",
+    "content/lessons/17/index.md": "773951855e6a034794fea44e620c5695670a613a26c2134adf914b52a157f985",
+    "content/lessons/17/meta.json": "adfe9c30665f369e55e6b2af874aeaec278222684de84f44bb2d62a59e9b0f0c",
     "evidence/EVID-AI.json": "0e4b4e1b2781493f39d589ab017160f77b925ecb9abfe1ff022760e4c8ef5059",
     "evidence/EVID-CLASSICS.json": "2e355e2ccfa4acba3f7fdb9109371849d5488e83c77ed9d4121e9d5dbbd44697",
-    "evidence/EVID-FRONTIER.json": "fd7443cba7da64166279b8fcf9172f8c608b61049f46cbc2057e0d10162141d8",
+    "evidence/EVID-FRONTIER.json": "8a13408c4caeae9709b0c51d75fcb596766af080c953925aae1562fdf3e3fc16",
     "evidence/EVID-LABOR.json": "48256054b3d27fdd0f7ac6e86227749fdbc9cc33fc7cbbabe199e57a3282b80e",
     "evidence/EVID-PROD.json": "29337f5d6545c68d894d71089afeb4fbc60a10dd3d28ff47d7d77aa9fbd716d4"
   },
@@ -148,6 +150,7 @@
     "LABOR-OECD-AI-COMPETITION-2026",
     "LABOR-JP-REDIST-2025",
     "LABOR-US-SCF-BARR-2026",
-    "LABOR-IMF-AI-INEQUALITY-2025"
+    "LABOR-IMF-AI-INEQUALITY-2025",
+    "FR-BIS-2026"
   ]
 }

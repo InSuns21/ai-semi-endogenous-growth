@@ -1,6 +1,6 @@
 {
   "collection": "EVID-FRONTIER",
-  "revision": 4,
+  "revision": 5,
   "checkedAt": "2026-12-18",
   "scope": "2025年以降のAI成長理論・対立する実証と較正。初期候補12件を含む。原文の指定節を確認した記録と未精査候補を分離。学部上級〜修士水準。 台帳初版の完了は候補の登録・確認範囲の明示・主要モデルの比較を指す。講義採用前の全文・再現監査は別工程。",
   "statusDefinitions": {
@@ -14,7 +14,8 @@
     "2026-12-14 追加検索: NBER w36050, Tonetti著者PDF（テキスト・画像の版不一致）, Atlanta Fed WP2026-4原文, IMF公式書誌, METR Q4本文, arXiv:2609.15802v1, Gans w33907 revision date。",
     "2026-12-18 LEC-13: Restrepo 2024 official/author PDF, DDA 2026-06-02 author PDF, JEG 2026 published HTML/PDF, Agrawal et al. January author PDF and author page; selected equations and page images checked; full proofs, all revision diffs and raw-data replication not completed.",
     "2026-12-18: LEC-14向けw35793の2026-09-14著者版・Prop.1–3・較正、w34984のAtlanta Fed版§5.1図8、OECD 12月4日図2.12を照合。w35320/JEG/w34781はLEC-13で確認済みの該当式・版に依拠。",
-    "2026-12-18 LEC-15: OECD 12月4日 Box 2.1・図2.2のタスク費用、品質調整・階層・期間・トークン構成の注記を確認。元データ再推計なし。"
+    "2026-12-18 LEC-15: OECD 12月4日 Box 2.1・図2.2のタスク費用、品質調整・階層・期間・トークン構成の注記を確認。元データ再推計なし。",
+    "2026-12-18 LEC-17: Annual Review刊行版概要・書誌、Trammell著者3月PDF表紙・§2–4該当式とNBER4月改訂抽出本文、BIS WP1381 10月版 §2.5/3.1–3.2・eqs.22–34・Fig.1説明・Appendix B.1位置付けを照合。全改訂差分、刊行版全文、全較正・完全予見経路は未監査。"
   ],
   "modelingCautions": [
     "能力Q、知識A、TFP、GDP、賃金を分離する。超指数成長と有限時間発散を区別する。",
@@ -217,7 +218,7 @@
       "doi": null,
       "url": "https://www.bis.org/publications/working-paper-1381-transformative-ai-and-demand-bottlenecks",
       "version": "BIS WP 1381 October 2026",
-      "locator": "§2–3.2, eqs. (24),(29)–(34), Fig. 1",
+      "locator": "§2.5, §3.1–3.2, eqs.22–34, Fig.1説明, Appendix B.1位置付け",
       "method": "ラムゼイ家計、タスク生産、品質階梯、自由参入",
       "estimand": "消費需要・研究参入・均斉成長率",
       "observationPeriod": "理論・較正シナリオ",
@@ -233,18 +234,20 @@
         "FR-DATA-2026"
       ],
       "license": "書誌リンクと独自の要約・数式の検算のみ。原文・図表・データの再配布条件は個別確認。",
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-18",
       "reviewStatus": "selected_sections_checked",
       "fullTextAudit": false,
       "fullTextUrl": "https://www.bis.org/publications/working-paper-1381-transformative-ai-and-demand-bottlenecks.pdf",
       "equations": [
-        "r=ρ+σg (24)",
-        "μ(φ̄)=μ̂_A (34); μ≤μ̂_A ⇒ ι_A=0 ⇒ g_A=θ_Aι_A=0"
+        "rV_x=α_xπ+Vdot_x−(d_x+ι_x)V_x (22)",
+        "ι_x=max(0, μ/(εη_x)−(ρ+d_x)) (29); μhat_x=εη_x(ρ+d_x) (30)",
+        "μ=[1−(1−a)φ−s_R]/[1−(1−a)φ/ε] (31)",
+        "g=φ/(1−φ) θ_Aι_A+θ_Hι_H (32, s=1)"
       ],
       "assumptions": "μは消費率、φは自動化比率、ι_AはAI発明到着率、θ_Aは品質改善幅。消費率が自動化とともに低下する対象均衡の条件。",
       "conclusion": "供給能力の拡大にもかかわらず消費から回収できる研究レントが縮小すると、研究参入が止まり成長が減速しうる。",
       "falsifiability": "研究支出と消費売上・レント持続期間・資本所有を追跡し、企業間需要・政府購入を含むモデルと比較。",
-      "revisionNotes": "10月版。BIS見解ではなく著者の研究。"
+      "revisionNotes": "10月版の該当式・頁画像を照合。BIS公式予測ではなく著者の理論・較正。全較正・移行経路の再現・版間全差分は未実施。"
     },
     {
       "id": "FR-NKM-2026",
@@ -403,7 +406,7 @@
       "doi": "10.1146/annurev-economics-051624-061002",
       "url": "https://www.annualreviews.org/content/journals/10.1146/annurev-economics-051624-061002",
       "version": "Review in Advance June 2; vol.18 August 2026; WP31815 initial 2023, revised April 2026",
-      "locator": "abstract, bibliography",
+      "locator": "刊行版abstract/bibliography; 著者2026年3月稿§2–4, eqs.9–10; NBER 4月改訂抽出本文§3–4, eqs.12–15",
       "method": "理論レビュー",
       "estimand": "生産・研究自動化、成長、労働分配率・賃金",
       "observationPeriod": "文献レビュー",
@@ -421,11 +424,16 @@
         "FR-DATA-2026"
       ],
       "license": "CC BY-NC-ND 4.0。改変物の再配布は不可。独自要約とリンクのみ。",
-      "checkedAt": "2026-12-14",
-      "reviewStatus": "bibliography_or_abstract_checked",
+      "checkedAt": "2026-12-18",
+      "reviewStatus": "selected_sections_checked",
       "fullTextAudit": false,
       "conclusion": "生産自動化による自己複製と研究自動化による自己改善は別条件。",
-      "revisionNotes": "刊行版の概要・書誌を確認、本文未精査。"
+      "revisionNotes": "刊行版概要・書誌、3月著者稿、4月NBER改訂抽出本文を区別。画像による照合は3月稿。刊行版全文・版間全差分・参照推定の独立再現は未実施。",
+      "fullTextUrl": "https://philiptrammell.com/static/egtai_new.pdf",
+      "equations": [
+        "g_A ∝ A^(λ−β)L^λ (eq.10; K ∝ Y近似)",
+        "g_A ∝ A^(ξ/(1−α)−β) (eq.14; K ∝ Y近似)"
+      ]
     },
     {
       "id": "FR-SWE-2026",
