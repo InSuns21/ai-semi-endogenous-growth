@@ -1,0 +1,94 @@
+{
+  "lessonId": "LEC-15",
+  "status": "complete",
+  "revision": 1,
+  "sourceIds": [
+    "ROMER-1990",
+    "AGHION-HOWITT-1992",
+    "LABOR-BEA-K-2026",
+    "LABOR-RICE-CAPITAL-2026",
+    "FR-OECD-2026",
+    "HSIEH-KLENOW-2009",
+    "DELOECKER-EECKHOUT-UNGER-2020",
+    "LABOR-OECD-AI-MARKETS-2026",
+    "LABOR-OECD-AI-COMPETITION-2026"
+  ],
+  "items": [
+    {
+      "id": "EX-15-01",
+      "questionSection": "q1",
+      "answerSection": "a1",
+      "basisSection": "capital-cost",
+      "legacyRefs": [],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-15-02",
+      "questionSection": "q2",
+      "answerSection": "a2",
+      "basisSection": "markup",
+      "legacyRefs": [],
+      "kind": "proof"
+    },
+    {
+      "id": "EX-15-03",
+      "questionSection": "q3",
+      "answerSection": "a3",
+      "basisSection": "rents",
+      "legacyRefs": [
+        "第3回 演習1（中間財企業の価格設定）"
+      ],
+      "kind": "proof"
+    },
+    {
+      "id": "EX-15-04",
+      "questionSection": "q4",
+      "answerSection": "a4",
+      "basisSection": "monopoly",
+      "legacyRefs": [],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-15-05",
+      "questionSection": "q5",
+      "answerSection": "a5",
+      "basisSection": "concentration",
+      "legacyRefs": [],
+      "kind": "proof"
+    },
+    {
+      "id": "EX-15-06",
+      "questionSection": "q6",
+      "answerSection": "a6",
+      "basisSection": "concentration",
+      "legacyRefs": [],
+      "kind": "counterexample"
+    },
+    {
+      "id": "EX-15-07",
+      "questionSection": "q7",
+      "answerSection": "a7",
+      "basisSection": "misallocation",
+      "legacyRefs": [
+        "第9回 補講: 誤配分とAI投資集中"
+      ],
+      "kind": "proof"
+    },
+    {
+      "id": "EX-15-08",
+      "questionSection": "q8",
+      "answerSection": "a8",
+      "basisSection": "evidence",
+      "legacyRefs": [],
+      "kind": "concept"
+    },
+    {
+      "id": "EX-15-09",
+      "questionSection": "q9",
+      "answerSection": "a9",
+      "basisSection": "ai-markets",
+      "legacyRefs": [],
+      "kind": "empirical-policy"
+    }
+  ]
+}
