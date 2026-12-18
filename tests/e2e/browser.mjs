@@ -321,6 +321,23 @@ try {
           await verifyMathFits(page);
         }
       }
+      if(lesson.id==='LEC-18'){
+        const source=await readFile(join(root,'content/lessons/18/index.md'),'utf8');
+        const delimiters=source.split('\n').filter(line=>line.trim()==='$$').length;
+        assert.equal(delimiters%2,0);
+        assert.equal(await page.locator('main .katex-display').count(),delimiters/2);
+        assert.equal(await page.locator('main .katex-error').count(),0);
+        assert.ok(await page.locator('main table').count()>=8);
+        for(const id of ["question","externality","subsidy","pigou","planner","tax","ubi","bis","competition","evidence","legacy","takeaways"]){
+          const link=page.locator('a[href="#'+id+'"]').first();
+          assert.equal(await link.count(),1);
+          await openToc(page);await link.click();assert.ok(page.url().endsWith('#'+id));
+        }
+        if(viewport.width===360){
+          assert.ok(await page.locator('.table-scroll').evaluateAll(nodes=>nodes.filter(n=>n.scrollWidth>n.clientWidth+1).every(n=>{n.focus();n.scrollLeft=n.scrollWidth;return n.scrollLeft>0&&document.activeElement===n;})));
+          await verifyMathFits(page);
+        }
+      }
       if(lesson.id==='LEC-17'){
         const source=await readFile(join(root,'content/lessons/17/index.md'),'utf8');
         const delimiters=source.split('\n').filter(line=>line.trim()==='$$').length;
