@@ -1,0 +1,114 @@
+{
+  "lessonId": "LEC-22",
+  "status": "complete",
+  "revision": 1,
+  "sourceIds": [
+    "SOLOW-1957",
+    "PROD-OECD-MANUAL-2001",
+    "FR-SWE-2026",
+    "FR-OECD-2026",
+    "FR-EXEC-2026",
+    "PROD-EXEC-JFI-2026",
+    "FR-IMF-2026"
+  ],
+  "items": [
+    {
+      "id": "EX-22-01",
+      "questionSection": "q1",
+      "answerSection": "a1",
+      "basisSection": "growth-accounting",
+      "legacyRefs": [
+        "第12回 演習1"
+      ],
+      "kind": "proof"
+    },
+    {
+      "id": "EX-22-02",
+      "questionSection": "q2",
+      "answerSection": "a2",
+      "basisSection": "intangibles",
+      "legacyRefs": [],
+      "kind": "proof"
+    },
+    {
+      "id": "EX-22-03",
+      "questionSection": "q3",
+      "answerSection": "a3",
+      "basisSection": "aggregation",
+      "legacyRefs": [],
+      "kind": "counterexample"
+    },
+    {
+      "id": "EX-22-04",
+      "questionSection": "q4",
+      "answerSection": "a4",
+      "basisSection": "domar",
+      "legacyRefs": [],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-22-05",
+      "questionSection": "q5",
+      "answerSection": "a5",
+      "basisSection": "identification",
+      "legacyRefs": [
+        "第12回 演習2"
+      ],
+      "kind": "concept"
+    },
+    {
+      "id": "EX-22-06",
+      "questionSection": "q6",
+      "answerSection": "a6",
+      "basisSection": "counterfactual",
+      "legacyRefs": [
+        "第12回 演習3"
+      ],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-22-07",
+      "questionSection": "q7",
+      "answerSection": "a7",
+      "basisSection": "counterfactual",
+      "legacyRefs": [
+        "第12回 演習4"
+      ],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-22-08",
+      "questionSection": "q8",
+      "answerSection": "a8",
+      "basisSection": "counterfactual",
+      "legacyRefs": [],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-22-09",
+      "questionSection": "q9",
+      "answerSection": "a9",
+      "basisSection": "evidence",
+      "legacyRefs": [],
+      "kind": "empirical-policy"
+    },
+    {
+      "id": "EX-22-10",
+      "questionSection": "q10",
+      "answerSection": "a10",
+      "basisSection": "patents",
+      "legacyRefs": [],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-22-11",
+      "questionSection": "q11",
+      "answerSection": "a11",
+      "basisSection": "data",
+      "legacyRefs": [
+        "第12回 演習5"
+      ],
+      "kind": "empirical-policy"
+    }
+  ]
+}
