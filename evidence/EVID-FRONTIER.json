@@ -1,6 +1,6 @@
 {
   "collection": "EVID-FRONTIER",
-  "revision": 3,
+  "revision": 4,
   "checkedAt": "2026-12-18",
   "scope": "2025年以降のAI成長理論・対立する実証と較正。初期候補12件を含む。原文の指定節を確認した記録と未精査候補を分離。学部上級〜修士水準。 台帳初版の完了は候補の登録・確認範囲の明示・主要モデルの比較を指す。講義採用前の全文・再現監査は別工程。",
   "statusDefinitions": {
@@ -13,7 +13,8 @@
     "NBERの直接取得が失敗する場合は著者PDF・公開概要で代替し、未取得を記録。網羅的システマティックレビューではない。",
     "2026-12-14 追加検索: NBER w36050, Tonetti著者PDF（テキスト・画像の版不一致）, Atlanta Fed WP2026-4原文, IMF公式書誌, METR Q4本文, arXiv:2609.15802v1, Gans w33907 revision date。",
     "2026-12-18 LEC-13: Restrepo 2024 official/author PDF, DDA 2026-06-02 author PDF, JEG 2026 published HTML/PDF, Agrawal et al. January author PDF and author page; selected equations and page images checked; full proofs, all revision diffs and raw-data replication not completed.",
-    "2026-12-18: LEC-14向けw35793の2026-09-14著者版・Prop.1–3・較正、w34984のAtlanta Fed版§5.1図8、OECD 12月4日図2.12を照合。w35320/JEG/w34781はLEC-13で確認済みの該当式・版に依拠。"
+    "2026-12-18: LEC-14向けw35793の2026-09-14著者版・Prop.1–3・較正、w34984のAtlanta Fed版§5.1図8、OECD 12月4日図2.12を照合。w35320/JEG/w34781はLEC-13で確認済みの該当式・版に依拠。",
+    "2026-12-18 LEC-15: OECD 12月4日 Box 2.1・図2.2のタスク費用、品質調整・階層・期間・トークン構成の注記を確認。元データ再推計なし。"
   ],
   "modelingCautions": [
     "能力Q、知識A、TFP、GDP、賃金を分離する。超指数成長と有限時間発散を区別する。",
@@ -510,26 +511,27 @@
       "doi": null,
       "url": "https://www.oecd.org/en/publications/2026/12/oecd-economic-outlook-volume-2026-issue-2_a0662bef/full-report/adopting-artificial-intelligence-from-technological-promise-to-economic-gains_0eaa0e7c.html",
       "version": "Economic Outlook 2026 Issue 2",
-      "locator": "Fig. 2.12 and accompanying notes",
+      "locator": "Fig. 2.12 and accompanying notes; Box 2.1, Fig. 2.2 and notes",
       "method": "既存シナリオの年率換算と利用頻度調査・ミクロ効果を集計",
-      "estimand": "MFP年成長率への寄与（潜在効果）",
+      "estimand": "MFP年成長率への寄与（潜在効果）；品質調整済みタスク費用（モデル階層・トークン使用量）",
       "observationPeriod": "利用開始3.5年と仮定、調査期間詳細未精査。予測5–10年中心",
-      "limitations": "タスク生産性30%仮定、利用頻度・職業曝露・資本深化換算に依存。実測MFPの因果寄与ではない。",
+      "limitations": "タスク生産性30%仮定、利用頻度・職業曝露・資本深化換算に依存。実測MFPの因果寄与ではない。；費用指標はベンチマークの利用者支出で、限界費用・市場シェアではない。",
       "lessonIds": [
         "LEC-14",
         "LEC-19",
         "LEC-22",
-        "LEC-28"
+        "LEC-28",
+        "LEC-15"
       ],
       "related": [
         "FR-ACEM-2025",
         "FR-SWE-2026"
       ],
       "license": "書誌リンクと独自の要約・数式の検算のみ。原文・図表・データの再配布条件は個別確認。",
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-18",
       "reviewStatus": "selected_sections_checked",
       "fullTextAudit": false,
-      "conclusion": "既存予測の多くは年0.3–1pp。OECDの10年予測0.18–0.65pp、現時点の導入から得られる潜在寄与0.2–0.6pp/年。",
+      "conclusion": "既存予測の多くは年0.3–1pp。OECDの10年予測0.18–0.65pp、現時点の導入から得られる潜在寄与0.2–0.6pp/年。 図2.2では階層横断で18か月の品質調整済み費用53%低下、最上位階層では2026年1–9月に334%上昇。",
       "falsifiability": "利用頻度・実際の付加価値・資本投入の独立データから再推計。"
     },
     {
