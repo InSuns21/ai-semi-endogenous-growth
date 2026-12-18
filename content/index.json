@@ -51,7 +51,7 @@
     "content/cards/09.json": "c84251823d9684b871604c4c9acc3b5b8b26df2298c4914bcbf6f24b11e5cbc9",
     "content/lessons/10/index.md": "dfe53b262e233810d172ad3d8399f345222739ad1df15cdf1efe845a2c3c342f",
     "content/lessons/10/meta.json": "010f8ce3a2f4b5e23ae2483add990653cebccd72d512881496fe20ae90da6514",
-    "evidence/EVID-LABOR.json": "8455325286065faf972d2a3a42806eee48ef5ed792ead8a874442e1770eeb4fe",
+    "evidence/EVID-LABOR.json": "7d8a07f35c1fcd1f307ad66e0c9eec91045cde08edbc6571625cba450d781f29",
     "content/exercises/10.md": "2d7d41e0af183b02617e3f85251c3ad7e6ad132e5eba7344601afeb8a9ce9599",
     "content/exercises/10.json": "aae41999a07332a645602c3984b660478a0f0122fb73b0d2a31acc62e0da2fb0",
     "content/cards/10.json": "2a63cbe201ea43b59081ec982a2a1de6b1054aaf9e57432ff7c4135842bc0897",
@@ -60,7 +60,9 @@
     "evidence/EVID-AI.json": "0e4b4e1b2781493f39d589ab017160f77b925ecb9abfe1ff022760e4c8ef5059",
     "content/exercises/11.md": "096482a87034a59fa5b653be53141169cc2eaf39ffe88e0437b9251150f4355e",
     "content/exercises/11.json": "3555e9abf7a5c78827dd2758c5b9e91d55feb7ec569714fea91d35f3a168a041",
-    "content/cards/11.json": "d8f6d0b9a268bec427a5090217136fabd8d97188529f26e0fd48d0d4c660e586"
+    "content/cards/11.json": "d8f6d0b9a268bec427a5090217136fabd8d97188529f26e0fd48d0d4c660e586",
+    "content/lessons/12/index.md": "ae3bced14a50f3da0c870a6f9aed8f5900b5f34f805b38d6cb737cba5d82632c",
+    "content/lessons/12/meta.json": "3cf70c29f24dad9a0f6062dcabcad6fe94d6a7b5f8a5ca1ae90879fd42bb43cf"
   },
   "sourceIds": [
     "SMITH-1776",
@@ -95,6 +97,10 @@
     "LABOR-RICE-CAPITAL-2026",
     "LABOR-BEA-K-2026",
     "LABOR-IEA-2026",
-    "AI-SCIENCE-CODREANU-2026"
+    "AI-SCIENCE-CODREANU-2026",
+    "LABOR-COE-HELPMAN-1995",
+    "LABOR-WDR-2026",
+    "LABOR-WTO-GTOS-2026",
+    "LABOR-ILO-DIVIDE-2026"
   ]
 }
