@@ -1,0 +1,104 @@
+{
+  "lessonId": "LEC-18",
+  "status": "complete",
+  "revision": 1,
+  "sourceIds": [
+    "RAMSEY-1928",
+    "ROMER-1990",
+    "AGHION-HOWITT-1992",
+    "HSIEH-KLENOW-2009",
+    "LABOR-OECD-AI-COMPETITION-2026",
+    "LABOR-JP-REDIST-2025",
+    "FR-BIS-2026"
+  ],
+  "items": [
+    {
+      "id": "EX-18-01",
+      "questionSection": "q1",
+      "answerSection": "a1",
+      "basisSection": "externality",
+      "legacyRefs": [
+        "第9回 演習1（補助率導出）"
+      ],
+      "kind": "concept"
+    },
+    {
+      "id": "EX-18-02",
+      "questionSection": "q2",
+      "answerSection": "a2",
+      "basisSection": "subsidy",
+      "legacyRefs": [
+        "第9回 演習1（補助率導出）",
+        "第9回 演習2（成長効果）"
+      ],
+      "kind": "proof"
+    },
+    {
+      "id": "EX-18-03",
+      "questionSection": "q3",
+      "answerSection": "a3",
+      "basisSection": "pigou",
+      "legacyRefs": [
+        "第9回 演習5（ピグー課税）"
+      ],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-18-04",
+      "questionSection": "q4",
+      "answerSection": "a4",
+      "basisSection": "planner",
+      "legacyRefs": [
+        "第9回 演習2（成長効果）への前提"
+      ],
+      "kind": "proof"
+    },
+    {
+      "id": "EX-18-05",
+      "questionSection": "q5",
+      "answerSection": "a5",
+      "basisSection": "tax",
+      "legacyRefs": [
+        "第9回 演習3（税基盤変化）"
+      ],
+      "kind": "counterexample"
+    },
+    {
+      "id": "EX-18-06",
+      "questionSection": "q6",
+      "answerSection": "a6",
+      "basisSection": "ubi",
+      "legacyRefs": [
+        "第9回 演習4（UBI）",
+        "第9回 演習6（UBI直接モデル）"
+      ],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-18-07",
+      "questionSection": "q7",
+      "answerSection": "a7",
+      "basisSection": "bis",
+      "legacyRefs": [],
+      "kind": "proof"
+    },
+    {
+      "id": "EX-18-08",
+      "questionSection": "q8",
+      "answerSection": "a8",
+      "basisSection": "competition",
+      "legacyRefs": [],
+      "kind": "counterexample"
+    },
+    {
+      "id": "EX-18-09",
+      "questionSection": "q9",
+      "answerSection": "a9",
+      "basisSection": "evidence",
+      "legacyRefs": [
+        "第9回 演習3（税基盤変化）"
+      ],
+      "kind": "empirical-policy"
+    }
+  ]
+}
