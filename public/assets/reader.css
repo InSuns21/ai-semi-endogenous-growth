@@ -37,7 +37,7 @@ th{background:#edf1f4}
 .math-scroll.math-fitted{overflow:visible;overscroll-behavior-inline:auto}
 .katex.math-fitted{font-size:calc(1.21em * var(--math-scale,1))}
 .katex:not(.katex-display .katex){display:inline-block;max-width:100%;overflow-x:auto;vertical-align:middle}
-.katex.math-fitted:not(.katex-display .katex){display:inline;max-width:none;overflow:visible;vertical-align:baseline;white-space:normal}
+.katex.math-fitted:not(.katex-display .katex){display:inline-block;min-width:0;max-width:100%;overflow:visible;vertical-align:middle;white-space:normal}
 details{border-inline-start:3px solid #8a9ca8;padding-inline-start:1rem;margin-block:1rem}
 summary{cursor:pointer;font-weight:bold;min-height:44px;padding-block:.4rem}
 summary:hover{text-decoration:underline}

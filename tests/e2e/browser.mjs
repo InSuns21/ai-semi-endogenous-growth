@@ -80,7 +80,16 @@ try {
       await page.evaluate(()=>document.fonts.ready);
       assert.equal(await page.locator('main h1').count(),1);
       for(const section of lesson.sections)assert.equal(await page.locator('#'+section).count(),1);
-      assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),lesson.id+' page overflow');
+      const overflow=await page.evaluate(()=>{
+        const width=document.documentElement.scrollWidth;
+        if(width<=innerWidth+1)return null;
+        const elements=[...document.querySelectorAll('main *')].filter(n=>{
+          if(n.closest('.table-scroll,pre,.katex-mathml'))return false;
+          const r=n.getBoundingClientRect();return r.width>0&&(r.right>innerWidth+1||r.left<-1);
+        }).slice(0,12).map(n=>({tag:n.tagName,cls:String(n.className),text:n.textContent.slice(0,80),left:n.getBoundingClientRect().left,right:n.getBoundingClientRect().right}));
+        return {width,viewport:innerWidth,elements};
+      });
+      assert.equal(overflow,null,lesson.id+' page overflow '+JSON.stringify(overflow));
       const toc=page.locator('.toc-panel');
       assert.equal(await toc.count(),1);
       if(viewport.width===1280){

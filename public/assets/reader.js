@@ -27,6 +27,7 @@
       items.push({formula,block,host});
     }
     const widths=new Map();
+    const fits=[];
     for(const {formula,block,host} of items){
       if(!widths.has(host)){
         const style=getComputedStyle(host);
@@ -35,13 +36,32 @@
       const available=widths.get(host);
       const groups=[...formula.querySelectorAll('.katex-html > .base,.katex-html > .tag')];
       const longest=Math.max(0,...groups.map(g=>Math.max(g.getBoundingClientRect().width,g.scrollWidth)));
-      if(available>0&&longest>available-3){
-        formula.style.setProperty('--math-scale',String((available-3)/longest));
+      const scale=available>3&&longest>available-3?(available-3)/longest:1;
+      fits.push({formula,block,host,groups,available,scale});
+    }
+    // Measure all natural widths before writing the scales to avoid reflow per formula.
+    for(const {formula,scale} of fits){
+      if(scale<1)formula.style.setProperty('--math-scale',String(scale));
+    }
+    // Some grouped inline expressions remain wider than their inline box after
+    // wrapping (e.g. punctuation or nested aligned groups). Fit actual extents too.
+    const adjustments=[];
+    for(const {formula,block,host,groups,available,scale} of fits){
+      const rect=(block||formula).getBoundingClientRect();
+      const style=getComputedStyle(block||formula);
+      const innerWidth=(block||formula).clientWidth-parseFloat(style.paddingLeft)-parseFloat(style.paddingRight);
+      const capacity=Math.min(available,innerWidth||available);
+      if(groups.length&&capacity>3){
+        const boxes=groups.map(g=>g.getBoundingClientRect());
+        const extent=Math.max(...boxes.map(g=>g.right))-Math.min(...boxes.map(g=>g.left));
+        const span=Math.max(extent,(block||formula).scrollWidth-(block?parseFloat(style.paddingLeft)+parseFloat(style.paddingRight):0));
+        if(span>capacity+1)adjustments.push({formula,scale:scale*(capacity-3)/span});
       }
       if(block){
         block.removeAttribute('tabindex');block.removeAttribute('role');block.removeAttribute('aria-label');
       }
     }
+    for(const {formula,scale} of adjustments)formula.style.setProperty('--math-scale',String(scale));
   }
   const prefix='semi-endogenous-growth:progress:v1:';
   const get=id=>{try{return localStorage.getItem(prefix+id)==='1';}catch{return false;}};
