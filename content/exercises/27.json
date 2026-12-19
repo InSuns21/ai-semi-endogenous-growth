@@ -1,0 +1,111 @@
+{
+  "lessonId": "LEC-27",
+  "status": "complete",
+  "revision": 1,
+  "sourceIds": [
+    "FR-BIS-2026",
+    "FR-NAUDE-2026",
+    "FR-DHHK-2026",
+    "JONES-1995",
+    "AGHION-HOWITT-1992"
+  ],
+  "items": [
+    {
+      "id": "EX-27-01",
+      "questionSection": "q1",
+      "answerSection": "a1",
+      "basisSection": "question",
+      "legacyRefs": [],
+      "kind": "concept"
+    },
+    {
+      "id": "EX-27-02",
+      "questionSection": "q2",
+      "answerSection": "a2",
+      "basisSection": "production",
+      "legacyRefs": [],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-27-03",
+      "questionSection": "q3",
+      "answerSection": "a3",
+      "basisSection": "entry",
+      "legacyRefs": [],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-27-04",
+      "questionSection": "q4",
+      "answerSection": "a4",
+      "basisSection": "equilibrium",
+      "legacyRefs": [],
+      "kind": "proof"
+    },
+    {
+      "id": "EX-27-05",
+      "questionSection": "q5",
+      "answerSection": "a5",
+      "basisSection": "example",
+      "legacyRefs": [],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-27-06",
+      "questionSection": "q6",
+      "answerSection": "a6",
+      "basisSection": "counterexamples",
+      "legacyRefs": [],
+      "kind": "counterexample"
+    },
+    {
+      "id": "EX-27-07",
+      "questionSection": "q7",
+      "answerSection": "a7",
+      "basisSection": "distribution",
+      "legacyRefs": [
+        "第7回 演習1",
+        "第7回 演習2",
+        "第7回 演習3",
+        "第7回 演習4"
+      ],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-27-08",
+      "questionSection": "q8",
+      "answerSection": "a8",
+      "basisSection": "legacy",
+      "legacyRefs": [
+        "第8回 演習1",
+        "第8回 演習2",
+        "第8回 演習3",
+        "第8回 演習4"
+      ],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-27-09",
+      "questionSection": "q9",
+      "answerSection": "a9",
+      "basisSection": "legacy",
+      "legacyRefs": [
+        "第9回 演習1",
+        "第9回 演習2",
+        "第9回 演習3",
+        "第9回 演習4",
+        "第9回 演習5",
+        "第9回 演習6"
+      ],
+      "kind": "empirical-policy"
+    },
+    {
+      "id": "EX-27-10",
+      "questionSection": "q10",
+      "answerSection": "a10",
+      "basisSection": "evidence",
+      "legacyRefs": [],
+      "kind": "empirical-policy"
+    }
+  ]
+}
