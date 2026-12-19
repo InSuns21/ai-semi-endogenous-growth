@@ -143,7 +143,9 @@
     "evidence/EVID-PROD.json": "f983ecd4c55a481e1d18e9c2ca40523f185cb46f4d7b0b587a93947b1d1d5e2f",
     "content/lessons/28/index.md": "48ba3cdfb494a2c2ab0f299d9e55b162d464db5156d4f4472d1581075a642a41",
     "content/lessons/28/meta.json": "93853eca6c0ea07f250fe6e9b2008cc06a083a6ab96a5178130a1b0e1de8f88a",
-    "assets/figures/28/local-exponent.png": "6547e10a1a5cdff3a8406e5d4e093c2cbce19a767a9264b6630d9db4a1bd9637"
+    "assets/figures/28/local-exponent.png": "6547e10a1a5cdff3a8406e5d4e093c2cbce19a767a9264b6630d9db4a1bd9637",
+    "content/exercises/28.md": "c0319dc8cd74511b687cbd6bef40697c80c4e6eb053e8b8110c03d8082e48e19",
+    "content/exercises/28.json": "b976a638046cb1d8811dd146e2c6517628e9aac1965568d8577acdc62d93bd42"
   },
   "sourceIds": [
     "SMITH-1776",
