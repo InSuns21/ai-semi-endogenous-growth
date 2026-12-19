@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LAB-05 一般均衡・再分配シミュレーター</title>
+<style>body{font-family:'BIZ UDPGothic',sans-serif;color:#202a36;background:#fff;max-width:75ch;margin:1rem auto;padding:0 1rem;line-height:1.75}main,fieldset{min-width:0}input,button{font:inherit;max-width:100%;margin:.25rem}input{width:8em}table{border-collapse:collapse}th,td{border:1px solid #687c90;padding:.3em;text-align:right}button{color:#202a36;background:#f3f6fa;border:1px solid #687c90;border-radius:4px;padding:.3em .6em}:focus-visible{outline:3px solid #185d91;outline-offset:2px}p,li{overflow-wrap:anywhere}h1{font-size:1.75rem}h2{font-size:1.4rem}h3{font-size:1.25rem}</style></head>
+<body><main><h1>LAB-05 一般均衡・再分配シミュレーター（開発用）</h1>
+<p>第17・18講の合成例です。政府の研究買取価格と給付目標を変えて、研究労働と現在の消費、財源、所得の帰属を比較します。各年の静学均衡を独立に解きます。</p>
+<h2>計算式と観察方法</h2>
+<ul><li>最終財の価格を1とし、Y=A K^α L_Y^(1−α)、研究成果 B=η A^φ L_R^λ とします。資本サービス K と労働供給 L は固定です。</li><li>労働市場は L_Y+L_R=L、賃金 w=(1−α)Y/L_Y=qηλ A^φ L_R^(λ−1)（q&gt;0）です。q=0 では L_R=0 です。</li><li>資本利用料 r_K=αY/K、研究利潤 Π=(1−λ)qB。家計全体の税前所得は wL+r_K K+Π=Y+qB です。</li><li>給付目標 H=(給付比)×Y、必要税率 τ=(qB+H)/(Y+qB)。税率の上限を超えると、政府予算を満たすこの政策の均衡はありません。</li><li>税率上限内では、A群・B群の各税前所得に同率課税し、人口比に応じて給付します。両群の消費の合計は Y です。所有比率は総所得項目ごとの帰属割合です。</li></ul>
+<p>まず給付比を0にして、第17講の q=0.5、1、2 の例を比較してください。次に給付比を上げ、税率上限と財源不足を確認してください。所有比を変えると消費の分布が変わりますが、固定供給の仮定により生産配分は変わりません。欠測は財政的に実行不能な行の消費です。研究買取を無条件に実施できると仮定した労働配分は表示しますが、実際の均衡と解釈しないでください。グラフは独立した縦軸なので数値表とCSVで比較してください。</p>
+<div id="lab"></div><noscript>操作にはJavaScriptが必要です。上記の方程式と仮定はそのまま読めます。</noscript></main><script type="module" src="./app.mjs"></script></body></html>
