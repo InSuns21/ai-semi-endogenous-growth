@@ -790,6 +790,32 @@ try {
       console.log('Design representative actual pages: '+width+'px '+colorScheme+' font '+fontScale+' checked');
     }finally{await p.close();}
   }
+  // REV-MATH-02: inspect the revised assumptions, terminology and zero-input boundary.
+  for(const width of [360,1280])for(const colorScheme of ['light','dark']){
+    const p=await browser.newPage({viewport:{width,height:width===360?844:800},colorScheme});
+    const capture=async(name,locator)=>{
+      assert.equal(await locator.count(),1,name);
+      await locator.scrollIntoViewIfNeeded();
+      assert.equal(await locator.isVisible(),true,name);
+      assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),name+' overflow');
+      await verifyMathFits(p);
+      if(screenshotDir)await p.screenshot({path:join(screenshotDir,'rev-math-02-'+width+'-'+colorScheme+'-'+name+'.png')});
+    };
+    try{
+      await p.goto(base+'/site/lessons/LEC-03/');await p.evaluate(()=>document.fonts.ready);
+      await capture('domain',p.locator('main p').filter({hasText:'原点を含む非負の領域で厳密に凹'}));
+      await capture('hamiltonian',p.locator('main p').filter({hasText:'割引済みの現在価値ハミルトニアン'}));
+      await p.goto(base+'/site/lessons/LEC-04/');await p.evaluate(()=>document.fonts.ready);
+      await capture('zero-input',p.locator('main p').filter({hasText:'なら偏微分はゼロです'}));
+      await p.goto(base+'/site/cards/LEC-04/');await p.evaluate(()=>document.fonts.ready);
+      await p.locator('#card-position').selectOption('39');
+      const card=p.locator('[data-card]:visible');
+      assert.equal(await card.getAttribute('id'),'CARD-04-40');
+      await card.locator('summary').focus();await p.keyboard.press('Enter');
+      assert.ok((await card.locator('details').innerText()).includes('ならゼロです'));
+      await capture('card-40',card.locator('details'));
+    }finally{await p.close();}
+  }
   for(const invalid of [
     '## モデル {#model}\n\n[欠落](#missing)\n',
     '## モデル {#model}\n\n$\\notAValidCommand{x}$\n',

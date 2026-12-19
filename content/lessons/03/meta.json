@@ -1,14 +1,14 @@
 {
   "id": "LEC-03",
   "title": "ラムゼイ成長モデル",
-  "summary": "消費・貯蓄を内生化する動学最適化を、人口重み、Euler方程式、横断性条件、鞍点安定性から学ぶ。",
+  "summary": "消費・貯蓄を内生化する動学最適化を、人口重み、Euler方程式、横断性条件、鞍点安定性から学びます。",
   "prerequisites": [
     "LEC-01",
     "LEC-02"
   ],
   "objectives": [
     "資源制約と人口重みから厚生問題を定式化する",
-    "現在価値HamiltonianとEuler方程式を導く",
+    "当期価値HamiltonianとEuler方程式を導く",
     "凹性と横断性条件による十分性を証明する",
     "修正黄金律、鞍点と比較静学を計算する",
     "AI設備投資の資源制約と外部性を区別する"
@@ -23,7 +23,7 @@
     "PROD-OECD-OUTLOOK-2026"
   ],
   "status": "complete",
-  "revision": 2,
+  "revision": 3,
   "terms": [
     {
       "term": "人口重み",

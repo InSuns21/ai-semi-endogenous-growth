@@ -1,7 +1,7 @@
 {
   "lessonId": "LEC-04",
   "status": "complete",
-  "revision": 1,
+  "revision": 2,
   "sourceIds": [
     "ROMER-1990",
     "JONES-1995",
@@ -245,8 +245,8 @@
     },
     {
       "id": "CARD-04-40",
-      "question": "$\\dot A=D(Q)H_AA$、$D'(Q)>0$ なら、計算資源増加の条件付き効果は何ですか。",
-      "answer": "研究配分を固定すれば $\\partial g_A/\\partial Q=D'(Q)H_A>0$。配分の変更や設備の蓄積費用を含む均衡効果は別途求めます。",
+      "question": "$\\dot A=D(Q)H_AA$、$D'(Q)>0$、$H_A\\geq0$ なら、計算資源増加の条件付き効果は何ですか。",
+      "answer": "研究配分を固定すれば $\\partial g_A/\\partial Q=D'(Q)H_A\\geq0$ です。研究配分が正なら偏微分は正、$H_A=0$ ならゼロです。配分の変更や設備の蓄積費用を含む均衡効果は別途求めます。",
       "basisSection": "ai-research"
     },
     {
