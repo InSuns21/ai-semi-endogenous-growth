@@ -9,6 +9,7 @@
 - content/lessons/04/meta.json
 - content/cards/04.json
 - content/index.json
+- tests/e2e/browser.mjs（変更箇所の実表示証拠を取得する限定的な回帰テスト）
 
 ## 完了条件
 - [ ] LEC-03の #resource-constraint に f の原点を含む連続性・凹性を明記し、#hamiltonian とmeta objectivesの当期価値(current-value)用語をEX-03・CARD-03と整合させる。Euler式・TVC・定常状態の条件を再照合。
@@ -19,3 +20,5 @@
 2026-12-20 AUDIT-MATH第3次監査で検出。根拠と独立検算は plan/evidence/math.md 第7節。REV-DESIGN-01完了済。共有資産が他REVで専有されていないことを確認してclaimする。
 
 - 2026-12-20 08:30 JST: main `3d15df1ef098ecce7e51cab399045d4a95e9524b`、依存7件done、open PRなし、activeは横断監査のみで共有索引の改訂競合なし。AUDIT-MATHを完了ゲート待ちとして一時保留し、このREVをclaim。本文・メタ・カード・索引を専有。
+
+- 既存ブラウザ検証に第3・4講とCARD-04-40の改訂箇所の画像取得を追加する。共有テストファイルも専有し、CI方式や安全性ゲート自体は変更しない。
