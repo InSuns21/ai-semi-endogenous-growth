@@ -66,3 +66,12 @@ test('step refinement agrees with independent full solution and lagged model',()
   close(end(coarse)[0],end(fine)[0],1e-5);
   close(end(coarse)[3],end(fine)[3],1e-5);
 });
+test('m=1 with positive H is only asymptotically exponential; threshold agrees with analytic integral',()=>{
+  const r=run({phi:.5,psi:.5,horizon:2});
+  assert.match(r.reason,/人間込みは成長率が K に近づく/);
+  assert.ok(end(r)[0]>end(r)[1]);
+  const event=run({horizon:30,dt:.005});
+  const hit=Number(event.reason.match(/人間＋AI：描画上限に到達 ([\d.]+) 年/)[1]);
+  const expected=20*Math.sqrt(2)*(Math.atan(Math.sqrt(50))-Math.atan(1/Math.sqrt(2)));
+  close(hit,expected,0.0001);
+});

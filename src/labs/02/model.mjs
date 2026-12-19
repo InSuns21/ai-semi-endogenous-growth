@@ -29,7 +29,7 @@ export const researchModel={
   run:simulateResearch
 };
 const shown=x=>Number.isFinite(x)?String(Number(x.toPrecision(6))):'無限';
-export function simulateResearch({a0,h,delta,theta,phi,lambda,psi,cap,tau,horizon,dt}){
+function simulateResearch({a0,h,delta,theta,phi,lambda,psi,cap,tau,horizon,dt}){
   const m=phi+lambda*psi, K=delta*theta**lambda;
   // x=log A makes A positive without numerical clipping inside the domain.
   // A bounded continuation beyond the display threshold is used only for
@@ -57,15 +57,15 @@ export function simulateResearch({a0,h,delta,theta,phi,lambda,psi,cap,tau,horizo
     const [f,c,l]=maps.map(map=>map.get(t));
     const a=state=>state?Math.min(limit,Math.exp(state[0])):null;
     const exact=t<=threshold?powerLaw({A0:a0,K,m,t}):null;
-    rows.push({t,y:[a(f),exact?.value??null,a(c),a(l),l?.[1]??null]});
+    rows.push({t,y:[a(f),exact?.value==null?null:Math.min(limit,exact.value),a(c),a(l),l?.[1]??null]});
     if(t===horizon)break;
   }
   const runs=[full,capped,lagged], names=['人間＋AI','上限あり','上限・遅れあり'];
   const events=runs.map((out,i)=>out.status==='completed'?names[i]+'：計算期間完了':
     names[i]+'：'+(out.status==='event'?'描画上限に到達 '+shown(out.rows.at(-1).t)+' 年':'数値停止 '+out.reason));
   events.splice(1,0,'AIのみ：'+(threshold<=horizon?'描画上限に到達 '+shown(threshold)+' 年':'計算期間完了'));
-  const regime=m<1?'劣指数的な水準成長（成長率は低下）':m===1?'指数成長':'有限時間発散（制約なし）';
-  const theory='m='+shown(m)+'：'+regime+'。'+(m>1?
+  const regime=m<1?'多項式オーダーの成長（成長率は低下）':m===1?'AIのみは指数成長、人間込みは成長率が K に近づく':'有限時間発散（制約なし）';
+  const theory='m='+String(m)+'：'+regime+'。'+(m>1?
     'AIのみの解析上の発散時刻 '+shown(T)+' 年。人間込みの発散時刻は '+shown(T/B)+'〜'+shown(T)+' 年の範囲です。':
     'AIのみ・人間込みとも有限時間発散はありません。')+
     ' AI投入を制限すると φ≤1 のため有限時間発散しません。欠測は描画上限または数値停止後です。';
