@@ -1,9 +1,18 @@
 import {integrate} from '../engine/ode.mjs';
 
 const parameter=(id,label,unit,min,max,defaultValue,step)=>({id,label,unit,min,max,default:defaultValue,step});
-const fmt=x=>String(Number(x.toPrecision(7)));
+const fmt=x=>Number.isFinite(x)?String(Number(x.toPrecision(7))):'数値表示の範囲外';
+// Treat cancellation within one floating-point rounding error as exact zero.
+export function netRate(n,g,depreciation){
+  const sum=n+g+depreciation;
+  const scale=Math.abs(n)+Math.abs(g)+Math.abs(depreciation);
+  return Math.abs(sum)<=Number.EPSILON*scale?0:sum;
+}
 // Integral of exp(q*t) from 0 to t, including the removable singularity.
-export const expIntegral=(q,t)=>q===0?t:Math.expm1(q*t)/q;
+export const expIntegral=(q,t)=>{
+  const x=q*t;
+  return Math.abs(x)<1e-8?t*(1+x/2+x*x/6):Math.expm1(x)/q;
+};
 
 export const growthModel={
   title:'ソロー・Jones成長シミュレーター',
@@ -39,7 +48,7 @@ export const growthModel={
 
 // Independent analytical solutions for transformed variables u=k^(1-alpha), B=A^(1-phi).
 export function exactState(p,t){
-  const a=1-p.alpha,b=1-p.phi,rho=p.n+p.g+p.depreciation;
+  const a=1-p.alpha,b=1-p.phi,rho=netRate(p.n,p.g,p.depreciation);
   const q=-a*rho,z=p.lambda*p.nr,D=p.eta*p.r0**p.lambda;
   return [
     p.k0**a*Math.exp(q*t)+a*p.s*expIntegral(q,t),
@@ -49,7 +58,7 @@ export function exactState(p,t){
 
 function simulateGrowth(p){
   const {k0,s,alpha,n,g,depreciation,a0,r0,nr,eta,lambda,phi,horizon,dt}=p;
-  const a=1-alpha,b=1-phi,rho=n+g+depreciation,z=lambda*nr,D=eta*r0**lambda;
+  const a=1-alpha,b=1-phi,rho=netRate(n,g,depreciation),z=lambda*nr,D=eta*r0**lambda;
   const numeric=integrate({
     initial:[k0**a,a0**b],tEnd:horizon,dt,maxSteps:2100,
     rhs:(t,[u])=>[a*(s-rho*u),b*D*Math.exp(z*t)],
@@ -61,7 +70,7 @@ function simulateGrowth(p){
       r0*Math.exp(nr*t),A,D*Math.exp(z*t)/B]};
   });
   const solow=s===0
-    ? 's=0では投資がなく、kは有効労働と減耗の合計率に従って変化します。正の孤立定常状態の公式は使いません。'
+    ? 's=0では投資がなく、kは'+(rho>0?'0へ近づきます。':rho<0?'指数的に増加します。':'初期値のままです。')+' 正の孤立定常状態の公式は使いません。'
     :rho>0?'ソローの正の定常資本 k*='+fmt((s/rho)**(1/a))+' へ収束します。'
     :rho===0?'n+g+δ_K=0では変換資本 u が時間に比例して増加し、正の有限定常状態はありません。'
     :'n+g+δ_K<0では変換資本 u が増加し、正の有限定常状態はありません。人口減少だけでこの条件を判断できません。';

@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {growthModel,exactState,expIntegral} from '../../src/labs/01/model.mjs';
+import {growthModel,exactState,expIntegral,netRate} from '../../src/labs/01/model.mjs';
 import {runModel,toCSV} from '../../src/labs/engine/model.mjs';
 const defaults=Object.fromEntries(growthModel.parameters.map(p=>[p.id,p.default]));
 const run=p=>runModel(growthModel,{...defaults,...p});
@@ -77,4 +77,17 @@ test('deterministic stress grid and RK4 agreement, bounds and CSV',()=>{
   for(const p of [{s:-1},{phi:1},{dt:0},{nr:NaN},{r0:-1}])assert.throws(()=>run(p));
   const csv=toCSV(growthModel,coarse);
   assert.match(csv,/knowledge_growth/);assert.match(csv,/n_R/);assert.match(csv,/合成シナリオ/);
+});
+
+test('decimal cancellation, zero rate and tiny inputs remain numerically stable',()=>{
+  assert.equal(netRate(-.03,.01,.02),0);
+  assert.equal(netRate(-1e-18,0,0),-1e-18);
+  const r=run({n:-.03,g:.01,depreciation:.02,horizon:20});
+  assert.match(r.reason,/δ_K=0/);
+  close(end(r)[0],(1+.7*.25*20)**(1/.7));
+  close(expIntegral(Number.MIN_VALUE,20),20,1e-14);
+  const tiny=run({nr:-Number.MIN_VALUE,lambda:.25,horizon:10});
+  assert.equal(tiny.status,'completed');
+  assert.match(tiny.reason,/数値表示の範囲外/);
+  assert.ok(tiny.rows.every(r=>r.y.every(Number.isFinite)));
 });
