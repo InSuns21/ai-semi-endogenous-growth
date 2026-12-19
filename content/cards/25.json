@@ -1,0 +1,270 @@
+{
+  "lessonId": "LEC-25",
+  "status": "complete",
+  "revision": 1,
+  "sourceIds": [
+    "FR-DHHK-2026",
+    "FR-TK-2026",
+    "FR-JT-2026"
+  ],
+  "items": [
+    {
+      "id": "CARD-25-01",
+      "question": "多部門知識生産の基本式は何ですか。",
+      "answer": "$\\dot A_i=\\nu_i R_i^{\\lambda_i} A_i^{1-\\beta_i}\\prod_{j\\ne i} A_j^{\\phi_{ij}}$ です。",
+      "basisSection": "network"
+    },
+    {
+      "id": "CARD-25-02",
+      "question": "$\\beta_i>0$ は何を表しますか。",
+      "answer": "他部門の知識・研究投入を固定したときの自部門の研究難化です。成長率は $A_i^{-\\beta_i}$ に比例します。",
+      "basisSection": "network"
+    },
+    {
+      "id": "CARD-25-03",
+      "question": "波及弾力性 $\\phi_{ij}$ はどの方向を表しますか。",
+      "answer": "部門jの知識から部門iの知識生産への波及です。",
+      "basisSection": "network"
+    },
+    {
+      "id": "CARD-25-04",
+      "question": "技術波及行列 $F^A$ の非対角要素は何ですか。",
+      "answer": "$F^A_{ij}=\\phi_{ij}/\\beta_i$ です。対角は0です。",
+      "basisSection": "matrix"
+    },
+    {
+      "id": "CARD-25-05",
+      "question": "技術波及行列の正規化で使う $\\beta_i$ は送り手と受け手のどちらですか。",
+      "answer": "受け手iの研究難化係数です。",
+      "basisSection": "matrix"
+    },
+    {
+      "id": "CARD-25-06",
+      "question": "瞬間知識成長率の定義は何ですか。",
+      "answer": "$g_i=\\dot A_i/A_i$ です。",
+      "basisSection": "matrix"
+    },
+    {
+      "id": "CARD-25-07",
+      "question": "外生的な研究投入成長率のもとで、成長率方程式の対数微分は何ですか。",
+      "answer": "$\\dot g_i/g_i=\\lambda_i n_i-\\beta_i g_i+\\sum_{j\\ne i}\\phi_{ij}g_j$ です。",
+      "basisSection": "matrix"
+    },
+    {
+      "id": "CARD-25-08",
+      "question": "外生項 $b_i$ の定義は何ですか。",
+      "answer": "$b_i=\\lambda_i n_i/\\beta_i$ です。",
+      "basisSection": "matrix"
+    },
+    {
+      "id": "CARD-25-09",
+      "question": "技術波及行列 $F$ と成長率 $g_i$ の単位は何ですか。",
+      "answer": "Fは無次元、成長率は時間の逆数です。",
+      "basisSection": "matrix"
+    },
+    {
+      "id": "CARD-25-10",
+      "question": "固有値の定義は何ですか。",
+      "answer": "$Fu=\\xi u$ を満たす数 $\\xi$ です。ただし $u\\ne0$ です。",
+      "basisSection": "matrix"
+    },
+    {
+      "id": "CARD-25-11",
+      "question": "スペクトル半径の定義は何ですか。",
+      "answer": "行列の固有値の絶対値の最大値です。",
+      "basisSection": "matrix"
+    },
+    {
+      "id": "CARD-25-12",
+      "question": "正のBGPの成長率方程式は何ですか。",
+      "answer": "$(I-F)g^*=b$ です。",
+      "basisSection": "bgp"
+    },
+    {
+      "id": "CARD-25-13",
+      "question": "非負固定行列で $\\rho(F)<1$ のとき、正のBGP成長率は何ですか。",
+      "answer": "$g^*=(I-F)^{-1}b$ です。$b>0$ を仮定します。",
+      "basisSection": "bgp"
+    },
+    {
+      "id": "CARD-25-14",
+      "question": "ノイマン級数で逆行列を表す式と条件は何ですか。",
+      "answer": "$\\rho(F)<1$ なら $(I-F)^{-1}=\\sum_{k=0}^{\\infty}F^k$ です。",
+      "basisSection": "bgp"
+    },
+    {
+      "id": "CARD-25-15",
+      "question": "ノイマン級数によるBGP成長率が正になる理由は何ですか。",
+      "answer": "$F\\ge0$ のもと各項 $F^kb$ は非負で、初項 $b>0$ だからです。",
+      "basisSection": "bgp"
+    },
+    {
+      "id": "CARD-25-16",
+      "question": "BGP成長率の存在は、任意の初期知識水準が最初からBGP上にあることを意味しますか。",
+      "answer": "いいえ。元の知識生産式に整合する初期水準が別途必要です。",
+      "basisSection": "bgp"
+    },
+    {
+      "id": "CARD-25-17",
+      "question": "非負行列の既約性とは何ですか。",
+      "answer": "波及の有向グラフで任意の二部門が互いに到達可能なことです。",
+      "basisSection": "theorem"
+    },
+    {
+      "id": "CARD-25-18",
+      "question": "既約非負行列についてペロン・フロベニウスの定理は何を保証しますか。",
+      "answer": "スペクトル半径に対応する正の固有ベクトルが存在します。",
+      "basisSection": "theorem"
+    },
+    {
+      "id": "CARD-25-19",
+      "question": "本講の外生研究投入モデルで $\\rho(F)<1$ なら有限時間発散しますか。",
+      "answer": "いいえ。正の一定成長率が存在し、任意の正の初期値から有限時間発散しません。",
+      "basisSection": "theorem"
+    },
+    {
+      "id": "CARD-25-20",
+      "question": "同じモデルで $\\rho(F)=1$、$b>0$ ならどうなりますか。",
+      "answer": "正のBGPは存在しませんが、有限時間発散もしません。",
+      "basisSection": "theorem"
+    },
+    {
+      "id": "CARD-25-21",
+      "question": "同じモデルで $\\rho(F)>1$ なら何が発散しますか。",
+      "answer": "少なくとも一部門の知識指数が有限時間で発散します。全変数の同時発散までは主張しません。",
+      "basisSection": "theorem"
+    },
+    {
+      "id": "CARD-25-22",
+      "question": "境界のBGP不存在を示す際に非負左固有ベクトルを使う理由は何ですか。",
+      "answer": "$w^\\top F=w^\\top$ ならBGP式の左辺は0、右辺は $w^\\top b>0$ となるためです。",
+      "basisSection": "theorem"
+    },
+    {
+      "id": "CARD-25-23",
+      "question": "可約な非負行列のスペクトル半径はどう求めますか。",
+      "answer": "強連結成分の対角ブロックに分解し、各ブロックのスペクトル半径の最大を取ります。",
+      "basisSection": "theorem"
+    },
+    {
+      "id": "CARD-25-24",
+      "question": "非対角成分が $a,d\\ge0$ の2部門行列の半径は何ですか。",
+      "answer": "$\\rho=\\sqrt{ad}$ です。",
+      "basisSection": "examples"
+    },
+    {
+      "id": "CARD-25-25",
+      "question": "波及が一方向だけで非常に強い場合も、必ず有限時間発散しますか。",
+      "answer": "いいえ。例えば $F_{12}>0$ だけなら $F^2=0$ で半径0です。",
+      "basisSection": "examples"
+    },
+    {
+      "id": "CARD-25-26",
+      "question": "ヤコビ行列の固有値が1を超えることは有限時間発散を意味しますか。",
+      "answer": "いいえ。$\\dot x=2x$ の解は指数関数で、任意の有限時間区間で有限です。",
+      "basisSection": "examples"
+    },
+    {
+      "id": "CARD-25-27",
+      "question": "$\\dot A=ke^{nt}A^c$、$A(0)=1$、$k,n>0$ で $c=1$ の解は何ですか。",
+      "answer": "$A=\\exp[(k/n)(e^{nt}-1)]$ です。",
+      "basisSection": "examples"
+    },
+    {
+      "id": "CARD-25-28",
+      "question": "同じモデルで $c>1$ の発散時刻は何ですか。",
+      "answer": "$T=\\log[1+n/((c-1)k)]/n$ です。",
+      "basisSection": "examples"
+    },
+    {
+      "id": "CARD-25-29",
+      "question": "同じモデルで $c<1$ の長期知識成長率は何ですか。",
+      "answer": "$n/(1-c)$ です。",
+      "basisSection": "examples"
+    },
+    {
+      "id": "CARD-25-30",
+      "question": "$b$ 固定、非負波及増加、$\\rho(F)<1$ を保つ場合、BGP成長率はどうなりますか。",
+      "answer": "減少しません。ノイマン級数の各項を成分ごとに比較できます。",
+      "basisSection": "examples"
+    },
+    {
+      "id": "CARD-25-31",
+      "question": "正の固定資本・労働配分のもとで研究投入をどう表しますか。",
+      "answer": "$R_i=K_i^{\\gamma_i}L_i^{1-\\gamma_i}$ です。",
+      "basisSection": "economic-feedback"
+    },
+    {
+      "id": "CARD-25-32",
+      "question": "財生産の資本弾力性を $\\alpha<1$、知識の重みを $\\tau_i$ としたBGPの資本成長率は何ですか。",
+      "answer": "$g_K=n+\\sum_i\\tau_i g_i/(1-\\alpha)$ です。",
+      "basisSection": "economic-feedback"
+    },
+    {
+      "id": "CARD-25-33",
+      "question": "資源還流行列の成分は何ですか。",
+      "answer": "$F^Y_{ij}=r_{ii}\\gamma_i\\tau_j/(1-\\alpha)$ です。",
+      "basisSection": "economic-feedback"
+    },
+    {
+      "id": "CARD-25-34",
+      "question": "資源還流行列の対角要素は必ず0ですか。",
+      "answer": "いいえ。同じ部門の知識が産出と資本を経由して同部門の研究を促進し得ます。",
+      "basisSection": "economic-feedback"
+    },
+    {
+      "id": "CARD-25-35",
+      "question": "経済を閉じたDHHKモデルで発散条件に使う行列は何ですか。",
+      "answer": "$F^A+F^Y$ です。固定配分と資本蓄積など論文の仮定が必要です。",
+      "basisSection": "economic-feedback"
+    },
+    {
+      "id": "CARD-25-36",
+      "question": "2つの非負行列のスペクトル半径は足せますか。",
+      "answer": "一般には足せません。合成行列の固有値を計算します。",
+      "basisSection": "economic-feedback"
+    },
+    {
+      "id": "CARD-25-37",
+      "question": "BGPの定常条件だけから発散時刻を求められますか。",
+      "answer": "いいえ。初期状態と動学を含めた解析が必要です。",
+      "basisSection": "economic-feedback"
+    },
+    {
+      "id": "CARD-25-38",
+      "question": "外生研究投入モデルで $\\nu_i$ の水準上昇は正のBGP成長率を直接変えますか。",
+      "answer": "いいえ。初期成長率や移行経路を変えます。",
+      "basisSection": "automation"
+    },
+    {
+      "id": "CARD-25-39",
+      "question": "研究自動化と財生産の自動化は同じですか。",
+      "answer": "いいえ。研究投入・技術進歩と産出・資本蓄積への影響を分けます。",
+      "basisSection": "automation"
+    },
+    {
+      "id": "CARD-25-40",
+      "question": "研究投入の計算資本が増えれば発散条件が必ず満たされますか。",
+      "answer": "いいえ。代替可能性、研究難化、波及、資源上限などに依存します。",
+      "basisSection": "automation"
+    },
+    {
+      "id": "CARD-25-41",
+      "question": "部門間の成果の相関から波及弾力性を識別できますか。",
+      "answer": "相関だけではできません。逆因果・共通トレンド・測定誤差を区別する必要があります。",
+      "basisSection": "evidence"
+    },
+    {
+      "id": "CARD-25-42",
+      "question": "推定したスペクトル半径の信頼区間が1をまたぐ場合に何を言えますか。",
+      "answer": "区間だけではどちらの領域かを明確に区別できません。発散の事後確率とも異なります。",
+      "basisSection": "evidence"
+    },
+    {
+      "id": "CARD-25-43",
+      "question": "理論上の発散時刻をAGI到来年と同一視できますか。",
+      "answer": "いいえ。モデルの仮定に依存する数学的な最大存在時刻です。",
+      "basisSection": "summary"
+    }
+  ]
+}
