@@ -2892,7 +2892,9 @@
       "content/lessons/28/",
       "content/index.json",
       "evidence/EVID-CLASSICS.json",
-      "evidence/EVID-AI.json"
+      "evidence/EVID-AI.json",
+      "content/lessons/02/",
+      "content/lessons/24/"
     ],
     "depends": [
       "REV-DESIGN-01",
@@ -2912,7 +2914,9 @@
       "LEC-27",
       "LEC-28",
       "EVID-CLASSICS",
-      "EVID-AI"
+      "EVID-AI",
+      "LEC-02",
+      "LEC-24"
     ]
   }
 ]
