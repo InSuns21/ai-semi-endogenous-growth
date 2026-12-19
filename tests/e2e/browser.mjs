@@ -740,6 +740,8 @@ try {
         assert.equal(theme.font,16*fontScale);
         for(const c of theme.contrasts)assert.ok(c.ratio>=c.min,JSON.stringify(c));
         assert.equal(theme.overflow,false,route+' '+width+'px '+colorScheme+' font '+fontScale+' page overflow');
+        const aligned=await p.evaluate(()=>{const layout=document.querySelector('.reader-layout')||document.querySelector('main');const nav=document.querySelector('.site-header nav');return Math.abs(layout.getBoundingClientRect().left-nav.getBoundingClientRect().left)<=1;});
+        assert.ok(aligned,route+' header and content outer edges must align');
         await verifyMathFits(p);
         const shotName=width+'-'+colorScheme+'-font'+fontScale+'-'+(route.replaceAll('/','-').replace(/-$/,'')||'home');
         if(screenshotDir)await p.screenshot({path:join(screenshotDir,shotName+'.png')});
@@ -781,6 +783,7 @@ try {
           assert.equal(await p.locator('.reader-sidebar').isVisible(),false);
           assert.equal(await p.locator('main h1').isVisible(),true);
           assert.ok(await p.locator('main math').count()>40);
+          if(screenshotDir){await p.evaluate(()=>window.scrollTo(0,0));await p.screenshot({path:join(screenshotDir,shotName+'-print.png')});}
           await p.emulateMedia({media:'screen'});
         }
       }

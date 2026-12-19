@@ -60,6 +60,8 @@ summary{cursor:pointer;font-weight:bold;min-height:44px;padding-block:.4rem}
 summary:hover{text-decoration:underline}
 .reader-layout{display:grid;grid-template-columns:minmax(0,1fr);gap:0 var(--space-8);width:min(100% - 2 * var(--gutter),var(--reader-width));margin-inline:auto}
 .reader-layout main{width:100%;max-width:none;margin:0;min-width:0}
+body:has(.reader-layout) .site-header nav,body:has(.reader-layout) footer{width:min(100% - 2 * var(--gutter),var(--reader-width))}
+.reader-layout main>p,.reader-layout main>ul,.reader-layout main>ol:not(.card-list){max-width:60rem}
 .reader-sidebar{min-width:0;align-self:start;padding-block:1rem 0}
 .toc-panel{border:0;padding:0;margin:0}
 .toc-panel>summary{border-bottom:1px solid var(--rule)}
