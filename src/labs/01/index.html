@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LAB-01 ソロー・Jones成長シミュレーター</title>
+<style>
+:root{color-scheme:light dark;--bg:#fff;--fg:#202a36;--surface:#f3f6fa;--line:#687c90;--focus:#185d91}
+@media(prefers-color-scheme:dark){:root{--bg:#141e29;--fg:#e6edf5;--surface:#202e3d;--line:#7f95aa;--focus:#a1d3fa}}
+@media print{:root{color-scheme:light;--bg:#fff;--fg:#202a36;--surface:#f3f6fa;--line:#687c90}}
+*{box-sizing:border-box}body{font-family:'BIZ UDPGothic',sans-serif;color:var(--fg);background:var(--bg);max-width:75ch;margin:0 auto;padding:24px;line-height:1.75;overflow-wrap:anywhere}
+@media(max-width:600px){body{padding:16px}}main,fieldset{min-width:0}h1{font-size:1.75rem}h2{font-size:1.5rem}h3{font-size:1.25rem}input,button{font:inherit;max-width:100%;margin:4px;color:var(--fg);background:var(--surface);border:1px solid var(--line);padding:4px 8px;border-radius:4px}input{width:8em}table{border-collapse:collapse;font-size:.9375rem}th,td{border:1px solid var(--line);padding:4px;text-align:right}th{background:var(--surface)}:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+</style></head>
+<body><main><h1>LAB-01 ソロー・Jones成長シミュレーター（開発用）</h1>
+<p>貯蓄率、人口成長率、研究投入の水準と増加率が、移行動学と長期成長にどのような違いを生むか確認します。第2講と第5講の独立した合成モデルです。</p>
+<h2>方程式と条件</h2>
+<ul><li>ソロー：dk/dt = s k<sup>α</sup> − (n+g+δ<sub>K</sub>)k、Y/L = exp(gt)k<sup>α</sup>、c = (1−s)k<sup>α</sup>。</li><li>Jones：dA/dt = δ<sub>A</sub> R<sup>λ</sup>A<sup>φ</sup>、R = R(0)exp(n<sub>R</sub>t)、g<sub>A</sub> = (dA/dt)/A。φ&lt;1、λ&gt;0です。</li></ul>
+<p>kは有効労働当たり資本、Aは知識指数、Rは有効研究投入です。知識はソロー側の外生技術と同一ではなく、2つのモデルを結合していません。</p>
+<h2>比較の手順</h2>
+<ol><li>貯蓄率 s だけを変更し、kと消費の移行、労働者当たり産出の変化を比較します。</li><li>nとn<sub>R</sub>をそれぞれ0、負、正に変更します。研究投入減少でも、知識を忘却しないモデルでは知識水準は減少しません。</li><li>n<sub>R</sub>を固定し、R(0)を倍にします。増加経路では長期成長率は不変ですが、知識水準と移行中の成長率が変化します。</li><li>時間刻みを小さくし、厳密解との最大相対差を比較します。</li></ol>
+<p>グラフは系列ごとに異なる縦軸を使います。値の比較には数値表とCSVを使ってください。いずれの計算も実測・較正・現実の予測ではありません。</p>
+<div id="lab"></div><noscript>操作にはJavaScriptが必要です。方程式と比較手順は上記で確認できます。</noscript>
+</main><script type="module" src="./app.mjs"></script></body></html>
