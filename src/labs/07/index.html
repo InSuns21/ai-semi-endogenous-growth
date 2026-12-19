@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LAB-07 多部門研究ネットワーク</title><style>
+:root{color-scheme:light dark;--bg:#fff;--fg:#202a36;--surface:#f3f6fa;--border:#687c90;--focus:#185d91;--link:#1b5883}
+@media(prefers-color-scheme:dark){:root{--bg:#141e29;--fg:#e6edf5;--surface:#202e3d;--border:#7f95aa;--focus:#a1d3fa;--link:#98cdf5}}
+@media print{:root{color-scheme:light;--bg:#fff;--fg:#202a36;--surface:#f3f6fa;--border:#687c90;--focus:#185d91;--link:#1b5883}}
+*{box-sizing:border-box}body{font-family:'BIZ UDPGothic',sans-serif;color:var(--fg);background:var(--bg);max-width:75ch;margin:1rem auto;padding:0 1rem;line-height:1.75}main,section,fieldset,form{min-width:0}p,li,h1,h2,h3,legend,label,button,nav,figcaption{overflow-wrap:anywhere}a{color:var(--link)}h1{font-size:1.75rem}h2{font-size:1.5rem;margin-top:2rem}h3{font-size:1.25rem}input,button{font:inherit;max-width:calc(100% - .5rem);margin:.25rem;color:var(--fg);background:var(--surface);border:1px solid var(--border);border-radius:4px}input{width:9em;min-width:0}button{padding:.3em .6em}table{border-collapse:collapse}th,td{border:1px solid var(--border);padding:.3em;text-align:right;font-size:.9375rem}:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+</style></head>
+<body><main><h1>LAB-07 多部門研究ネットワーク（開発用）</h1>
+<p>第25〜27講の条件を変え、波及による成長、研究導入の遅れ、需要による研究参入の停止を比較します。三つの実験は異なる仮定を使い、連立した一般均衡モデルではありません。数値は合成シナリオであり、AGIの到来時期を予測しません。</p>
+<nav aria-label="実験一覧"><a href="#network">1. 研究ネットワーク</a> ／ <a href="#adoption">2. 導入遅延</a> ／ <a href="#demand">3. 需要制約</a></nav>
+<section id="network" aria-label="固定波及行列"><h2>実験1：双方向の波及はいつ発散をもたらすか</h2>
+<p>初期知識指数を両部門とも1とし、xᵢ=log Aᵢ とします。研究投入 Rᵢ=e<sup>nᵢt</sup>、研究難化・投入弾力性とも1なら、x₁′=k₁ exp(n₁t−x₁+F₁₂x₂)、x₂′=k₂ exp(n₂t−x₂+F₂₁x₁) です。Fᵢⱼ は部門jからiへの波及です。</p>
+<p>スペクトル半径（固有値の絶対値の最大）は √(F₁₂F₂₁) です。無制約で半径が1未満なら正の均斉成長経路（BGP）成長率が存在し、1なら有限時間発散せず、1超なら有限時間発散します。この定理には正の外生投入成長率と固定非負行列が必要です。</p>
+<ul><li>両方向の波及を1にして境界を確認します。一方向を0にすると半径は0です。</li><li>波及上限 L&gt;0 では他部門の対数知識を min(xⱼ,L) に置き換えます。元の無制約定理は適用できません。</li><li>知識は自然対数で表示します。瞬間成長率2/年で計算表示を打ち切り、数値停止とは区別します。停止時刻は発散時刻ではありません。</li></ul><div id="network-lab"></div></section>
+<section id="adoption" aria-label="導入遅延と供給制約"><h2>実験2：技術的可能性と実際の導入</h2>
+<p>研究の技術的自動化可能割合を初期に a* へ上げ、その後固定します。実際の導入割合 a は a′=(a*−a)/τ に従い、上限へ漸近します。時定数 τ が大きいほど導入が遅れます。AI計算投入 C に外生上限を設け、人間投入 H=1 とします。</p>
+<p>代替弾力性一定（CES）型で指数ρ=−1なら、有効研究投入 X=[a²/C+(1−a)²/H]<sup>−1</sup> です。AI投入弾力性 ε=(a²/C)/(a²/C+(1−a)²/H) は導入割合 a そのものではありません。知識は A′=0.04X、A(0)=1 として計算します。知識が成長しても投入は有限で、成長率が低下する場合があります。</p><div id="adoption-lab"></div></section>
+<section id="demand" aria-label="需要による研究参入制約"><h2>実験3：消費市場の縮小と研究参入</h2>
+<p>こちらの φ は研究ではなく財生産の自動化率です。各固定φで第27講の均斉成長条件を満たす消費比率 μ を求めます。AI研究の革新到着率は max(0,μ/(2×1.2)−0.02−d<sub>A</sub>) です。消費比率が閾値 2×1.2×(0.02+d<sub>A</sub>) 以下ならAI研究の参入が停止します。</p>
+<p>研究・投資・消費のGDP比の和が1になるように二分法で解きます。初期値のままφ=0.4と0.5を比較すると、AI研究の参入が正からゼロに変わります。固定率の比較であり、移行過程を表す時系列ではありません。</p><div id="demand-lab"></div></section>
+<noscript>操作にはJavaScriptが必要です。上記の式と前提はそのまま読めます。</noscript></main><script type="module" src="./app.mjs"></script></body></html>
