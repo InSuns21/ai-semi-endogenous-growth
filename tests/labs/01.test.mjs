@@ -1,5 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
 import {growthModel,exactState,expIntegral,netRate} from '../../src/labs/01/model.mjs';
 import {runModel,toCSV} from '../../src/labs/engine/model.mjs';
 const defaults=Object.fromEntries(growthModel.parameters.map(p=>[p.id,p.default]));
@@ -19,14 +20,32 @@ test('Solow independent analytical solution for positive, zero and negative rho'
   }
 });
 
-test('Jones agrees with lecture 05 numerical example at 20 and 100 years',()=>{
-  for(const [nr,at20,at100] of [[.02,1.5523,17.5941],[0,1.44,4],[-.02,1.3568,2.0516]]){
-    const y20=end(run({nr,horizon:20})),y100=end(run({nr,horizon:100}));
-    close(y20[5],at20,4e-5);close(y100[5],at100,4e-5);
-    const D=.02,z=nr,I=z===0?100:(Math.exp(100*z)-1)/z;
-    const B=1+.5*D*I;
-    close(y100[5],B**2);close(y100[6],D*Math.exp(z*100)/B);
+test('Jones lecture 05 table rounding and independent exact regression',()=>{
+  const times=[0,20,50,100], growthRates=[.02,0,-.02];
+  const levels=[],rates=[];
+  for(const t of times){
+    const level=[String(t)],rate=[String(t)];
+    for(const nr of growthRates){
+      // Independently integrate the transformed equation B'=0.01 exp(n_R t).
+      // Explicit lecture parameters, rather than depending on model defaults.
+      const integral=nr===0?t:Math.expm1(nr*t)/nr;
+      const B=1+.01*integral,A=B**2,g=.02*Math.exp(nr*t)/B;
+      const y=end(run({nr,horizon:t,a0:1,r0:1,eta:.02,lambda:1,phi:.5}));
+      // Compare the numerical result against the unrounded exact value.
+      close(y[5],A);close(y[6],g);
+      // Compare the lecture's decimal strings separately, including trailing zeros.
+      level.push(A.toFixed(4));rate.push((100*g).toFixed(3)+'%');
+    }
+    levels.push(level);rates.push(rate);
   }
+  assert.equal(levels[1][3],'1.3569');
+  const source=readFileSync(new URL('../../content/lessons/05/index.md',import.meta.url),'utf8');
+  const example=source.split(' {#numerical-example}\n')[1]?.split('\n## ')[0];
+  assert.ok(example,'Numerical example section missing');
+  const rows=example.split('\n').filter(line=>/^\| (0|20|50|100) \|/.test(line))
+    .map(line=>line.split('|').slice(1,-1).map(cell=>cell.trim()));
+  assert.deepEqual(rows,[...levels,...rates]);
+  assert.ok(example.includes('| 極限 | 4% | 0% | 0% |'));
 });
 
 test('positive research growth: exact balanced growth and level effect',()=>{
