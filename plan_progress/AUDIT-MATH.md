@@ -14,3 +14,6 @@ claim PR / 実装PR / head / CI / 検証 / 未済 / 障害 / 次候補: 2026-12-
 
 
 2026-12-19 21:37 JST: claim PR #181（CI 50487809412 success）マージ済。main 6b55cf58e90b86cbc6fa45f7295d92b54d3b7f87 から実装branch impl/audit-math-20261219-2138。第1次監査証跡 plan/evidence/math.md に固定commit・全28講の620数式ブロック・258問・1532枚の参照アンカー照合・独立検算・残責務を記録。第5講の丸め修正をREV-MATH-01に登録しreleaseDependsで完了を阻止。全7ラボの公開統合はREV-LAB-PAGES-01に登録しAUDIT-RELEASEに依存追加。本文・共有UIは変更しない。完了条件のチェックは未済のまま維持。
+
+
+2026-12-20 08:16 JST: 最新main b0d38a0e0c693127a3eae458b89f8ca9322048ed とREV-MATH-01 done、open PR 0件を確認。第2次監査で第1・2講の本文・16問・48枚を照合し、独立計算と主要証明を点検。証跡は plan/evidence/math.md 第6節。数学的な新規不一致はこの範囲では検出なし。可読性の残課題を申し送り。監査全体は未完、次は第3講以降の逐語検算。
