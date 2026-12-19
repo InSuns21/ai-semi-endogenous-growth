@@ -721,7 +721,7 @@ try {
         await p.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve))));
         const theme=await p.evaluate(()=>{
           const s=getComputedStyle(document.documentElement);
-          const rgb=c=>c.match(/\\d+(?:\\.\\d+)?/g).slice(0,3).map(Number);
+          const rgb=c=>{const values=c.match(/[0-9]+(?:[.][0-9]+)?/g);if(!values||values.length<3)throw Error('Unrecognized computed color: '+c);return values.slice(0,3).map(Number);};
           const luminance=c=>rgb(c).map(x=>x/255).map(x=>x<=.04045?x/12.92:((x+.055)/1.055)**2.4).reduce((a,x,i)=>a+x*[.2126,.7152,.0722][i],0);
           const contrast=(a,b)=>{const x=luminance(a),y=luminance(b);return (Math.max(x,y)+.05)/(Math.min(x,y)+.05);};
           const value=name=>s.getPropertyValue(name).trim();
