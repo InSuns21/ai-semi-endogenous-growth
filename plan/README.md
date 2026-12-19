@@ -83,3 +83,6 @@ meta: id,title,summary,prerequisites,objectives,legacyRefs,sourceIds,status,revi
 ## 2026-12-16 独立リポジトリへの移行（従前の公開ゲートの適用範囲を変更）
 所有者指示により正本を `InSuns21/ai-semi-endogenous-growth` に移行する。旧Git履歴・ref・生成キャッシュは移さず、現行の教材・旧PDF・計画・実装を検査して保全する。上記の旧リポジトリの履歴書換えに関する記録は歴史記録として保存し、旧露出が解消したとは扱わない。REV-HYGIENE-01は新リポジトリの独立履歴・現行ツリー・distの監査に適用する。旧リポジトリは新サイトの公開元にしない。
 INFRA-PAGESは引き続きREV-HYGIENE-01のdoneが必須。毎回 `plan/evidence/migration-security.md` の新リポジトリ向け判定、`node scripts/check-clean-history.mjs`、許可リスト・内容・公開パス検査を要求する。旧履歴の再取り込みは禁止。未完成教材は開発中と明示し、全教材の正式公開監査はAUDIT-RELEASEに残す。
+
+## 2026-12-19 横断監査でのREV追加
+初期109件に REV-MATH-01（第5講丸め）と REV-LAB-PAGES-01（全7ラボ公開統合）を追加。現行台帳111件。AUDIT-MATHの完了ゲートに前者、AUDIT-RELEASEの着手依存に後者を設定する。共有UI・公開資産の修正はREV-DESIGN-01完了後に独立claimし、公開安全性は維持する。
