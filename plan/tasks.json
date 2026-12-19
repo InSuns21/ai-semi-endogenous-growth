@@ -2664,6 +2664,9 @@
       "EVID-PROD",
       "EVID-LABOR",
       "EVID-FRONTIER"
+    ],
+    "releaseDepends": [
+      "REV-SOURCES-01"
     ]
   },
   {
@@ -2865,6 +2868,47 @@
       "LAB-05",
       "LAB-06",
       "LAB-07"
+    ]
+  },
+  {
+    "id": "REV-SOURCES-01",
+    "kind": "rev",
+    "title": "2026年12月のAI成長・雇用・分配研究の出典反映",
+    "assets": [
+      "evidence/EVID-FRONTIER.json",
+      "evidence/EVID-LABOR.json",
+      "evidence/EVID-PROD.json",
+      "content/lessons/07/",
+      "content/lessons/09/",
+      "content/lessons/13/",
+      "content/lessons/14/",
+      "content/lessons/16/",
+      "content/lessons/18/",
+      "content/lessons/20/",
+      "content/lessons/22/",
+      "content/lessons/25/",
+      "content/lessons/26/",
+      "content/lessons/27/",
+      "content/lessons/28/",
+      "content/index.json"
+    ],
+    "depends": [
+      "REV-DESIGN-01",
+      "EVID-FRONTIER",
+      "EVID-LABOR",
+      "EVID-PROD",
+      "LEC-07",
+      "LEC-09",
+      "LEC-13",
+      "LEC-14",
+      "LEC-16",
+      "LEC-18",
+      "LEC-20",
+      "LEC-22",
+      "LEC-25",
+      "LEC-26",
+      "LEC-27",
+      "LEC-28"
     ]
   }
 ]
