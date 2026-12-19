@@ -2930,7 +2930,8 @@
       "content/lessons/04/index.md",
       "content/lessons/04/meta.json",
       "content/cards/04.json",
-      "content/index.json"
+      "content/index.json",
+      "tests/e2e/browser.mjs"
     ],
     "depends": [
       "LEC-03",
