@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LAB-06 計量推定・TFPシミュレーター</title>
+<style>
+:root{color-scheme:light dark;--bg:#fff;--fg:#202a36;--surface:#f3f6fa;--border:#687c90;--focus:#185d91;--link:#1b5883}
+@media(prefers-color-scheme:dark){:root{--bg:#141e29;--fg:#e6edf5;--surface:#202e3d;--border:#7f95aa;--focus:#a1d3fa;--link:#98cdf5}}
+@media print{:root{color-scheme:light;--bg:#fff;--fg:#202a36;--surface:#f3f6fa;--border:#687c90;--focus:#185d91;--link:#1b5883}}
+*{box-sizing:border-box}body{font-family:'BIZ UDPGothic',sans-serif;color:var(--fg);background:var(--bg);max-width:75ch;margin:1rem auto;padding:0 1rem;line-height:1.75}main,section,fieldset,form{min-width:0}p,li,h1,h2,h3,legend,label,button,nav,figcaption{overflow-wrap:anywhere}a{color:var(--link)}h1{font-size:1.75rem}h2{font-size:1.5rem;margin-top:2rem}h3{font-size:1.25rem}input,button{font:inherit;max-width:calc(100% - .5rem);margin:.25rem;color:var(--fg);background:var(--surface);border:1px solid var(--border);border-radius:4px}input{width:9em;min-width:0}button{padding:.3em .6em}table{border-collapse:collapse}th,td{border:1px solid var(--border);padding:.3em;text-align:right;font-size:.9375rem}:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+</style></head>
+<body><main><h1>LAB-06 計量推定・TFPシミュレーター（開発用）</h1>
+<p>第19〜23講の計量推定・測定・反実仮想を、実データを使わずに確認します。以下の二つの実験は独立しており、入力・CSVも別です。</p>
+<nav aria-label="実験一覧"><a href="#regression">1. 構造形の推定</a> ／ <a href="#tfp">2. TFPの反実仮想</a></nav>
+<section id="regression" aria-label="構造形の推定"><h2>実験1：推定係数は真値を回復できるか</h2>
+<p>知識ストック A、有効人間投入 H、有効AI投入 I を与えます。I=0.4A<sup>ψ</sup> とし、知識の瞬間成長率 g<sub>A</sub> の対数を次の構造形で生成します。</p>
+<p>log g<sub>A</sub> = log(0.08) + (φ−1) log A + λ log(H+I) + u</p>
+<ul><li>誤差標準偏差を0にすると、識別可能な場合に真の φ と λ を回収できます。</li><li>H=0 では二つの説明変数が完全共線性を持つため、構造推定を欠測にします。単回帰の指数と構造指数は一般には異なります。</li><li>AI支配の漸近指数は m=φ+λψ です。ψを既知とした m の分散は Var(φ̂)+ψ²Var(λ̂)+2ψCov(φ̂,λ̂) です。共分散を省いた場合との違いを比較します。</li><li>能力・利用の仮想指数 A<sup>0.7ψ</sup>、A<sup>0.3ψ</sup> を基準1とした幾何平均も表示します。重みを変えても研究投入の真値は変わりません。</li></ul>
+<p>各標本番号までのデータで回帰をやり直します。これは独立な条件付き合成標本の累積であり、知識の動学や実際の年度を表していません。分散拡大係数（VIF）が大きい場合は係数の分離が難しくなります。</p><div id="reg-lab"></div></section>
+<section id="tfp" aria-label="TFPの反実仮想"><h2>実験2：AI利用の水準と変化を区別する</h2>
+<p>初期の全要素生産性（TFP）を1、基礎対数成長率を一定とし、導入ありのAI強度 D¹ と反実仮想 D⁰ を比較します。各年の成長率差を β(D¹<sub>t−1</sub>−D⁰<sub>t−1</sub>) とした水準モデルでは、累積対数差はその総和です。変化モデルでは強度差の前年差を使うため、強度が一定になると成長率差が消えます。</p>
+<p>導入完了年を短くし、強度が一定になった後の累積対数差を比較してください。通常のTFP増加率は exp(累積対数差)−1 です。成長率は対数差であり、複利の通常増加率とは区別します。比較は係数と他の経路を固定した直接効果であり、因果関係の実証ではありません。</p><div id="tfp-lab"></div></section>
+<noscript>操作にはJavaScriptが必要です。上記の方程式と仮定はそのまま読めます。</noscript></main><script type="module" src="./app.mjs"></script></body></html>
