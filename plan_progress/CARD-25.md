@@ -11,4 +11,4 @@
 - [ ] 自由移動・自己評価・表示確認
 
 ## 作業記録
-claim PR / 実装PR / head / CI / 検証 / 未済 / 障害 / 次候補: 未着手
+claim PR / 実装PR / head / CI / 検証 / 未済 / 障害 / 次候補: CARD-25を担当。LEC-25・EX-25完了、INFRA-SCHEMA/RENDER/CI完了を確認。2026-12-19 09:05 JST、main 5897c6e、未マージPRなし。REV-DESIGN-01と専有ファイルが重ならない。
