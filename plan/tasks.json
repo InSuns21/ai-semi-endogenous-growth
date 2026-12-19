@@ -2556,7 +2556,8 @@
       "REPORT-01"
     ],
     "releaseDepends": [
-      "REV-MATH-01"
+      "REV-MATH-01",
+      "REV-MATH-02"
     ]
   },
   {
@@ -2917,6 +2918,28 @@
       "EVID-AI",
       "LEC-02",
       "LEC-24"
+    ]
+  },
+  {
+    "id": "REV-MATH-02",
+    "kind": "rev",
+    "title": "第3・4講の最適化の仮定・用語・研究投入境界の修正",
+    "assets": [
+      "content/lessons/03/index.md",
+      "content/lessons/03/meta.json",
+      "content/lessons/04/index.md",
+      "content/lessons/04/meta.json",
+      "content/cards/04.json",
+      "content/index.json"
+    ],
+    "depends": [
+      "LEC-03",
+      "EX-03",
+      "CARD-03",
+      "LEC-04",
+      "EX-04",
+      "CARD-04",
+      "REV-DESIGN-01"
     ]
   }
 ]
