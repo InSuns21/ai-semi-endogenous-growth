@@ -140,7 +140,10 @@
     "evidence/EVID-CLASSICS.json": "2e355e2ccfa4acba3f7fdb9109371849d5488e83c77ed9d4121e9d5dbbd44697",
     "evidence/EVID-FRONTIER.json": "8a13408c4caeae9709b0c51d75fcb596766af080c953925aae1562fdf3e3fc16",
     "evidence/EVID-LABOR.json": "48256054b3d27fdd0f7ac6e86227749fdbc9cc33fc7cbbabe199e57a3282b80e",
-    "evidence/EVID-PROD.json": "f983ecd4c55a481e1d18e9c2ca40523f185cb46f4d7b0b587a93947b1d1d5e2f"
+    "evidence/EVID-PROD.json": "f983ecd4c55a481e1d18e9c2ca40523f185cb46f4d7b0b587a93947b1d1d5e2f",
+    "content/lessons/28/index.md": "48ba3cdfb494a2c2ab0f299d9e55b162d464db5156d4f4472d1581075a642a41",
+    "content/lessons/28/meta.json": "93853eca6c0ea07f250fe6e9b2008cc06a083a6ab96a5178130a1b0e1de8f88a",
+    "assets/figures/28/local-exponent.png": "6547e10a1a5cdff3a8406e5d4e093c2cbce19a767a9264b6630d9db4a1bd9637"
   },
   "sourceIds": [
     "SMITH-1776",
