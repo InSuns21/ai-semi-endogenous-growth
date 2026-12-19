@@ -1,0 +1,98 @@
+{
+  "lessonId": "LEC-25",
+  "status": "complete",
+  "revision": 1,
+  "sourceIds": [
+    "FR-DHHK-2026",
+    "FR-TK-2026",
+    "JONES-1995"
+  ],
+  "items": [
+    {
+      "id": "EX-25-01",
+      "questionSection": "q1",
+      "answerSection": "a1",
+      "basisSection": "matrix",
+      "legacyRefs": [],
+      "kind": "concept"
+    },
+    {
+      "id": "EX-25-02",
+      "questionSection": "q2",
+      "answerSection": "a2",
+      "basisSection": "bgp",
+      "legacyRefs": [],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-25-03",
+      "questionSection": "q3",
+      "answerSection": "a3",
+      "basisSection": "theorem",
+      "legacyRefs": [],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-25-04",
+      "questionSection": "q4",
+      "answerSection": "a4",
+      "basisSection": "theorem",
+      "legacyRefs": [],
+      "kind": "proof"
+    },
+    {
+      "id": "EX-25-05",
+      "questionSection": "q5",
+      "answerSection": "a5",
+      "basisSection": "examples",
+      "legacyRefs": [
+        "第6回 演習2",
+        "第6回 演習3"
+      ],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-25-06",
+      "questionSection": "q6",
+      "answerSection": "a6",
+      "basisSection": "examples",
+      "legacyRefs": [
+        "第6回 演習4"
+      ],
+      "kind": "counterexample"
+    },
+    {
+      "id": "EX-25-07",
+      "questionSection": "q7",
+      "answerSection": "a7",
+      "basisSection": "economic-feedback",
+      "legacyRefs": [],
+      "kind": "proof"
+    },
+    {
+      "id": "EX-25-08",
+      "questionSection": "q8",
+      "answerSection": "a8",
+      "basisSection": "legacy",
+      "legacyRefs": [
+        "第6回 演習1",
+        "第6回 演習2",
+        "第6回 演習3",
+        "第6回 演習4",
+        "第8回 演習1",
+        "第8回 演習2",
+        "第8回 演習3",
+        "第8回 演習4"
+      ],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-25-09",
+      "questionSection": "q9",
+      "answerSection": "a9",
+      "basisSection": "evidence",
+      "legacyRefs": [],
+      "kind": "empirical-policy"
+    }
+  ]
+}
