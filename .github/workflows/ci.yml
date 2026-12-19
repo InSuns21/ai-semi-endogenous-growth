@@ -38,4 +38,13 @@ jobs:
       - name: Browser smoke tests (local only)
         env:
           PLAYWRIGHT_ROOT: ${{ runner.temp }}/curriculum-browser/node_modules/playwright
+          DESIGN_SCREENSHOT_DIR: ${{ runner.temp }}/rev-design-screenshots
         run: node tests/e2e/browser.mjs
+      - name: Upload rendered design evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: rendered-design-evidence
+          path: ${{ runner.temp }}/rev-design-screenshots/*.png
+          if-no-files-found: ignore
+          retention-days: 7
