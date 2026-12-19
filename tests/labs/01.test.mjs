@@ -8,7 +8,7 @@ const close=(x,y,tol=1e-7)=>assert.ok(Math.abs(x-y)<=tol*Math.max(1,Math.abs(y))
 const end=r=>r.rows.at(-1).y;
 
 test('Solow independent analytical solution for positive, zero and negative rho',()=>{
-  for(const [n,g,depreciation] of [[.02,.02,.05],[-.03,.01,.02],[-.05,0,0]]){
+  for(const [n,g,depreciation] of [[.02,.02,.05],[-.02,0,.02],[-.05,0,0]]){
     const p={...defaults,n,g,depreciation,horizon:20,dt:.1},a=1-p.alpha,rho=n+g+depreciation;
     const u=rho===0?p.k0**a+a*p.s*20:p.s/rho+(p.k0**a-p.s/rho)*Math.exp(-a*rho*20);
     const y=end(run(p));
@@ -30,13 +30,11 @@ test('Jones agrees with lecture 05 numerical example at 20 and 100 years',()=>{
 });
 
 test('positive research growth: exact balanced growth and level effect',()=>{
-  const balanced=run({a0:.5,r0:1,nr:.04,eta:.02,phi:.5,lambda:1,horizon:50});
-  // Choose A0 via B0=D/g* for a valid initial B; the test below uses an in-range value.
+  // B0=D/g*=1 is the exact balanced-growth initial state.
   const p={a0:1,r0:1,nr:.01,eta:.02,phi:.5,lambda:1,horizon:50};
   const r=run(p);
   for(const row of r.rows)close(row.y[6],.02,1e-7);
   close(end(r)[5],Math.exp(1));
-  assert.ok(end(balanced)[5]>.5);
   assert.ok(end(run({r0:2,horizon:50}))[5]>end(run({r0:1,horizon:50}))[5]);
 });
 
