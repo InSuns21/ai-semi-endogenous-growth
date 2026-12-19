@@ -116,7 +116,7 @@ Trammell・Korinek, [Economic Growth Under Transformative AI](https://doi.org/10
 |---|---|---|
 | Davidson・Halperin・Houlden・Korinek (2026), [w35155](https://www.nber.org/papers/w35155) | 非負の波及行列のスペクトル半径が1を超えるモデルで発散 | 部門間波及、研究資金、物理上限 |
 | Jones・Tonetti (2026), [w36050](https://www.nber.org/papers/w36050) | 残存人間タスクとタスク間代替の条件が長期成長を左右 | 自動化されないタスクの費用シェア、代替弾力性 |
-| Rungcharoenkitkul (2026), [BIS WP1381](https://www.bis.org/publ/work1381.htm) | 消費市場から研究費を回収するモデルで正の参入に閾値 | 消費・B2B・設備市場別収益と研究費用 |
+| Rungcharoenkitkul (2026), [BIS WP1381](https://www.bis.org/publications/working-paper-1381-transformative-ai-and-demand-bottlenecks) | 消費市場から研究費を回収するモデルで正の参入に閾値 | 消費・B2B・設備市場別収益と研究費用 |
 | Jonesら (2026), [Recursive Self-Improvement and the Pace of AI Progress](https://www.anthropic.com/research/working-papers/2026-04) | AI能力成長率に正の二次項がある場合に発散 | 研究計算投入、能力尺度、独立した追試 |
 
 非負行列 $F$ のスペクトル半径 $\rho(F)$ は固有値の絶対値の最大です。$\rho(F)<1$ なら $(I-F)^{-1}=\sum_{k=0}^{\infty}F^k$ です。有限次元でノイマン級数が収束するため、部分和に $I-F$ を掛けると $I-F^{N+1}\to I$ となります。例えば2部門で対角項ゼロ、非対角項 $f_{12},f_{21}\ge0$ なら固有方程式は $x^2-f_{12}f_{21}=0$、従って $\rho(F)=\sqrt{f_{12}f_{21}}$ です。$f_{12}=2,f_{21}=0.3$ なら約0.775、$f_{21}=0.8$ なら約1.265です。片方向の波及が強くても逆方向がゼロなら閉ループはありません。発散の定理には [LEC-25](lesson:LEC-25) の動学と閉鎖条件が別に必要です。
