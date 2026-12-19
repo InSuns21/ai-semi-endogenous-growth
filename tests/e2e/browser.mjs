@@ -699,6 +699,76 @@ try {
     }
     assert.deepEqual(errors,[]);await page.close();
   }
+  // DESIGN.md: representative actual pages for theme, reflow and text enlargement.
+  // Keep the existing full lesson/exercise/card desktop/mobile loops.
+  const designPages=['','lessons/LEC-02/','lessons/LEC-05/','exercises/LEC-06/','cards/LEC-05/'];
+  const modes=[
+    {width:1280,height:800,colorScheme:'light',fontScale:1},
+    {width:1280,height:800,colorScheme:'dark',fontScale:1},
+    {width:360,height:844,colorScheme:'light',fontScale:1},
+    {width:360,height:844,colorScheme:'dark',fontScale:1},
+    {width:320,height:844,colorScheme:'light',fontScale:1},
+    {width:1280,height:800,colorScheme:'light',fontScale:2}
+  ];
+  for(const {width,height,colorScheme,fontScale} of modes){
+    const p=await browser.newPage({viewport:{width,height},colorScheme});
+    try{
+      for(const route of designPages){
+        const response=await p.goto(base+'/site/'+route);
+        assert.equal(response.status(),200,route);
+        await p.evaluate(()=>document.fonts.ready);
+        if(fontScale===2)await p.evaluate(()=>{document.documentElement.style.fontSize='200%';});
+        await p.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve))));
+        const theme=await p.evaluate(()=>{
+          const s=getComputedStyle(document.documentElement);
+          const rgb=c=>c.match(/\\d+(?:\\.\\d+)?/g).slice(0,3).map(Number);
+          const luminance=c=>rgb(c).map(x=>x/255).map(x=>x<=.04045?x/12.92:((x+.055)/1.055)**2.4).reduce((a,x,i)=>a+x*[.2126,.7152,.0722][i],0);
+          const contrast=(a,b)=>{const x=luminance(a),y=luminance(b);return (Math.max(x,y)+.05)/(Math.min(x,y)+.05);};
+          const value=name=>s.getPropertyValue(name).trim();
+          const probe=document.createElement('span');document.body.append(probe);
+          const computed=name=>{probe.style.color=value(name);return getComputedStyle(probe).color;};
+          const bg=s.backgroundColor;
+          const pairs=[['--text','--surface',4.5],['--muted','--surface',4.5],['--muted','--subtle',4.5],['--link','--surface',4.5],['--visited','--surface',4.5],['--action-text','--action',4.5],['--control-border','--surface',3],['--focus','--surface',3]];
+          const contrasts=pairs.map(([a,b,min])=>({a,b,min,ratio:contrast(computed(a),computed(b))}));
+          probe.remove();
+          return {bg,scheme:s.colorScheme,font:parseFloat(s.fontSize),contrasts,overflow:document.documentElement.scrollWidth>innerWidth+1};
+        });
+        assert.equal(theme.bg,colorScheme==='dark'?'rgb(20, 30, 41)':'rgb(255, 255, 255)');
+        assert.equal(theme.scheme,colorScheme);
+        assert.equal(theme.font,16*fontScale);
+        for(const c of theme.contrasts)assert.ok(c.ratio>=c.min,JSON.stringify(c));
+        assert.equal(theme.overflow,false,route+' '+width+'px '+colorScheme+' font '+fontScale+' page overflow');
+        await verifyMathFits(p);
+        await p.keyboard.press('Tab');
+        const skip=p.locator('.skip');
+        assert.equal(await skip.evaluate(n=>document.activeElement===n),true);
+        assert.ok(await skip.evaluate(n=>getComputedStyle(n).outlineStyle!=='none'));
+        await p.keyboard.press('Enter');
+        assert.equal(await p.locator('main').evaluate(n=>document.activeElement===n),true);
+        if(route.startsWith('exercises/')){
+          const answer=p.locator('main details').first();
+          await answer.locator('summary').focus();await p.keyboard.press('Enter');
+          assert.equal(await answer.evaluate(n=>n.open),true);
+          await verifyMathFits(p,'main details[open]');
+        }
+        if(route.startsWith('cards/')){
+          await p.locator('#card-position').selectOption('1');
+          assert.equal(await p.locator('[data-card]:visible').count(),1);
+          await p.locator('[data-card]:visible summary').focus();await p.keyboard.press('Enter');
+          await verifyMathFits(p);
+        }
+        if(route==='lessons/LEC-02/'&&width===1280&&colorScheme==='dark'&&fontScale===1){
+          await p.emulateMedia({media:'print'});
+          assert.equal(await p.locator('html').evaluate(n=>getComputedStyle(n).backgroundColor),'rgb(255, 255, 255)');
+          assert.equal(await p.locator('.reader-sidebar').isVisible(),false);
+          assert.equal(await p.locator('main h1').isVisible(),true);
+          assert.ok(await p.locator('main math').count()>40);
+          await p.emulateMedia({media:'screen'});
+        }
+      }
+      console.log('Design representative actual pages: '+width+'px '+colorScheme+' font '+fontScale+' checked');
+    }finally{await p.close();}
+  }
   for(const invalid of [
     '## モデル {#model}\n\n[欠落](#missing)\n',
     '## モデル {#model}\n\n$\\notAValidCommand{x}$\n',
