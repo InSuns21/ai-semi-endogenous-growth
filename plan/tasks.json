@@ -2554,6 +2554,9 @@
       "LAB-06",
       "LAB-07",
       "REPORT-01"
+    ],
+    "releaseDepends": [
+      "REV-MATH-01"
     ]
   },
   {
@@ -2779,7 +2782,8 @@
       "AUDIT-SOURCES",
       "AUDIT-READABILITY",
       "INFRA-PAGES",
-      "REV-HYGIENE-01"
+      "REV-HYGIENE-01",
+      "REV-LAB-PAGES-01"
     ]
   },
   {
@@ -2803,10 +2807,64 @@
     "id": "REV-DESIGN-01",
     "kind": "rev",
     "title": "DESIGN.mdに基づく共通UI整備と実表示監査",
-    "assets": ["public/assets/reader.css","src/render/","tests/e2e/","public/assets/reader.js","scripts/build.mjs","DESIGN.md","AGENTS.md","plan/AUDIT-READABILITY.md","content/lessons/02/index.md","content/lessons/02/meta.json","content/index.json"],
+    "assets": [
+      "public/assets/reader.css",
+      "src/render/",
+      "tests/e2e/",
+      "public/assets/reader.js",
+      "scripts/build.mjs",
+      "DESIGN.md",
+      "AGENTS.md",
+      "plan/AUDIT-READABILITY.md",
+      "content/lessons/02/index.md",
+      "content/lessons/02/meta.json",
+      "content/index.json"
+    ],
     "depends": [
       "INFRA-RENDER",
       "INFRA-CI"
+    ]
+  },
+  {
+    "id": "REV-MATH-01",
+    "kind": "rev",
+    "title": "第5講の厳密解数値例の丸め修正",
+    "assets": [
+      "content/lessons/05/index.md",
+      "content/lessons/05/meta.json",
+      "content/index.json",
+      "tests/labs/01.test.mjs"
+    ],
+    "depends": [
+      "LEC-05",
+      "LAB-01",
+      "REV-DESIGN-01"
+    ]
+  },
+  {
+    "id": "REV-LAB-PAGES-01",
+    "kind": "rev",
+    "title": "全7ラボの安全な公開統合と実URL検証",
+    "assets": [
+      "src/labs/",
+      "scripts/build.mjs",
+      "content/index.json",
+      "public/assets/",
+      "src/render/",
+      "tests/e2e/",
+      "plan/evidence/lab-pages.md"
+    ],
+    "depends": [
+      "INFRA-PAGES",
+      "REV-HYGIENE-01",
+      "REV-DESIGN-01",
+      "LAB-01",
+      "LAB-02",
+      "LAB-03",
+      "LAB-04",
+      "LAB-05",
+      "LAB-06",
+      "LAB-07"
     ]
   }
 ]
