@@ -1,0 +1,54 @@
+{
+  "id": "REPORT-01",
+  "title": "最終レポート「AGI社会の一般均衡」",
+  "status": "complete",
+  "revision": 1,
+  "sourceIds": [
+    "SMITH-1776",
+    "RAMSEY-1928",
+    "ROMER-1990",
+    "JONES-1995",
+    "AGHION-HOWITT-1992",
+    "FR-TK-2026",
+    "FR-BIS-2026",
+    "FR-OECD-2026",
+    "FR-SWE-2026"
+  ],
+  "criteria": [
+    {
+      "id": "RUBRIC-01",
+      "description": "モデルの整合性：主体・技術・所有・単位・全市場と会計の整合",
+      "points": 20
+    },
+    {
+      "id": "RUBRIC-02",
+      "description": "数式導出の厳密性：最適条件・存在の範囲・成長率・端点・移行",
+      "points": 20
+    },
+    {
+      "id": "RUBRIC-03",
+      "description": "比較静学の解釈：3件以上の導出・固定条件・数値検算・経済的解釈",
+      "points": 20
+    },
+    {
+      "id": "RUBRIC-04",
+      "description": "政策設計：UBI・税・研究補助・財政上限・制約シナリオ",
+      "points": 15
+    },
+    {
+      "id": "RUBRIC-05",
+      "description": "思想史：理論の仮定と目的のモデルへの接続",
+      "points": 10
+    },
+    {
+      "id": "RUBRIC-06",
+      "description": "AIとの接続：測定指標・識別・不確実性・反証条件・一次資料",
+      "points": 10
+    },
+    {
+      "id": "RUBRIC-07",
+      "description": "表現：記号定義・表・出典・再現可能性",
+      "points": 5
+    }
+  ]
+}
