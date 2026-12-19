@@ -86,3 +86,6 @@ INFRA-PAGESは引き続きREV-HYGIENE-01のdoneが必須。毎回 `plan/evidence
 
 ## 2026-12-19 横断監査でのREV追加
 初期109件に REV-MATH-01（第5講丸め）と REV-LAB-PAGES-01（全7ラボ公開統合）を追加。現行台帳111件。AUDIT-MATHの完了ゲートに前者、AUDIT-RELEASEの着手依存に後者を設定する。共有UI・公開資産の修正はREV-DESIGN-01完了後に独立claimし、公開安全性は維持する。
+
+## 2026-12-19 出典監査での追加REV
+REV-SOURCES-01（12月の新研究・出典反映）を追加し、AUDIT-SOURCESの完了ゲートとする。現行台帳112件。REV-DESIGN-01後に共有索引の専有を確認して着手する。詳細は plan/evidence/coverage.md。
