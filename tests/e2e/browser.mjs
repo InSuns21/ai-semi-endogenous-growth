@@ -701,6 +701,8 @@ try {
   }
   // DESIGN.md: representative actual pages for theme, reflow and text enlargement.
   // Keep the existing full lesson/exercise/card desktop/mobile loops.
+  const screenshotDir=process.env.DESIGN_SCREENSHOT_DIR;
+  if(screenshotDir)await mkdir(screenshotDir,{recursive:true});
   const designPages=['','lessons/LEC-02/','lessons/LEC-05/','exercises/LEC-06/','cards/LEC-05/'];
   const modes=[
     {width:1280,height:800,colorScheme:'light',fontScale:1},
@@ -739,6 +741,8 @@ try {
         for(const c of theme.contrasts)assert.ok(c.ratio>=c.min,JSON.stringify(c));
         assert.equal(theme.overflow,false,route+' '+width+'px '+colorScheme+' font '+fontScale+' page overflow');
         await verifyMathFits(p);
+        const shotName=width+'-'+colorScheme+'-font'+fontScale+'-'+(route.replaceAll('/','-').replace(/-$/,'')||'home');
+        if(screenshotDir)await p.screenshot({path:join(screenshotDir,shotName+'.png')});
         await p.keyboard.press('Tab');
         const skip=p.locator('.skip');
         assert.equal(await skip.evaluate(n=>document.activeElement===n),true);
@@ -756,6 +760,20 @@ try {
           assert.equal(await p.locator('[data-card]:visible').count(),1);
           await p.locator('[data-card]:visible summary').focus();await p.keyboard.press('Enter');
           await verifyMathFits(p);
+        }
+        if(screenshotDir&&route.startsWith('lessons/')){
+          const example=p.locator('#numerical-example');
+          if(await example.count()){
+            await example.scrollIntoViewIfNeeded();
+            await p.screenshot({path:join(screenshotDir,shotName+'-example.png')});
+          }
+        }
+        if(screenshotDir&&(route.startsWith('exercises/')||route.startsWith('cards/'))){
+          const openAnswer=p.locator('main details[open]').first();
+          if(await openAnswer.count()){
+            await openAnswer.scrollIntoViewIfNeeded();
+            await p.screenshot({path:join(screenshotDir,shotName+'-answer.png')});
+          }
         }
         if(route==='lessons/LEC-02/'&&width===1280&&colorScheme==='dark'&&fontScale===1){
           await p.emulateMedia({media:'print'});
