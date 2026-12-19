@@ -1,0 +1,279 @@
+{
+  "lessonId": "LEC-26",
+  "status": "complete",
+  "revision": 1,
+  "sourceIds": [
+    "JONES-1995",
+    "BLOOM-2020",
+    "FR-DHHK-2026",
+    "FR-NAUDE-2026",
+    "FR-DATA-2026",
+    "FR-METR-2026"
+  ],
+  "items": [
+    {
+      "id": "CARD-26-01",
+      "question": "AIの潜在能力と実際の研究成果を区別する理由は何ですか。",
+      "answer": "評価課題の成功は導入、検証、研究投入、知識生産を経由するため、実際の成果や経済成長を直接表すものではありません。",
+      "basisSection": "question"
+    },
+    {
+      "id": "CARD-26-02",
+      "question": "研究投入のCES集計式は何ですか。",
+      "answer": "$X=[\\alpha^{1-\\rho}C^\\rho+(1-\\alpha)^{1-\\rho}H^\\rho]^{1/\\rho}$ です。$C,H>0$、$0<\\alpha<1$、$\\rho<1$、$\\rho\\ne0$ を仮定します。",
+      "basisSection": "ces"
+    },
+    {
+      "id": "CARD-26-03",
+      "question": "CESの代替弾力性は何ですか。",
+      "answer": "$\\sigma=1/(1-\\rho)$ です。",
+      "basisSection": "ces"
+    },
+    {
+      "id": "CARD-26-04",
+      "question": "$\\rho=0$ の極限の研究投入は何ですか。",
+      "answer": "$X=(C/\\alpha)^\\alpha[H/(1-\\alpha)]^{1-\\alpha}$ です。",
+      "basisSection": "ces"
+    },
+    {
+      "id": "CARD-26-05",
+      "question": "AI投入弾力性の定義は何ですか。",
+      "answer": "$\\varepsilon=\\partial\\log X/\\partial\\log C$ です。他の変数を固定した局所的な比例変化です。",
+      "basisSection": "ces"
+    },
+    {
+      "id": "CARD-26-06",
+      "question": "CESのAI投入弾力性を式で表すと何ですか。",
+      "answer": "$\\varepsilon=\\alpha^{1-\\rho}C^\\rho/[\\alpha^{1-\\rho}C^\\rho+(1-\\alpha)^{1-\\rho}H^\\rho]$ です。",
+      "basisSection": "ces"
+    },
+    {
+      "id": "CARD-26-07",
+      "question": "人間研究投入の弾力性は何ですか。",
+      "answer": "$1-\\varepsilon$ です。",
+      "basisSection": "ces"
+    },
+    {
+      "id": "CARD-26-08",
+      "question": "固定した自動化割合のもと、$\\rho<0$ かつ $C/H\\to\\infty$ ならAI投入弾力性はどうなりますか。",
+      "answer": "0に近づきます。人間タスクが強い補完財になるためです。",
+      "basisSection": "ces"
+    },
+    {
+      "id": "CARD-26-09",
+      "question": "固定した自動化割合のもと、$0<\\rho<1$ かつ $C/H\\to\\infty$ ならAI投入弾力性はどうなりますか。",
+      "answer": "1に近づきます。",
+      "basisSection": "ces"
+    },
+    {
+      "id": "CARD-26-10",
+      "question": "自動化可能割合とAI投入弾力性は常に等しいですか。",
+      "answer": "いいえ。$\\rho=0$ の極限では等しくなりますが、一般のCESでは投入比率にも依存します。",
+      "basisSection": "ces"
+    },
+    {
+      "id": "CARD-26-11",
+      "question": "自動化割合の変化によるCESの対数微分係数は何ですか。",
+      "answer": "$\\Gamma=\\frac{1-\\rho}{\\rho}[\\varepsilon/\\alpha-(1-\\varepsilon)/(1-\\alpha)]$ です（$\\rho\\ne0$）。",
+      "basisSection": "transition"
+    },
+    {
+      "id": "CARD-26-12",
+      "question": "研究投入成長率を3つの項に分解すると何ですか。",
+      "answer": "$g_X=\\varepsilon g_C+(1-\\varepsilon)n+\\Gamma\\dot\\alpha$ です。$n=g_H$ とします。",
+      "basisSection": "transition"
+    },
+    {
+      "id": "CARD-26-13",
+      "question": "知識生産式における知識成長率は何ですか。",
+      "answer": "$g_A=\\theta X^\\lambda A^{-\\beta}$ です。$\\theta>0$、$0<\\lambda\\le1$、$\\beta>0$ とします。",
+      "basisSection": "transition"
+    },
+    {
+      "id": "CARD-26-14",
+      "question": "知識成長率の局所加速判定量は何ですか。",
+      "answer": "$J=\\dot g_A/g_A=\\lambda g_X-\\beta g_A$ です。",
+      "basisSection": "transition"
+    },
+    {
+      "id": "CARD-26-15",
+      "question": "知識水準が増加しているときも知識成長率は低下し得ますか。",
+      "answer": "はい。$g_A>0$ かつ $J<0$ は両立します。",
+      "basisSection": "transition"
+    },
+    {
+      "id": "CARD-26-16",
+      "question": "自動化フロンティアの知識水準依存式は何ですか。",
+      "answer": "$\\alpha(A)=1-(1-\\alpha_0)e^{-\\chi(A-A_0)}$ です。$A\\ge A_0>0$、$0<\\alpha_0<1$、$\\chi>0$ を仮定します。",
+      "basisSection": "transition"
+    },
+    {
+      "id": "CARD-26-17",
+      "question": "自動化フロンティアの時間微分は何ですか。",
+      "answer": "$\\dot\\alpha=\\chi(1-\\alpha)Ag_A$ です。",
+      "basisSection": "transition"
+    },
+    {
+      "id": "CARD-26-18",
+      "question": "AI投入弾力性のオッズの対数は何ですか。",
+      "answer": "$\\log[\\varepsilon/(1-\\varepsilon)]=(1-\\rho)\\log[\\alpha/(1-\\alpha)]+\\rho\\log(C/H)$ です。",
+      "basisSection": "transition"
+    },
+    {
+      "id": "CARD-26-19",
+      "question": "フロンティア依存モデルでAI投入弾力性の時間微分は何ですか。",
+      "answer": "$\\dot\\varepsilon=\\varepsilon(1-\\varepsilon)[(1-\\rho)\\chi Ag_A/\\alpha+\\rho(g_C-n)]$ です。",
+      "basisSection": "transition"
+    },
+    {
+      "id": "CARD-26-20",
+      "question": "自動化可能割合が増加してもAI投入弾力性は低下し得ますか。",
+      "answer": "はい。$\\rho<0$ でAI資本が急増すると、補完性の制約がフロンティア拡大の効果を上回り得ます。",
+      "basisSection": "example"
+    },
+    {
+      "id": "CARD-26-21",
+      "question": "合成例で $g_X=0.106909$、$\\beta=2$、$g_A=0.04$、$\\lambda=0.6$ のとき加速判定量はいくらですか。",
+      "answer": "$J=0.6\\times0.106909-2\\times0.04\\approx-0.015855$ 年の逆数です。",
+      "basisSection": "example"
+    },
+    {
+      "id": "CARD-26-22",
+      "question": "実際の導入割合の一次遅れモデルは何ですか。",
+      "answer": "$\\dot a=(\\alpha-a)/\\tau$ です。$\\tau>0$ は導入の時定数（年）です。",
+      "basisSection": "adoption"
+    },
+    {
+      "id": "CARD-26-23",
+      "question": "技術的な割合が一定の $\\bar\\alpha$ になった後の導入割合は何ですか。",
+      "answer": "$a(t)=\\bar\\alpha+[a(0)-\\bar\\alpha]e^{-t/\\tau}$ です。",
+      "basisSection": "adoption"
+    },
+    {
+      "id": "CARD-26-24",
+      "question": "技術的な割合が非減少で $0\\le a(0)\\le\\alpha(0)$ なら、導入割合は技術的な割合を上回りますか。",
+      "answer": "いいえ。積分解から $0\\le a(t)\\le\\alpha(t)$ が成立します。",
+      "basisSection": "adoption"
+    },
+    {
+      "id": "CARD-26-25",
+      "question": "実際の導入割合をCESに代入するとき、フロンティアの時間微分をそのまま使用できますか。",
+      "answer": "いいえ。導入割合 $a$ の時間微分を使います。",
+      "basisSection": "adoption"
+    },
+    {
+      "id": "CARD-26-26",
+      "question": "電力制約が非拘束で正の資本産出比が一定のBGPでは、AI資本成長率と知識成長率はどう関係しますか。",
+      "answer": "$g_C=g_Y=n+g_A/(1-\\kappa)$ です。$0<\\kappa<1$ は財生産の資本弾力性です。",
+      "basisSection": "bgp"
+    },
+    {
+      "id": "CARD-26-27",
+      "question": "条件付きの正のBGP知識成長率は何ですか。",
+      "answer": "$g_A^*=\\lambda n/[\\beta-\\lambda\\bar\\varepsilon/(1-\\kappa)]$ です。$\\varepsilon\\to\\bar\\varepsilon$、$\\Gamma\\dot\\alpha\\to0$ などを仮定します。",
+      "basisSection": "bgp"
+    },
+    {
+      "id": "CARD-26-28",
+      "question": "正のBGP成長率の分母が正なら経路の存在と安定性は証明されたことになりますか。",
+      "answer": "いいえ。仮定した正のBGPの必要条件にすぎません。",
+      "basisSection": "bgp"
+    },
+    {
+      "id": "CARD-26-29",
+      "question": "本講の絶対知識水準依存フロンティアで正の一定成長を仮定すると、長期AI投入弾力性はどうなりますか。",
+      "answer": "1に近づきます。逆オッズの対数で知識水準に比例する負の項が支配するためです。",
+      "basisSection": "bgp"
+    },
+    {
+      "id": "CARD-26-30",
+      "question": "電力上限への初回到達時刻はどの式で判定しますか。",
+      "answer": "$\\int_0^{T_E}(g_C-d)dt=\\log(\\bar E/E_0)$ を満たす最初の時刻です。到達しなければ無限大です。",
+      "basisSection": "energy"
+    },
+    {
+      "id": "CARD-26-31",
+      "question": "電力上限が拘束的で維持投資が可能ならAI資本成長率は何になりますか。",
+      "answer": "$g_C=d$ です。$d=-\\dot e/e$ は電力効率の改善率です。",
+      "basisSection": "energy"
+    },
+    {
+      "id": "CARD-26-32",
+      "question": "一定の電力効率改善率 $d>0$ の拘束後にAI支配などを仮定した定常知識成長率は何ですか。",
+      "answer": "$g_A^*=\\lambda d/\\beta$ です。$\\varepsilon\\to1$、$\\Gamma\\dot\\alpha\\to0$ を仮定します。",
+      "basisSection": "energy"
+    },
+    {
+      "id": "CARD-26-33",
+      "question": "一定の研究投入 $X_0>0$ の下で知識水準の積分解は何ですか。",
+      "answer": "$A(t)^\\beta=A_0^\\beta+\\beta\\theta X_0^\\lambda t$ です。",
+      "basisSection": "energy"
+    },
+    {
+      "id": "CARD-26-34",
+      "question": "CES研究投入が $C+H$ 以下である理由は何ですか。",
+      "answer": "$\\rho<1$ の重み付きべき平均は算術平均以下だからです。",
+      "basisSection": "energy"
+    },
+    {
+      "id": "CARD-26-35",
+      "question": "電力上限が常に守られ、効率改善率と人間投入成長率が有限区間で有界なら、本講の知識式は有限時間発散しますか。",
+      "answer": "いいえ。$C,H$ と $X\\le C+H$ が有限区間で有界なので、$A^\\beta$ の積分も有限です。",
+      "basisSection": "energy"
+    },
+    {
+      "id": "CARD-26-36",
+      "question": "論文の較正シナリオは実測の経済成長経路ですか。",
+      "answer": "いいえ。パラメータと初期条件に依存する条件付きのモデル結果です。",
+      "basisSection": "calibration"
+    },
+    {
+      "id": "CARD-26-37",
+      "question": "時変研究ネットワークのスペクトル半径が一時的に1を超えるだけで発散を断定できますか。",
+      "answer": "いいえ。固定行列の場合の命題の条件と異なり、時変の経路全体を調べる必要があります。",
+      "basisSection": "feedback"
+    },
+    {
+      "id": "CARD-26-38",
+      "question": "データ蓄積モデル $\\dot D=\\xi y-\\delta_D D$ で一定の産出 $y$、$\\delta_D>0$ の長期データ水準は何ですか。",
+      "answer": "$D\\to\\xi y/\\delta_D$ です。",
+      "basisSection": "feedback"
+    },
+    {
+      "id": "CARD-26-39",
+      "question": "同じデータ蓄積モデルで $\\delta_D=0$ のときの解は何ですか。",
+      "answer": "$D(t)=D_0+\\xi yt$ です。",
+      "basisSection": "feedback"
+    },
+    {
+      "id": "CARD-26-40",
+      "question": "正の産出に対して $\\dot Y\\ge kY^{1+\\omega}$、$k,\\omega>0$ なら、有限解を保てる時間の上限は何ですか。",
+      "answer": "比較開始時の産出を $Y_s>0$ として、開始時から $Y_s^{-\\omega}/(\\omega k)$ 年です。",
+      "basisSection": "feedback"
+    },
+    {
+      "id": "CARD-26-41",
+      "question": "$g_A(t)=g_0e^{kt}$、$g_0,k>0$ の知識水準は何ですか。",
+      "answer": "$A(t)=A_0\\exp[(g_0/k)(e^{kt}-1)]$ です。二重指数成長でも有限時刻には有限です。",
+      "basisSection": "counterexample"
+    },
+    {
+      "id": "CARD-26-42",
+      "question": "AIの時間地平線が直接測定するものは何ですか。",
+      "answer": "指定成功確率で遂行できる課題についての人間所要時間です。GDP成長率やAI研究者数ではありません。",
+      "basisSection": "evidence"
+    },
+    {
+      "id": "CARD-26-43",
+      "question": "旧版の構造回帰係数 $b_1=-\\beta$、$b_2=\\lambda$ と $X\\propto A^\\psi$ のもと、知識生産の漸近指数は何ですか。",
+      "answer": "$m=1+b_1+b_2\\psi$ です。AI支配近似の条件が必要です。",
+      "basisSection": "legacy"
+    },
+    {
+      "id": "CARD-26-44",
+      "question": "知識成長率の上昇は有限時間発散の十分条件ですか。",
+      "answer": "いいえ。発散の判定には初期値、制約、動学の大域的な条件が必要です。",
+      "basisSection": "summary"
+    }
+  ]
+}
