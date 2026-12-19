@@ -16,3 +16,5 @@
 
 ## 作業記録
 claim PR / 実装PR / head / CI / 検証 / 未済 / 障害 / 次候補: 未着手
+
+- 2026-12-19 10:07 JST claim。INFRA-SCHEMA・INFRA-RENDER・INFRA-CI完了、未マージPRなしを確認。BIS WP1381の需要制約・研究参入・供給制約を対象とし、共有UIは変更しない。
