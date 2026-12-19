@@ -12,3 +12,5 @@
 
 ## 作業記録
 claim PR / 実装PR / head / CI / 検証 / 未済 / 障害 / 次候補: 未着手
+
+2026-12-19 18:27 JST: ChatGPT claim。INFRA-LAB・INFRA-RENDER・INFRA-CI完了確認。専有範囲 src/labs/03/ と tests/labs/03.test.mjs。LAB-01、REV-DESIGN-01の専有・共有資産を変更しない。
