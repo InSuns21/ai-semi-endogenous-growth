@@ -64,3 +64,53 @@
 - 本文の旧版対応節にはEX-02/07等の「作成予定」表現が残る。演習は存在するため可読性監査時に実態と揃える。
 - 旧リポジトリの履歴や公開設定、公開マニフェスト、教材・数理・UIは本PRで変更しない。CIは構造・安全性・ブラウザ検証であり学術的真偽の自動証明ではない。
 - ローカルからgithub.comのDNS解決に失敗したため、GitHub APIの固定commit取得とActionsのCIで検証する。原典の全文が取得できないものは抄録のみと明示する。
+
+
+## 5. 第2次監査（2026-12-19、PR #184 merge 後）
+
+第1次実装 PR #184 / head 3bf917fa074167dbb103acc0b55de57df0c9f23d / CI [50492729867](https://github.com/InSuns21/ai-semi-endogenous-growth/actions/runs/50492729867) success / merge 5b8c868aa0ccaa6e517098c3b2618913ed2e9970。coverage.md の節対応表に記載した94アンカーを全28講のMarkdownから抽出して機械照合（01–14講50件、15–28講44件、欠損0）。
+
+### 5.1 最終課題の対応
+
+旧課題の7要求を現行 content/report/index.md #requirements の1,2,3,4,5,7,7にそれぞれ照合した。新要求6の制約シナリオ3件以上は追加条件。旧採点7区分20/20/20/15/10/10/5および授業全体40/20/40は維持。旧3チェック（m>1、UBIの財源・行動反応、パラメータ不確実性）は #checks と #self-check に継承。模範解答 #dynamics, #extension, #evidence, #legacy の実本文を読み、知識成長の必要条件と静学連結の存在、供給上限で有限時間発散しない反例、資本レンタルと純利子、物量と移転の二重計上、所有者と非所有者、確率分布なしに P(m>1) を数値化しない条件を照合した。全式独立検算はAUDIT-MATHに残す。
+
+### 5.2 原典の限定箇所の再確認
+
+以下は指定箇所の独立確認であり、全論文全文監査済みとはしない。PDFは該当ページの画像も確認した。原文・図表は転載せず要約のみ記録する。
+
+| 出典ID / 原典 | 実際に確認した箇所・内容 | 現行講義との対応・残件 |
+|---|---|---|
+| SOLOW-1957 [刊行版PDF](https://web.pdx.edu/~crkl/ec570/Solow_RES57.pdf) | pp.312–313 の式(1a),(2)・限界生産物に従う要素報酬仮定、p.320 の1909–1949米国系列。労働時間当たり産出増の87.5%を広義の技術変化に帰属する原著の成長会計結果。教育等も残差に入り得る。 | LEC-01 #sources・LEC-22 #history の残差と原因の区別は妥当。台帳の観測期間を1909–1949へ具体化する候補。87.5%は因果識別の結果でない。 |
+| JONES-1995 [刊行版PDF](https://dxie.people.ust.hk/OnlineMacro/jonesjpe1995.pdf) | pp.762,764–766。米国研究科学者・技術者1950年約16万人、1988年約100万人、図2の1950–1990年頃のR&D労働比率、TFPの持続的加速と一致しない問題。式(6)は個別研究者の投入と重複を表す外部効果を含み、対称均衡で集計される。原著の0<λ≤1とφ<1を確認。 | LEC-05 #knowledge-production の一般化 λ>0 は教材独自の拡張で原著の制約そのものではない。比例的成長の逓減 φ<1 と絶対的な既存知識の負効果 φ<0 を区別。版・期間・該当式を台帳更新候補とする。 |
+| BLOOM-2020 [AER刊行版PDF](https://jenni.uchicago.edu/econ341/readings/Bloom_Jones_VanReenen_etal_2020_AER_v110_n4.pdf) | pp.1105,1118 表1,1134 表7。半導体1971–2014のベースケースは研究努力18倍・研究生産性年−6.8%、米国集計1930–2015の表7は年−5.1%、同表の綿花alternative version 2は年+1.3%。表7の集計値と本文の別記載は定義・期間を再確認するまで同一値として扱わない。 | LEC-07 #measurement の研究難化の証拠は限定的に支持される。全分野で必然の低下でも探索次元やφの直接推定でもない。研究投入の実質化・ラグ・品質・産業組成に依存。 |
+| ALSTON-PARDEY-2026 [刊行元概要](https://www.annualreviews.org/content/journals/10.1146/annurev-resource-112024-022645) | 2026年7月オンライン、10月刊行。研究生産性の定義と概念モデルへの批判を確認。 | LEC-07 #measurement は批判と限界を区別。全文・個別系列の観測範囲は未確認。 |
+| PROD-METR-2025 / 2026 [2025実験](https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/)・[2026追試更新](https://metr.org/blog/2026-02-24-uplift-update/) | 熟練開発者16人・246課題、課題単位のAI可否無作為割付、完了時間+19%。2026年更新ではAIに有利な課題の選択・参加者選択・並列実行の時間測定が推定を難しくする。 | LEC-01 #empirical-evidence / LEC-22 #evidence と整合。時間+19%を労働生産性−19%と同一視しない。全ソフトウェア開発への外挿不可。 |
+| [Lyttelton・Massenkoff・Wilmers, 2026-12-07](https://www.anthropic.com/research/social-science-rct) | 1,208人中先行採用248人は無作為化対象外、未採用960人を400/560に割付。2か月アクセス、6か月追跡。実証研究開始14%増、論文公開・投稿やLLM採点の品質で増加を検出せず。米加の研究者対象、対照群も採用、自己申告・LLM品質尺度・論文ラグ。 | LEC-07 #measurement と整合。短期タスク便益を科学全体の長期知識成長率へ外挿できない。 |
+
+反対証拠追加候補: [Ando, Bessen & Wang, CES-25-29, May 2025](https://www.census.gov/library/working-papers/2025/adrm/CES-WP-25-29.html)。米国製造業1976–2018の企業ミクロデータでR&Dへの産出/TFP弾力性・限界収益が上昇する推計と、技術競争に伴う急速な陳腐化の解釈を提示。公開抄録のみ確認、ワーキングペーパーであり因果・推計法・陳腐化の識別・外挿は全文確認待ち。現行105件台帳に該当名なし。Bloomの集計研究生産性の定義と異なる推定対象であり、両者が論理的に排他的とは限らない。LEC-07 と REV-SOURCES-01 の反対証拠候補に追加する。
+
+### 5.3 台帳と講義の逆参照
+
+全28講の meta.json sourceIds を台帳の records[].lessonIds と比較。前向きID解決は全件成功したが、台帳の逆参照に下記48組が欠落。現時点の構造検証は前向き参照を保証しており、逆参照の網羅性は保証していない。逆参照が「当初の候補講義」に限定される仕様なら明文化し、実際の参照先として扱うなら全組を補う。公開マニフェストのハッシュを変更するので現PRで台帳は編集せず、REV-SOURCES-01 の専有範囲とする。
+
+| 講義 | 逆参照未登録ID |
+|---|---|
+| 01 | SOLOW-1957, PROD-BLR-2025, PROD-METR-2025, PROD-METR-2026, PROD-OECD-OUTLOOK-2026 |
+| 02,03 | 各 PROD-OECD-OUTLOOK-2026 |
+| 04 | JONES-1995, LUINTEL-POURPOURIDES-2026, PROD-OECD-OUTLOOK-2026 |
+| 05 | ROMER-1990 |
+| 06 | ROMER-1990, JONES-1995, FR-TK-2026, PROD-OECD-OUTLOOK-2026 |
+| 07,08 | 各 JONES-1995 |
+| 09 | JONES-1995, FR-METR-2026 |
+| 10,11,12 | 各 JONES-1995 |
+| 17 | RAMSEY-1928, ROMER-1990, AGHION-HOWITT-1992, JONES-1995 |
+| 18 | RAMSEY-1928, ROMER-1990, HSIEH-KLENOW-2009, LABOR-OECD-AI-COMPETITION-2026 |
+| 19 | SOLOW-1957, ROMER-1990, JONES-1995 |
+| 23 | JONES-1995 |
+| 24 | FR-TK-2026, FR-BIS-2026 |
+| 25 | ROMER-1990, BLOOM-2020 |
+| 26 | JONES-1995, BLOOM-2020 |
+| 27 | SMITH-1776, ROMER-1990, AGHION-HOWITT-1992, FR-DHHK-2026, FR-NAUDE-2026 |
+| 28 | SOLOW-1957, ROMER-1990, JONES-1995 |
+
+判定: AUDIT-SOURCES は引き続きactive。全文の主張対応・未確認原典・正式な反映・公開直前の再検索が残る。共有索引/UIは変更しない。
