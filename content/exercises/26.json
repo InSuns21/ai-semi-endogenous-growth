@@ -1,0 +1,110 @@
+{
+  "lessonId": "LEC-26",
+  "status": "complete",
+  "revision": 1,
+  "sourceIds": [
+    "FR-NAUDE-2026",
+    "FR-DHHK-2026",
+    "FR-DATA-2026",
+    "FR-METR-2026",
+    "JONES-1995"
+  ],
+  "items": [
+    {
+      "id": "EX-26-01",
+      "questionSection": "q1",
+      "answerSection": "a1",
+      "basisSection": "question",
+      "legacyRefs": [],
+      "kind": "concept"
+    },
+    {
+      "id": "EX-26-02",
+      "questionSection": "q2",
+      "answerSection": "a2",
+      "basisSection": "ces",
+      "legacyRefs": [],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-26-03",
+      "questionSection": "q3",
+      "answerSection": "a3",
+      "basisSection": "transition",
+      "legacyRefs": [],
+      "kind": "proof"
+    },
+    {
+      "id": "EX-26-04",
+      "questionSection": "q4",
+      "answerSection": "a4",
+      "basisSection": "adoption",
+      "legacyRefs": [],
+      "kind": "proof"
+    },
+    {
+      "id": "EX-26-05",
+      "questionSection": "q5",
+      "answerSection": "a5",
+      "basisSection": "bgp",
+      "legacyRefs": [],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-26-06",
+      "questionSection": "q6",
+      "answerSection": "a6",
+      "basisSection": "energy",
+      "legacyRefs": [],
+      "kind": "proof"
+    },
+    {
+      "id": "EX-26-07",
+      "questionSection": "q7",
+      "answerSection": "a7",
+      "basisSection": "feedback",
+      "legacyRefs": [],
+      "kind": "proof"
+    },
+    {
+      "id": "EX-26-08",
+      "questionSection": "q8",
+      "answerSection": "a8",
+      "basisSection": "legacy",
+      "legacyRefs": [
+        "第6回 演習1",
+        "第6回 演習2",
+        "第6回 演習3",
+        "第6回 演習4"
+      ],
+      "kind": "calculation"
+    },
+    {
+      "id": "EX-26-09",
+      "questionSection": "q9",
+      "answerSection": "a9",
+      "basisSection": "counterexample",
+      "legacyRefs": [
+        "第10回 演習1",
+        "第10回 演習2",
+        "第10回 演習3",
+        "第10回 演習4"
+      ],
+      "kind": "counterexample"
+    },
+    {
+      "id": "EX-26-10",
+      "questionSection": "q10",
+      "answerSection": "a10",
+      "basisSection": "legacy",
+      "legacyRefs": [
+        "第11回 演習1",
+        "第11回 演習2",
+        "第11回 演習3",
+        "第11回 演習4",
+        "第11回 演習5"
+      ],
+      "kind": "empirical-policy"
+    }
+  ]
+}
