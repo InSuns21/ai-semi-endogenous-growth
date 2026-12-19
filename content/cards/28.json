@@ -1,0 +1,334 @@
+{
+  "lessonId": "LEC-28",
+  "status": "complete",
+  "revision": 1,
+  "sourceIds": [
+    "SOLOW-1957",
+    "ROMER-1990",
+    "JONES-1995",
+    "FR-TK-2026",
+    "FR-DHHK-2026",
+    "FR-JT-2026",
+    "FR-BIS-2026",
+    "FR-RSI-2026",
+    "FR-SWE-2026",
+    "FR-OECD-2026",
+    "FR-EXEC-2026",
+    "PROD-EXEC-JFI-2026",
+    "FR-IMF-2026"
+  ],
+  "items": [
+    {
+      "id": "CARD-28-01",
+      "question": "理論上の成長条件とマクロ生産性の推計が異なる結果でも矛盾しないのはなぜですか。",
+      "answer": "前者は研究生産や将来の仮定を、後者は特定期間・反実仮想の経済効果を扱うためです。測定対象と期間をそろえて比較します。",
+      "basisSection": "question"
+    },
+    {
+      "id": "CARD-28-02",
+      "question": "実質GDPと労働時間から定義する労働生産性は何ですか。",
+      "answer": "$Y/L$ です。資本サービスや労働品質の効果も含むので、TFPそのものではありません。",
+      "basisSection": "measurement"
+    },
+    {
+      "id": "CARD-28-03",
+      "question": "コブ＝ダグラス生産関数の労働生産性の成長会計式は何ですか。",
+      "answer": "$Y=BK^\\alpha(HL)^{1-\\alpha}$、$0<\\alpha<1$ が一定なら、$g_{Y/L}=g_B+\\alpha(g_K-g_L)+(1-\\alpha)g_H$ です。",
+      "basisSection": "measurement"
+    },
+    {
+      "id": "CARD-28-04",
+      "question": "成長会計だけでAIの因果効果を識別できますか。",
+      "answer": "いいえ。投入・産出の変化を分解する恒等式であり、AIなしの反実仮想を識別するための追加仮定が必要です。",
+      "basisSection": "measurement"
+    },
+    {
+      "id": "CARD-28-05",
+      "question": "T年間の水準効果uの等価一定通常成長率は何ですか。",
+      "answer": "$r=(1+u)^{1/T}-1$ です。$u>-1,T>0$ で期間と反実仮想を固定します。",
+      "basisSection": "measurement"
+    },
+    {
+      "id": "CARD-28-06",
+      "question": "同じ水準効果uをT年間の一定対数成長率差に換算する式は何ですか。",
+      "answer": "$\\Delta g=\\ln(1+u)/T$ です。通常成長率の差と厳密には異なります。",
+      "basisSection": "measurement"
+    },
+    {
+      "id": "CARD-28-07",
+      "question": "本講の有効AI研究投入の定義は何ですか。",
+      "answer": "$R_A=\\theta A^\\psi$ です。$A>0,\\theta>0,\\psi>0$ とし、人間研究投入と同じ研究者換算単位で測ります。",
+      "basisSection": "elasticity"
+    },
+    {
+      "id": "CARD-28-08",
+      "question": "有効研究投入に占めるAIの比率は何ですか。",
+      "answer": "$s_A=R_A/(R_H+R_A)$ です。$R_H>0$ なら $0<s_A<1$ です。",
+      "basisSection": "elasticity"
+    },
+    {
+      "id": "CARD-28-09",
+      "question": "単一部門の研究生産の局所総弾力性は何ですか。",
+      "answer": "$\\dot A=\\delta A^\\phi(R_H+\\theta A^\\psi)^\\lambda$ のもと、$R_H$ と係数を固定すると $m(A)=\\phi+\\lambda\\psi s_A$ です。",
+      "basisSection": "elasticity"
+    },
+    {
+      "id": "CARD-28-10",
+      "question": "研究投入を固定した知識の偏弾力性は何ですか。",
+      "answer": "$\\phi$ です。AI研究投入が知識と共に変化する総弾力性とは異なります。",
+      "basisSection": "elasticity"
+    },
+    {
+      "id": "CARD-28-11",
+      "question": "資源上限なしのモデルで漸近指数は何ですか。",
+      "answer": "$m_\\infty=\\phi+\\lambda\\psi$ です。$\\theta,\\psi>0$、人間研究投入一定なので $A\\to\\infty$ で $s_A\\to1$ となります。",
+      "basisSection": "elasticity"
+    },
+    {
+      "id": "CARD-28-12",
+      "question": "有限時間発散の必要十分条件は何ですか。",
+      "answer": "正の初期知識、一定の $\\delta,\\theta,\\lambda,\\psi,R_H>0$、$\\phi<1$、資源上限なしの講義モデルでは $\\phi+\\lambda\\psi>1$ です。",
+      "basisSection": "elasticity"
+    },
+    {
+      "id": "CARD-28-13",
+      "question": "有限時間発散の積分判定は何ですか。",
+      "answer": "正の右辺 $f(A)$ に対し $\\int_{A_0}^\\infty dx/f(x)$ が有限かを判定します。$f$ が正の定数倍の $A^m$ で上下から挟まれる場合は $m>1$ が条件です。",
+      "basisSection": "elasticity"
+    },
+    {
+      "id": "CARD-28-14",
+      "question": "AI研究投入の固定上限は発散判定をどう変えますか。",
+      "answer": "$R_A\\le\\bar R$、$\\phi<1$ なら $\\dot A\\le C A^\\phi$ となり、正の初期値から有限時間発散しません。",
+      "basisSection": "elasticity"
+    },
+    {
+      "id": "CARD-28-15",
+      "question": "構造的な研究成長率回帰で知識の係数は何ですか。",
+      "answer": "$g_A=\\dot A/A$ として研究投入を統制すれば $b_1=\\phi-1$ です。正しい構造識別と他の条件固定が必要です。",
+      "basisSection": "estimation"
+    },
+    {
+      "id": "CARD-28-16",
+      "question": "構造回帰の係数b1,b2とAI投入の弾力性ψから漸近指数を求める式は何ですか。",
+      "answer": "$m_\\infty=1+b_1+b_2\\psi$ です。研究投入を統制しているため $1+b_1$ だけでは総弾力性になりません。",
+      "basisSection": "estimation"
+    },
+    {
+      "id": "CARD-28-17",
+      "question": "閾値余裕Δのλに対する比較静学は何ですか。",
+      "answer": "$\\Delta=\\phi+\\lambda\\psi-1$ なので、他の係数を固定して $\\partial\\Delta/\\partial\\lambda=\\psi$ です。",
+      "basisSection": "estimation"
+    },
+    {
+      "id": "CARD-28-18",
+      "question": "閾値余裕Δのデルタ法の分散は何ですか。",
+      "answer": "係数順が $(\\phi,\\lambda,\\psi)$ なら、勾配 $d=(1,\\psi,\\lambda)^\\top$ と共分散行列 $\\Sigma$ を用いて $d^\\top\\Sigma d$ と近似します。",
+      "basisSection": "estimation"
+    },
+    {
+      "id": "CARD-28-19",
+      "question": "生成回帰変数を使う2段階推定の不確実性を扱う方法の例は何ですか。",
+      "answer": "個体や時間の依存構造を保つ再標本化で、代理変数の生成と第2段階の推定を毎回やり直します。第2段階だけの再計算では第1段階の不確実性が落ちます。",
+      "basisSection": "estimation"
+    },
+    {
+      "id": "CARD-28-20",
+      "question": "漸近正規近似の信頼区間から発散確率を直接読めますか。",
+      "answer": "いいえ。信頼区間は反復標本抽出の被覆に関するものです。パラメータの確率を主張するには事前分布など別の仮定が必要です。",
+      "basisSection": "estimation"
+    },
+    {
+      "id": "CARD-28-21",
+      "question": "Trammell・KorinekのEconomic Growth Under Transformative AIの刊行状況は何ですか。",
+      "answer": "2026年のAnnual Review of Economics 18巻589–611頁に刊行された理論レビューです。2023年NBER初版や改訂稿の式番号とは区別します。",
+      "basisSection": "annual-review"
+    },
+    {
+      "id": "CARD-28-22",
+      "question": "生産の完全自動化だけでは有限時間発散が保証されない反例は何ですか。",
+      "answer": "$Y=qK$、$\\dot K=sY-\\delta_KK$、係数一定なら $K=K_0e^{(sq-\\delta_K)t}$ です。有限時刻では有限で、研究フィードバックは別です。",
+      "basisSection": "annual-review"
+    },
+    {
+      "id": "CARD-28-23",
+      "question": "波及行列Fのスペクトル半径は何ですか。",
+      "answer": "固有値の絶対値の最大です。行列の最大要素とは異なります。",
+      "basisSection": "networks"
+    },
+    {
+      "id": "CARD-28-24",
+      "question": "有限次元でノイマン級数により逆行列を表す条件は何ですか。",
+      "answer": "$\\rho(F)<1$ なら $(I-F)^{-1}=\\sum_{k=0}^{\\infty}F^k$ です。具体的な動学の発散判定にはモデルの閉鎖条件も必要です。",
+      "basisSection": "networks"
+    },
+    {
+      "id": "CARD-28-25",
+      "question": "対角0、非対角f12,f21が非負の2部門行列のスペクトル半径は何ですか。",
+      "answer": "$\\rho(F)=\\sqrt{f_{12}f_{21}}$ です。逆方向が0なら閉ループの寄与は0です。",
+      "basisSection": "networks"
+    },
+    {
+      "id": "CARD-28-26",
+      "question": "Jones・Tonettiの弱いリンクは何を意味しますか。",
+      "answer": "自動化されないタスクや改善が遅いタスクが、タスク間の代替条件によって全体の成長を制約することです。",
+      "basisSection": "networks"
+    },
+    {
+      "id": "CARD-28-27",
+      "question": "需要制約型モデルで研究参入が止まる条件はなぜ供給制約と異なりますか。",
+      "answer": "消費市場などから得る収益が研究費用を回収できない条件だからです。技術的に実行可能でも採算が取れるとは限りません。",
+      "basisSection": "networks"
+    },
+    {
+      "id": "CARD-28-28",
+      "question": "能力成長率のRSI方程式を線形化する変数は何ですか。",
+      "answer": "$\\dot g=ag+bg^2$ で $g>0$ なら、$z=1/g$ と置くと $\\dot z=-az-b$ です。",
+      "basisSection": "networks"
+    },
+    {
+      "id": "CARD-28-29",
+      "question": "RSI方程式でa,b,g(0)>0が一定の場合の発散時間は何ですか。",
+      "answer": "$T=\\ln(1+a/(bg(0)))/a$ です。経済全体や現実のAGI到来年の予測ではなく、仮定内のモデル結果です。",
+      "basisSection": "networks"
+    },
+    {
+      "id": "CARD-28-30",
+      "question": "RSI方程式でa>0,b<0、初期成長率g(0)>0の場合の極限は何ですか。",
+      "answer": "$g\\to-a/b$ です。成長率が有限値に収束するので、有限時間発散とは異なります。",
+      "basisSection": "networks"
+    },
+    {
+      "id": "CARD-28-31",
+      "question": "RSI研究の検討シナリオでAECI300を超える割合をどう解釈しますか。",
+      "answer": "選んだ条件・シナリオ集合内での割合です。確率重みや校正を示さず、現実の到来確率と同一視しません。",
+      "basisSection": "networks"
+    },
+    {
+      "id": "CARD-28-32",
+      "question": "w35793のソフトウェア生産性推計は何を測定していますか。",
+      "answer": "2022年11月から2025年12月の市場ニュースから、投資家の将来のソフトウェア生産性期待を推定しています。企業の実測生産性ではありません。",
+      "basisSection": "software"
+    },
+    {
+      "id": "CARD-28-33",
+      "question": "w35793の基準GDP水準効果3.61%は年3.61%の成長を意味しますか。",
+      "answer": "いいえ。水準効果の実現期間を別に仮定しなければ年率換算は決まりません。",
+      "basisSection": "software"
+    },
+    {
+      "id": "CARD-28-34",
+      "question": "市場リターンに基づくAI効果推計の識別上の問題の例は何ですか。",
+      "answer": "給与シェアの高い企業がAI以外の需要変化や割引率変化にも異なる曝露を持つ場合、リターンの横断差から生産性ニュースだけを分離できないことです。",
+      "basisSection": "software"
+    },
+    {
+      "id": "CARD-28-35",
+      "question": "固定費用ウェイトによる局所的なTFP集計の式は何ですか。",
+      "answer": "$\\Delta\\ln B\\simeq\\sum_i w_i p_i c_i$ です。$w_i$ は総和1の費用ウェイト、$p_i$ は採用率、$c_i$ は単位費用の対数削減です。小変化等の仮定が必要です。",
+      "basisSection": "oecd"
+    },
+    {
+      "id": "CARD-28-36",
+      "question": "同じ技術の採用率が100%に達すると導入拡大の成長効果はどうなりますか。",
+      "answer": "採用率が変わらなければ追加の導入拡大効果は0です。新技術による効率改善は別です。",
+      "basisSection": "oecd"
+    },
+    {
+      "id": "CARD-28-37",
+      "question": "OECDの導入シナリオのMFP成長率は実測の因果推定値ですか。",
+      "answer": "いいえ。タスク効率、採用率、集計の仮定から求めた潜在的な寄与や予測を含みます。",
+      "basisSection": "oecd"
+    },
+    {
+      "id": "CARD-28-38",
+      "question": "2026年企業幹部調査の刊行版の人数と指標は何ですか。",
+      "answer": "734人です。売上／雇用からのAI寄与と直接質問の指標を区別し、初期WPの748人と混同しません。",
+      "basisSection": "executives"
+    },
+    {
+      "id": "CARD-28-39",
+      "question": "売上が2%増え、雇用が1%減った場合の売上／雇用の通常変化率は何ですか。",
+      "answer": "$1.02/0.99-1\\simeq3.03\\%$ です。価格や時間も変わり得るため実質TFPとは限りません。",
+      "basisSection": "executives"
+    },
+    {
+      "id": "CARD-28-40",
+      "question": "企業調査で2026年の期待値を確定実績と扱えないのはなぜですか。",
+      "answer": "回答時点で将来の成果を予想しているためです。後の財務・雇用・価格データで実現値を照合する必要があります。",
+      "basisSection": "executives"
+    },
+    {
+      "id": "CARD-28-41",
+      "question": "IMF WP 2026/204の対象期間と労働生産性の測定は何ですか。",
+      "answer": "38 OECD諸国の2000～2017年で、実質GDP／就業者を用います。生成AI普及期のデータではありません。",
+      "basisSection": "patents"
+    },
+    {
+      "id": "CARD-28-42",
+      "question": "動学パネルの恒久的な説明変数変化の長期効果は何ですか。",
+      "answer": "$d_h=\\beta_1d_{h-1}+\\beta_4$、$d_{-1}=0$、$|\\beta_1|<1$ なら $d_\\infty=\\beta_4/(1-\\beta_1)$ です。",
+      "basisSection": "patents"
+    },
+    {
+      "id": "CARD-28-43",
+      "question": "動学パネルの対数長期効果dを通常の水準差に直す式は何ですか。",
+      "answer": "$e^d-1$ です。説明変数の1単位の意味も原研究の変換に従います。",
+      "basisSection": "patents"
+    },
+    {
+      "id": "CARD-28-44",
+      "question": "システムGMMによる推定が因果識別を保証するわけではないのはなぜですか。",
+      "answer": "操作変数・モーメント条件の妥当性と動学仕様が必要だからです。推定法だけで外生性は成立しません。",
+      "basisSection": "patents"
+    },
+    {
+      "id": "CARD-28-45",
+      "question": "2026年12月のAnthropic Economic Indexの主な生産性指標は何ですか。",
+      "answer": "2026年Q2までの米国63産業の労働生産性です。AI曝露と伸びの関係を分析し、稼働率調整済みTFPについては証拠が弱いと報告します。",
+      "basisSection": "recent"
+    },
+    {
+      "id": "CARD-28-46",
+      "question": "Galor w36083はどのような研究ですか。",
+      "answer": "2026年11月のワーキングペーパーで、AIによる研究自動化が成長体制を移行させるという理論仮説を扱います。",
+      "basisSection": "recent"
+    },
+    {
+      "id": "CARD-28-47",
+      "question": "Coppola・Schaab w36089のAIエージェントは何を置き換えますか。",
+      "answer": "構造マクロモデル内の合理的家計の意思決定方策を、凍結済み言語モデルによる方策で置き換えます。現実の家計をAIに置換する研究ではありません。",
+      "basisSection": "recent"
+    },
+    {
+      "id": "CARD-28-48",
+      "question": "研究フィードバックの仮説を反証するための観測は何ですか。",
+      "answer": "品質調整済み研究成果と人間・計算投入を独立計測し、能力上昇が計算投入だけで説明されるか、モデルの事前予測が外れるかを調べます。",
+      "basisSection": "falsifiability"
+    },
+    {
+      "id": "CARD-28-49",
+      "question": "差の差法の主要な識別仮定は何ですか。",
+      "answer": "処置がなければ比較群と処置群のアウトカム変化が平行になることや先取りがないこと等です。事前トレンド検定だけで証明はできません。",
+      "basisSection": "falsifiability"
+    },
+    {
+      "id": "CARD-28-50",
+      "question": "操作変数法の排除制約は何ですか。",
+      "answer": "操作変数が対象となる処置以外の経路でアウトカムに直接影響しない条件です。関連性・外生性も必要です。",
+      "basisSection": "falsifiability"
+    },
+    {
+      "id": "CARD-28-51",
+      "question": "ルーカス批判はAI成長モデルの係数外挿にどのように関係しますか。",
+      "answer": "政策や制度、研究の技術が変われば行動や構造が変わる可能性があるため、過去の回帰係数が将来も不変とは限りません。",
+      "basisSection": "legacy"
+    },
+    {
+      "id": "CARD-28-52",
+      "question": "知識やAI能力の有限時間発散は現実のGDP発散の証明ですか。",
+      "answer": "いいえ。知識、AI能力、GDP、導入率の対応や資源・需要制約を別にモデル化し、観測データで検証する必要があります。",
+      "basisSection": "summary"
+    }
+  ]
+}
