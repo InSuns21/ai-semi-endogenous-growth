@@ -89,3 +89,6 @@ INFRA-PAGESは引き続きREV-HYGIENE-01のdoneが必須。毎回 `plan/evidence
 
 ## 2026-12-19 出典監査での追加REV
 REV-SOURCES-01（12月の新研究・出典反映）を追加し、AUDIT-SOURCESの完了ゲートとする。現行台帳112件。REV-DESIGN-01後に共有索引の専有を確認して着手する。詳細は plan/evidence/coverage.md。
+
+## 2026-12-20 数理監査第3次の追加REV
+REV-MATH-02（第3・4講の最適化の仮定・用語・研究投入境界の修正）を登録しAUDIT-MATHの完了ゲートへ追加。現行台帳113件。詳細は plan/evidence/math.md 第7節。
