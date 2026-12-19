@@ -146,7 +146,10 @@
     "assets/figures/28/local-exponent.png": "6547e10a1a5cdff3a8406e5d4e093c2cbce19a767a9264b6630d9db4a1bd9637",
     "content/exercises/28.md": "c0319dc8cd74511b687cbd6bef40697c80c4e6eb053e8b8110c03d8082e48e19",
     "content/exercises/28.json": "b976a638046cb1d8811dd146e2c6517628e9aac1965568d8577acdc62d93bd42",
-    "content/cards/28.json": "b5e003ef769c308cd9afda93b930396b77e16e4076733d899f52e8a56c7767b1"
+    "content/cards/28.json": "b5e003ef769c308cd9afda93b930396b77e16e4076733d899f52e8a56c7767b1",
+    "content/report/index.md": "200f9dc624ea931517cac70ca9b51f260152291269d6afbbc9d901106319ca49",
+    "content/report/model-answer.md": "e5f71a82fc69099c9c01d371d529825c46ccd151a9444aa807ea2b0603607ae0",
+    "content/report/rubric.json": "f99af52004bd9423299a822b6e4f1351567d09e8360f439f4ddafbcd0c4fe4da"
   },
   "sourceIds": [
     "SMITH-1776",
