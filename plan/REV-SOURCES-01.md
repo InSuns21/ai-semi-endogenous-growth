@@ -1,8 +1,10 @@
 # REV-SOURCES-01 2026年12月のAI成長・雇用・分配研究の出典反映
 
-依存: EVID-CLASSICS, EVID-AI, REV-DESIGN-01, EVID-FRONTIER, EVID-LABOR, EVID-PROD, LEC-07, LEC-09, LEC-13, LEC-14, LEC-16, LEC-18, LEC-20, LEC-22, LEC-25, LEC-26, LEC-27, LEC-28
+依存: LEC-02, LEC-24, EVID-CLASSICS, EVID-AI, REV-DESIGN-01, EVID-FRONTIER, EVID-LABOR, EVID-PROD, LEC-07, LEC-09, LEC-13, LEC-14, LEC-16, LEC-18, LEC-20, LEC-22, LEC-25, LEC-26, LEC-27, LEC-28
 
 ## 成果物
+- content/lessons/02/
+- content/lessons/24/
 - evidence/EVID-CLASSICS.json
 - evidence/EVID-AI.json
 - evidence/EVID-FRONTIER.json
@@ -28,6 +30,8 @@
 - [ ] 共有索引のrevision・SHA-256とsourceIdsを更新。REV-DESIGN-01後、他の共有資産作業と競合しない状態でclaimし、CI・実表示を確認してマージ。公開ゲートを維持。
 
 - [ ] 第2次監査の原典箇所・観測期間・確認範囲を該当台帳に反映し、逆参照48組の扱いを明文化・整合させる。CES-25-29を反対証拠候補として精査し、LEC-07の測定定義との違いを記録する。
+
+- [ ] 第3次監査の原典箇所を確認記録に反映し、Dorn表2の分母・標本と仮定、Galorの離散時間極限、Fan・Restrepoの過去実証とAI予測、Anthropicの判断レンジと信頼区間を区別する。本文で直接引用したPhelps、Mankiw–Romer–Weil、IMF WP2026/190、Korinek–Lockwood、Coppola–Schaabの正式採用・版対応を決める。外部リンクの到達性と別版・資料の対応を確認する。
 
 ## 作業記録
 2026-12-19 AUDIT-SOURCES第1次で検出。公開抄録・HTMLのみ確認した新研究を全文精査済みとしない。監査証跡: plan/evidence/coverage.md。
