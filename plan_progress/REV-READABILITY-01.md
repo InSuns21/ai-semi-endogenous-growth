@@ -26,6 +26,9 @@
 - src/labs/
 - public/assets/
 - tests/e2e/
+- scripts/build.mjs（R10の出典表示のみ）
+- content/exercises/01.json、02.json、03.json（版更新のみ）
+- assets/figures/{03,09,16,25}/（R08の審査済み画像を追加する場合のみ）
 対象は [監査証跡](evidence/readability.md) R01〜R11。変更しない候補は理由を記録する。図を追加する場合は台帳の専有資産と公開許可リストを整合させる。旧版、安定ID、数式・仮定・根拠節・配点を保持する。
 
 ## 完了条件
@@ -37,3 +40,5 @@
 
 ## 作業記録
 未着手。2026-12-20 AUDIT-READABILITY第1次で登録。REV-SOURCES-01/02とREV-LAB-PAGES-01完了後に最新mainからclaim。
+
+- 2026-12-20 14:44 JST：REV-SOURCES-02 #211 完了後のmain 3f8b303、全着手依存done・open PRなしを確認。R01〜R11を担当。R10の表示実装、演習メタデータの版、R08の候補資産を明示的に専有範囲へ追加。共有索引・UI・計算エンジンの安全性と他の監査の独立性を維持する。

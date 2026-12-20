@@ -3045,7 +3045,15 @@
       "src/render/",
       "src/labs/",
       "public/assets/",
-      "tests/e2e/"
+      "tests/e2e/",
+      "scripts/build.mjs",
+      "content/exercises/01.json",
+      "content/exercises/02.json",
+      "content/exercises/03.json",
+      "assets/figures/03/",
+      "assets/figures/09/",
+      "assets/figures/16/",
+      "assets/figures/25/"
     ],
     "depends": [
       "REV-DESIGN-01",
