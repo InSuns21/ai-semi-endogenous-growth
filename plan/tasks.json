@@ -2777,7 +2777,8 @@
       "REV-DESIGN-01"
     ],
     "releaseDepends": [
-      "REV-READABILITY-01"
+      "REV-READABILITY-01",
+      "REV-MATH-RENDER-01"
     ]
   },
   {
@@ -3095,6 +3096,20 @@
       "LEC-28",
       "EX-28",
       "CARD-28"
+    ]
+  },
+  {
+    "id": "REV-MATH-RENDER-01",
+    "kind": "rev",
+    "title": "数式の誤縮小防止と全教材の可読性回帰検証",
+    "assets": [
+      "public/assets/reader.js",
+      "tests/e2e/browser.mjs",
+      "DESIGN.md"
+    ],
+    "depends": [
+      "REV-DESIGN-01",
+      "REV-READABILITY-01"
     ]
   }
 ]
