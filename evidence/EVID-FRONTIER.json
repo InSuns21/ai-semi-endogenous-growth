@@ -1,6 +1,6 @@
 {
   "collection": "EVID-FRONTIER",
-  "revision": 6,
+  "revision": 7,
   "checkedAt": "2026-12-20",
   "scope": "2025年以降のAI成長理論・対立する実証と較正。初期候補12件を含む。原文の指定節を確認した記録と未精査候補を分離。学部上級〜修士水準。 台帳初版の完了は候補の登録・確認範囲の明示・主要モデルの比較を指す。講義採用前の全文・再現監査は別工程。",
   "statusDefinitions": {
@@ -16,7 +16,8 @@
     "2026-12-18: LEC-14向けw35793の2026-09-14著者版・Prop.1–3・較正、w34984のAtlanta Fed版§5.1図8、OECD 12月4日図2.12を照合。w35320/JEG/w34781はLEC-13で確認済みの該当式・版に依拠。",
     "2026-12-18 LEC-15: OECD 12月4日 Box 2.1・図2.2のタスク費用、品質調整・階層・期間・トークン構成の注記を確認。元データ再推計なし。",
     "2026-12-18 LEC-17: Annual Review刊行版概要・書誌、Trammell著者3月PDF表紙・§2–4該当式とNBER4月改訂抽出本文、BIS WP1381 10月版 §2.5/3.1–3.2・eqs.22–34・Fig.1説明・Appendix B.1位置付けを照合。全改訂差分、刊行版全文、全較正・完全予見経路は未監査。",
-    "2026-12-20 REV-SOURCES-01: 監査証跡の逆参照欠落48組を既存lessonIds候補に補完。候補参照は削除しない。新規2出典はclaim #206の限定箇所照合と公式書誌の再確認に基づく。"
+    "2026-12-20 REV-SOURCES-01: 監査証跡の逆参照欠落48組を既存lessonIds候補に補完。候補参照は削除しない。新規2出典はclaim #206の限定箇所照合と公式書誌の再確認に基づく。",
+    "2026-12-20 REV-SOURCES-01: 公式書誌と指定原典箇所を照合。全証明・元データ・改訂差分は未監査。"
   ],
   "modelingCautions": [
     "能力Q、知識A、TFP、GDP、賃金を分離する。超指数成長と有限時間発散を区別する。",
@@ -846,6 +847,46 @@
       "conclusion": "費用削減・代替・新規タスクの経路を区別。企業の雇用増と分配率低下は両立。",
       "falsifiability": "タスク別価格・生産性、企業と産業の雇用、分配率を別々に観測。",
       "revisionNotes": "2024年刊行版の該当節を照合。全引用文献の再監査なし。"
+    },
+    {
+      "type": "working_paper",
+      "peerReview": "not_established_working_paper",
+      "license": "書誌リンクと独自要約のみ。原文・図表・データの再配布条件は個別確認。",
+      "checkedAt": "2026-12-20",
+      "reviewStatus": "selected_sections_checked",
+      "fullTextAudit": false,
+      "id": "FR-GALOR-2026",
+      "authors": [
+        "Oded Galor"
+      ],
+      "title": "The Third Great Transition: From Human-Bound to Autonomous AI-Driven Innovation",
+      "published": "2026-11",
+      "doi": "10.3386/w36083",
+      "url": "https://www.nber.org/papers/w36083",
+      "fullTextUrl": "https://www.ifo.de/DocDL/cesifo1_wp13163.pdf",
+      "version": "NBER w36083 (Nov 2026); CESifo WP 13163, 著者頁2026-12-14版（表紙11月）",
+      "locator": "著者頁・命題2–3（本文13–14頁）、16頁",
+      "method": "離散時間の知識・AI能力の動学モデル、定常相対能力と体制移行の比較",
+      "estimand": "自己改善寄与が十分小さい場合のより高い均斉成長、十分大きい場合の相対AI能力と成長率の長期発散",
+      "observationPeriod": "理論モデル。実測期間なし。",
+      "limitations": "初期相対能力とパラメータの十分条件に依存。中間領域の一般結論、有限時間発散、AGI到達日や実測成長率を示さない。全証明・版間差分未監査。",
+      "lessonIds": [
+        "LEC-09",
+        "LEC-25",
+        "LEC-26",
+        "LEC-28"
+      ],
+      "related": [
+        "FR-DHHK-2026",
+        "FR-RSI-2026"
+      ],
+      "equations": [
+        "相対AI能力 m=M/A（本教材の自己強化指数mとは別）"
+      ],
+      "assumptions": "自律化時の相対能力が人間依存期の定常値以下、自己改善寄与の大小など命題の十分条件。",
+      "conclusion": "離散時間の長期極限における条件付き体制移行。",
+      "falsifiability": "相対能力、研究生産と成長率の時系列、制約導入後の動学を別途測る。",
+      "revisionNotes": "2026-12-14著者頁と命題2–3を照合。11月版と完全同一と仮定しない。"
     }
   ]
 }

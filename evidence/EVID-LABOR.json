@@ -1,6 +1,6 @@
 {
   "collection": "EVID-LABOR",
-  "revision": 7,
+  "revision": 8,
   "checkedAt": "2026-12-20",
   "scope": "労働市場、求人、賃金、計算資本、電力設備、税・移転、国際比較の公的統計と一次研究の候補台帳。固定版の全文・原表・原データ精査は別途必要。",
   "statusDefinitions": {
@@ -17,7 +17,8 @@
     "2026-12-18: LEC-14向け日本2026年10月雇用・求人・賃金、10月1日内定状況、Stanford 8月改訂の公開概要、OECD 12月1日雇用報告の企業割合・図2・方法を照合。NBER w33777改訂全文は取得未確認。",
     "2026-12-18 LEC-15: OECD 2026-07-10表1・本文と2026-07-30公開概要、BEA 2026年更新、Rice 2026-03-26公開概要を照合。原データ・全文再現なし。",
     "2026-12-18 LEC-16: 厚労省令和5年所得再分配調査報告書序章・公表要約、2025 SCF公表日とBarr 11月12日講演、IMF WP/25/68公開概要を照合。原データ再推計なし。",
-    "2026-12-20 REV-SOURCES-01: 監査証跡の逆参照欠落48組を既存lessonIds候補に補完。候補参照は削除しない。新規2出典はclaim #206の限定箇所照合と公式書誌の再確認に基づく。"
+    "2026-12-20 REV-SOURCES-01: 監査証跡の逆参照欠落48組を既存lessonIds候補に補完。候補参照は削除しない。新規2出典はclaim #206の限定箇所照合と公式書誌の再確認に基づく。",
+    "2026-12-20 REV-SOURCES-01: 公式書誌と指定原典箇所を照合。全証明・元データ・改訂差分は未監査。"
   ],
   "modelingCautions": [
     "就業者・失業者・非労働力人口は別。失業率=失業者/労働力人口。求人倍率のストックと求人・採用フローを区別。求人数減少は解雇数増加と等しくない。",
@@ -1120,6 +1121,42 @@
       "checkedAt": "2026-12-20",
       "reviewStatus": "selected_sections_checked",
       "fullTextAudit": false
+    },
+    {
+      "type": "working_paper",
+      "peerReview": "not_established_working_paper",
+      "license": "書誌リンクと独自要約のみ。原文・図表・データの再配布条件は個別確認。",
+      "checkedAt": "2026-12-20",
+      "reviewStatus": "selected_sections_checked",
+      "fullTextAudit": false,
+      "id": "LABOR-DORN-2026",
+      "authors": [
+        "David Dorn",
+        "Giulian Etingin-Frati",
+        "Jeremias Klaeui",
+        "Andreas I. Mueller",
+        "Michael Siegenthaler"
+      ],
+      "title": "Generative AI and Unemployment",
+      "published": "2026-12-18",
+      "doi": null,
+      "url": "https://cepr.org/publications/dp22300",
+      "fullTextUrl": "https://www.urpp-equality.uzh.ch/dam/jcr%3Ac3eb31e1-95cf-40d9-91d2-8b696fcb51a9/105_DEKMS-Unemployment.pdf",
+      "version": "CEPR DP22300; 著者稿2026-12-11",
+      "locator": "表2列3（本文31頁）、分析標本・反実仮想の仮定",
+      "method": "スイス失業保険行政記録、職業別曝露と導入前後の比較、産業×時点固定効果等",
+      "estimand": "90対10パーセンタイルの曝露で基準期に対する失業者数増加が44%大きい。対象産業の固定分母で反実仮想差0.83ポイント。",
+      "observationPeriod": "2017-11〜2026-10、導入後2022-11〜2026-10",
+      "limitations": "44%は全国失業率の44ポイント上昇ではない。表2列3は対象民間産業の2022年10月労働力を固定分母とする登録失業者比率、AI未導入で影響ゼロ等の仮定に依存。波及、曝露測定、登録行動、識別、独立再推定は未監査。",
+      "lessonIds": [
+        "LEC-14",
+        "LEC-20",
+        "LEC-28"
+      ],
+      "related": [
+        "LABOR-CANARIES-2026",
+        "LABOR-HV-2026"
+      ]
     }
   ]
 }

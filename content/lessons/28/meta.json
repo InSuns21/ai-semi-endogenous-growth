@@ -40,10 +40,13 @@
     "FR-OECD-2026",
     "FR-EXEC-2026",
     "PROD-EXEC-JFI-2026",
-    "FR-IMF-2026"
+    "FR-IMF-2026",
+    "FR-GALOR-2026",
+    "LABOR-DORN-2026",
+    "PROD-ANTHROPIC-2026"
   ],
   "status": "complete",
-  "revision": 1,
+  "revision": 2,
   "terms": [
     {
       "term": "研究生産の総弾力性",
