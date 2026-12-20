@@ -26,3 +26,8 @@ test('generated index rejects planned URL, duplicate IDs and unapproved sources'
   const dup=structuredClone(idx);dup.lessons[1].id=dup.lessons[0].id;assert.throws(()=>checkIndex(dup,manifest),/Duplicate/);
   const extra=structuredClone(idx);extra.sources.push({id:'extra',url:'https://example.org/'});assert.throws(()=>checkIndex(extra,manifest),/source mismatch/);
 });
+
+test('generated lab catalog cannot advertise unapproved labs',()=>{
+  const index={schemaVersion:1,lessons:Array.from({length:28},(_,i)=>({id:'LEC-'+String(i+1).padStart(2,'0'),status:'planned',url:null})),exercises:[],cards:[],terms:[],sources:[],report:null,labs:[{id:'LAB-01',url:'labs/LAB-01/'}]};
+  assert.throws(()=>checkIndex(index,{files:{},sourceIds:[]}),/lab catalog mismatch/);
+});

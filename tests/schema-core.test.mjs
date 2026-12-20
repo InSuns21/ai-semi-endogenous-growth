@@ -4,7 +4,7 @@ import { mkdtemp, mkdir, writeFile, symlink, rm } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { createHash } from 'node:crypto';
-import { allowedPath, loadApproved, validate, uniqueIds, checkDag, httpsUrl } from '../scripts/schema-core.mjs';
+import { allowedPath, loadApproved, validate, uniqueIds, checkDag, httpsUrl, approvedLabs, labInputPaths, labRuntimePaths } from '../scripts/schema-core.mjs';
 
 test('only explicit new content paths are eligible', () => {
   for (const p of ['content/lessons/01/index.md','content/exercises/28.json','content/cards/02.json','evidence/EVID-AI.json','assets/figures/01/chart.png']) assert.equal(allowedPath(p),true,p);
@@ -36,4 +36,14 @@ test('stable IDs, dependency cycles and external URL policy',()=>{
   checkDag([{id:'a',prerequisites:['b']},{id:'b',prerequisites:[]}]);
   assert.equal(httpsUrl('https://example.org/x'),'https://example.org/x');
   for(const x of ['javascript:alert(1)','http://example.org','https://user:pass@example.org','https://example.org/\n']) assert.throws(()=>httpsUrl(x));
+});
+
+test('all seven lab pages and 17 modules require an exact complete approval set',()=>{
+  assert.equal(labInputPaths.length,24);assert.equal(new Set(labRuntimePaths.map(x=>x[1])).size,17);
+  const files=Object.fromEntries(labInputPaths.map(p=>[p,'0'.repeat(64)]));
+  assert.ok(labInputPaths.every(allowedPath));assert.equal(approvedLabs({files}).length,7);assert.deepEqual(approvedLabs({files:{}}),[]);
+  for(const p of labInputPaths){const partial={...files};delete partial[p];assert.throws(()=>approvedLabs({files:partial}),/Partial/);}
+  for(const p of ['src/labs/08/app.mjs','src/labs/01/README.md','src/labs/engine/example.mjs','src/labs/01/data.svg']){
+    assert.equal(allowedPath(p),false);assert.throws(()=>approvedLabs({files:{...files,[p]:'0'.repeat(64)}}),/unexpected/);
+  }
 });
