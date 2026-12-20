@@ -302,7 +302,7 @@ $$
 
 ## 8. 実証研究：自動化フロンティアを較正する {#evidence}
 
-Naudé, Sequeira, Almeida (2026) の [IZA DP 19110](https://docs.iza.org/dp19110.pdf) は、研究の人間投入 $H$ とAI資本 $C$ をCESで組み合わせます。第21講の加法的投入とは異なるモデルです。原文の第3–6節（式2–8、13–15、18、表1–3）を2026年12月19日に照合しました。以下は原文の記号です。
+Naudé, Sequeira, Almeida (2026) の [IZA DP 19110](https://docs.iza.org/dp19110.pdf) は、研究の人間投入 $H$ とAI資本 $C$ をCES（constant elasticity of substitution、代替弾力性一定）型の集計関数で組み合わせます。第21講の加法的投入とは異なるモデルです。原文の第3–6節（式2–8、13–15、18、表1–3）を2026年12月19日に照合しました。以下は原文の記号です。
 
 $$
 X=[\alpha^{1-\rho}C^\rho+
