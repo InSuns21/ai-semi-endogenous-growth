@@ -27,10 +27,11 @@
     "FR-DHHK-2026",
     "FR-NAUDE-2026",
     "FR-DATA-2026",
-    "FR-METR-2026"
+    "FR-METR-2026",
+    "FR-GALOR-2026"
   ],
   "status": "complete",
-  "revision": 2,
+  "revision": 3,
   "terms": [
     {
       "term": "AI投入弾力性",

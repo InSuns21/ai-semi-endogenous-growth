@@ -1,6 +1,6 @@
 {
   "collection": "EVID-FRONTIER",
-  "revision": 7,
+  "revision": 8,
   "checkedAt": "2026-12-20",
   "scope": "2025年以降のAI成長理論・対立する実証と較正。初期候補12件を含む。原文の指定節を確認した記録と未精査候補を分離。学部上級〜修士水準。 台帳初版の完了は候補の登録・確認範囲の明示・主要モデルの比較を指す。講義採用前の全文・再現監査は別工程。",
   "statusDefinitions": {
@@ -17,7 +17,8 @@
     "2026-12-18 LEC-15: OECD 12月4日 Box 2.1・図2.2のタスク費用、品質調整・階層・期間・トークン構成の注記を確認。元データ再推計なし。",
     "2026-12-18 LEC-17: Annual Review刊行版概要・書誌、Trammell著者3月PDF表紙・§2–4該当式とNBER4月改訂抽出本文、BIS WP1381 10月版 §2.5/3.1–3.2・eqs.22–34・Fig.1説明・Appendix B.1位置付けを照合。全改訂差分、刊行版全文、全較正・完全予見経路は未監査。",
     "2026-12-20 REV-SOURCES-01: 監査証跡の逆参照欠落48組を既存lessonIds候補に補完。候補参照は削除しない。新規2出典はclaim #206の限定箇所照合と公式書誌の再確認に基づく。",
-    "2026-12-20 REV-SOURCES-01: 公式書誌と指定原典箇所を照合。全証明・元データ・改訂差分は未監査。"
+    "2026-12-20 REV-SOURCES-01: 公式書誌と指定原典箇所を照合。全証明・元データ・改訂差分は未監査。",
+    "2026-12-20 REV-SOURCES-01: 正式書誌・公開概要と先行指定箇所監査を区別して登録。PhelpsのJSTOR IDを1812790へ修正。Gansの最新版概要のみ再確認。"
   ],
   "modelingCautions": [
     "能力Q、知識A、TFP、GDP、賃金を分離する。超指数成長と有限時間発散を区別する。",
@@ -671,7 +672,7 @@
     {
       "id": "FR-GANS-2025",
       "authors": [
-        "Joshua Gans"
+        "Joshua S. Gans"
       ],
       "title": "Growth in AI Knowledge",
       "published": "2025",
@@ -682,7 +683,7 @@
       "version": "December 2026 revision",
       "locator": "公開書誌・概要",
       "method": "研究者の探索対象選択を内生化",
-      "estimand": "知識創造・成長",
+      "estimand": "研究方向・知識の近接性と長期成長、現在の生産性との非単調な関係",
       "observationPeriod": "理論",
       "limitations": "近接知識を活用するAIの有用性と遠隔探索を区別。12月版の全文・式未取得。",
       "lessonIds": [
@@ -695,10 +696,10 @@
         "FR-DHHK-2026"
       ],
       "license": "書誌リンクと独自の要約・数式の検算のみ。原文・図表・データの再配布条件は個別確認。",
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-20",
       "reviewStatus": "bibliography_or_abstract_checked",
       "fullTextAudit": false,
-      "revisionNotes": "2025初版、2026年12月改訂の記載を確認。旧PDFで最新版を代用しない。 SSRN 2026年8月版の存在も確認。 NBERの12月改訂表示を再確認。検索で得たPDFは旧版の可能性があり、最新数式未取得。"
+      "revisionNotes": "2025初版、2026年12月改訂の記載を確認。旧PDFで最新版を代用しない。 SSRN 2026年8月版の存在も確認。 NBERの12月改訂表示を再確認。検索で得たPDFは旧版の可能性があり、最新数式未取得。 2026-12-20公式概要再確認。能力向上による遠隔探索が後続研究の近接知識蓄積を弱める条件では、現在生産を改善しつつ長期成長を低下させ得る。12月版全文未取得。"
     },
     {
       "id": "FR-BJONES-2025",
@@ -887,6 +888,109 @@
       "conclusion": "離散時間の長期極限における条件付き体制移行。",
       "falsifiability": "相対能力、研究生産と成長率の時系列、制約導入後の動学を別途測る。",
       "revisionNotes": "2026-12-14著者頁と命題2–3を照合。11月版と完全同一と仮定しない。"
+    },
+    {
+      "type": "working_paper",
+      "peerReview": "not_established_working_paper",
+      "license": "書誌リンクと独自要約のみ。原文・図表・データの再配布条件は個別確認。",
+      "checkedAt": "2026-12-20",
+      "reviewStatus": "selected_sections_checked",
+      "fullTextAudit": false,
+      "id": "FR-IMAM-TEMPLE-2026",
+      "authors": [
+        "Patrick A. Imam",
+        "Jonathan R. W. Temple"
+      ],
+      "title": "Relative Development and the Intelligence Divide: Human Capital, Technology Diffusion, and AI",
+      "published": "2026-09-04",
+      "doi": "10.5089/9798229057349.001",
+      "url": "https://www.imf.org/en/publications/wp/issues/2026/09/04/relative-development-and-the-intelligence-divide-human-capital-technology-diffusion-and-ai-578744",
+      "fullTextUrl": "https://www.elibrary.imf.org/downloadpdf/view/journals/001/2026/190/article-A001-en.pdf",
+      "version": "IMF WP/26/190; eLibrary記事DOI末尾.A001",
+      "locator": "第4節・第7節表5の抽出テキスト（先行監査）、公式概要再確認",
+      "method": "相対生産性の有限状態マルコフ過程・開発会計、人的資本閾値による移行確率比較",
+      "estimand": "閾値上下の最低生産性状態からの期待退出時間約65年と25年",
+      "observationPeriod": "PWT 11.0、1960–2015年、非重複5年間隔",
+      "limitations": "過去の縮約形の状態遷移でありAI導入の因果効果・特定国の退出時期の予測ではない。先行監査ではPDF画像未取得、独立再推定・全文監査なし。",
+      "lessonIds": [
+        "LEC-02"
+      ],
+      "related": [
+        "SOLOW-1956"
+      ],
+      "equations": [],
+      "assumptions": "歴史的推定の遷移確率を用いる条件付き評価。",
+      "conclusion": "人的資本の吸収能力と相対生産性の移動の関係を区別。",
+      "falsifiability": "標本・時期・閾値変更時の遷移確率の頑健性。",
+      "revisionNotes": "公式概要と先行抽出テキストの確認範囲を区別。"
+    },
+    {
+      "type": "working_paper",
+      "peerReview": "not_established_working_paper",
+      "license": "書誌リンクと独自要約のみ。原文・図表・データの再配布条件は個別確認。",
+      "checkedAt": "2026-12-20",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false,
+      "id": "FR-KORINEK-LOCKWOOD-2026",
+      "authors": [
+        "Anton Korinek",
+        "Lee M. Lockwood"
+      ],
+      "title": "Public Finance in the Age of AI: A Primer",
+      "published": "2026-02",
+      "doi": "10.3386/w34873",
+      "url": "https://www.nber.org/papers/w34873",
+      "version": "NBER WP 34873; 2026-09刊行章15（University of Chicago Press）は別版",
+      "locator": "WPと刊行章の公式書誌・概要",
+      "method": "労働代替と自律AIによる資源吸収の二段階の税基盤・最適課税理論",
+      "estimand": "消費課税の財源可能性と自律AI課税のモデル条件",
+      "observationPeriod": "理論。実測なし。",
+      "limitations": "条件付きの理論。現時点の税制勧告・AI到達時期・実証推定とは別。全式・版間差分未監査。",
+      "lessonIds": [
+        "LEC-24"
+      ],
+      "related": [
+        "FR-TK-2026"
+      ],
+      "equations": [],
+      "assumptions": "労働所得基盤の縮小、次段階で人間消費の税基盤縮小を仮定。",
+      "conclusion": "二段階に応じて税基盤の選択が異なる。",
+      "falsifiability": "税基盤・資源配分・選好・行動の条件を照合。",
+      "revisionNotes": "NBER公式の刊行章は同著者。別掲のWeinzierlのコメントを本論文の著者に含めない。"
+    },
+    {
+      "type": "working_paper",
+      "peerReview": "not_established_working_paper",
+      "license": "書誌リンクと独自要約のみ。原文・図表・データの再配布条件は個別確認。",
+      "checkedAt": "2026-12-20",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false,
+      "id": "FR-COPPOLA-SCHAAB-2026",
+      "authors": [
+        "Antonio Coppola",
+        "Andreas Schaab"
+      ],
+      "title": "Structural Macroeconomics with AI Agents",
+      "published": "2026-12",
+      "doi": "10.3386/w36089",
+      "url": "https://www.nber.org/papers/w36089",
+      "version": "NBER WP 36089、2026-12; 先行稿との差分未監査",
+      "locator": "NBER書誌・公開概要",
+      "method": "失業リスク付き二資産ライフサイクルモデルの経済環境・推定目標を固定し、意思決定規則を凍結済み言語モデルで代替",
+      "estimand": "家計行動シミュレーションと合理的期待解の比較",
+      "observationPeriod": "モデル実験。AIが現実家計を代替した観測ではない。",
+      "limitations": "公開概要のみ。全実験設定・数値・再現性・版差分未監査。",
+      "lessonIds": [
+        "LEC-28"
+      ],
+      "related": [
+        "FR-DHHK-2026"
+      ],
+      "equations": [],
+      "assumptions": "モデル環境・推定目標を固定。",
+      "conclusion": "構造マクロの計算・推定手法としてAIを利用。",
+      "falsifiability": "既存解法、目標外の観測量、政策反実仮想の精度・頑健性比較。",
+      "revisionNotes": "12月版書誌確認。効果量は採用しない。"
     }
   ]
 }

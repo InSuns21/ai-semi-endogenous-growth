@@ -2669,7 +2669,8 @@
       "EVID-FRONTIER"
     ],
     "releaseDepends": [
-      "REV-SOURCES-01"
+      "REV-SOURCES-01",
+      "REV-SOURCES-02"
     ]
   },
   {
@@ -3067,7 +3068,25 @@
       "EX-02",
       "CARD-02",
       "EX-03",
-      "CARD-03"
+      "CARD-03",
+      "REV-SOURCES-02"
+    ]
+  },
+  {
+    "id": "REV-SOURCES-02",
+    "kind": "rev",
+    "title": "第28講の追加研究に対応する演習・カードの出典整合",
+    "assets": [
+      "content/exercises/28.md",
+      "content/exercises/28.json",
+      "content/cards/28.json",
+      "content/index.json"
+    ],
+    "depends": [
+      "REV-SOURCES-01",
+      "LEC-28",
+      "EX-28",
+      "CARD-28"
     ]
   }
 ]

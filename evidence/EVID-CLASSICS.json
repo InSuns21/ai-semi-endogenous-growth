@@ -1,6 +1,6 @@
 {
   "collection": "EVID-CLASSICS",
-  "revision": 3,
+  "revision": 5,
   "checkedAt": "2026-12-20",
   "scope": "古典・思想史と2026年の関連する反対証拠。全件が講義執筆前の出典候補であり全文検算済みではない。",
   "statusDefinitions": {
@@ -12,7 +12,9 @@
     "2026-12-13: Solow, Ramsey, Romer, Jones, Aghion–Howitt, Bloom, Acemoglu–Restrepo の原典・出版社を検索",
     "2026-12-13: semi-endogenous growth research productivity scale effects 2025 2026 で更新検索。反対証拠2件追加",
     "2026-12-18 LEC-15: Hsieh–Klenow (2009)、De Loecker–Eeckhout–Unger (2020) の掲載書誌・公開概要を確認。著者PDFの直接取得は失敗、全文・原推計未確認。",
-    "2026-12-20 REV-SOURCES-01: 監査証跡の逆参照欠落48組を既存lessonIds候補に補完。候補参照は削除しない。新規2出典はclaim #206の限定箇所照合と公式書誌の再確認に基づく。"
+    "2026-12-20 REV-SOURCES-01: 監査証跡の逆参照欠落48組を既存lessonIds候補に補完。候補参照は削除しない。新規2出典はclaim #206の限定箇所照合と公式書誌の再確認に基づく。",
+    "2026-12-20 REV-SOURCES-01: 正式書誌・公開概要と先行指定箇所監査を区別して登録。PhelpsのJSTOR IDを1812790へ修正。Gansの最新版概要のみ再確認。",
+    "2026-12-20 REV-SOURCES-01: coverage.md §5.2/6.1の先行原典確認箇所・観測期間・限界を転記。原典全証明・全データは未監査。"
   ],
   "records": [
     {
@@ -114,11 +116,11 @@
       "doi": "10.2307/1926047",
       "url": "https://www.jstor.org/stable/1926047",
       "version": "Review of Economics and Statistics 39(3), 312–320",
-      "locator": "pp. 312–320（本文精査待ち）",
+      "locator": "pp.312–313 式(1a),(2)、p.320（先行監査で画像照合）",
       "method": "成長会計・残差計測",
-      "estimand": "技術進歩の代理指標",
-      "observationPeriod": "米国の時系列、正確な年範囲は再確認",
-      "limitations": "残差は技術だけでなく測定誤差・稼働率・投入品質等を含み得る。",
+      "estimand": "労働時間当たり産出増の87.5%を広義の技術変化に帰属した原著の成長会計結果",
+      "observationPeriod": "米国1909–1949年",
+      "limitations": "限界生産物に従う要素報酬等の仮定。残差は教育・投入品質・測定誤差等を含み得る。87.5%は因果効果ではない。全式・原データ未監査。",
       "lessonIds": [
         "LEC-01",
         "LEC-02",
@@ -130,9 +132,10 @@
         "BLOOM-2020"
       ],
       "license": "書誌リンク・自作要約のみ。原文・図表・データの再配布許諾は未確認。",
-      "checkedAt": "2026-12-13",
-      "reviewStatus": "bibliography_or_abstract_checked",
-      "fullTextAudit": false
+      "checkedAt": "2026-12-19",
+      "reviewStatus": "selected_sections_checked",
+      "fullTextAudit": false,
+      "fullTextUrl": "https://web.pdx.edu/~crkl/ec570/Solow_RES57.pdf"
     },
     {
       "id": "CASS-1965",
@@ -245,11 +248,11 @@
       "doi": "10.1086/262002",
       "url": "https://www.journals.uchicago.edu/doi/10.1086/262002",
       "version": "JPE 103(4), 759–784",
-      "locator": "概要、pp. 759–784（本文精査待ち）",
+      "locator": "pp.762,764–766、図2、式(6)（先行監査で画像照合）",
       "method": "時系列の規模効果批判と修正R&D成長モデル",
       "estimand": "人口増加率等と長期成長率",
-      "observationPeriod": "工業国の時系列、具体的期間は再確認",
-      "limitations": "研究者数の水準効果と増加率効果を区別。均斉成長経路の結論を移行過程へ一般化しない。",
+      "observationPeriod": "米国研究科学者・技術者1950–1988年、図2は1950–1990年頃のR&D労働比率等",
+      "limitations": "原著式(6)は個別研究投入と外部効果を対称均衡で集計し0<λ≤1、φ<1を仮定。教材のλ>0への一般化は原著の制約と別。比例成長率の知識弾力性φ−1と絶対増分の弾力性φを区別。全式・データ未監査。",
       "lessonIds": [
         "LEC-04",
         "LEC-05",
@@ -273,9 +276,10 @@
         "LUINTEL-POURPOURIDES-2026"
       ],
       "license": "書誌リンク・自作要約のみ。原文・図表・データの再配布許諾は未確認。",
-      "checkedAt": "2026-12-13",
-      "reviewStatus": "bibliography_or_abstract_checked",
-      "fullTextAudit": false
+      "checkedAt": "2026-12-19",
+      "reviewStatus": "selected_sections_checked",
+      "fullTextAudit": false,
+      "fullTextUrl": "https://dxie.people.ust.hk/OnlineMacro/jonesjpe1995.pdf"
     },
     {
       "id": "ACEMOGLU-RESTREPO-2019",
@@ -321,11 +325,11 @@
       "doi": "10.1257/aer.20180338",
       "url": "https://www.gsb.stanford.edu/faculty-research/publications/are-ideas-getting-harder-find",
       "version": "AER 110(4), 1104–1144",
-      "locator": "概要、集計・分野別研究生産性（表番号精査待ち）",
+      "locator": "pp.1105,1118 表1、p.1134 表7（先行監査で画像照合）",
       "method": "成果の成長率を研究投入で規格化し時系列比較",
-      "estimand": "研究生産性",
-      "observationPeriod": "米国集計・半導体・農業等、系列別の年範囲は確認待ち",
-      "limitations": "研究努力の定義、ラグ、知識ストック、品質調整の選択に敏感。探索空間の次元やAI効果を直接推定しない。",
+      "estimand": "半導体ベースケース研究努力18倍・研究生産性年−6.8%、表7米国集計年−5.1%、綿花alternative version 2は年+1.3%",
+      "observationPeriod": "半導体1971–2014年、米国集計1930–2015年（各表の系列別定義）",
+      "limitations": "全分野で一律の低下ではない。研究努力の実質化、ラグ、品質、産業構成に依存。本文の別集計と表7は同一定義と仮定しない。探索次元・φ・AI効果の直接推定ではない。元データ未再現。",
       "lessonIds": [
         "LEC-07",
         "LEC-21",
@@ -337,9 +341,10 @@
         "ALSTON-PARDEY-2026"
       ],
       "license": "書誌リンク・自作要約のみ。原文・図表・データの再配布許諾は未確認。",
-      "checkedAt": "2026-12-13",
-      "reviewStatus": "bibliography_or_abstract_checked",
-      "fullTextAudit": false
+      "checkedAt": "2026-12-19",
+      "reviewStatus": "selected_sections_checked",
+      "fullTextAudit": false,
+      "fullTextUrl": "https://jenni.uchicago.edu/econ341/readings/Bloom_Jones_VanReenen_etal_2020_AER_v110_n4.pdf"
     },
     {
       "id": "JONES-2022-REVIEW",
@@ -411,7 +416,7 @@
       "doi": "10.1146/annurev-resource-112024-022645",
       "url": "https://www.annualreviews.org/content/journals/10.1146/annurev-resource-112024-022645",
       "version": "Annual Review of Resource Economics 18, 41–61",
-      "locator": "概要、国全体・農業・小麦育種（本文・表は精査待ち）",
+      "locator": "刊行元の公開概要（2026年7月オンライン、10月刊行）。本文・個別系列未取得。",
       "method": "研究生産性の概念・計測方法の批判と代替証拠",
       "estimand": "研究による生産性成長",
       "observationPeriod": "対象系列別の期間は本文確認待ち",
@@ -425,7 +430,7 @@
         "BLOOM-2020"
       ],
       "license": "書誌リンク・自作要約のみ。原文・図表・データの再配布許諾は未確認。",
-      "checkedAt": "2026-12-13",
+      "checkedAt": "2026-12-19",
       "reviewStatus": "bibliography_or_abstract_checked",
       "fullTextAudit": false
     },
@@ -519,6 +524,64 @@
         "HSIEH-KLENOW-2009"
       ],
       "reviewStatus": "bibliography_or_abstract_checked"
+    },
+    {
+      "type": "journal_article",
+      "peerReview": "published_journal_article",
+      "license": "書誌リンクと独自要約のみ。原文・図表・データの再配布条件は個別確認。",
+      "checkedAt": "2026-12-20",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false,
+      "id": "PHELPS-1961",
+      "authors": [
+        "Edmund S. Phelps"
+      ],
+      "title": "The Golden Rule of Accumulation: A Fable for Growthmen",
+      "published": "1961-09",
+      "doi": "10.2307/1812790",
+      "url": "https://www.jstor.org/stable/1812790",
+      "version": "American Economic Review 51(4), 638–643",
+      "locator": "号の目次・書誌、全文未取得",
+      "method": "定常成長下の資本蓄積と消費の理論",
+      "estimand": "黄金律の資本蓄積",
+      "observationPeriod": "理論、実測なし",
+      "limitations": "歴史的出典として採用。原文全証明は未監査で、教材の定理は独立導出。",
+      "lessonIds": [
+        "LEC-02"
+      ],
+      "related": [
+        "SOLOW-1956"
+      ]
+    },
+    {
+      "type": "journal_article",
+      "peerReview": "published_journal_article",
+      "license": "書誌リンクと独自要約のみ。原文・図表・データの再配布条件は個別確認。",
+      "checkedAt": "2026-12-20",
+      "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false,
+      "id": "MANKIW-ROMER-WEIL-1992",
+      "authors": [
+        "N. Gregory Mankiw",
+        "David Romer",
+        "David N. Weil"
+      ],
+      "title": "A Contribution to the Empirics of Economic Growth",
+      "published": "1992-05-01",
+      "doi": "10.2307/2118477",
+      "url": "https://doi.org/10.2307/2118477",
+      "version": "QJE 107(2), 407–437; NBER WP 3541は先行稿",
+      "locator": "出版社書誌・抄録、NBER書誌",
+      "method": "人的・物的資本を加えたソロー型モデルの国際横断比較と条件付き収束",
+      "estimand": "国際所得格差と人口成長・資本蓄積の条件付き収束",
+      "observationPeriod": "刊行版の標本期間・国別除外条件は全文照合待ち",
+      "limitations": "横断比較は政策の因果効果を直接識別しない。全文、推定表、版間差分は未監査。",
+      "lessonIds": [
+        "LEC-02"
+      ],
+      "related": [
+        "SOLOW-1956"
+      ]
     }
   ]
 }

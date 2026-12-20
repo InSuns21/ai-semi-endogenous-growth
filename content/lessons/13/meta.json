@@ -23,10 +23,11 @@
     "FR-RESTREPO-2024",
     "FR-DATA-2026",
     "FR-NKM-2026",
-    "FR-AUG-2026"
+    "FR-AUG-2026",
+    "LABOR-FAN-2026"
   ],
   "status": "complete",
-  "revision": 1,
+  "revision": 2,
   "terms": [
     {
       "term": "自動化境界",
