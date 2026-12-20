@@ -35,10 +35,11 @@
     "LABOR-HV-2026",
     "LABOR-ILO-2026",
     "LABOR-OECD-AI-EMP-2026",
-    "LABOR-DORN-2026"
+    "LABOR-DORN-2026",
+    "LABOR-FAN-2026"
   ],
   "status": "complete",
-  "revision": 2,
+  "revision": 3,
   "terms": [
     {
       "term": "労働参加率",

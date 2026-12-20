@@ -340,7 +340,7 @@ Ramsey（1928）の貯蓄論は将来効用の純粋な時間割引に批判的�
 - Ramsey, F. P. (1928). A Mathematical Theory of Saving. [Economic Journal 38(152), 543–559](https://doi.org/10.2307/2224098)。書誌を再確認し、第3講の冒頭頁の先行照合を参照しました。
 - Trammell, P., Korinek, A. (2026). [Economic Growth Under Transformative AI](https://doi.org/10.1146/annurev-economics-051624-061002)。刊行書誌・概要と既存出典台帳の確認範囲を参照しました。
 - Rungcharoenkitkul, P. (2026). [Transformative AI and demand bottlenecks](https://www.bis.org/publications/working-paper-1381-transformative-ai-and-demand-bottlenecks)。BIS WP 1381、公式概要・貢献・結果を照合しました。
-- Korinek, A., Lockwood, L. (2026). [Public Finance in the Age of AI: A Primer](https://doi.org/10.3386/w34873)。NBER WP 34873の書誌、[著者の公開概要・注意事項](https://leemlockwood.com/research.html)を照合しました。本文全式・較正は未監査であり、追加出典候補として参照します。
+- Korinek, A., Lockwood, L. (2026). [Public Finance in the Age of AI: A Primer](https://doi.org/10.3386/w34873)。NBER WP 34873の書誌、[著者の公開概要・注意事項](https://leemlockwood.com/research.html)を照合しました。[2026年9月刊行の第15章](https://www.nber.org/books-and-chapters/economics-transformative-ai/public-finance-age-ai-primer)の公式書誌・概要も確認しました。ワーキングペーパーと刊行章を別版として扱い、本文全式・較正・版間差分は未監査です。
 - 厚生労働省 (2025). [令和5年所得再分配調査の結果](https://www.mhlw.go.jp/stf/houdou/96-1_r05kekka.html)。公式公表ページおよび既存出典台帳の調査時点・定義・限界を参照しました。
 
 確認日：2026-12-19。数式・表の仮想例は本講独自の計算です。各論文の全証明・較正や公的統計の個票再推計は行っていません。

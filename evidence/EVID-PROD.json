@@ -1,6 +1,6 @@
 {
   "collection": "EVID-PROD",
-  "revision": 5,
+  "revision": 6,
   "checkedAt": "2026-12-20",
   "scope": "生産性と因果実証の一次文献候補。効果量・測定・集計・反証を区別。",
   "statusDefinitions": {
@@ -13,7 +13,8 @@
     "2026-12-18 LEC-20: AIR 1996、Callaway/Sant’Anna 2021、Sun/Abraham 2021、Cameron/Miller 2015、Renault/Bergeaud/Bosquet 2026の公開書誌・概要を照合。全証明・元データ再現は未実施。",
     "2026-12-18 LEC-20: w34984の10月30日刊行版 Wiley §4.1–4.2・図4を照合し独立IDで登録。",
     "2026-12-20 REV-SOURCES-01: 監査証跡の逆参照欠落48組を既存lessonIds候補に補完。候補参照は削除しない。新規2出典はclaim #206の限定箇所照合と公式書誌の再確認に基づく。",
-    "2026-12-20 REV-SOURCES-01: 公式書誌と指定原典箇所を照合。全証明・元データ・改訂差分は未監査。"
+    "2026-12-20 REV-SOURCES-01: 公式書誌と指定原典箇所を照合。全証明・元データ・改訂差分は未監査。",
+    "2026-12-20 REV-SOURCES-01: coverage.md §5.2/6.1の先行原典確認箇所・観測期間・限界を転記。原典全証明・全データは未監査。"
   ],
   "modelingCautions": [
     "RCTでは割付効果（ITT）と利用者効果を区別。準実験では並行トレンド・先取り・波及・異質な導入時期を検証し、クラスタ単位で推論する。",
@@ -136,7 +137,7 @@
       "doi": null,
       "url": "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/",
       "version": "初期公開報告",
-      "locator": "概要・実験設計",
+      "locator": "2025年7月10日公開報告の実験設計・結果（先行監査）",
       "method": "熟練OSS開発者16人の実課題246件へのAI許可の無作為割付",
       "estimand": "完了時間19%増（2026年追試報告記載のCI: +2〜+39%）",
       "observationPeriod": "2025年2–6月",
@@ -152,8 +153,8 @@
         "PROD-METR-2026"
       ],
       "license": "書誌リンク・自作要約のみ。原文・図表・データの再配布条件は個別精査待ち。",
-      "checkedAt": "2026-12-13",
-      "reviewStatus": "bibliography_or_abstract_checked",
+      "checkedAt": "2026-12-19",
+      "reviewStatus": "selected_sections_checked",
       "fullTextAudit": false
     },
     {
@@ -168,11 +169,11 @@
       "doi": null,
       "url": "https://metr.org/blog/2026-02-24-uplift-update/",
       "version": "追試・設計変更報告",
-      "locator": "概要・設計変更",
+      "locator": "2026年2月24日追試更新の参加者・課題選択と並列実行時間の測定問題（先行監査）",
       "method": "2025年8月開始の追試と参加・タスク選択問題の検討",
       "estimand": "開発者生産性の測定可能性",
       "observationPeriod": "2025年8月以降、詳細未精査",
-      "limitations": "追試の選択バイアスのため確定効果として扱わない。",
+      "limitations": "AIに有利な課題選択、参加者選択、並列実行の時間測定が効果推定を難しくする。確定効果と扱わない。元データ・全仕様未監査。",
       "lessonIds": [
         "LEC-01",
         "LEC-19",
@@ -184,8 +185,8 @@
         "PROD-SHIP-2026"
       ],
       "license": "書誌リンク・自作要約のみ。原文・図表・データの再配布条件は個別精査待ち。",
-      "checkedAt": "2026-12-13",
-      "reviewStatus": "bibliography_or_abstract_checked",
+      "checkedAt": "2026-12-19",
+      "reviewStatus": "selected_sections_checked",
       "fullTextAudit": false
     },
     {
@@ -490,15 +491,15 @@
         "Nathan Wilmers"
       ],
       "title": "Can coding agents accelerate social science?",
-      "published": "2026-12",
+      "published": "2026-12-07",
       "type": "technical_report",
       "peerReview": "not_established_by_public_report",
       "doi": null,
       "url": "https://www.anthropic.com/research/social-science-rct",
       "version": "The Anthropic Institute, December 2026",
-      "locator": "研究デザイン、導入状況、Discussion",
-      "method": "研究活動中の非利用社会科学者960人をアクセス付与400人・対照560人に無作為割付。既利用者248人を割付外とした。",
-      "estimand": "アクセス割付による研究開始、論文投稿・公開、品質等への効果",
+      "locator": "公式報告の割付・アクセス期間・追跡・結果（先行監査）",
+      "method": "研究者1,208人中既利用248人は無作為化対象外。未利用960人をアクセス付与400人・対照560人に割付、2か月アクセス・6か月追跡。",
+      "estimand": "実証研究開始14%増、論文投稿・公開やLLM採点品質の増加は検出されず。",
       "observationPeriod": "2026年3月から10月の調査、約6か月の成果観測",
       "limitations": "対象の募集・自己選択、対照群のAI利用増、観測期間、LLMによる品質評価、企業提供技術報告。論文件数・品質の増加は検出されず、長期効果がゼロと結論できない。",
       "lessonIds": [
@@ -512,8 +513,8 @@
         "PROD-METR-2026"
       ],
       "license": "書誌リンク・独自の要約のみ。原文・図表・データは転載しない。",
-      "checkedAt": "2026-12-16",
-      "reviewStatus": "bibliography_or_abstract_checked",
+      "checkedAt": "2026-12-19",
+      "reviewStatus": "selected_sections_checked",
       "fullTextAudit": false
     },
     {

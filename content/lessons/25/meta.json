@@ -26,10 +26,12 @@
     "BLOOM-2020",
     "FR-DHHK-2026",
     "FR-TK-2026",
-    "FR-JT-2026"
+    "FR-JT-2026",
+    "FR-GALOR-2026",
+    "FR-GANS-2025"
   ],
   "status": "complete",
-  "revision": 1,
+  "revision": 2,
   "terms": [
     {
       "term": "技術波及行列",

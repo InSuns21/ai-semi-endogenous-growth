@@ -27,10 +27,11 @@
     "AGHION-HOWITT-1992",
     "FR-BIS-2026",
     "FR-DHHK-2026",
-    "FR-NAUDE-2026"
+    "FR-NAUDE-2026",
+    "LABOR-BRIGLIA-2026"
   ],
   "status": "complete",
-  "revision": 1,
+  "revision": 2,
   "terms": [
     {
       "term": "需要ボトルネック",

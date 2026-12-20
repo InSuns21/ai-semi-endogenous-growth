@@ -21,10 +21,11 @@
     "BLOOM-2020",
     "ALSTON-PARDEY-2026",
     "PROD-SOCSCI-RCT-2026",
-    "PROD-ANDO-2025"
+    "PROD-ANDO-2025",
+    "FR-GANS-2025"
   ],
   "status": "complete",
-  "revision": 2,
+  "revision": 3,
   "terms": [
     {
       "term": "探索空間",

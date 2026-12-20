@@ -18,10 +18,13 @@
   "sourceIds": [
     "SOLOW-1956",
     "SOLOW-1957",
-    "PROD-OECD-OUTLOOK-2026"
+    "PROD-OECD-OUTLOOK-2026",
+    "PHELPS-1961",
+    "MANKIW-ROMER-WEIL-1992",
+    "FR-IMAM-TEMPLE-2026"
   ],
   "status": "complete",
-  "revision": 5,
+  "revision": 6,
   "terms": [
     {
       "term": "有効労働",

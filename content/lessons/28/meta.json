@@ -43,10 +43,14 @@
     "FR-IMF-2026",
     "FR-GALOR-2026",
     "LABOR-DORN-2026",
-    "PROD-ANTHROPIC-2026"
+    "PROD-ANTHROPIC-2026",
+    "FR-COPPOLA-SCHAAB-2026",
+    "LABOR-FAN-2026",
+    "FR-GANS-2025",
+    "LABOR-BRIGLIA-2026"
   ],
   "status": "complete",
-  "revision": 2,
+  "revision": 4,
   "terms": [
     {
       "term": "研究生産の総弾力性",

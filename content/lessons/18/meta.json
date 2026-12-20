@@ -28,10 +28,11 @@
     "HSIEH-KLENOW-2009",
     "LABOR-OECD-AI-COMPETITION-2026",
     "LABOR-JP-REDIST-2025",
-    "FR-BIS-2026"
+    "FR-BIS-2026",
+    "LABOR-BRIGLIA-2026"
   ],
   "status": "complete",
-  "revision": 1,
+  "revision": 2,
   "terms": [
     {
       "term": "知識外部性",

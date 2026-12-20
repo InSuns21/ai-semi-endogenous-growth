@@ -101,3 +101,6 @@ REV-MATH-04を登録しAUDIT-MATHの完了ゲートへ追加。現行台帳115�
 
 ## 2026-12-20 可読性監査第1次の追加REV
 REV-READABILITY-01を登録しAUDIT-READABILITYの完了ゲートへ追加。現行台帳116件。出典改訂・ラボ公開完了後に着手する。詳細は plan/evidence/readability.md。
+
+## 2026-12-20 出典改訂の波及REV追加
+REV-SOURCES-02（第28講の追加研究に対応する演習・カードの出典整合）を登録し、AUDIT-SOURCESの完了ゲートに追加。共有索引の競合回避のためREV-READABILITY-01は本REV後に着手。現行台帳117件。
