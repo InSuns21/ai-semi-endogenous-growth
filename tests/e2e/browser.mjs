@@ -795,6 +795,57 @@ try {
       console.log('Design representative actual pages: '+width+'px '+colorScheme+' font '+fontScale+' checked');
     }finally{await p.close();}
   }
+  // REV-READABILITY-01: targeted evidence for newly introduced raster figures and prose.
+  for(const [width,colorScheme,fontScale] of [[1280,'light',1],[360,'light',1],[360,'dark',1],[320,'light',2]]){
+    const p=await browser.newPage({viewport:{width,height:844},colorScheme,javaScriptEnabled:true});
+    const capture=async(name,locator)=>{
+      assert.equal(await locator.count(),1,name);
+      await locator.scrollIntoViewIfNeeded();
+      assert.ok(await locator.isVisible(),name);
+      assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),name+' overflow');
+      if(screenshotDir)await p.screenshot({path:join(screenshotDir,'rev-readability-'+width+'-'+colorScheme+'-font'+fontScale+'-'+name+'.png')});
+    };
+    const go=async(route)=>{
+      await p.goto(base+'/site/'+route);
+      await p.evaluate(()=>document.fonts.ready);
+      if(fontScale===2)await p.locator('html').evaluate(n=>n.style.fontSize='200%');
+    };
+    try{
+      for(const [id,name] of [['03','phase-plane.png'],['09','growth-paths.png'],['16','lorenz.png'],['25','spillover.png']]){
+        await go('lessons/LEC-'+id+'/');
+        const img=p.locator('main img[src$="/'+name+'"]');
+        assert.equal(await img.count(),1);
+        await img.evaluate(el=>el.decode());
+        assert.deepEqual(await img.evaluate(el=>[el.naturalWidth,el.naturalHeight]),[640,420]);
+        assert.ok((await img.getAttribute('alt')).trim().length>10);
+        assert.ok(await img.evaluate(el=>el.getBoundingClientRect().width<=el.parentElement.getBoundingClientRect().width+1));
+        await capture('figure-'+id,img);
+      }
+      if(fontScale===1){
+        await go('lessons/LEC-01/');
+        await capture('integrating-factor',p.locator('main p').filter({hasText:'積分因子とは'}));
+        await capture('elasticity',p.locator('main p').filter({hasText:'弾力性とは'}));
+        for(const id of ['01','02','03']){
+          await go('exercises/LEC-'+id+'/');
+          const d=p.locator('main details').first();
+          await d.locator('summary').click();
+          await capture('exercise-'+id,d);
+          await go('cards/LEC-'+id+'/');
+          const c=p.locator('[data-card]:visible');
+          await c.locator('summary').click();
+          await capture('card-'+id,c);
+        }
+        for(const id of ['02','04','05']){
+          await go('labs/LAB-'+id+'/');
+          const formula=p.locator('main ul').filter({has:p.locator('sup')}).first();
+          assert.ok(await formula.locator('sup').count()>0);
+          assert.ok(await formula.locator('sub').count()>0);
+          assert.doesNotMatch(await formula.innerText(),/\^[αφψλmt(]|L_[YR]/);
+          await capture('lab-equations-'+id,formula);
+        }
+      }
+    }finally{await p.close();}
+  }
   // REV-MATH-02: inspect the revised assumptions, terminology and zero-input boundary.
   for(const width of [360,1280])for(const colorScheme of ['light','dark']){
     const p=await browser.newPage({viewport:{width,height:width===360?844:800},colorScheme});
