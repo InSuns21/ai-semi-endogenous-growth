@@ -2558,7 +2558,8 @@
     "releaseDepends": [
       "REV-MATH-01",
       "REV-MATH-02",
-      "REV-MATH-03"
+      "REV-MATH-03",
+      "REV-MATH-04"
     ]
   },
   {
@@ -2974,6 +2975,44 @@
       "EX-11",
       "CARD-11",
       "REV-DESIGN-01"
+    ]
+  },
+  {
+    "id": "REV-MATH-04",
+    "kind": "rev",
+    "title": "第15〜28講の内点・条件付き確率・局所発散・導入境界の整合",
+    "assets": [
+      "content/lessons/15/index.md",
+      "content/lessons/15/meta.json",
+      "content/cards/20.json",
+      "content/lessons/21/index.md",
+      "content/lessons/21/meta.json",
+      "content/cards/21.json",
+      "content/lessons/26/index.md",
+      "content/lessons/26/meta.json",
+      "content/exercises/28.md",
+      "content/exercises/28.json",
+      "content/index.json",
+      "tests/e2e/browser.mjs"
+    ],
+    "depends": [
+      "LEC-15",
+      "EX-15",
+      "CARD-15",
+      "LEC-20",
+      "EX-20",
+      "CARD-20",
+      "LEC-21",
+      "EX-21",
+      "CARD-21",
+      "LEC-26",
+      "EX-26",
+      "CARD-26",
+      "LEC-28",
+      "EX-28",
+      "CARD-28",
+      "REV-DESIGN-01",
+      "REV-MATH-03"
     ]
   }
 ]
