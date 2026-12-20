@@ -1,7 +1,7 @@
 {
   "lessonId": "LEC-03",
   "status": "complete",
-  "revision": 2,
+  "revision": 3,
   "sourceIds": [
     "RAMSEY-1928",
     "CASS-1965",
@@ -11,223 +11,223 @@
     {
       "id": "CARD-03-01",
       "question": "ラムゼイモデルの貯蓄率はソローモデルと何が異なるか。",
-      "answer": "ソローの基本モデルでは貯蓄率を外から与える。ラムゼイモデルでは資源制約下の割引効用最大化から消費・貯蓄経路を内生的に決める。",
+      "answer": "ソローの基本モデルでは貯蓄率を外から与えます。ラムゼイモデルでは資源制約下の割引効用最大化から消費・貯蓄経路を内生的に決めます。",
       "basisSection": "question"
     },
     {
       "id": "CARD-03-02",
       "question": "一財ラムゼイモデルの状態変数と制御変数は何か。",
-      "answer": "状態変数は有効労働当たり資本 $k=K/(A_LL)$、制御変数は有効労働当たり消費 $c=C/(A_LL)$。初期資本は所与だが初期消費は選べる。",
+      "answer": "状態変数は有効労働当たり資本 $k=K/(A_LL)$、制御変数は有効労働当たり消費 $c=C/(A_LL)$です。初期資本は所与だが初期消費は選べます。",
       "basisSection": "notation"
     },
     {
       "id": "CARD-03-03",
       "question": "有効労働当たり資本の状態方程式は何か。",
-      "answer": "$\\dot k=f(k)-c-mk$。$m=n+g+\\delta$ は人口成長率、技術進歩率、減耗率の合計。",
+      "answer": "$\\dot k=f(k)-c-mk$です。$m=n+g+\\delta$ は人口成長率、技術進歩率、減耗率の合計です。",
       "basisSection": "resource-constraint"
     },
     {
       "id": "CARD-03-04",
       "question": "希薄化項 $(n+g)k$ と減耗 $\\delta k$ の違いは何か。",
-      "answer": "希薄化は有効労働という分母の増加による。減耗は資本ストック自体の物理的な減少を表す。",
+      "answer": "希薄化は有効労働という分母の増加によります。減耗は資本ストック自体の物理的な減少を表します。",
       "basisSection": "resource-constraint"
     },
     {
       "id": "CARD-03-05",
       "question": "CRRA効用の限界効用と曲率は何か。",
-      "answer": "正の消費 $z$ に対して $u'(z)=z^{-\\theta}$、$u''(z)=-\\theta z^{-\\theta-1}<0$（$\\theta>0$）。対数効用 $\\theta=1$ でも成立する。",
+      "answer": "正の消費 $z$ に対して $u'(z)=z^{-\\theta}$、$u''(z)=-\\theta z^{-\\theta-1}<0$（$\\theta>0$）です。対数効用 $\\theta=1$ でも成立します。",
       "basisSection": "welfare-weights"
     },
     {
       "id": "CARD-03-06",
       "question": "CRRA効用の異時点間代替の弾力性は何か。",
-      "answer": "確実性・時間加法分離の仮定の下で $1/\\theta$。$\\theta$ が大きいほど異時点間の消費の代替が小さい。",
+      "answer": "確実性・時間加法分離の仮定の下で $1/\\theta$です。$\\theta$ が大きいほど異時点間の消費の代替が小さいです。",
       "basisSection": "welfare-weights"
     },
     {
       "id": "CARD-03-07",
       "question": "人口重み $\\omega=0$ と $\\omega=1$ は何を区別するか。",
-      "answer": "$\\omega=0$ は各時点の一人当たり効用、$\\omega=1$ は人口に比例して各時点の一人当たり効用を重み付けする。",
+      "answer": "$\\omega=0$ は各時点の一人当たり効用、$\\omega=1$ は人口に比例して各時点の一人当たり効用を重み付けします。",
       "basisSection": "welfare-weights"
     },
     {
       "id": "CARD-03-08",
       "question": "人口重み付きCRRA厚生を有効労働当たりの消費で表すとき、有効割引率は何か。",
-      "answer": "$\\eta=\\rho-\\omega n-(1-\\theta)g$。一人当たり消費が $A_Lc$ であるため、効用の単位変換と人口重みの両方を反映する。",
+      "answer": "$\\eta=\\rho-\\omega n-(1-\\theta)g$です。一人当たり消費が $A_Lc$ であるため、効用の単位変換と人口重みの両方を反映します。",
       "basisSection": "welfare-weights"
     },
     {
       "id": "CARD-03-09",
       "question": "効用の変換で経路非依存項の積分を有限にするため、本講で置く条件は何か。",
-      "answer": "$\\rho-\\omega n>0$ かつ $\\eta>0$。比較する消費経路の割引効用積分の存在も別途仮定する。",
+      "answer": "$\\rho-\\omega n>0$ かつ $\\eta>0$です。比較する消費経路の割引効用積分の存在も別途仮定します。",
       "basisSection": "welfare-weights"
     },
     {
       "id": "CARD-03-10",
       "question": "旧版の $\\eta=\\rho$ を人口重み付き厚生にもそのまま用いてよいか。",
-      "answer": "一般には不可。旧版は有効労働当たり消費の効用を直接割り引く定式化。一人当たり効用を変換すると通常は $\\eta=\\rho-\\omega n-(1-\\theta)g$ となる。",
+      "answer": "一般には使えません。旧版は有効労働当たり消費の効用を直接割り引く定式化です。一人当たり効用を変換すると通常は $\\eta=\\rho-\\omega n-(1-\\theta)g$ となります。",
       "basisSection": "welfare-weights"
     },
     {
       "id": "CARD-03-11",
       "question": "当期価値の共状態変数と割引済み乗数の関係は何か。",
-      "answer": "$p=e^{\\eta t}\\mu$。$p$ は時点 $t$ の効用単位で測る影の価値、$\\mu=e^{-\\eta t}p$ は割引済みの影の価値。",
+      "answer": "$p=e^{\\eta t}\\mu$です。$p$ は時点 $t$ の効用単位で測る影の価値、$\\mu=e^{-\\eta t}p$ は割引済みの影の価値です。",
       "basisSection": "hamiltonian"
     },
     {
       "id": "CARD-03-12",
       "question": "当期価値（current-value）Hamiltonianは何か。",
-      "answer": "$H=u(c)+p[f(k)-c-mk]$。資源制約に共状態変数を掛けて効用に加える。",
+      "answer": "$H=u(c)+p[f(k)-c-mk]$です。資源制約に共状態変数を掛けて効用に加えます。",
       "basisSection": "hamiltonian"
     },
     {
       "id": "CARD-03-13",
       "question": "正の内点消費の一階条件は何か。",
-      "answer": "$H_c=u'(c)-p=0$ より $p=u'(c)=c^{-\\theta}$。制約が内点でない場合は不等式条件が必要。",
+      "answer": "$H_c=u'(c)-p=0$ より $p=u'(c)=c^{-\\theta}$です。制約が内点でない場合は不等式条件が必要です。",
       "basisSection": "hamiltonian"
     },
     {
       "id": "CARD-03-14",
       "question": "当期価値の共状態方程式は何か。",
-      "answer": "$\\dot p=\\eta p-H_k=[\\eta+m-f'(k)]p$。割引済み乗数の方程式には $\\eta p$ に対応する項がない。",
+      "answer": "$\\dot p=\\eta p-H_k=[\\eta+m-f'(k)]p$です。割引済み乗数の方程式には $\\eta p$ に対応する項がない。",
       "basisSection": "hamiltonian"
     },
     {
       "id": "CARD-03-15",
       "question": "有効労働当たり消費のEuler方程式は何か。",
-      "answer": "$\\dot c/c=[f'(k)-m-\\eta]/\\theta$。$p=c^{-\\theta}$ を微分して共状態方程式と結び付ける。",
+      "answer": "$\\dot c/c=[f'(k)-m-\\eta]/\\theta$です。$p=c^{-\\theta}$ を微分して共状態方程式と結び付けます。",
       "basisSection": "euler"
     },
     {
       "id": "CARD-03-16",
       "question": "一人当たり消費のEuler方程式は何か。",
-      "answer": "$\\dot x/x=[f'(k)-\\delta-\\rho-(1-\\omega)n]/\\theta$。$x=A_Lc$ なので $\\dot x/x=g+\\dot c/c$。",
+      "answer": "$\\dot x/x=[f'(k)-\\delta-\\rho-(1-\\omega)n]/\\theta$です。$x=A_Lc$ なので $\\dot x/x=g+\\dot c/c$です。",
       "basisSection": "euler"
     },
     {
       "id": "CARD-03-17",
       "question": "$\\omega=1$ のとき人口成長率の直接項が消えるのはどの式か。",
-      "answer": "一人当たり消費のEuler式。状態方程式の $nk$ は残るため、人口増加が資源制約に及ぼす効果まで消えるわけではない。",
+      "answer": "一人当たり消費のEuler式です。状態方程式の $nk$ は残るため、人口増加が資源制約に及ぼす効果まで消えるわけではありません。",
       "basisSection": "euler"
     },
     {
       "id": "CARD-03-18",
       "question": "本講で用いる横断性条件（TVC）は何か。",
-      "answer": "$\\lim_{T\\to\\infty}e^{-\\eta T}p(T)k(T)=0$。無限遠の割引済み影の価値と資本の積が消えることを要求する。",
+      "answer": "$\\lim_{T\\to\\infty}e^{-\\eta T}p(T)k(T)=0$です。無限遠の割引済み影の価値と資本の積が消えることを要求します。",
       "basisSection": "transversality"
     },
     {
       "id": "CARD-03-19",
       "question": "横断性条件は資本自体がゼロに収束することを意味するか。",
-      "answer": "意味しない。正の定常資本・消費では $pk$ が一定でも、$\\eta>0$ なら割引済みの積はゼロに収束する。",
+      "answer": "意味しません。正の定常資本・消費では $pk$ が一定でも、$\\eta>0$ なら割引済みの積はゼロに収束します。",
       "basisSection": "transversality"
     },
     {
       "id": "CARD-03-20",
       "question": "内部の一階条件だけで無限期間の横断性条件まで導出できるか。",
-      "answer": "できない。端点で消える内部変分は端点条件を決めない。無限期間の正則性や許容変分に関する追加の議論が必要である。",
+      "answer": "できません。端点で消える内部変分は端点条件を決めません。無限期間の正則性や許容変分に関する追加の議論が必要です。",
       "basisSection": "transversality"
     },
     {
       "id": "CARD-03-21",
       "question": "横断性条件による十分性の証明はどの仮定に依存するか。",
-      "answer": "効用と生産の凹性、候補の一階条件、同じ初期資本、比較経路の $k(T)\\geq0$、効用積分の有限性を使う。候補の大域的存在を示す証明ではない。",
+      "answer": "効用と生産の凹性、候補の一階条件、同じ初期資本、比較経路の $k(T)\\geq0$、効用積分の有限性を使います。候補の大域的存在を示す証明ではありません。",
       "basisSection": "transversality"
     },
     {
       "id": "CARD-03-22",
       "question": "横断性条件をNo-Ponzi条件と同一視できるか。",
-      "answer": "できない。TVCは最適化の割引済み端点項を制御する条件。No-Ponzi条件は借り換えによる債務発散を制限する予算上の条件である。",
+      "answer": "できません。TVCは最適化の割引済み端点項を制御する条件です。No-Ponzi条件は借り換えによる債務発散を制限する予算上の条件です。",
       "basisSection": "transversality"
     },
     {
       "id": "CARD-03-23",
       "question": "正の定常状態を決める2式は何か。",
-      "answer": "$f'(k^*)=m+\\eta$、$c^*=f(k^*)-mk^*$。前者は $\\dot c=0$、後者は $\\dot k=0$ から得る。",
+      "answer": "$f'(k^*)=m+\\eta$、$c^*=f(k^*)-mk^*$です。前者は $\\dot c=0$、後者は $\\dot k=0$ から得ます。",
       "basisSection": "steady-state"
     },
     {
       "id": "CARD-03-24",
       "question": "厳密な凹性とInada条件の下で正の定常資本が一意となる理由は何か。",
-      "answer": "$f'$ が連続で厳密に減少し、$+\\infty$ から0へ変化する。$m+\\eta>0$ との交点は一つ。",
+      "answer": "$f'$ が連続で厳密に減少し、$+\\infty$ から0へ変化します。$m+\\eta>0$ との交点は一つです。",
       "basisSection": "steady-state"
     },
     {
       "id": "CARD-03-25",
       "question": "黄金律と修正黄金律の資本水準は $\\eta>0$ のときどう異なるか。",
-      "answer": "黄金律は $f'(k_{\\mathrm{GR}})=m$、修正黄金律は $f'(k^*)=m+\\eta$。$f''<0$ より $k^*<k_{\\mathrm{GR}}$。",
+      "answer": "黄金律は $f'(k_{\\mathrm{GR}})=m$、修正黄金律は $f'(k^*)=m+\\eta$です。$f''<0$ より $k^*<k_{\\mathrm{GR}}$です。",
       "basisSection": "steady-state"
     },
     {
       "id": "CARD-03-26",
       "question": "純粋時間選好率が上昇すると定常資本はどう変化するか。",
-      "answer": "$\\partial k^*/\\partial\\rho=1/f''(k^*)<0$。他のパラメータとモデルの仮定を維持した局所比較である。",
+      "answer": "$\\partial k^*/\\partial\\rho=1/f''(k^*)<0$です。他のパラメータとモデルの仮定を維持した局所比較です。",
       "basisSection": "comparative-statics"
     },
     {
       "id": "CARD-03-27",
       "question": "人口成長率が上昇すると定常資本はどう変化するか。",
-      "answer": "$\\partial k^*/\\partial n=(1-\\omega)/f''(k^*)$。$\\omega=0$ では負、$\\omega=1$ ではゼロ。",
+      "answer": "$\\partial k^*/\\partial n=(1-\\omega)/f''(k^*)$です。$\\omega=0$ では負、$\\omega=1$ ではゼロです。",
       "basisSection": "comparative-statics"
     },
     {
       "id": "CARD-03-28",
       "question": "人口重み付きでも $n$ の上昇は定常消費を減らすか。",
-      "answer": "減らす。$\\omega=1$ なら $k^*$ の直接効果はゼロだが $\\partial c^*/\\partial n=-k^*<0$。資本を維持する投資が増える。",
+      "answer": "減らします。$\\omega=1$ なら $k^*$ の直接効果はゼロだが $\\partial c^*/\\partial n=-k^*<0$です。資本を維持する投資が増えます。",
       "basisSection": "comparative-statics"
     },
     {
       "id": "CARD-03-29",
       "question": "正の定常点でのJacobianの行列式は何か。",
-      "answer": "$D=c^*f''(k^*)/\\theta<0$。Jacobianの対角要素は $\\eta,0$、非対角要素は $-1,c^*f''(k^*)/\\theta$。",
+      "answer": "$D=c^*f''(k^*)/\\theta<0$です。Jacobianの対角要素は $\\eta,0$、非対角要素は $-1,c^*f''(k^*)/\\theta$です。",
       "basisSection": "saddle"
     },
     {
       "id": "CARD-03-30",
       "question": "行列式が負ならなぜ定常点は鞍点なのか。",
-      "answer": "2次元では固有値の積が行列式。$D<0$ なら2つの実固有値の符号が異なり、安定方向と不安定方向が1つずつある。",
+      "answer": "2次元では固有値の積が行列式です。$D<0$ なら2つの実固有値の符号が異なり、安定方向と不安定方向が1つずつある。",
       "basisSection": "saddle"
     },
     {
       "id": "CARD-03-31",
       "question": "安定固有値を $s_-<0$ とすると、局所安定経路の傾きは何か。",
-      "answer": "$\\eta-s_->0$。資本成分を1にした安定固有ベクトルは $(1,\\eta-s_-)$。定常点近傍での一次近似である。",
+      "answer": "$\\eta-s_->0$です。資本成分を1にした安定固有ベクトルは $(1,\\eta-s_-)$です。定常点近傍での一次近似です。",
       "basisSection": "saddle"
     },
     {
       "id": "CARD-03-32",
       "question": "安定方向の線形近似で乖離の半減期は何か。",
-      "answer": "$\\log 2/|s_-|$。$s_-$ は安定固有値（年の逆数）。任意の初期値での非線形経路の半減期とは限らない。",
+      "answer": "$\\log 2/|s_-|$です。$s_-$ は安定固有値（年の逆数）です。任意の初期値での非線形経路の半減期とは限りません。",
       "basisSection": "numerical-example"
     },
     {
       "id": "CARD-03-33",
       "question": "$\\eta=0$ なら黄金律と修正黄金律の一致から最適性が保証されるか。",
-      "answer": "保証されない。正の定常状態では $pk>0$ が一定なので本講のTVCは成立しない。無割引効用積分の収束も別問題。",
+      "answer": "保証されません。正の定常状態では $pk>0$ が一定なので本講のTVCは成立しません。無割引効用積分の収束も別問題。",
       "basisSection": "comparative-statics"
     },
     {
       "id": "CARD-03-34",
       "question": "計算資本を蓄積するとき一般資本の資源制約はどう変わるか。",
-      "answer": "$\\dot K=Y-C-I_Q-\\delta_KK$。同時に $\\dot Q=I_Q-\\delta_QQ$。一財モデルでは計算資本への投資は無料でない。",
+      "answer": "$\\dot K=Y-C-I_Q-\\delta_KK$です。同時に $\\dot Q=I_Q-\\delta_QQ$です。一財モデルでは計算資本への投資は無料ではありません。",
       "basisSection": "ai-capital"
     },
     {
       "id": "CARD-03-35",
       "question": "$F_Q>0,F_{QQ}<0$ だけで一般資本と計算資本の補完関係は分かるか。",
-      "answer": "分からない。一般資本の限界生産物への計算資本の効果は混合偏微分 $F_{KQ}$ で判断する。",
+      "answer": "分かりません。一般資本の限界生産物への計算資本の効果は混合偏微分 $F_{KQ}$ で判断します。",
       "basisSection": "ai-capital"
     },
     {
       "id": "CARD-03-36",
       "question": "人口重み付き均斉成長経路の純限界収益率から倫理的な割引率を一意に決められるか。",
-      "answer": "決められない。$r=\\rho+\\theta g$ は特定のモデルの均衡条件であり、観測値の解釈・モデル仮定・規範判断は区別する。",
+      "answer": "決められません。$r=\\rho+\\theta g$ は特定のモデルの均衡条件であり、観測値の解釈・モデル仮定・規範判断は区別します。",
       "basisSection": "history"
     },
     {
       "id": "CARD-03-37",
       "question": "AI設備の投資増加だけで社会的に最適な補助金は決まるか。",
-      "answer": "決まらない。知識外部性、市場構造、設備と電力の制約、税財源など、社会的収益と私的収益の差を別途分析する。",
+      "answer": "決まりません。知識外部性、市場構造、設備と電力の制約、税財源など、社会的収益と私的収益の差を別途分析します。",
       "basisSection": "ai-capital"
     }
   ]
