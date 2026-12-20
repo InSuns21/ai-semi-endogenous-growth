@@ -192,20 +192,20 @@ g_Q=\bar q R^\lambda Q^{-\beta},\qquad
 R=F(QC,L).
 $$
 
-ここでは論文の研究用計算投入 $K$ を本講の係数 $K$ と混同しないため $C$ と書きます。$Q_0=Q(0)>0$、$\bar q>0$ は定数です。$L$ は人間研究労働、$R$ は有効研究投入、$\beta>0$ は研究難化、$\lambda\in(0,1]$ は研究投入弾力性です（論文の範囲）。計算投入 $C$ はこの式では資本ストックと同一視しません。任意の正の変数 $X$ の成長率を $g_X=\dot X/X$ と書きます。$F$ が規模に関して収穫一定で微分可能な正の集計関数であると仮定し、計算資本の局所弾力性を $s_C=\partial\log R/\partial\log C$ とします。
+ここでは論文の研究用計算投入 $K$ を本講の係数 $K$ と混同しないため $C$ と書きます。$Q_0=Q(0)>0$、$\bar q>0$ は定数です。$L$ は人間研究労働、$R$ は有効研究投入、$\beta>0$ は研究難化、$\lambda\in(0,1]$ は研究投入弾力性です（論文の範囲）。計算投入 $C$ はこの式では資本ストックと同一視しません。任意の正の変数 $X$ の成長率を $g_X=\dot X/X$ と書きます。$Q,C,L>0$ の領域で、$F$ が規模に関して収穫一定で微分可能な正の集計関数であると仮定し、計算投入の局所弾力性を $s_C=\partial\log R/\partial\log C$ とします。
 
 $$
 g_R=s_C(g_Q+g_C)+(1-s_C)g_L.
 $$
 
-$g_\kappa=s_Cg_C+(1-s_C)g_L$ と定義し、対数微分すると
+$g_\kappa=s_Cg_C+(1-s_C)g_L$ を外部投入の成長寄与と定義します。上式より $g_R=g_\kappa+s_Cg_Q$ であり、$g_\kappa$ は実際の有効研究投入の成長率 $g_R$ とは一般に異なります。$\bar q,\lambda,\beta$ を一定とし、能力成長率の式を対数微分すると $\dot g_Q/g_Q=\lambda g_R-\beta g_Q$ なので、
 
 $$
 \frac{\dot g_Q}{g_Q}
 =\lambda g_\kappa+(\lambda s_C-\beta)g_Q.
 $$
 
-実際の研究投入の増加率 $g_\kappa$ と計算投入弾力性 $s_C$ を固定し、$a=\lambda g_\kappa>0$、$b=\lambda s_C-\beta$ と置くと
+外部投入の成長寄与 $g_\kappa$ と計算投入弾力性 $s_C$ を固定し、$a=\lambda g_\kappa>0$、$b=\lambda s_C-\beta$ と置くと
 
 $$
 \dot g_Q=a g_Q+b g_Q^2,\qquad g_Q(0)=g_0>0.

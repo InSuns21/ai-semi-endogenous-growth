@@ -816,6 +816,31 @@ try {
       await capture('card-40',card.locator('details'));
     }finally{await p.close();}
   }
+  // REV-MATH-03: inspect the exact amended domains and boundary conditions.
+  for(const width of [360,1280])for(const colorScheme of ['light','dark']){
+    const p=await browser.newPage({viewport:{width,height:width===360?844:800},colorScheme});
+    const capture=async(name,phrase)=>{
+      const locator=p.locator('main p').filter({hasText:phrase});
+      assert.equal(await locator.count(),1,name);
+      await locator.scrollIntoViewIfNeeded();
+      assert.equal(await locator.isVisible(),true,name);
+      assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),name+' overflow');
+      await verifyMathFits(p);
+      if(screenshotDir)await p.screenshot({path:join(screenshotDir,'rev-math-03-'+width+'-'+colorScheme+'-'+name+'.png')});
+    };
+    try{
+      await p.goto(base+'/site/lessons/LEC-08/');await p.evaluate(()=>document.fonts.ready);
+      await capture('ces-domain','一定の曲率パラメータです');
+      await capture('frontier','初期割合');
+      await p.goto(base+'/site/lessons/LEC-09/');await p.evaluate(()=>document.fonts.ready);
+      await capture('research-growth','実際の有効研究投入の成長率');
+      await p.goto(base+'/site/lessons/LEC-10/');await p.evaluate(()=>document.fonts.ready);
+      await capture('zero-share','研究配分がゼロ');
+      await p.goto(base+'/site/lessons/LEC-11/');await p.evaluate(()=>document.fonts.ready);
+      await capture('queue','なら1件減り');
+      await capture('jump','跳躍点での微分可能性');
+    }finally{await p.close();}
+  }
   for(const invalid of [
     '## モデル {#model}\n\n[欠落](#missing)\n',
     '## モデル {#model}\n\n$\\notAValidCommand{x}$\n',

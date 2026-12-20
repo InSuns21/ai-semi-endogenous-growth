@@ -189,7 +189,7 @@ $$
 X=[\alpha^{1-\rho}C^\rho+(1-\alpha)^{1-\rho}H^\rho]^{1/\rho}.
 $$
 
-$0<\alpha<1,C,H>0$ とし、固定重みCESの $w$ と同一視しません。AIの投入弾力性 $\varepsilon_C$ は同論文の式(4)–(8)に対応して
+$0<\alpha<1,C,H>0$、$\rho<1,\rho\ne0$ とします。$\rho$ は一定の曲率パラメータです。自動化割合 $\alpha$ を固定重みCESの $w$ と同一視しません。$\rho=0$ は極限として扱い、上式に直接代入しません。AIの投入弾力性 $\varepsilon_C$ は同論文の式(4)–(8)に対応して
 
 $$
 \varepsilon_C=
@@ -199,7 +199,7 @@ $$
 
 例えば $\alpha=0.5$、$\rho=-1$、$C/H=10$ なら $\varepsilon_C=1/11$ です。半分のタスクが自動化可能でもAI資本の局所弾力性は約9.1%です。
 
-$\alpha=1-(1-\alpha_0)e^{-\chi(A-A_0)}$ とすると、$\dot\alpha=\chi(1-\alpha)Ag_A$ です。$g_C=\dot C/C$、$n=\dot H/H$ と定義し、弾力性のオッズを対数微分すると、同論文の式(13)が得られます。
+$A\ge A_0>0$、初期割合 $0<\alpha_0<1$、一定の $\chi>0$ として $\alpha=1-(1-\alpha_0)e^{-\chi(A-A_0)}$ と置くと、$\dot\alpha=\chi(1-\alpha)Ag_A$ です。$g_C=\dot C/C$、$n=\dot H/H$ と定義し、弾力性のオッズを対数微分すると、同論文の式(13)が得られます。
 
 $$
 \frac{d}{dt}\log\frac{\varepsilon_C}{1-\varepsilon_C}
@@ -214,7 +214,7 @@ $$
 
 $\rho<0$ では、AI資本の増加による弾力性低下と、新しいタスクの自動化による弾力性上昇が競合します。
 
-さらに同論文の知識成長率 $g_A=\theta X^\lambda A^{-\beta}$（$\beta>0$、ここでの $\theta$ は旧版の $\theta$ と別の効率係数）を対数微分すると
+さらに同論文の知識成長率 $g_A=\theta X^\lambda A^{-\beta}$（$\theta,\lambda,\beta>0$ は一定、ここでの $\theta$ は旧版の $\theta$ と別の効率係数）を対数微分すると
 
 $$
 \frac{\dot g_A}{g_A}=\lambda g_X-\beta g_A.
