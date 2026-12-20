@@ -109,7 +109,15 @@ function renderMarkdown(text, page, prefix, answers = new Set(), inline = false)
   anchors.set(page,ids);
   return {html,ids,hiddenIds,headings};
 }
-const sourceHtml = ids => '<h2>出典</h2><ul>'+refs(ids).map(s=>'<li><a href="'+esc(s.url)+'">'+esc(s.title)+'</a>（'+esc(s.id)+' / '+esc(s.reviewStatus)+'）</li>').join('')+'</ul>';
+// Translate only the human-facing label; retain reviewStatus in the generated index.
+const sourceReviewLabels = new Map([
+  ['bibliography_or_abstract_checked','書誌情報または概要を確認'],
+  ['bibliography_and_chapter_identified','書誌情報を確認し、該当章を特定'],
+  ['selected_sections_checked','該当箇所を確認（全文確認ではありません）'],
+  ['unverified','確認未了']
+]);
+const sourceReviewLabel = status => sourceReviewLabels.get(status) ?? '確認状態不明（確認未了）';
+const sourceHtml = ids => '<h2>出典</h2><ul>'+refs(ids).map(s=>'<li><a href="'+esc(s.url)+'">'+esc(s.title)+'</a>（'+esc(s.id)+' / '+esc(sourceReviewLabel(s.reviewStatus))+'）</li>').join('')+'</ul>';
 const pages = new Map(), lessons = [], exercises = [], cards = [], terms = [], searchText = new Map();
 const schemas = Object.fromEntries(await Promise.all(['lesson','exercises','cards','report'].map(async k=>[k,await schema(k)])));
 function meta(p,k) {

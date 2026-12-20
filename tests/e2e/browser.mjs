@@ -644,6 +644,7 @@ try {
       for(const [i,item] of deck.items.entries()){
         await select.selectOption(String(i));
         assert.equal(await visible.getAttribute('id'),item.id);
+        assert.equal(await visible.evaluate(el=>el.value),i+1,item.id+' list marker value');
         assert.equal(await visible.locator('details').evaluate(e=>e.open),false);
         assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),item.id+' page overflow');
         assert.equal(await visible.getByRole('link',{name:'根拠節'}).getAttribute('href'),'../../lessons/'+deck.lessonId+'/#'+item.basisSection);
@@ -675,6 +676,10 @@ try {
       const nojs=await browser.newPage({viewport,javaScriptEnabled:false});
       await nojs.goto(url);
       assert.equal(await nojs.locator('[data-card]:visible').count(),deck.items.length);
+      assert.deepEqual(await nojs.locator('[data-card]').evaluateAll(items=>items.map(el=>el.value)),deck.items.map((_,i)=>i+1));
+      const sourceText=await nojs.locator('main').innerText();
+      assert.doesNotMatch(sourceText,/bibliography_or_abstract_checked|bibliography_and_chapter_identified|selected_sections_checked/);
+      if(deck.lessonId==='LEC-05')assert.match(sourceText,/書誌情報または概要を確認|書誌情報を確認し、該当章を特定|該当箇所を確認/);
       assert.equal(await nojs.locator('[data-card-controls]').isVisible(),false);
       await nojs.close();
       console.log('Actual cards '+deck.lessonId+' at '+viewport.width+'px checked');
