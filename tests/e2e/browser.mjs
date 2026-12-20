@@ -841,6 +841,42 @@ try {
       await capture('jump','跳躍点での微分可能性');
     }finally{await p.close();}
   }
+  // REV-MATH-04: verify revised boundaries and conditional statements.
+  for(const width of [360,1280])for(const colorScheme of ['light','dark']){
+    const p=await browser.newPage({viewport:{width,height:width===360?844:800},colorScheme});
+    const capture=async(name,locator)=>{
+      assert.equal(await locator.count(),1,name);
+      await locator.scrollIntoViewIfNeeded();
+      assert.equal(await locator.isVisible(),true,name);
+      assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),name+' overflow');
+      await verifyMathFits(p);
+      if(screenshotDir)await p.screenshot({path:join(screenshotDir,'rev-math-04-'+width+'-'+colorScheme+'-'+name+'.png')});
+    };
+    const go=async(route)=>{await p.goto(base+'/site/'+route);await p.evaluate(()=>document.fonts.ready);};
+    const paragraph=phrase=>p.locator('main p').filter({hasText:phrase});
+    try{
+      await go('lessons/LEC-15/');
+      await capture('quantity',paragraph('卸価格が需要の切片以上なら販売量はゼロです'));
+      await go('lessons/LEC-21/');
+      await capture('local-exponent',paragraph('固定人間投入・正の定数係数・上限なしの本モデルでは'));
+      await go('lessons/LEC-26/');
+      await capture('adoption-zero',paragraph('導入割合がゼロの端点'));
+      await capture('adoption-interior',paragraph('導入割合の内点でのみ'));
+      for(const [lesson,index,id,phrase] of [['20','62','CARD-20-63','条件付き期待値は未定義です'],['21','15','CARD-21-16','十分ですが必要ではありません']]){
+        await go('cards/LEC-'+lesson+'/');
+        await p.locator('#card-position').selectOption(index);
+        const card=p.locator('[data-card]:visible');
+        assert.equal(await card.getAttribute('id'),id);
+        await card.locator('summary').focus();await p.keyboard.press('Enter');
+        assert.ok((await card.locator('details').innerText()).includes(phrase));
+        await capture(id,card.locator('details'));
+      }
+      await go('exercises/LEC-28/');
+      const answer=p.locator('main details').nth(3);
+      await answer.locator('summary').focus();await p.keyboard.press('Enter');
+      await capture('exercise',answer.locator('p').filter({hasText:'一時点で局所指数が1を超えたという推定だけで'}));
+    }finally{await p.close();}
+  }
   for(const invalid of [
     '## モデル {#model}\n\n[欠落](#missing)\n',
     '## モデル {#model}\n\n$\\notAValidCommand{x}$\n',
