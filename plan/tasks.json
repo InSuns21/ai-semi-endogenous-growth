@@ -2821,7 +2821,6 @@
       "scripts/build.mjs",
       "DESIGN.md",
       "AGENTS.md",
-      "plan/AUDIT-READABILITY.md",
       "content/lessons/02/index.md",
       "content/lessons/02/meta.json",
       "content/index.json"
