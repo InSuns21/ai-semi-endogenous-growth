@@ -60,7 +60,12 @@ try {
         const groups=[...n.querySelectorAll('.katex-base,.base,.katex-tag,.tag')].filter(g=>!g.parentElement.closest('.katex-base,.base,.katex-tag,.tag'));
         const bad=groups.map(g=>{const r=g.getBoundingClientRect();return {left:r.left,right:r.right};}).filter(r=>r.left<left-2||r.right>right+2);
         const fitted=n.classList.contains('math-fitted'),overflow=getComputedStyle(block||n).overflowX;
-        return fitted&&groups.length>0&&overflow==='visible'&&!bad.length?[]:[{tex:n.querySelector('annotation')?.textContent??n.textContent.slice(0,100),fitted,overflow,groups:groups.length,left,right,bad,scale:n.style.getPropertyValue('--math-scale')}];
+        const tex=n.querySelector('annotation')?.textContent??n.textContent.slice(0,100);
+        const scale=Number(n.style.getPropertyValue('--math-scale')||1);
+        // Single symbols, including a simple roman subscript, must keep natural size.
+        const short=/^(?:[A-Za-z]|[A-Za-z]_\{\\mathrm\{[A-Za-z]+\}\})$/.test(tex.trim());
+        const tooSmall=short&&scale<.999&&right-left>=64;
+        return fitted&&groups.length>0&&overflow==='visible'&&!bad.length&&!tooSmall?[]:[{tex,fitted,overflow,groups:groups.length,left,right,bad,scale,tooSmall}];
       });
     };
     try{
@@ -793,6 +798,41 @@ try {
         }
       }
       console.log('Design representative actual pages: '+width+'px '+colorScheme+' font '+fontScale+' checked');
+    }finally{await p.close();}
+  }
+  // REV-MATH-RENDER-01: the reported LEC-08 table must keep all eight symbols
+  // at natural size, even after reflow and a return from a narrow viewport.
+  {
+    const p=await browser.newPage({viewport:{width:1280,height:800}});
+    try{
+      await p.goto(base+'/site/lessons/LEC-08/');
+      await p.evaluate(()=>document.fonts.ready);
+      const table=p.locator('main table').filter({has:p.getByText('品質調整係数、人時/エージェント時',{exact:true})});
+      assert.equal(await table.count(),1);
+      for(const [width,fontScale] of [[1280,1],[320,1],[360,1],[768,1],[1920,1],[1280,2],[320,2],[1280,1]]){
+        await p.setViewportSize({width,height:844});
+        await p.locator('html').evaluate((n,s)=>{n.style.fontSize=(s*100)+'%';},fontScale);
+        await p.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve))));
+        await verifyMathFits(p);
+        const metrics=await table.locator('td:first-child .katex').evaluateAll(nodes=>nodes.map(n=>({
+          tex:n.querySelector('annotation')?.textContent,
+          fitted:n.classList.contains('math-fitted'),
+          scale:Number(n.style.getPropertyValue('--math-scale')||1),
+          size:parseFloat(getComputedStyle(n).fontSize),
+          expected:parseFloat(getComputedStyle(n.parentElement).fontSize)*1.21
+        })));
+        assert.equal(metrics.length,8);
+        for(const tex of ['q','R','h_{\\mathrm{AI}}'])assert.ok(metrics.some(m=>m.tex===tex),tex+' missing');
+        for(const m of metrics){
+          assert.ok(m.fitted&&m.scale>=.999&&Math.abs(m.size-m.expected)<.05,
+            'Short symbol resized at '+width+'px / '+fontScale+': '+JSON.stringify(m));
+        }
+        assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'LEC-08 page overflow');
+        if(screenshotDir&&((width===1280&&fontScale===1)||(width===360&&fontScale===1)||(width===320&&fontScale===2))){
+          await table.scrollIntoViewIfNeeded();
+          await p.screenshot({path:join(screenshotDir,'rev-math-render-01-'+width+'-font'+fontScale+'.png')});
+        }
+      }
     }finally{await p.close();}
   }
   // REV-READABILITY-01: targeted evidence for newly introduced raster figures and prose.
