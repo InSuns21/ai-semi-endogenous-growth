@@ -1,7 +1,7 @@
 {
   "collection": "EVID-PROD",
-  "revision": 3,
-  "checkedAt": "2026-12-18",
+  "revision": 4,
+  "checkedAt": "2026-12-20",
   "scope": "生産性と因果実証の一次文献候補。効果量・測定・集計・反証を区別。",
   "statusDefinitions": {
     "bibliography_or_abstract_checked": "公開書誌・概要・検索結果の確認。全文・原データ・利用条件未精査。",
@@ -11,7 +11,8 @@
     "2026-12-13: AI productivity randomized field experiment, NBER, OECD growth accounting, software developer productivity",
     "2026-12-13: 直近60日・2026年12月OECD Economic OutlookとECB Research Bulletin確認",
     "2026-12-18 LEC-20: AIR 1996、Callaway/Sant’Anna 2021、Sun/Abraham 2021、Cameron/Miller 2015、Renault/Bergeaud/Bosquet 2026の公開書誌・概要を照合。全証明・元データ再現は未実施。",
-    "2026-12-18 LEC-20: w34984の10月30日刊行版 Wiley §4.1–4.2・図4を照合し独立IDで登録。"
+    "2026-12-18 LEC-20: w34984の10月30日刊行版 Wiley §4.1–4.2・図4を照合し独立IDで登録。",
+    "2026-12-20 REV-SOURCES-01: 監査証跡の逆参照欠落48組を既存lessonIds候補に補完。候補参照は削除しない。新規2出典はclaim #206の限定箇所照合と公式書誌の再確認に基づく。"
   ],
   "modelingCautions": [
     "RCTでは割付効果（ITT）と利用者効果を区別。準実験では並行トレンド・先取り・波及・異質な導入時期を検証し、クラスタ単位で推論する。",
@@ -71,6 +72,7 @@
       "observationPeriod": "2020–2021年（OECD 2026の整理）",
       "limitations": "導入時期の外生性・並行トレンド・波及の検証が必要。旧WPの14%と査読版15%を混同しない。",
       "lessonIds": [
+        "LEC-01",
         "LEC-14",
         "LEC-20",
         "LEC-22"
@@ -139,6 +141,7 @@
       "observationPeriod": "2025年2–6月",
       "limitations": "特定のモデル・熟練者・既知コードベース。時間19%増は同品質・固定産出なら速度約16%減であり19%減とは異なる。",
       "lessonIds": [
+        "LEC-01",
         "LEC-19",
         "LEC-20",
         "LEC-22"
@@ -170,6 +173,7 @@
       "observationPeriod": "2025年8月以降、詳細未精査",
       "limitations": "追試の選択バイアスのため確定効果として扱わない。",
       "lessonIds": [
+        "LEC-01",
         "LEC-19",
         "LEC-20",
         "LEC-28"
@@ -426,6 +430,11 @@
       "observationPeriod": "2026年12月公表、将来10年シナリオを含む",
       "limitations": "資本深化、補完投資、Jカーブ、需要、測定誤差を区別。Acemogluの10年累積水準と単位を揃える。",
       "lessonIds": [
+        "LEC-01",
+        "LEC-02",
+        "LEC-03",
+        "LEC-04",
+        "LEC-06",
         "LEC-22",
         "LEC-26",
         "LEC-27",
@@ -681,6 +690,38 @@
       "fullTextAudit": false,
       "conclusion": "2025年の算出平均0.6%、2026年期待1.8%（雇用等で重み付け1.9%）。直接回答の方が大きい。",
       "revisionNotes": "3月WPの直接回答と10月刊行版の算出指標を区別。全付録・個票・版間全差分は未精査。"
+    },
+    {
+      "id": "PROD-ANDO-2025",
+      "authors": [
+        "Yoshiki Ando",
+        "James Bessen",
+        "Xiupeng Wang"
+      ],
+      "title": "The Rising Returns to R&D: Ideas Are Not Getting Harder to Find",
+      "published": "2025-05",
+      "url": "https://www.census.gov/library/working-papers/2025/adrm/CES-WP-25-29.html",
+      "fullTextUrl": "https://www2.census.gov/library/working-papers/2025/adrm/ces/CES-WP-25-29.pdf",
+      "version": "CES 25-29, May 2025（7月改訂稿とは区別）",
+      "locator": "表1A・2・4・A2（claim #206 の限定箇所確認記録）",
+      "method": "米国製造業の企業・事業所ミクロデータによるR&Dと生産性・収益の回帰および陳腐化仮定に基づく収益推計",
+      "estimand": "TFPの前年R&D支出弾力性（表1A）1977–91年0.010、2008–18年0.019。表4の粗限界収益は陳腐化率15%仮定下で8.8%から23.5%。",
+      "observationPeriod": "米国製造業1976–2018年（表の期間区分は個別）",
+      "limitations": "企業のR&D収益・TFP弾力性は集計知識成長率/研究投入とは異なる。陳腐化の識別、元データの独立再現、7月版との差分、査読状況は未確認。",
+      "lessonIds": [
+        "LEC-07"
+      ],
+      "related": [
+        "BLOOM-2020",
+        "ALSTON-PARDEY-2026"
+      ],
+      "type": "working_paper",
+      "peerReview": "not_established_working_paper",
+      "doi": null,
+      "license": "書誌リンクと独自要約のみ。原文・図表・データの再配布条件は個別確認。",
+      "checkedAt": "2026-12-20",
+      "reviewStatus": "selected_sections_checked",
+      "fullTextAudit": false
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "collection": "EVID-FRONTIER",
-  "revision": 5,
-  "checkedAt": "2026-12-18",
+  "revision": 6,
+  "checkedAt": "2026-12-20",
   "scope": "2025年以降のAI成長理論・対立する実証と較正。初期候補12件を含む。原文の指定節を確認した記録と未精査候補を分離。学部上級〜修士水準。 台帳初版の完了は候補の登録・確認範囲の明示・主要モデルの比較を指す。講義採用前の全文・再現監査は別工程。",
   "statusDefinitions": {
     "selected_sections_checked": "原文の指定節・式・定理・表または版を確認。全証明・全データ・版間差分の監査済みを意味しない。",
@@ -15,7 +15,8 @@
     "2026-12-18 LEC-13: Restrepo 2024 official/author PDF, DDA 2026-06-02 author PDF, JEG 2026 published HTML/PDF, Agrawal et al. January author PDF and author page; selected equations and page images checked; full proofs, all revision diffs and raw-data replication not completed.",
     "2026-12-18: LEC-14向けw35793の2026-09-14著者版・Prop.1–3・較正、w34984のAtlanta Fed版§5.1図8、OECD 12月4日図2.12を照合。w35320/JEG/w34781はLEC-13で確認済みの該当式・版に依拠。",
     "2026-12-18 LEC-15: OECD 12月4日 Box 2.1・図2.2のタスク費用、品質調整・階層・期間・トークン構成の注記を確認。元データ再推計なし。",
-    "2026-12-18 LEC-17: Annual Review刊行版概要・書誌、Trammell著者3月PDF表紙・§2–4該当式とNBER4月改訂抽出本文、BIS WP1381 10月版 §2.5/3.1–3.2・eqs.22–34・Fig.1説明・Appendix B.1位置付けを照合。全改訂差分、刊行版全文、全較正・完全予見経路は未監査。"
+    "2026-12-18 LEC-17: Annual Review刊行版概要・書誌、Trammell著者3月PDF表紙・§2–4該当式とNBER4月改訂抽出本文、BIS WP1381 10月版 §2.5/3.1–3.2・eqs.22–34・Fig.1説明・Appendix B.1位置付けを照合。全改訂差分、刊行版全文、全較正・完全予見経路は未監査。",
+    "2026-12-20 REV-SOURCES-01: 監査証跡の逆参照欠落48組を既存lessonIds候補に補完。候補参照は削除しない。新規2出典はclaim #206の限定箇所照合と公式書誌の再確認に基づく。"
   ],
   "modelingCautions": [
     "能力Q、知識A、TFP、GDP、賃金を分離する。超指数成長と有限時間発散を区別する。",
@@ -91,6 +92,7 @@
         "LEC-23",
         "LEC-25",
         "LEC-26",
+        "LEC-27",
         "LEC-28"
       ],
       "related": [
@@ -138,6 +140,7 @@
         "LEC-11",
         "LEC-21",
         "LEC-26",
+        "LEC-27",
         "LEC-28"
       ],
       "related": [
@@ -226,6 +229,7 @@
       "lessonIds": [
         "LEC-17",
         "LEC-18",
+        "LEC-24",
         "LEC-27",
         "LEC-28"
       ],
@@ -413,9 +417,11 @@
       "limitations": "生産の完全自動化と研究自動化のみを区別。賃金の方向は資源・選好・収穫等に依存。",
       "lessonIds": [
         "LEC-05",
+        "LEC-06",
         "LEC-09",
         "LEC-13",
         "LEC-17",
+        "LEC-24",
         "LEC-25",
         "LEC-28"
       ],
@@ -492,6 +498,7 @@
       "limitations": "TH2の34タスク中、直接成功した人間ベースラインは3タスク、31は推定。評価への訓練汚染、難度・採点・判断力の測定に限界。AI稼働時間やGDPとは異なる。",
       "lessonIds": [
         "LEC-08",
+        "LEC-09",
         "LEC-19",
         "LEC-23",
         "LEC-26"

@@ -1,7 +1,7 @@
 {
   "collection": "EVID-CLASSICS",
-  "revision": 2,
-  "checkedAt": "2026-12-18",
+  "revision": 3,
+  "checkedAt": "2026-12-20",
   "scope": "古典・思想史と2026年の関連する反対証拠。全件が講義執筆前の出典候補であり全文検算済みではない。",
   "statusDefinitions": {
     "bibliography_or_abstract_checked": "書誌・公開概要または書誌検索結果まで確認",
@@ -11,7 +11,8 @@
   "searchLog": [
     "2026-12-13: Solow, Ramsey, Romer, Jones, Aghion–Howitt, Bloom, Acemoglu–Restrepo の原典・出版社を検索",
     "2026-12-13: semi-endogenous growth research productivity scale effects 2025 2026 で更新検索。反対証拠2件追加",
-    "2026-12-18 LEC-15: Hsieh–Klenow (2009)、De Loecker–Eeckhout–Unger (2020) の掲載書誌・公開概要を確認。著者PDFの直接取得は失敗、全文・原推計未確認。"
+    "2026-12-18 LEC-15: Hsieh–Klenow (2009)、De Loecker–Eeckhout–Unger (2020) の掲載書誌・公開概要を確認。著者PDFの直接取得は失敗、全文・原推計未確認。",
+    "2026-12-20 REV-SOURCES-01: 監査証跡の逆参照欠落48組を既存lessonIds候補に補完。候補参照は削除しない。新規2出典はclaim #206の限定箇所照合と公式書誌の再確認に基づく。"
   ],
   "records": [
     {
@@ -33,7 +34,8 @@
       "limitations": "当時の制度を現代のAIタスクモデルと同一視しない。",
       "lessonIds": [
         "LEC-01",
-        "LEC-13"
+        "LEC-13",
+        "LEC-27"
       ],
       "related": [],
       "license": "原著は公有、電子版の利用条件は配布元確認",
@@ -60,6 +62,8 @@
       "limitations": "原典の至福点と現代の割引効用を区別。",
       "lessonIds": [
         "LEC-03",
+        "LEC-17",
+        "LEC-18",
         "LEC-24"
       ],
       "related": [
@@ -116,8 +120,11 @@
       "observationPeriod": "米国の時系列、正確な年範囲は再確認",
       "limitations": "残差は技術だけでなく測定誤差・稼働率・投入品質等を含み得る。",
       "lessonIds": [
+        "LEC-01",
         "LEC-02",
-        "LEC-22"
+        "LEC-19",
+        "LEC-22",
+        "LEC-28"
       ],
       "related": [
         "BLOOM-2020"
@@ -174,7 +181,15 @@
       "limitations": "知識の非競合性と完全な非排除性は異なる。規模効果はモデル固有。",
       "lessonIds": [
         "LEC-04",
-        "LEC-15"
+        "LEC-05",
+        "LEC-06",
+        "LEC-15",
+        "LEC-17",
+        "LEC-18",
+        "LEC-19",
+        "LEC-25",
+        "LEC-27",
+        "LEC-28"
       ],
       "related": [
         "JONES-1995",
@@ -206,7 +221,9 @@
       "lessonIds": [
         "LEC-06",
         "LEC-15",
-        "LEC-18"
+        "LEC-17",
+        "LEC-18",
+        "LEC-27"
       ],
       "related": [
         "JONES-1995"
@@ -234,9 +251,22 @@
       "observationPeriod": "工業国の時系列、具体的期間は再確認",
       "limitations": "研究者数の水準効果と増加率効果を区別。均斉成長経路の結論を移行過程へ一般化しない。",
       "lessonIds": [
+        "LEC-04",
         "LEC-05",
+        "LEC-06",
+        "LEC-07",
+        "LEC-08",
+        "LEC-09",
+        "LEC-10",
+        "LEC-11",
+        "LEC-12",
+        "LEC-17",
+        "LEC-19",
         "LEC-21",
-        "LEC-25"
+        "LEC-23",
+        "LEC-25",
+        "LEC-26",
+        "LEC-28"
       ],
       "related": [
         "ROMER-1990",
@@ -299,7 +329,9 @@
       "lessonIds": [
         "LEC-07",
         "LEC-21",
-        "LEC-22"
+        "LEC-22",
+        "LEC-25",
+        "LEC-26"
       ],
       "related": [
         "ALSTON-PARDEY-2026"
@@ -416,6 +448,7 @@
       "observationPeriod": "OECD19か国1960–2016、新興26か国1988–2016",
       "limitations": "共変量の共和分等の条件に依存。先進国で非有意、新興国で有意という結果はAI時代の外挿ではない。",
       "lessonIds": [
+        "LEC-04",
         "LEC-05",
         "LEC-21",
         "LEC-26",
@@ -451,7 +484,8 @@
       "observationPeriod": "原データ期間の詳細未精査",
       "limitations": "CES集計・歪み・物量と売上の計測条件に依存。2社合成例は論文の再現ではない。",
       "lessonIds": [
-        "LEC-15"
+        "LEC-15",
+        "LEC-18"
       ],
       "related": [],
       "reviewStatus": "bibliography_or_abstract_checked"

@@ -20,10 +20,11 @@
     "JONES-1995",
     "BLOOM-2020",
     "ALSTON-PARDEY-2026",
-    "PROD-SOCSCI-RCT-2026"
+    "PROD-SOCSCI-RCT-2026",
+    "PROD-ANDO-2025"
   ],
   "status": "complete",
-  "revision": 1,
+  "revision": 2,
   "terms": [
     {
       "term": "探索空間",
