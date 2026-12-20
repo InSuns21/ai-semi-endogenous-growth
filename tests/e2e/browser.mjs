@@ -877,6 +877,46 @@ try {
       await capture('exercise',answer.locator('p').filter({hasText:'一時点で局所指数が1を超えたという推定だけで'}));
     }finally{await p.close();}
   }
+  // REV-SOURCES-02: verify the changed comparison exercise and source cards.
+  for(const width of [360,1280])for(const colorScheme of ['light','dark']){
+    const p=await browser.newPage({viewport:{width,height:width===360?844:800},colorScheme});
+    const capture=async(name,locator)=>{
+      assert.equal(await locator.count(),1,name);
+      await locator.scrollIntoViewIfNeeded();
+      assert.equal(await locator.isVisible(),true,name);
+      assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),name+' overflow');
+      if(screenshotDir)await p.screenshot({path:join(screenshotDir,'rev-sources-02-'+width+'-'+colorScheme+'-'+name+'.png')});
+    };
+    try{
+      await p.goto(base+'/site/exercises/LEC-28/');
+      await p.evaluate(()=>document.fonts.ready);
+      const answer=p.locator('main details').nth(12);
+      assert.equal(await answer.locator('#a13').count(),1);
+      assert.equal(await answer.locator('#a13').isVisible(),false);
+      await answer.locator('summary').focus();await p.keyboard.press('Enter');
+      assert.equal(await answer.locator('#a13').isVisible(),true);
+      const table=answer.locator('table');
+      assert.equal(await table.locator('tbody tr').count(),7);
+      await capture('comparison',table.locator('thead'));
+      for(const [name,phrase] of [['anthropic','著者の判断レンジ'],['galor','全証明・改訂差分は未監査'],['dorn','0.83ポイント'],['other-studies','生涯効用改善家計']]){
+        const item=answer.locator('li').filter({hasText:phrase});
+        await capture(name,item);
+      }
+      await answer.locator('summary').focus();await p.keyboard.press('Space');
+      assert.equal(await answer.locator('#a13').isVisible(),false);
+      await p.goto(base+'/site/cards/LEC-28/');
+      await p.evaluate(()=>document.fonts.ready);
+      for(const [index,id,phrase] of [['44','CARD-28-45','著者判断レンジ'],['45','CARD-28-46','無限期の極限'],['46','CARD-28-47','公開概要のみの確認']]){
+        await p.locator('#card-position').selectOption(index);
+        const card=p.locator('[data-card]:visible');
+        assert.equal(await card.getAttribute('id'),id);
+        assert.equal(await card.getByRole('link',{name:'根拠節'}).getAttribute('href'),'../../lessons/LEC-28/#recent');
+        await card.locator('summary').focus();await p.keyboard.press('Enter');
+        assert.ok((await card.locator('details').innerText()).includes(phrase));
+        await capture(id,card.locator('details'));
+      }
+    }finally{await p.close();}
+  }
   // REV-LAB-PAGES-01: all seven real dist pages and ten independent experiments.
   const labIndex=JSON.parse(await readFile(join(root,'dist/index.json'),'utf8'));
   if(labIndex.labs?.length){

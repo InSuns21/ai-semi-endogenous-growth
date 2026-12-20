@@ -1,7 +1,7 @@
 {
   "lessonId": "LEC-28",
   "status": "complete",
-  "revision": 2,
+  "revision": 3,
   "sourceIds": [
     "SOLOW-1957",
     "JONES-1995",
@@ -12,7 +12,14 @@
     "FR-OECD-2026",
     "FR-EXEC-2026",
     "PROD-EXEC-JFI-2026",
-    "FR-IMF-2026"
+    "FR-IMF-2026",
+    "PROD-ANTHROPIC-2026",
+    "FR-GALOR-2026",
+    "FR-COPPOLA-SCHAAB-2026",
+    "LABOR-DORN-2026",
+    "LABOR-FAN-2026",
+    "FR-GANS-2025",
+    "LABOR-BRIGLIA-2026"
   ],
   "items": [
     {
