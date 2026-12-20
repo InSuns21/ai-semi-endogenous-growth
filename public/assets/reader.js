@@ -72,7 +72,7 @@
         // KaTeX's italic corrections and subscripts can extend slightly beyond
         // the natural inline box. Do not compress a formula which fits its host.
         // For a width-constrained formula retain the second-pass overflow check.
-        const constrained=block||scale<1||innerWidth>=available-roundingTolerance||outsideHost;
+        const constrained=block||outsideHost;
         if(constrained&&span>capacity+roundingTolerance&&capacity>8){
           adjustments.push({formula,scale:scale*(capacity-safetySpace(capacity))/span});
         }

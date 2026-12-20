@@ -103,7 +103,10 @@ try {
           fitted:n.classList.contains('math-fitted'),
           scale:Number(n.style.getPropertyValue('--math-scale')||1),
           size:parseFloat(getComputedStyle(n).fontSize),
-          expected:parseFloat(getComputedStyle(n.parentElement).fontSize)*1.21
+          expected:parseFloat(getComputedStyle(n.parentElement).fontSize)*1.21,
+          cellWidth:n.closest('td').clientWidth,
+          formulaWidth:n.getBoundingClientRect().width,
+          groups:[...n.querySelectorAll('.katex-base,.base')].filter(g=>!g.parentElement.closest('.katex-base,.base')).map(g=>({width:g.getBoundingClientRect().width,scrollWidth:g.scrollWidth}))
         })));
         assert.equal(metrics.length,8);
         for(const tex of ['q','R','h_{\\mathrm{AI}}'])assert.ok(metrics.some(m=>m.tex===tex),tex+' missing');
