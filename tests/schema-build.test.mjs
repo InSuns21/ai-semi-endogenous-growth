@@ -71,3 +71,12 @@ test('isolated synthetic build: HTML+MathML, stable anchors, hidden answer, inde
   await manifest();
   assert.notEqual(run().status,0);
 });
+
+test('lab HTML body rejects executable, unapproved and broken elements',async()=>{
+  const {parseLabBody}=await import('../src/render/page.mjs');
+  const wrap=body=>'<main><h1>LAB-01 test（開発用）</h1>'+body+'</main>';
+  const body='<p>条件</p><div id="lab"></div><noscript>JSが必要です</noscript>';
+  assert.equal(parseLabBody(wrap(body),'LAB-01','test'),body);
+  for(const bad of ['<img src=x onerror=alert(1)>','<a href="https://evil.example/">x</a>','<div id="x" onclick="x()">x</div>','<script>x</script>','<p>x</h2>','<a href="#missing">x</a>','<div id="x"></div><div id="x"></div>','<p><svg></svg></p>'])
+    assert.throws(()=>parseLabBody(wrap(bad),'LAB-01','test'));
+});

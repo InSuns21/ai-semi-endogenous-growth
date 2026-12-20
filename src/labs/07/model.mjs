@@ -47,7 +47,7 @@ export function demandEquilibrium(phi,dA=.23){
   return {...at((lo+hi)/2),threshold:eps*etaA*(rho+dA)};
 }
 export const demandModel={
-  title:'消費需要とAI研究参入（固定自動化率の比較）',timeUnit:'財生産の自動化率（時系列ではありません）',
+  title:'消費需要とAI研究参入（固定自動化率の比較）',axisLabel:'財生産の自動化率',axisId:'automation',timeUnit:'財生産の自動化率（時系列ではありません）',
   assumptions:'第27講の合成BGP条件。財生産の自動化率 φ を0.05〜0.95で変え、各点で消費比率 μ を独立に二分法で解きます。対数効用、割引率0.02、減耗率0.06、需要弾力性2、研究費用1.2/1.5、従来研究の陳腐化0.06、革新改善0.4、AI研究収益配分0.4。研究の導入割合とは別物で、移行経路や予測ではありません。',
   parameters:[parameter('start','比較する自動化率の下限','比率',.05,.94,.4,.01),parameter('end','比較する自動化率の上限','比率',.06,.95,.9,.01),parameter('obsolescence','AI研究権利の陳腐化率','1/年',0,.5,.23,.01)],
   series:[series('mu','消費比率 μ','GDP比'),series('threshold','AI研究参入の消費率閾値','GDP比'),series('ia','AI研究の革新到着率','1/年'),series('ih','従来研究の革新到着率','1/年'),series('g','条件付きBGP産出成長率','1/年'),series('research','研究支出','GDP比'),series('investment','投資','GDP比'),series('residual','資源清算残差','GDP比')],

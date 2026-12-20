@@ -145,3 +145,10 @@ test('real Chromium desktop and narrow viewport: parameters, canvas, accessible 
     await rm(profile,{recursive:true,force:true});
   }
 });
+
+test('explicit horizontal axis IDs for non-time comparisons',()=>{
+  const model={...exampleModel,axisLabel:'標本番号',axisId:'sample'};
+  const params=Object.fromEntries(model.parameters.map(p=>[p.id,p.default]));
+  const csv=toCSV(model,runModel(model,params));assert.match(csv,/sample \(年\)/);assert.doesNotMatch(csv,/"time \(/);
+  for(const m of [{...model,axisId:'bad-id'},{...model,axisLabel:''}])assert.throws(()=>validateModel(m));
+});

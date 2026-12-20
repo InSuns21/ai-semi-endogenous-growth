@@ -2,9 +2,9 @@ import { mkdtemp, mkdir, writeFile, rename, rm, lstat } from 'node:fs/promises';
 import { join, dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { Marked, Renderer } from 'marked';
-import { page as doc, toc, home, lessonNav, cardDeck, statusLabel } from '../src/render/page.mjs';
+import { page as rawDoc, toc, home, lessonNav, cardDeck, statusLabel, parseLabBody, labNav } from '../src/render/page.mjs';
 import katex from 'katex';
-import { invariant, validate, readRegular, loadApproved, httpsUrl, uniqueIds, checkDag } from './schema-core.mjs';
+import { invariant, validate, readRegular, loadApproved, httpsUrl, uniqueIds, checkDag, approvedLabs, labRuntimePaths } from './schema-core.mjs';
 import { checkReleaseHygiene } from './check-release-hygiene.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
@@ -15,6 +15,8 @@ const schema = async name => json(await readRegular(root, 'schemas/' + name + '.
 const manifest = json(await readRegular(root,'content/index.json'));
 validate(await schema('index'), manifest);
 const data = await loadApproved(root, manifest);
+const labs=approvedLabs(manifest);
+const doc=(title,body,prefix='',options={})=>rawDoc(title,body,prefix,{...options,hasLabs:labs.length>0});
 const used = new Set();
 const take = p => {
   invariant(data.has(p), 'Missing approved paired input: ' + p);
@@ -186,8 +188,14 @@ for(const p of figures) {
     b[0]===255&&b[1]===216&&b[2]===255;
   invariant(raster,'Figure lacks required raster signature: '+p);
 }
+for(const lab of labs){
+  invariant(lab.lessonIds.every(id=>lessons.some(l=>l.id===id&&l.url)),'Lab requires published related lessons');
+  const body=parseLabBody(take('src/labs/'+lab.id.slice(-2)+'/index.html').toString('utf8'),lab.id,lab.title);
+  pages.set(lab.url+'index.html',index=>doc(lab.id+' '+lab.title,body,'../../',{navigation:labNav(lab,index),labModule:true}));
+}
+if(labs.length)for(const [input,output] of labRuntimePaths)pages.set(output,take(input));
 invariant(used.size===data.size,'Unused approved input');
-const index={schemaVersion:1,lessons,exercises,cards,terms,report,sources:[...sourceRecords.values()]};
+const index={schemaVersion:1,lessons,exercises,cards,terms,report,labs,sources:[...sourceRecords.values()]};
 pages.set('index.json',JSON.stringify(index,null,2)+'\n');
 for(const deck of cards){
   const id=deck.lessonId, path='cards/'+id+'/';

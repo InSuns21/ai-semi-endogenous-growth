@@ -48,7 +48,7 @@ const sample=(p)=>{
 };
 const fixedCov=[[.01,-.002,.001],[-.002,.0225,-.004],[.001,-.004,.04]];
 export const regressionModel={
-  title:'構造形の推定と共線性',timeUnit:'合成標本の番号（時系列ではありません）',
+  title:'構造形の推定と共線性',axisLabel:'標本番号',axisId:'sample',timeUnit:'合成標本の番号（時系列ではありません）',
   assumptions:'合成データのみ。知識 A と有効研究投入 H+AI を与え、AI=.4 A^ψ、log g_A=log(.08)+(φ−1)log A+λ log(H+AI)+u を生成します。誤差は独立一様分布を模した疑似乱数（指定した母標準偏差）。ψは既知として最小二乗法の等分散共分散を計算します。標本数4未満または中心化・規格化した説明変数の残差ノルムが10⁻⁸以下なら構造係数は欠測です。合成指数は A^(0.7ψ) と A^(0.3ψ) の重み付き幾何平均であり、AI投入そのものではありません。時系列推定・因果推定・AGI予測ではありません。',
   parameters:[parameter('n','合成標本数（整数）','件',8,120,40,1),parameter('seed','乱数seed（整数）','整数',0,4294967295,2026,1),parameter('phi','知識弾力性 φ','指数',-1,2,.6,.05),parameter('lambda','研究投入弾力性 λ','指数',.1,1,.5,.05),parameter('psi','AI投入弾力性 ψ（既知）','指数',.1,2,1.2,.05),parameter('h','人間投入の尺度 H','共通研究投入単位',0,10,1,.1),parameter('noise','対数成長率の誤差標準偏差','対数単位',0,.5,.05,.01),parameter('weight','能力系列の指数重み','比率',0,1,.5,.05)],
   series:[series('a','知識 A','指数'),series('h','人間投入 H','投入単位'),series('ai','AI投入','投入単位'),series('growth','観測 g_A','1/年'),series('index','幾何合成指数','基準=1'),series('phi','構造推定 φ','指数'),series('lambda','構造推定 λ','指数'),series('m','構造推定 m','指数'),series('m_reduced','単回帰 1+c₁','指数'),series('vif','分散拡大係数 VIF','倍率'),series('cov','係数の共分散','指数²'),series('se_full','mの標準誤差（ψ既知）','指数'),series('se_diagonal','共分散を無視した標準誤差','指数')],

@@ -5,6 +5,8 @@ export function validateModel(model) {
   if (!model || typeof model.title !== 'string' || !model.title.trim() ||
       typeof model.assumptions !== 'string' || !model.assumptions.trim() ||
       typeof model.timeUnit !== 'string' || !model.timeUnit.trim() ||
+      (model.axisLabel!==undefined&&(typeof model.axisLabel!=='string'||!model.axisLabel.trim())) ||
+      (model.axisId!==undefined&&(typeof model.axisId!=='string'||!id.test(model.axisId))) ||
       typeof model.run !== 'function' || !Array.isArray(model.parameters) ||
       !Array.isArray(model.series) || !model.series.length) throw new TypeError('Incomplete lab model');
   for (const group of [model.parameters,model.series]) {
@@ -52,6 +54,6 @@ export function toCSV(model, run) {
     ['status',run.status],['reason',run.reason],['justification',run.event?.justification??''],
     ...model.parameters.map(p=>[p.id+' ('+p.unit+')',run.parameters[p.id]])];
   const pad = r=>[...r,...Array(Math.max(0,width-r.length)).fill('')];
-  return [...metadata.map(pad),pad([]),['time ('+model.timeUnit+')',...model.series.map(s=>s.id+' ('+s.unit+')')],
+  return [...metadata.map(pad),pad([]),[(model.axisId??'time')+' ('+model.timeUnit+')',...model.series.map(s=>s.id+' ('+s.unit+')')],
     ...run.rows.map(r=>[r.t,...r.y])].map(r=>r.map(csvCell).join(',')).join('\r\n')+'\r\n';
 }

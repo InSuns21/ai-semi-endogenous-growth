@@ -26,6 +26,6 @@ test('demand equilibrium matches lecture, threshold and market clearing',()=>{
  assert.throws(()=>run(demandModel,{start:.8,end:.7}));
 });
 test('model contract, CSV, input rejection and extreme finite outputs',()=>{
- for(const m of [networkModel,adoptionModel,demandModel]){const r=run(m);assert.ok(r.rows.length>2);assert.equal(r.status,'completed');const csv=toCSV(m,r);assert.ok(csv.includes('time ('));assert.ok(csv.includes('合成'));assert.throws(()=>run(m,{[m.parameters[0].id]:NaN}));}
+ for(const m of [networkModel,adoptionModel,demandModel]){const r=run(m);assert.ok(r.rows.length>2);assert.equal(r.status,'completed');const csv=toCSV(m,r);assert.ok(csv.includes((m.axisId??'time')+' ('));assert.ok(csv.includes('合成'));assert.throws(()=>run(m,{[m.parameters[0].id]:NaN}));}
  for(const a of [0,2])for(const d of [0,2])for(const n of [.001,.1])for(const cap of [0,.01,10]){const r=run(networkModel,{a,d,n1:n,n2:n,k1:.2,k2:.2,cap,horizon:60,dt:.05});assert.ok(['completed','event'].includes(r.status),r.reason);assert.ok(r.rows.every(({y})=>y.every(v=>v===null||Number.isFinite(v))));}
 });
