@@ -34,10 +34,11 @@
     "LABOR-CANARIES-2026",
     "LABOR-HV-2026",
     "LABOR-ILO-2026",
-    "LABOR-OECD-AI-EMP-2026"
+    "LABOR-OECD-AI-EMP-2026",
+    "LABOR-DORN-2026"
   ],
   "status": "complete",
-  "revision": 1,
+  "revision": 2,
   "terms": [
     {
       "term": "労働参加率",

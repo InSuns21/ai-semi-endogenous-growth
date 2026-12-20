@@ -22,10 +22,11 @@
     "FR-DHHK-2026",
     "FR-TK-2026",
     "FR-RSI-2026",
-    "FR-METR-2026"
+    "FR-METR-2026",
+    "FR-GALOR-2026"
   ],
   "status": "complete",
-  "revision": 2,
+  "revision": 3,
   "terms": [
     {
       "term": "有限時間発散",

@@ -1,6 +1,6 @@
 {
   "collection": "EVID-PROD",
-  "revision": 4,
+  "revision": 5,
   "checkedAt": "2026-12-20",
   "scope": "生産性と因果実証の一次文献候補。効果量・測定・集計・反証を区別。",
   "statusDefinitions": {
@@ -12,7 +12,8 @@
     "2026-12-13: 直近60日・2026年12月OECD Economic OutlookとECB Research Bulletin確認",
     "2026-12-18 LEC-20: AIR 1996、Callaway/Sant’Anna 2021、Sun/Abraham 2021、Cameron/Miller 2015、Renault/Bergeaud/Bosquet 2026の公開書誌・概要を照合。全証明・元データ再現は未実施。",
     "2026-12-18 LEC-20: w34984の10月30日刊行版 Wiley §4.1–4.2・図4を照合し独立IDで登録。",
-    "2026-12-20 REV-SOURCES-01: 監査証跡の逆参照欠落48組を既存lessonIds候補に補完。候補参照は削除しない。新規2出典はclaim #206の限定箇所照合と公式書誌の再確認に基づく。"
+    "2026-12-20 REV-SOURCES-01: 監査証跡の逆参照欠落48組を既存lessonIds候補に補完。候補参照は削除しない。新規2出典はclaim #206の限定箇所照合と公式書誌の再確認に基づく。",
+    "2026-12-20 REV-SOURCES-01: 公式書誌と指定原典箇所を照合。全証明・元データ・改訂差分は未監査。"
   ],
   "modelingCautions": [
     "RCTでは割付効果（ITT）と利用者効果を区別。準実験では並行トレンド・先取り・波及・異質な導入時期を検証し、クラスタ単位で推論する。",
@@ -722,6 +723,36 @@
       "checkedAt": "2026-12-20",
       "reviewStatus": "selected_sections_checked",
       "fullTextAudit": false
+    },
+    {
+      "type": "technical_report",
+      "peerReview": "not_established_by_public_report",
+      "license": "書誌リンクと独自要約のみ。原文・図表・データの再配布条件は個別確認。",
+      "checkedAt": "2026-12-20",
+      "reviewStatus": "selected_sections_checked",
+      "fullTextAudit": false,
+      "id": "PROD-ANTHROPIC-2026",
+      "authors": [
+        "Anthropic"
+      ],
+      "title": "Anthropic Economic Index report: Undercurrents",
+      "published": "2026-12-15",
+      "doi": null,
+      "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+      "version": "2026-12-15公開HTML",
+      "locator": "米国産業別労働生産性分析、回帰推定・全体寄与の判断・脚注6",
+      "method": "米国63産業の実質付加価値/労働時間、2025年以降と2020–24年の成長率変化、AI曝露との関連",
+      "estimand": "曝露10ポイント差と年率成長加速2.4ポイントの関連（95%区間1.2–3.5）。全体寄与0.3–1ポイントは著者の判断レンジ。",
+      "observationPeriod": "2012〜2026Q2、主比較2025以降と2020–24年",
+      "limitations": "判断レンジは信頼区間ではない。稼働率調整TFPの証拠は弱い。時期選択、産業ショック、曝露と実利用の差、AI提供企業の分析、独立再推定未実施。",
+      "lessonIds": [
+        "LEC-22",
+        "LEC-28"
+      ],
+      "related": [
+        "PROD-EXEC-JFI-2026",
+        "FR-IMF-2026"
+      ]
     }
   ]
 }
