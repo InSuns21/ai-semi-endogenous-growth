@@ -57,7 +57,7 @@
     // Some grouped inline expressions remain wider than their inline box after
     // wrapping (e.g. punctuation or nested aligned groups). Fit actual extents too.
     const adjustments=[];
-    for(const {formula,block,groups,available,scale} of fits){
+    for(const {formula,block,host,groups,available,scale} of fits){
       const style=getComputedStyle(block||formula);
       const innerWidth=contentWidth(block||formula);
       const capacity=Math.min(available,innerWidth||available);
