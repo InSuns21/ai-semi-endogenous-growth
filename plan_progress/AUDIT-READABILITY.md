@@ -2,6 +2,8 @@
 
 依存: LEC-01, EX-01, CARD-01, LEC-02, EX-02, CARD-02, LEC-03, EX-03, CARD-03, LEC-04, EX-04, CARD-04, LEC-05, EX-05, CARD-05, LEC-06, EX-06, CARD-06, LEC-07, EX-07, CARD-07, LEC-08, EX-08, CARD-08, LEC-09, EX-09, CARD-09, LEC-10, EX-10, CARD-10, LEC-11, EX-11, CARD-11, LEC-12, EX-12, CARD-12, LEC-13, EX-13, CARD-13, LEC-14, EX-14, CARD-14, LEC-15, EX-15, CARD-15, LEC-16, EX-16, CARD-16, LEC-17, EX-17, CARD-17, LEC-18, EX-18, CARD-18, LEC-19, EX-19, CARD-19, LEC-20, EX-20, CARD-20, LEC-21, EX-21, CARD-21, LEC-22, EX-22, CARD-22, LEC-23, EX-23, CARD-23, LEC-24, EX-24, CARD-24, LEC-25, EX-25, CARD-25, LEC-26, EX-26, CARD-26, LEC-27, EX-27, CARD-27, LEC-28, EX-28, CARD-28, LAB-01, LAB-02, LAB-03, LAB-04, LAB-05, LAB-06, LAB-07, REPORT-01, INFRA-RENDER, REV-DESIGN-01
 
+完了依存: REV-READABILITY-01
+
 ## 成果物
 - plan/evidence/readability.md
 
@@ -24,3 +26,5 @@ claim PR / 実装PR / head / CI / 検証 / 未済 / 障害 / 次候補: 未着�
 2026-12-20 11:56 JST: main 3f19b65、全着手依存done、open PR 0件を確認してclaim。REV-LAB-PAGES-01（共有資産）とAUDIT-SOURCES（出典監査）を尊重し、まず専有の可読性監査証跡のみを編集する。実表示・全文監査の未済範囲は明示する。
 
 claim CI 50573020320: REV-DESIGN-01 が移動対象の plan/AUDIT-READABILITY.md を固定成果物として参照するため失敗。台帳から当該1パスだけ除外。AUDIT-READABILITY自身の状態・存在・依存は checkTasks の検証対象のまま、他の成果物・公開ゲートも保持する。
+
+2026-12-20 12:05 JST: claim #203 / head 50a989e / CI 50573104182 success / merge df17850。第1次監査証跡を追加。28講408節、258問/258解答、1532カードの根拠節ID照合、限定語尾の検査、CI artifactの代表実画面15枚目視。R01〜R11を記録し独立REV-READABILITY-01を完了依存に登録。全文・残る実画面・改訂の検証は未了。activeを保持する。

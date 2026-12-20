@@ -1,0 +1,39 @@
+# REV-READABILITY-01 全教材の文体・導入順・代表UIの改訂
+
+依存: REV-DESIGN-01, REV-LAB-PAGES-01, REV-SOURCES-01, LEC-01, LEC-03, LEC-08, LEC-09, LEC-16, LEC-19, LEC-20, LEC-21, LEC-22, LEC-25, LEC-27, LEC-28, EX-01, CARD-01, EX-02, CARD-02, EX-03, CARD-03
+
+## 対象・成果物
+- content/lessons/01/
+- content/lessons/03/
+- content/lessons/08/
+- content/lessons/09/
+- content/lessons/16/
+- content/lessons/19/
+- content/lessons/20/
+- content/lessons/21/
+- content/lessons/22/
+- content/lessons/25/
+- content/lessons/27/
+- content/lessons/28/
+- content/exercises/01.md
+- content/cards/01.json
+- content/exercises/02.md
+- content/cards/02.json
+- content/exercises/03.md
+- content/cards/03.json
+- content/index.json
+- src/render/
+- src/labs/
+- public/assets/
+- tests/e2e/
+対象は [監査証跡](evidence/readability.md) R01〜R11。変更しない候補は理由を記録する。図を追加する場合は台帳の専有資産と公開許可リストを整合させる。旧版、安定ID、数式・仮定・根拠節・配点を保持する。
+
+## 完了条件
+- [ ] LEC-01・EX-01〜03・CARD-01〜03の説明文を通読して敬体へ統一。例外の短句等を尊重し、数式と計算結果の差分を確認する。
+- [ ] R01〜R07の初出語を再検討し、必要な定義・直観・出典対応を導入。標準学術用語を保持。
+- [ ] R08の図の必要性を判定し、追加時はモデル・軸・単位・境界・代替説明を検算し、安全な公開資産に限定。
+- [ ] R09のカード番号、R10の出典状態の日本語表示、R11のラボの数式・記号の可読性を修正または根拠を付して例外化。全状態の安全性・アクセシビリティを維持。
+- [ ] 1280px/360px明暗・320px・拡大・キーボード・非JS時・MathML・リンクを含むCIと実画面を確認し、監査証跡にPRと未済範囲を記録する。公開ゲートを緩めない。
+
+## 作業記録
+未着手。2026-12-20 AUDIT-READABILITY第1次で登録。REV-SOURCES-01とREV-LAB-PAGES-01完了後に最新mainからclaim。

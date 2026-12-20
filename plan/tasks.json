@@ -2774,6 +2774,9 @@
       "REPORT-01",
       "INFRA-RENDER",
       "REV-DESIGN-01"
+    ],
+    "releaseDepends": [
+      "REV-READABILITY-01"
     ]
   },
   {
@@ -3012,6 +3015,59 @@
       "CARD-28",
       "REV-DESIGN-01",
       "REV-MATH-03"
+    ]
+  },
+  {
+    "id": "REV-READABILITY-01",
+    "kind": "rev",
+    "title": "全教材の文体・導入順・代表UIの改訂",
+    "assets": [
+      "content/lessons/01/",
+      "content/lessons/03/",
+      "content/lessons/08/",
+      "content/lessons/09/",
+      "content/lessons/16/",
+      "content/lessons/19/",
+      "content/lessons/20/",
+      "content/lessons/21/",
+      "content/lessons/22/",
+      "content/lessons/25/",
+      "content/lessons/27/",
+      "content/lessons/28/",
+      "content/exercises/01.md",
+      "content/cards/01.json",
+      "content/exercises/02.md",
+      "content/cards/02.json",
+      "content/exercises/03.md",
+      "content/cards/03.json",
+      "content/index.json",
+      "src/render/",
+      "src/labs/",
+      "public/assets/",
+      "tests/e2e/"
+    ],
+    "depends": [
+      "REV-DESIGN-01",
+      "REV-LAB-PAGES-01",
+      "REV-SOURCES-01",
+      "LEC-01",
+      "LEC-03",
+      "LEC-08",
+      "LEC-09",
+      "LEC-16",
+      "LEC-19",
+      "LEC-20",
+      "LEC-21",
+      "LEC-22",
+      "LEC-25",
+      "LEC-27",
+      "LEC-28",
+      "EX-01",
+      "CARD-01",
+      "EX-02",
+      "CARD-02",
+      "EX-03",
+      "CARD-03"
     ]
   }
 ]
