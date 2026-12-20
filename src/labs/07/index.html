@@ -7,10 +7,10 @@
 *{box-sizing:border-box}body{font-family:'BIZ UDPGothic',sans-serif;color:var(--fg);background:var(--bg);max-width:75ch;margin:1rem auto;padding:0 1rem;line-height:1.75}main,section,fieldset,form{min-width:0}p,li,h1,h2,h3,legend,label,button,nav,figcaption{overflow-wrap:anywhere}a{color:var(--link)}h1{font-size:1.75rem}h2{font-size:1.5rem;margin-top:2rem}h3{font-size:1.25rem}input,button{font:inherit;max-width:calc(100% - .5rem);margin:.25rem;color:var(--fg);background:var(--surface);border:1px solid var(--border);border-radius:4px}input{width:9em;min-width:0}button{padding:.3em .6em}table{border-collapse:collapse}th,td{border:1px solid var(--border);padding:.3em;text-align:right;font-size:.9375rem}:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 </style></head>
 <body><main><h1>LAB-07 多部門研究ネットワーク（開発用）</h1>
-<p>第25〜27講の条件を変え、波及による成長、研究導入の遅れ、需要による研究参入の停止を比較します。三つの実験は異なる仮定を使い、連立した一般均衡モデルではありません。数値は合成シナリオであり、AGIの到来時期を予測しません。</p>
+<p>第25〜27講の条件を変え、波及による成長、研究導入の遅れ、需要による研究参入の停止を比較します。三つの実験は異なる仮定を使い、連立した一般均衡モデルではありません。数値は合成シナリオであり、汎用人工知能（AGI）の到来時期を予測しません。</p>
 <nav aria-label="実験一覧"><a href="#network">1. 研究ネットワーク</a> ／ <a href="#adoption">2. 導入遅延</a> ／ <a href="#demand">3. 需要制約</a></nav>
 <section id="network" aria-label="固定波及行列"><h2>実験1：双方向の波及はいつ発散をもたらすか</h2>
-<p>初期知識指数を両部門とも1とし、xᵢ=log Aᵢ とします。研究投入 Rᵢ=e<sup>nᵢt</sup>、研究難化・投入弾力性とも1なら、x₁′=k₁ exp(n₁t−x₁+F₁₂x₂)、x₂′=k₂ exp(n₂t−x₂+F₂₁x₁) です。Fᵢⱼ は部門jからiへの波及です。</p>
+<p>初期知識指数を両部門とも1とし、xᵢ=log Aᵢ とします。研究投入 Rᵢ=e<sup>nᵢt</sup>、研究難化・投入弾力性とも1なら、x₁′=k₁ exp(n₁t−x₁+F₁₂x₂)、x₂′=k₂ exp(n₂t−x₂+F₂₁x₁) です。F<sub>ij</sub> は部門 j から部門 i への波及係数、k<sub>i</sub> は研究効率、n<sub>i</sub> は研究投入の成長率です。</p>
 <p>スペクトル半径（固有値の絶対値の最大）は √(F₁₂F₂₁) です。無制約で半径が1未満なら正の均斉成長経路（BGP）成長率が存在し、1なら有限時間発散せず、1超なら有限時間発散します。この定理には正の外生投入成長率と固定非負行列が必要です。</p>
 <ul><li>両方向の波及を1にして境界を確認します。一方向を0にすると半径は0です。</li><li>波及上限 L&gt;0 では他部門の対数知識を min(xⱼ,L) に置き換えます。元の無制約定理は適用できません。</li><li>知識は自然対数で表示します。瞬間成長率2/年で計算表示を打ち切り、数値停止とは区別します。停止時刻は発散時刻ではありません。</li></ul><div id="network-lab"></div></section>
 <section id="adoption" aria-label="導入遅延と供給制約"><h2>実験2：技術的可能性と実際の導入</h2>
