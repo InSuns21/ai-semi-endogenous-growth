@@ -95,3 +95,6 @@ REV-MATH-02（第3・4講の最適化の仮定・用語・研究投入境界の�
 
 ## 2026-12-20 数理監査第4次の追加REV
 REV-MATH-03を登録しAUDIT-MATHの完了ゲートへ追加。現行台帳114件。詳細は plan/evidence/math.md 第8節。
+
+## 2026-12-20 数理監査第5次の追加REV
+REV-MATH-04を登録しAUDIT-MATHの完了ゲートへ追加。現行台帳115件。詳細は plan/evidence/math.md 第9節。
