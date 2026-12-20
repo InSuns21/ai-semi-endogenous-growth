@@ -35,6 +35,8 @@ export function validate(schema, value, at = '$') {
 
 const number = '(?:0[1-9]|1[0-9]|2[0-8])';
 const paths = [
+  /^src\/labs\/0[1-7]\/(?:index\.html|app\.mjs|model\.mjs)$/,
+  /^src\/labs\/engine\/(?:model|ode|ui)\.mjs$/,
   new RegExp('^content/lessons/' + number + '/(?:index\\.md|meta\\.json)$'),
   new RegExp('^content/exercises/' + number + '\\.(?:md|json)$'),
   new RegExp('^content/cards/' + number + '\\.json$'),
@@ -44,6 +46,27 @@ const paths = [
 ];
 export function allowedPath(path) {
   return typeof path === 'string' && paths.some(re => re.test(path)) && !path.includes('\n') && !path.includes('\r');
+}
+// All-or-nothing publication; only these 24 canonical inputs are eligible.
+export const labCatalog=[
+  ['ソロー・Jones成長シミュレーター',[2,5]],
+  ['AI研究・特異点シミュレーター',[8,9,23]],
+  ['計算資本・物理制約シミュレーター',[10,11,12]],
+  ['自動化・労働所得シミュレーター',[13,14,16]],
+  ['一般均衡・再分配シミュレーター',[17,18]],
+  ['計量推定・TFPシミュレーター',[19,20,21,22,23]],
+  ['多部門研究ネットワーク',[25,26,27]]
+].map(([title,nums],i)=>{
+  const id='LAB-0'+(i+1);
+  return {id,title,lessonIds:nums.map(n=>'LEC-'+String(n).padStart(2,'0')),url:'labs/'+id+'/'};
+});
+export const labRuntimePaths=labCatalog.flatMap(l=>['app.mjs','model.mjs'].map(f=>['src/labs/'+l.id.slice(-2)+'/'+f,l.url+f])).concat(['model.mjs','ode.mjs','ui.mjs'].map(f=>['src/labs/engine/'+f,'labs/engine/'+f]));
+export const labInputPaths=labCatalog.map(l=>'src/labs/'+l.id.slice(-2)+'/index.html').concat(labRuntimePaths.map(([p])=>p));
+export function approvedLabs(manifest){
+  const listed=Object.keys(manifest.files).filter(p=>p.startsWith('src/labs/'));
+  if(!listed.length)return [];
+  invariant(listed.length===labInputPaths.length&&labInputPaths.every(p=>Object.hasOwn(manifest.files,p)),'Partial or unexpected lab approval');
+  return labCatalog;
 }
 export async function readRegular(root, path) {
   const parts = path.split('/');

@@ -29,6 +29,8 @@ def compare(item):
                 with urllib.request.urlopen(req,timeout=15) as response:
                     if not response.geturl().startswith(BASE):
                         raise ValueError("redirect outside project")
+                    if path.endswith('.mjs') and response.headers.get_content_type() not in ('text/javascript','application/javascript','application/ecmascript','text/ecmascript'):
+                        raise ValueError('unexpected module MIME type')
                     data=response.read(16*1024*1024+1)
                 if len(data)>16*1024*1024 or hashlib.sha256(data).hexdigest()!=digest:
                     raise ValueError("published content mismatch")

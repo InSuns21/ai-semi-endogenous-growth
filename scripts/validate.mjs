@@ -2,7 +2,8 @@ import { readFile, readdir, lstat } from 'node:fs/promises';
 import { join, resolve, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { execFileSync } from 'node:child_process';
-import { invariant, validate, loadApproved, httpsUrl } from './schema-core.mjs';
+import { createHash } from 'node:crypto';
+import { invariant, validate, loadApproved, httpsUrl, approvedLabs, labRuntimePaths } from './schema-core.mjs';
 import { checkReleaseHygiene } from './check-release-hygiene.mjs';
 const json = async p => JSON.parse(await readFile(p,'utf8'));
 const states = ['plan','plan_progress','plan_done'];
@@ -88,6 +89,7 @@ export async function preflight(root) {
   }
   const manifest=await json(join(root,'content/index.json'));
   validate(await json(join(root,'schemas/index.schema.json')),manifest);
+  approvedLabs(manifest);
   const approved=await loadApproved(root,manifest);
   for(const [,bytes] of approved)scan(bytes);
   // Also inspect new, not-yet-approved canonical inputs; legacy exposure is a separate REV.
@@ -112,6 +114,9 @@ export function checkIndex(index,manifest) {
       invariant(manifest.files['content/lessons/'+l.id.slice(-2)+'/meta.json']&&manifest.files['content/lessons/'+l.id.slice(-2)+'/index.md'],'Lesson not approved');
     }
   }
+  const labs=approvedLabs(manifest);
+  invariant(JSON.stringify(index.labs??[])===JSON.stringify(labs),'Generated lab catalog mismatch');
+  for(const lab of labs){id(lab.id);invariant(lab.lessonIds.every(x=>lessonMap.get(x)?.url),'Lab related lesson not published');}
   const sources=new Set(index.sources.map(s=>{httpsUrl(s.url);return s.id;}));
   invariant(sources.size===index.sources.length&&sources.size===manifest.sourceIds.length&&manifest.sourceIds.every(s=>sources.has(s)),'Generated source mismatch');
   const groups=[['exercises','EX',5],['cards','CARD',10]];
@@ -152,6 +157,11 @@ export async function postflight(root,manifest) {
     for(const m of index.cards)allowed.add('cards/'+m.lessonId+'/index.html');
   }
   if(index.report){allowed.add('report/index.html');allowed.add('report/answer/index.html');}
+  for(const lab of index.labs??[])allowed.add(lab.url+'index.html');
+  if(index.labs?.length)for(const [input,output] of labRuntimePaths){
+    allowed.add(output);
+    invariant(createHash('sha256').update(await readFile(join(dist,output))).digest('hex')===manifest.files[input],'Lab runtime differs from approved input');
+  }
   for(const p of Object.keys(manifest.files))if(p.startsWith('assets/figures/'))allowed.add(p);
   const fonts=['AMS-Regular','Caligraphic-Bold','Caligraphic-Regular','Fraktur-Bold','Fraktur-Regular','Main-Bold','Main-BoldItalic','Main-Italic','Main-Regular','Math-BoldItalic','Math-Italic','SansSerif-Bold','SansSerif-Italic','SansSerif-Regular','Script-Regular','Size1-Regular','Size2-Regular','Size3-Regular','Size4-Regular','Typewriter-Regular'];
   for(const family of fonts)for(const ext of ['woff2','woff','ttf'])allowed.add('assets/katex/fonts/KaTeX_'+family+'.'+ext);
