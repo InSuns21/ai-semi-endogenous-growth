@@ -13,6 +13,17 @@
   // Preserve KaTeX's MathML and line-break groups. Only scale an unbreakable
   // group when it cannot fit the actual content column. Never clip the formula.
   const mathMain=document.querySelector('main');
+  // CSSOM clientWidth/scrollWidth are integer-rounded; glyph boxes are fractional.
+  // A naturally sized inline formula is not an overflow merely because its own
+  // box is as wide as its contents. Reserve safety space only after overflow.
+  const roundingTolerance=2;
+  const safetySpace=capacity=>Math.min(8,capacity*.05);
+  const contentWidth=element=>{
+    const style=getComputedStyle(element);
+    return element.getBoundingClientRect().width
+      -parseFloat(style.paddingLeft)-parseFloat(style.paddingRight)
+      -parseFloat(style.borderLeftWidth)-parseFloat(style.borderRightWidth);
+  };
   function fitMath(root=mathMain){
     if(!root)return;
     const items=[];
@@ -30,13 +41,13 @@
     const fits=[];
     for(const {formula,block,host} of items){
       if(!widths.has(host)){
-        const style=getComputedStyle(host);
-        widths.set(host,host.clientWidth-parseFloat(style.paddingLeft)-parseFloat(style.paddingRight));
+        widths.set(host,contentWidth(host));
       }
       const available=widths.get(host);
       const groups=[...formula.querySelectorAll('.katex-base,.base,.katex-tag,.tag')].filter(g=>!g.parentElement.closest('.katex-base,.base,.katex-tag,.tag'));
       const longest=Math.max(0,...groups.map(g=>Math.max(g.getBoundingClientRect().width,g.scrollWidth)));
-      const scale=available>8&&longest>available-2?Math.min(1,(available-8)/longest):1;
+      const scale=available>8&&longest>available+roundingTolerance
+        ?Math.min(1,(available-safetySpace(available))/longest):1;
       fits.push({formula,block,host,groups,available,scale});
     }
     // Measure all natural widths before writing the scales to avoid reflow per formula.
@@ -46,15 +57,25 @@
     // Some grouped inline expressions remain wider than their inline box after
     // wrapping (e.g. punctuation or nested aligned groups). Fit actual extents too.
     const adjustments=[];
-    for(const {formula,block,groups,available,scale} of fits){
+    for(const {formula,block,host,groups,available,scale} of fits){
       const style=getComputedStyle(block||formula);
-      const innerWidth=(block||formula).clientWidth-parseFloat(style.paddingLeft)-parseFloat(style.paddingRight);
+      const innerWidth=contentWidth(block||formula);
       const capacity=Math.min(available,innerWidth||available);
       if(groups.length&&capacity>3){
         const boxes=groups.map(g=>g.getBoundingClientRect());
         const extent=Math.max(...boxes.map(g=>g.right))-Math.min(...boxes.map(g=>g.left));
         const span=Math.max(extent,(block||formula).scrollWidth-(block?parseFloat(style.paddingLeft)+parseFloat(style.paddingRight):0));
-        if(span>capacity-1&&capacity>8)adjustments.push({formula,scale:scale*(capacity-8)/span});
+        const hostStyle=getComputedStyle(host),hostRect=host.getBoundingClientRect();
+        const hostLeft=hostRect.left+host.clientLeft+parseFloat(hostStyle.paddingLeft);
+        const hostRight=hostRect.left+host.clientLeft+host.clientWidth-parseFloat(hostStyle.paddingRight);
+        const outsideHost=boxes.some(box=>box.left<hostLeft-roundingTolerance||box.right>hostRight+roundingTolerance);
+        // KaTeX's italic corrections and subscripts can extend slightly beyond
+        // the natural inline box. Do not compress a formula which fits its host.
+        // For a width-constrained formula retain the second-pass overflow check.
+        const constrained=block||outsideHost;
+        if(constrained&&span>capacity+roundingTolerance&&capacity>8){
+          adjustments.push({formula,scale:scale*(capacity-safetySpace(capacity))/span});
+        }
       }
       if(block){
         block.removeAttribute('tabindex');block.removeAttribute('role');block.removeAttribute('aria-label');
