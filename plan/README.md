@@ -98,3 +98,6 @@ REV-MATH-03を登録しAUDIT-MATHの完了ゲートへ追加。現行台帳114�
 
 ## 2026-12-20 数理監査第5次の追加REV
 REV-MATH-04を登録しAUDIT-MATHの完了ゲートへ追加。現行台帳115件。詳細は plan/evidence/math.md 第9節。
+
+## 2026-12-20 可読性監査第1次の追加REV
+REV-READABILITY-01を登録しAUDIT-READABILITYの完了ゲートへ追加。現行台帳116件。出典改訂・ラボ公開完了後に着手する。詳細は plan/evidence/readability.md。
