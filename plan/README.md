@@ -92,3 +92,6 @@ REV-SOURCES-01（12月の新研究・出典反映）を追加し、AUDIT-SOURCES
 
 ## 2026-12-20 数理監査第3次の追加REV
 REV-MATH-02（第3・4講の最適化の仮定・用語・研究投入境界の修正）を登録しAUDIT-MATHの完了ゲートへ追加。現行台帳113件。詳細は plan/evidence/math.md 第7節。
+
+## 2026-12-20 数理監査第4次の追加REV
+REV-MATH-03を登録しAUDIT-MATHの完了ゲートへ追加。現行台帳114件。詳細は plan/evidence/math.md 第8節。

@@ -2557,7 +2557,8 @@
     ],
     "releaseDepends": [
       "REV-MATH-01",
-      "REV-MATH-02"
+      "REV-MATH-02",
+      "REV-MATH-03"
     ]
   },
   {
@@ -2940,6 +2941,38 @@
       "LEC-04",
       "EX-04",
       "CARD-04",
+      "REV-DESIGN-01"
+    ]
+  },
+  {
+    "id": "REV-MATH-03",
+    "kind": "rev",
+    "title": "第8〜11講の研究投入・配分割合・待ち行列の境界明確化",
+    "assets": [
+      "content/lessons/08/index.md",
+      "content/lessons/08/meta.json",
+      "content/lessons/09/index.md",
+      "content/lessons/09/meta.json",
+      "content/lessons/10/index.md",
+      "content/lessons/10/meta.json",
+      "content/lessons/11/index.md",
+      "content/lessons/11/meta.json",
+      "content/index.json",
+      "tests/e2e/browser.mjs"
+    ],
+    "depends": [
+      "LEC-08",
+      "EX-08",
+      "CARD-08",
+      "LEC-09",
+      "EX-09",
+      "CARD-09",
+      "LEC-10",
+      "EX-10",
+      "CARD-10",
+      "LEC-11",
+      "EX-11",
+      "CARD-11",
       "REV-DESIGN-01"
     ]
   }
