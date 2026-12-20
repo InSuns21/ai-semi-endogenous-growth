@@ -1,7 +1,7 @@
 {
   "lessonId": "LEC-20",
   "status": "complete",
-  "revision": 1,
+  "revision": 2,
   "sourceIds": [
     "PROD-AIR-1996",
     "PROD-CS-2021",
@@ -390,7 +390,7 @@
     {
       "id": "CARD-20-63",
       "question": "初回検出月の条件付き期待論文数は何ですか。",
-      "answer": "月間独立性とPoisson分割のモデルで $\\mu(1-p)+\\mu p/(1-e^{-\\mu p})$ です。$p>0$ を仮定します。",
+      "answer": "月間独立性とPoisson分割のモデルで $\\mu>0,0<p\\le1$ のとき、$\\mu(1-p)+\\mu p/(1-e^{-\\mu p})$ です。検出事象の確率は $1-e^{-\\mu p}>0$ です。$\\mu=0$ または $p=0$ では条件付き期待値は未定義です。",
       "basisSection": "detection"
     },
     {
