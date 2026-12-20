@@ -65,7 +65,15 @@
         const boxes=groups.map(g=>g.getBoundingClientRect());
         const extent=Math.max(...boxes.map(g=>g.right))-Math.min(...boxes.map(g=>g.left));
         const span=Math.max(extent,(block||formula).scrollWidth-(block?parseFloat(style.paddingLeft)+parseFloat(style.paddingRight):0));
-        if(span>capacity+roundingTolerance&&capacity>8){
+        const hostStyle=getComputedStyle(host),hostRect=host.getBoundingClientRect();
+        const hostLeft=hostRect.left+host.clientLeft+parseFloat(hostStyle.paddingLeft);
+        const hostRight=hostRect.left+host.clientLeft+host.clientWidth-parseFloat(hostStyle.paddingRight);
+        const outsideHost=boxes.some(box=>box.left<hostLeft-roundingTolerance||box.right>hostRight+roundingTolerance);
+        // KaTeX's italic corrections and subscripts can extend slightly beyond
+        // the natural inline box. Do not compress a formula which fits its host.
+        // For a width-constrained formula retain the second-pass overflow check.
+        const constrained=block||scale<1||innerWidth>=available-roundingTolerance||outsideHost;
+        if(constrained&&span>capacity+roundingTolerance&&capacity>8){
           adjustments.push({formula,scale:scale*(capacity-safetySpace(capacity))/span});
         }
       }
