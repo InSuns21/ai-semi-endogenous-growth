@@ -30,7 +30,7 @@ AIが仕事を代替できても、次の世代のAIを開発する研究費を�
 
 ## タスク生産と補完性 {#production}
 
-機械と労働が担当するタスクの間の代替弾力性を1とします。BIS論文の式(1)では、均等な投入配分から次の集計生産関数を得ます。
+機械と労働が担当するタスクの間の代替弾力性を1とします。国際決済銀行（Bank for International Settlements, BIS）が公表したRungcharoenkitkulの作業論文の式(1)では、均等な投入配分から次の集計生産関数を得ます。
 
 $$
 Q=\left(\frac{AK}{\phi}\right)^\phi\left(\frac{H}{1-\phi}\right)^{1-\phi}
