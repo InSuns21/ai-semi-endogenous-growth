@@ -40,7 +40,7 @@ try {
       const rel=url.pathname.replace(/^\/(?:fixture|site)\//,'');
       const p=resolve(base,rel.endsWith('/')||!rel?rel+'index.html':rel);
       if(!p.startsWith(base+'/'))throw Error('path');
-      const types={html:'text/html; charset=utf-8',css:'text/css',js:'application/javascript',woff2:'font/woff2',woff:'font/woff',ttf:'font/ttf',json:'application/json'};
+      const types={html:'text/html; charset=utf-8',css:'text/css',js:'application/javascript',mjs:'application/javascript',woff2:'font/woff2',woff:'font/woff',ttf:'font/ttf',json:'application/json'};
       res.setHeader('content-type',types[p.split('.').at(-1)]??'application/octet-stream');
       res.end(await readFile(p));
     }catch{res.statusCode=404;res.end();}
@@ -876,6 +876,90 @@ try {
       await answer.locator('summary').focus();await p.keyboard.press('Enter');
       await capture('exercise',answer.locator('p').filter({hasText:'一時点で局所指数が1を超えたという推定だけで'}));
     }finally{await p.close();}
+  }
+  // REV-LAB-PAGES-01: all seven real dist pages and ten independent experiments.
+  const labIndex=JSON.parse(await readFile(join(root,'dist/index.json'),'utf8'));
+  if(labIndex.labs?.length){
+    assert.equal(labIndex.labs.length,7);
+    for(const width of [360,1280])for(const colorScheme of ['light','dark']){
+      const p=await browser.newPage({viewport:{width,height:844},colorScheme,acceptDownloads:true});
+      const errors=[],remote=[];
+      p.on('pageerror',e=>errors.push(String(e)));
+      p.on('request',q=>{if(!q.url().startsWith(base+'/')&&!q.url().startsWith('blob:'))remote.push(q.url());});
+      try{
+        await p.goto(base+'/site/');
+        assert.equal(await p.locator('section[aria-labelledby="labs"] li a').count(),7);
+        for(const lab of labIndex.labs){
+          for(const lessonId of lab.lessonIds){
+            if(width!==360||colorScheme!=='light')break;
+            await p.goto(base+'/site/lessons/'+lessonId+'/');
+            assert.equal(await p.locator('main .lesson-nav a[href="../../'+lab.url+'"]').count(),1);
+          }
+          await p.goto(base+'/site/'+lab.url);
+          await p.locator('.lab-tool table').first().waitFor({state:'visible'});
+          assert.match(await p.locator('h1').innerText(),new RegExp(lab.id));
+          assert.equal(await p.locator('.lesson-nav a[href="../../index.html#labs"]').count(),1);
+          const expected=lab.id==='LAB-06'?2:lab.id==='LAB-07'?3:1;
+          assert.equal(await p.locator('.lab-tool').count(),expected);
+          const sequence=labIndex.labs.findIndex(l=>l.id===lab.id);
+          assert.equal(await p.getByRole('link',{name:/^前の実験 LAB-/}).count(),sequence>0?1:0);
+          assert.equal(await p.getByRole('link',{name:/^次の実験 LAB-/}).count(),sequence<6?1:0);
+          assert.equal(await p.locator('meta[http-equiv="Content-Security-Policy"]').count(),1);
+          assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),lab.id+' page overflow');
+          if(screenshotDir)await p.screenshot({path:join(screenshotDir,'lab-'+lab.id+'-'+width+'-'+colorScheme+'-intro.png')});
+          for(let i=0;i<expected;i++){
+            const tool=p.locator('.lab-tool').nth(i),input=tool.locator('input[type=number]').first();
+            const first=await input.inputValue(),table=tool.locator('table'),chart=tool.locator('canvas').first();
+            const firstRows=await table.locator('tbody').innerText();
+            assert.ok(firstRows.length>0);
+            assert.ok(await chart.getAttribute('aria-label'));
+            const pixel=await chart.evaluate(c=>Array.from(c.getContext('2d').getImageData(0,0,1,1).data));
+            assert.deepEqual(pixel,colorScheme==='dark'?[20,30,41,255]:[255,255,255,255]);
+            assert.doesNotMatch(await tool.innerText(),/観測範囲/);
+            if(lab.id==='LAB-06'&&i===0)assert.match(await table.locator('th').first().innerText(),/^標本番号/);
+            if(lab.id==='LAB-07'&&i===2)assert.match(await table.locator('th').first().innerText(),/^財生産の自動化率/);
+            await input.fill('');
+            assert.equal(await table.isVisible(),false);
+            assert.equal(await input.evaluate(n=>n.validity.valueMissing),true);
+            await input.fill(first);
+            const submit=tool.getByRole('button',{name:'計算する',exact:true});
+            await submit.focus();await p.keyboard.press('Enter');
+            await table.waitFor({state:'visible'});
+            assert.equal(await table.locator('tbody').innerText(),firstRows);
+            const reset=tool.getByRole('button',{name:'初期設定に戻す',exact:true});
+            await reset.focus();await p.keyboard.press('Enter');
+            assert.equal(await input.inputValue(),first);
+            assert.equal(await table.locator('tbody').innerText(),firstRows);
+            if(width===1280&&colorScheme==='light'){
+              const event=p.waitForEvent('download');
+              await tool.getByRole('button',{name:'CSVを保存',exact:true}).click();
+              const d=await event;assert.equal(d.suggestedFilename(),'lab-results.csv');
+              const csv=await readFile(await d.path(),'utf8');assert.match(csv,/engine/);
+              if(lab.id==='LAB-06'&&i===0)assert.match(csv,/"sample \(/);
+              else if(lab.id==='LAB-07'&&i===2)assert.match(csv,/"automation \(/);
+              else assert.match(csv,/"time \(/);
+            }
+            if(screenshotDir){await chart.scrollIntoViewIfNeeded();await p.screenshot({path:join(screenshotDir,'lab-'+lab.id+'-'+i+'-'+width+'-'+colorScheme+'-chart.png')});}
+          }
+          if(width===360&&colorScheme==='light'){
+            await p.setViewportSize({width:320,height:844});
+            await p.locator('html').evaluate(n=>n.style.fontSize='200%');
+            assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),lab.id+' 320px/200% overflow');
+            await p.locator('html').evaluate(n=>n.style.removeProperty('font-size'));
+            await p.setViewportSize({width,height:844});
+          }
+          if(width===1280&&colorScheme==='dark'){
+            await p.emulateMedia({media:'print'});
+            await p.waitForFunction(()=>Array.from(document.querySelector('canvas').getContext('2d').getImageData(0,0,1,1).data).join(',')==='255,255,255,255');
+            assert.equal(await p.getByRole('button',{name:'計算する',exact:true}).first().isVisible(),false);
+            assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),lab.id+' print overflow');
+            if(screenshotDir){await p.evaluate(()=>scrollTo(0,0));await p.screenshot({path:join(screenshotDir,'lab-'+lab.id+'-print.png')});}
+            await p.emulateMedia({media:'screen'});
+          }
+        }
+        assert.deepEqual(errors,[]);assert.deepEqual(remote,[]);
+      }finally{await p.close();}
+    }
   }
   for(const invalid of [
     '## モデル {#model}\n\n[欠落](#missing)\n',
