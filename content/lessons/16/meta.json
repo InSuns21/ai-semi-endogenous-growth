@@ -26,10 +26,11 @@
     "FR-AUG-2026",
     "LABOR-JP-REDIST-2025",
     "LABOR-US-SCF-BARR-2026",
-    "LABOR-IMF-AI-INEQUALITY-2025"
+    "LABOR-IMF-AI-INEQUALITY-2025",
+    "LABOR-BRIGLIA-2026"
   ],
   "status": "complete",
-  "revision": 1,
+  "revision": 2,
   "terms": [
     {
       "term": "機能的所得分配",

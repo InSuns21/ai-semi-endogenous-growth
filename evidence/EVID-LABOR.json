@@ -1,7 +1,7 @@
 {
   "collection": "EVID-LABOR",
-  "revision": 6,
-  "checkedAt": "2026-12-18",
+  "revision": 7,
+  "checkedAt": "2026-12-20",
   "scope": "労働市場、求人、賃金、計算資本、電力設備、税・移転、国際比較の公的統計と一次研究の候補台帳。固定版の全文・原表・原データ精査は別途必要。",
   "statusDefinitions": {
     "bibliography_or_abstract_checked": "公開書誌・概要・検索結果の確認。全文・原データ・利用条件未精査。",
@@ -16,7 +16,8 @@
     "2026-12-18: World Bank WDR 2026 main messages・8/4公表、WTO 10/8 GTOS executive summary、ILO WP166概要・主要結果、Coe–Helpman 1995公開概要、IEA 2026概要を照合。原データ・全文再現は未実施。",
     "2026-12-18: LEC-14向け日本2026年10月雇用・求人・賃金、10月1日内定状況、Stanford 8月改訂の公開概要、OECD 12月1日雇用報告の企業割合・図2・方法を照合。NBER w33777改訂全文は取得未確認。",
     "2026-12-18 LEC-15: OECD 2026-07-10表1・本文と2026-07-30公開概要、BEA 2026年更新、Rice 2026-03-26公開概要を照合。原データ・全文再現なし。",
-    "2026-12-18 LEC-16: 厚労省令和5年所得再分配調査報告書序章・公表要約、2025 SCF公表日とBarr 11月12日講演、IMF WP/25/68公開概要を照合。原データ再推計なし。"
+    "2026-12-18 LEC-16: 厚労省令和5年所得再分配調査報告書序章・公表要約、2025 SCF公表日とBarr 11月12日講演、IMF WP/25/68公開概要を照合。原データ再推計なし。",
+    "2026-12-20 REV-SOURCES-01: 監査証跡の逆参照欠落48組を既存lessonIds候補に補完。候補参照は削除しない。新規2出典はclaim #206の限定箇所照合と公式書誌の再確認に基づく。"
   ],
   "modelingCautions": [
     "就業者・失業者・非労働力人口は別。失業率=失業者/労働力人口。求人倍率のストックと求人・採用フローを区別。求人数減少は解雇数増加と等しくない。",
@@ -1021,7 +1022,8 @@
       "observationPeriod": "詳細未精査",
       "limitations": "関連性の分析。因果識別、標本期間・仕様・頑健性の全文精査は未実施。",
       "lessonIds": [
-        "LEC-15"
+        "LEC-15",
+        "LEC-18"
       ],
       "related": [
         "LABOR-OECD-AI-MARKETS-2026"
@@ -1085,6 +1087,38 @@
       "license": "書誌リンクと独自要約のみ。原図表・元データ再配布条件未確認。",
       "checkedAt": "2026-12-18",
       "reviewStatus": "bibliography_or_abstract_checked",
+      "fullTextAudit": false
+    },
+    {
+      "id": "LABOR-BRIGLIA-2026",
+      "authors": [
+        "Luigi Maria Briglia",
+        "Ralph Luetticke",
+        "Łukasz Rachel"
+      ],
+      "title": "Who Owns Growth?",
+      "published": "2026-12-04",
+      "url": "https://cepr.org/publications/dp22250",
+      "fullTextUrl": "https://www.ralphluetticke.com/files/Who_Owns_Growth_Dec26.pdf",
+      "version": "CEPR DP22250, December 2026 author version",
+      "locator": "§2.1、表3・5・D.3・D.4（claim #206 の限定箇所確認記録）",
+      "method": "家計資産所有調査と異質的家計の自動化・賃金・貯蓄モデルを較正し、追加10%タスク自動化の反実仮想を比較",
+      "estimand": "均一な労働代替のケースで生涯効用が改善する家計の比率：米国38.7%、ユーロ圏32.0%。",
+      "observationPeriod": "SCF 2022、HFCS 2021等による較正。将来の厚生変化はモデル出力。",
+      "limitations": "実際の支持率・観測されたAIの因果効果ではない。労働曝露分布、技術コスト、較正、厚生基準に依存。全仕様・元データの独立再現は未実施。",
+      "lessonIds": [
+        "LEC-16"
+      ],
+      "related": [
+        "LABOR-US-SCF-BARR-2026",
+        "LABOR-IMF-AI-INEQUALITY-2025"
+      ],
+      "type": "working_paper",
+      "peerReview": "not_established_working_paper",
+      "doi": null,
+      "license": "書誌リンクと独自要約のみ。原文・図表・データの再配布条件は個別確認。",
+      "checkedAt": "2026-12-20",
+      "reviewStatus": "selected_sections_checked",
       "fullTextAudit": false
     }
   ]
